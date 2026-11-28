@@ -35,6 +35,7 @@ b) (2 punti) Disegnare il grafico $v_e(\mu)$. Indicare le caratteristiche import
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QjyGeBFDM5eoUEYaJrA3_BUgQ4o2ke5m/view)
+**Risposta:** **a) se πμ ≤ ln(3/2) il disco striscia lungo tutto il muro: v_e = v₀ e^(−πμ); se πμ > ln(3/2) inizia a rotolare senza strisciare: v_e = 2v₀/3 · b) v_e decresce esponenzialmente da v₀ (μ = 0) fino a 2v₀/3 per μ_c = ln(3/2)/π ≈ 0.13, poi resta costante a 2v₀/3**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YajXufatDXH1sR7i0og17hCBislwDjOi/view)
 
 
@@ -87,6 +88,7 @@ b) (5 punti) In ogni momento, Alice può vedere un numero di regali che si allon
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QjyGeBFDM5eoUEYaJrA3_BUgQ4o2ke5m/view)
+**Risposta:** **a) (i) l_B = 16cΔt₀/37 ≈ 0.432 cΔt₀ (velocità dei regali v_B = 35c/37); (ii) Δt₁ = l_B/v_B = 16Δt₀/35 · b) N_uscenti/N_entranti = 18**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YajXufatDXH1sR7i0og17hCBislwDjOi/view)
 
 

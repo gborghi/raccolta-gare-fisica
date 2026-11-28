@@ -91,6 +91,7 @@ The masses of the chains and the frame can be neglected. The chains are friction
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wtSbzc8AVx7cWl_qYUiIxoYuUTkyDV-l/view)
+**Risposta:** **a) dimostrazione · b) T = 0.777 s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YX6XKs1Ou7I9pAhUtxy0_lZESabvUXKQ/view)
 
 

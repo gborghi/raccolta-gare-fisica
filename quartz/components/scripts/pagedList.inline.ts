@@ -110,7 +110,10 @@ async function renderOne(el: HTMLElement, prefix: string) {
   }
   let sortCol: SortCol = ""
   let sortDir: 1 | -1 = 1
-  let mode: "table" | "content" = "table"
+  // "content" (default) = full text of the quesiti from the tiered search shards
+  // (searchDepth.inline.ts), falling back to the per-quesito keyword bag until they load.
+  let mode: "table" | "content" = "content"
+  const depth = () => (window as any).__searchDepth as Window["__mateSearch"] | undefined
 
   // full-width search box + bimodal scope toggle (own row)
   const search = document.createElement("input")
@@ -146,6 +149,7 @@ async function renderOne(el: HTMLElement, prefix: string) {
     syncModeBtn()
     setPlaceholder()
     page = 0
+    if (mode === "content" && query) void depth()?.ensureTiers().then(() => render())
     if (mode === "content" && !kwCache) {
       modeBtn.textContent = "Caricamento indice…"
       modeBtn.disabled = true
@@ -154,6 +158,9 @@ async function renderOne(el: HTMLElement, prefix: string) {
       syncModeBtn()
     }
     render()
+  })
+  document.addEventListener("searchdepth-loaded", () => {
+    if (el.isConnected && query && mode === "content") render()
   })
   const searchRow = document.createElement("div")
   searchRow.className = "paged-search-row"
@@ -198,6 +205,7 @@ async function renderOne(el: HTMLElement, prefix: string) {
       refreshMatcher()
       page = 0
       render()
+      if (query && mode === "content") void depth()?.ensureTiers().then(() => render())
     }, 120)
   })
 
@@ -209,7 +217,7 @@ async function renderOne(el: HTMLElement, prefix: string) {
       return rows.filter((r) => {
         // SPA: kwIndex is now keyed by the full fragment href (prove/<stem>#<atomId>)
         // for atom targets -- do NOT strip the anchor, or the lookup misses.
-        const kw = kwCache?.[r.h]
+        const kw = depth()?.contentFor(r.h) || kwCache?.[r.h]
         return kw ? m(kw, fieldsOf(r)) : needsMeta ? m("", fieldsOf(r)) : false
       })
     }

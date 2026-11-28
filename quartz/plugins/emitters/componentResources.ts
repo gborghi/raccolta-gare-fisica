@@ -6,6 +6,8 @@ import spaRouterScript from "../../components/scripts/spa.inline"
 // @ts-ignore
 import popoverScript from "../../components/scripts/popover.inline"
 // @ts-ignore  ported v4 custom: /cerca facet search (mounts into #cerca on the cerca page)
+import searchDepthScript from "../../components/scripts/searchDepth.inline"
+// @ts-ignore
 import cercaScript from "../../components/scripts/cerca.inline"
 // @ts-ignore  ported v4 custom: client-side pagination for long folder/tag listings
 import pagedListScript from "../../components/scripts/pagedList.inline"
@@ -269,6 +271,8 @@ function addGlobalPageResources(ctx: BuildCtx, componentResources: ComponentReso
 
   // ported v4 custom client scripts — pushed BEFORE the SPA router so their
   // "nav" listeners register before the first nav dispatch.
+  // tiered search first: it exposes window.__searchDepth to /cerca and the lists
+  componentResources.afterDOMLoaded.push(searchDepthScript)
   componentResources.afterDOMLoaded.push(cercaScript)
   componentResources.afterDOMLoaded.push(pagedListScript)
   componentResources.afterDOMLoaded.push(qlangScript)

@@ -171,6 +171,10 @@ async function init() {
   let textRaw = "" // query the current results were filtered with (data-search-query)
   // AND/OR/NOT, "frase", campo:valore (any quesiti.json field), synonyms
   let textMatcher: RowMatcher | null = null
+  // "content" (default): the text filter also searches the full text of every quesito
+  // (all languages, tags) from the tiered search shards, with the tiers picked in the
+  // checkbox selector below; "table": only the table columns, as before.
+  let searchMode: "table" | "content" = "content"
   let resPerPage = getResPerPage()
   let resPage = 0
 
@@ -207,7 +211,32 @@ async function init() {
   perLbl.className = "paged-perpage-label"
   perLbl.append("mostra ", perSel, " per pagina")
   ctrlRow.append(countEl, perLbl)
-  searchBar.append(textSearch, ctrlRow)
+  const modeBtn = document.createElement("button")
+  modeBtn.type = "button"
+  modeBtn.className = "cerca-modebtn"
+  const syncModeBtn = () => {
+    modeBtn.textContent = searchMode === "content" ? "Ricerca: testo completo" : "Ricerca: titolo/gara"
+    modeBtn.setAttribute("aria-pressed", String(searchMode === "content"))
+    textSearch.placeholder =
+      searchMode === "content" ? "Cerca nel testo completo dei quesiti…" : "Cerca tra i risultati…"
+  }
+  syncModeBtn()
+  const depth = () => (window as any).__searchDepth as Window["__mateSearch"] | undefined
+  modeBtn.addEventListener("click", () => {
+    searchMode = searchMode === "table" ? "content" : "table"
+    syncModeBtn()
+    resPage = 0
+    if (searchMode === "content" && textSearch.value.trim()) void depth()?.ensureTiers().then(() => render())
+    render()
+  })
+  const tierBox = document.createElement("fieldset")
+  tierBox.className = "sd-tiers cerca-tiers"
+  const dApi = depth()
+  if (dApi?.mountTierSelector) void dApi.mountTierSelector(tierBox)
+  document.addEventListener("searchdepth-loaded", () => {
+    if (textSearch.isConnected && textRaw && searchMode === "content") render()
+  })
+  searchBar.append(textSearch, modeBtn, tierBox, ctrlRow)
   const resultsBox = document.createElement("div")
   resultsBox.className = "cerca-results"
   const pager = document.createElement("nav")
@@ -223,6 +252,7 @@ async function init() {
       textMatcher = makeRowMatcher(textSearch.value)
       resPage = 0
       render()
+      if (textRaw && searchMode === "content") void depth()?.ensureTiers().then(() => render())
     }, 120)
   })
   perSel.addEventListener("change", () => {
@@ -281,9 +311,13 @@ async function init() {
     let rows = data.filter(matches)
     const tm = textMatcher
     if (textQuery && tm) {
-      rows = rows.filter((r) =>
-        tm(String(r.summary || "") + " " + String(r.competition || "") + " " + String(r.etichetta || "") + " " + String(r.comp_code || "") + " " + String(r.quesito || ""), r as unknown as RowFields),
-      )
+      const d = searchMode === "content" ? depth() : undefined
+      rows = rows.filter((r) => {
+        let hay =
+          String(r.summary || "") + " " + String(r.competition || "") + " " + String(r.etichetta || "") + " " + String(r.comp_code || "") + " " + String(r.quesito || "")
+        if (d) hay += " " + d.contentFor(r.href)
+        return tm(hay, r as unknown as RowFields)
+      })
     }
     rows.sort((a, b) => {
       let av: any = a[sortKey], bv: any = b[sortKey]

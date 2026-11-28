@@ -798,3 +798,60 @@ details.q-answer > p {
   margin: 0.5rem 0 0 0.3rem;
   font-size: 1.05rem;
 }
+
+
+// ---- Tiered depth search (searchDepth.inline.ts) ---------------------------------
+// Hidden host for the navbar magnifying glass (#nav-search clicks .search-button).
+.sd-button.search-button {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+.sd-modal {
+  display: none; position: fixed; inset: 0;
+  // Above the navbar (1000), the drawer (1001) and every popout.
+  z-index: 2000;
+  padding: calc(var(--navbar-h, 80px) + 1rem) 1rem 1rem;
+  background: color-mix(in srgb, var(--dark) 32%, transparent);
+  overflow-y: auto;
+}
+.sd-modal.active { display: block; }
+.sd-inner {
+  box-sizing: border-box; max-width: 640px; margin: 0 auto;
+  background: var(--light); border: 1px solid var(--lightgray); border-radius: 12px; padding: 1rem;
+}
+.sd-input, .sd-help { box-sizing: border-box; width: 100%; }
+.sd-input {
+  font: inherit; font-size: 1.05rem; padding: 0.6rem 0.7rem; color: var(--dark);
+  background: var(--light); border: 1px solid var(--lightgray); border-radius: 8px;
+}
+.sd-help { font-size: 0.75rem; color: var(--darkgray); margin: 0.2rem 0 0.4rem; }
+.sd-status { font-size: 0.8rem; color: var(--darkgray); margin: 0.3rem 0 0; min-height: 0; }
+.sd-status:empty { display: none; }
+.sd-tiers {
+  display: grid; gap: 0.35rem; margin: 0.7rem 0 0.5rem; padding: 0.55rem 0.65rem;
+  border: 1px solid var(--lightgray); border-radius: 10px; background: var(--light); min-width: 0;
+}
+.sd-tiers-legend { font-size: 0.78rem; font-weight: 600; padding: 0 0.2rem; }
+.sd-tier { display: flex; align-items: flex-start; gap: 0.5rem; margin: 0; cursor: pointer; font: inherit; }
+.sd-tier input { margin-top: 0.2rem; flex: 0 0 auto; }
+.sd-tier-text { display: flex; flex-direction: column; gap: 0.05rem; min-width: 0; }
+.sd-tier-name { font-weight: 600; font-size: 0.9rem; }
+.sd-tier-size { font-weight: 500; font-size: 0.78rem; color: var(--darkgray); margin-left: 0.35rem; }
+.sd-tier-desc, .sd-tier-note { font-size: 0.75rem; color: var(--darkgray); line-height: 1.3; }
+.sd-tier-disabled { opacity: 0.7; cursor: not-allowed; }
+.sd-tier-note { color: var(--secondary); }
+.sd-tiers-loading { opacity: 0.65; pointer-events: none; }
+.cerca-tiers { margin: 0.6rem 0 0.8rem; }
+.cerca-modebtn {
+  font: inherit; font-size: 0.8rem; padding: 0.3rem 0.8rem; margin: 0.4rem 0 0;
+  border: 1px solid var(--lightgray); border-radius: 999px; background: transparent; color: var(--dark); cursor: pointer;
+}
+.cerca-modebtn[aria-pressed="true"] { border-color: var(--secondary); color: var(--secondary); }
+.sd-bool { display: flex; gap: 0.35rem; }
+.sd-bool-btn { font: inherit; font-size: 0.75rem; padding: 0.2rem 0.65rem; border: 1px solid var(--lightgray); border-radius: 999px; background: transparent; color: var(--dark); cursor: pointer; }
+.sd-bool-btn.active { border-color: var(--secondary); color: var(--secondary); }
+.sd-results { list-style: none; margin: 0.5rem 0 0; padding: 0; max-height: 55vh; overflow-y: auto; }
+.sd-hit { display: block; text-decoration: none; color: var(--dark); padding: 0.45rem 0.2rem; }
+.sd-hit-title { font-weight: 600; }
+.sd-hit-author { color: var(--darkgray); font-size: 0.85em; margin-left: 0.4em; }
+.sd-pagination { display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; font-size: 0.9em; }

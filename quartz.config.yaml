@@ -133,8 +133,12 @@ plugins:
     layout:
       position: right
       priority: 10
+  # Core FlexSearch overlay DISABLED: replaced by the in-repo tiered depth search
+  # (quartz/components/scripts/searchDepth.inline.ts): own modal, opened by the navbar
+  # magnifying glass (#nav-search clicks .search-button) and Ctrl/Cmd+K, loading the
+  # shards static/search-t{0..3}.json built by scripts/build-search-tiers.mjs.
   - source: github:quartz-community/search
-    enabled: true
+    enabled: false
     layout:
       position: left
       priority: 20

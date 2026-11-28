@@ -33,6 +33,7 @@ the normal force of the floor on the box (action)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -121,6 +122,7 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -431,6 +433,7 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tZRpwbNO8XkOH8h5FKm6TQ90Zfty_HTL/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

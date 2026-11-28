@@ -81,6 +81,7 @@ Which of the following is the best estimate of the speed of a parrot flying?
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/104DV4AEk1DSFS-EqtIQA_mppiwd27d1T/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -164,6 +165,7 @@ jumper. Is this a good idea? Choose the best answer.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/104DV4AEk1DSFS-EqtIQA_mppiwd27d1T/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -280,6 +282,7 @@ frictionless pulley. What is the acceleration of block 2?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/104DV4AEk1DSFS-EqtIQA_mppiwd27d1T/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

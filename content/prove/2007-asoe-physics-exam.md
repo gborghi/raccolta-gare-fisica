@@ -220,6 +220,7 @@ impact.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -270,6 +271,7 @@ Page 4
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -368,6 +370,7 @@ Which of the above forces is (are) acting on the ball?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -479,6 +482,7 @@ $\text{kg}^2\cdot\text{m}^2\cdot\text{C}^{-4}$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -549,6 +553,7 @@ The marks for each question part are given, each question is worth a total of 10
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ywv97RkpiROdmWsTM-ERDdrWTlexyUO2/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

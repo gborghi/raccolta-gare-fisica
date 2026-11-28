@@ -33,6 +33,7 @@ reaction force to the gravitational force of the Earth on the book is:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -137,6 +138,7 @@ your answer.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -180,6 +182,7 @@ measured to be $(20\pm3$) mm. What is the perimeter of this piece of paper, toge
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -225,6 +228,7 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -274,6 +278,7 @@ see if the fundamental oscillation frequency is kept constant?
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -328,6 +333,7 @@ y
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -380,6 +386,7 @@ block, as shown. Assuming $g = 10\ \text{m}\,\text{s}^{-2}$, what is the weight 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -484,6 +491,7 @@ any question – everyone is different.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ekBVA50Imeu4pU7QJLvljG_uM9-zz5Bz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>

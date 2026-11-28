@@ -33,6 +33,7 @@ ball undergoes the smaller change in momentum?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -74,6 +75,7 @@ before the cricketer catches the ball, which of the following statements is true
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -116,6 +118,7 @@ cause bubbles to pop. Which of the following is the best statement of the flaw i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -217,6 +220,7 @@ Elevator going up at constant speed
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -270,6 +274,7 @@ true?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -319,6 +324,7 @@ following options must be true?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -361,6 +367,7 @@ Do Helen and Con ever have the same speed?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12V4Ao4SGeWoGEX2UpkogRIh51gB1_wn2/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

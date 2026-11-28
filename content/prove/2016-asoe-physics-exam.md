@@ -32,6 +32,7 @@ Why does a raindrop fall with near-constant speed during the later stages of its
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -72,6 +73,7 @@ the Earth on the Moon?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -117,6 +119,7 @@ Which of the following options will minimise David’s slice?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -163,6 +166,7 @@ external observer (i.e. one located outside the elevator)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -207,6 +211,7 @@ and the Moon equal to zero?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -254,6 +259,7 @@ What are the units of the constant $\epsilon_0$?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -400,6 +406,7 @@ resistance, as the water drains out the car will:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -447,6 +454,7 @@ any question – everyone is different.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1UvrYokqW_Vj6Iy1UadhVyGzv8TSxrEu5/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

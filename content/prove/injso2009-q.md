@@ -29,6 +29,7 @@ Which one of the following expressions has the same units as power?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -68,6 +69,7 @@ Suppose you are given three resistances of values $2$, $4$, $6$ ohm. Which one o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -105,6 +107,7 @@ A green leaf is placed in a dark room illuminated by red light. The leaf will ap
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -142,6 +145,7 @@ The coil of the heater is cut into two equal halves and only one of them is used
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -179,6 +183,7 @@ In a very heavy lorry moving on the road with slightly flattened tyres
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -221,6 +226,7 @@ Which of the given velocity–time graphs (see box) matches the given accelerati
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -268,6 +274,7 @@ A ball is thrown vertically upwards. Ignore air resistance. Take the upward moti
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -315,6 +322,7 @@ The distance '$v$' of the real image formed by a convex lens is measured for var
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -362,6 +370,7 @@ A graph given, shows the variation of velocity and time of two bodies A and B. C
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -441,6 +450,7 @@ If $M_b$ is the mass of Earth and $R_e$ is the radius of Earth, acceleration due
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -483,6 +493,7 @@ In the circuit shown, the total current supplied by the battery is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -525,6 +536,7 @@ A satellite orbits the Earth in a circle of radius $8000$ km. At that distance f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -562,6 +574,7 @@ A $230\,\mathrm{V}$, $1\,\mathrm{kW}$ electric oven is mistakenly connected to a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -599,6 +612,7 @@ When $20$ kJ of heat is removed from $1.2$ kg of ice originally at $-15°\mathrm
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -636,6 +650,7 @@ A gallon of water and a gallon of antifreeze solution weigh, respectively, $8.4$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -673,6 +688,7 @@ A ball whose density is $0.4 \times 10^3\ \mathrm{kg/m^3}$ falls into water from
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -710,6 +726,7 @@ A sealed container at a certain temperature is half full of water. The temperatu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -747,6 +764,7 @@ The temperature of a substance of mass $m$ (in g) and of specific heat capacity 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -784,6 +802,7 @@ A fixed mass of an ideal gas has a volume of $800\ \mathrm{cm^3}$ under certain 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -821,6 +840,7 @@ What amount of oxygen, $\mathrm{O_2}$, (in moles) contains $1.8 \times 10^{22}$ 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -858,6 +878,7 @@ Which pair of elements reacts most readily?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -895,6 +916,7 @@ What is the formula for the compound formed by calcium and nitrogen?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -937,6 +959,7 @@ what is $\Delta H$ (in kJ) for the following reaction $\mathrm{MnO_2(s) + C(s) \
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -979,6 +1002,7 @@ The compounds $\mathrm{Na_2O}$, $\mathrm{Al_2O_3}$ and $\mathrm{SO_2}$ respectiv
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1018,6 +1042,7 @@ When the oxidation–reduction equation above is balanced, what is the coefficie
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1057,6 +1082,7 @@ Which solution, of concentration $0.10\ \mathrm{mol\,dm^{-3}}$, has the highest 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1094,6 +1120,7 @@ Which compound dissolves in water to form an aqueous solution that can conduct a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1131,6 +1158,7 @@ At the same temperature and pressure which sample contains the same number of mo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1168,6 +1196,7 @@ The pH of solution $\mathbf{X}$ is $1$ and that of $\mathbf{Y}$ is $2$. Which st
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1205,6 +1234,7 @@ Which compound has the empirical formula with the greatest mass?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1246,6 +1276,7 @@ Which statements are correct for a reaction at equilibrium?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1287,6 +1318,7 @@ Which of the following combinations of elements of given atomic numbers can lead
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1324,6 +1356,7 @@ Which list of formulas represents compounds only?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1361,6 +1394,7 @@ As the elements of Group $17$ are considered in order of increasing atomic numbe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1392,6 +1426,7 @@ Which equation represents an oxidation–reduction reaction?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1429,6 +1464,7 @@ Which conclusion was a direct result of the gold foil experiment?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1466,6 +1502,7 @@ Which sample of $\mathrm{NO_2}$(g) has the same number of molecules as $5$ liter
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1503,6 +1540,7 @@ In the ground state, each atom of an element has two valence electrons. This ele
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1540,6 +1578,7 @@ Which substance can not be broken down by a chemical reaction?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1582,6 +1621,7 @@ The cells in the following figure were all taken from the same individual (a mam
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1624,6 +1664,7 @@ One form of color blindness in humans is caused by a sex linked recessive mutant
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1668,6 +1709,7 @@ Identify which taste was felt most strongly when the tip of the tongue was coole
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1716,6 +1758,7 @@ A person wants to eat a particular piece of food that he likes the most. That pa
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1761,6 +1804,7 @@ What is/are the advantage(s) of using an electron microscope?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1806,6 +1850,7 @@ Which of the following products, which is produced by both anaerobic respiration
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1847,6 +1892,7 @@ Which organ secretes enzymes that are active at a low pH?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1884,6 +1930,7 @@ The allele for red flower colour (R) in a certain plant is co-dominant with the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1921,6 +1968,7 @@ Which is not true of active immunity?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1962,6 +2010,7 @@ Which of the following represents the correct sequence of events when the body i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2003,6 +2052,7 @@ Why do antibiotics kill bacteria but not viruses?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2045,6 +2095,7 @@ What is required to form a blood clot?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2087,6 +2138,7 @@ Where in the kidney does ultra filtration take place?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2124,6 +2176,7 @@ If a red blood cell has a diameter of $8\mu\mathrm{m}$ and a student draws it wi
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2161,6 +2214,7 @@ What is needed in photosynthesis to convert carbon dioxide into organic molecule
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2198,6 +2252,7 @@ Which is the correct sequence of blood flow in normal human circulation?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2235,6 +2290,7 @@ Which of the following adaptations can help a plant to overcome water stress?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2272,6 +2328,7 @@ A pond comprises of fishes, algae, water beetles and copepods. On the bank of th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2314,6 +2371,7 @@ When the number of two species of aquatic organisms was monitored over time, the
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2361,6 +2419,7 @@ A plant cell suspended in a test solution shows the following change in morpholo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1-UqETHOvkKHcqDxo0uxanDgCnDsC0tEJ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

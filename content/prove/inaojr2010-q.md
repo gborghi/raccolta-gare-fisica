@@ -29,6 +29,7 @@ As seen from the Earth, the stars appear to twinkle, while the planets do not be
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -70,6 +71,7 @@ How many cubes have no side painted? [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -109,6 +111,7 @@ How many cubes have exactly 2 sides painted? [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -146,6 +149,7 @@ If one was to cut the original cube (of size 5 units each side) with a condition
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -183,6 +187,7 @@ In a given watch, the minute and the hour hand come together successively exactl
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -220,6 +225,7 @@ Two parallel wires carrying current in opposite direction will [3]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -257,6 +263,7 @@ If you hold a magnifying glass of focal length 10 cm in the sunlight and place a
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -294,6 +301,7 @@ During an earthquake, an earthquake monitoring centre observed that transverse w
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -331,6 +339,7 @@ A certain person nicknamed "Enthu", encountered an automatic staircase (i.e. esc
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -368,6 +377,7 @@ Two stars of masses $M$ and $3M$ respectively are going around each other, in ne
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -407,6 +417,7 @@ If we throw a ball in a shallow water tank, propagation velocity of ripples on s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -446,6 +457,7 @@ Amit decided to experiment with a cannon ball by making it hollow and filling wa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -483,6 +495,7 @@ In the progress of Astronomy over the ages, we find several instances of startli
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -520,6 +533,7 @@ Two simple pendula are hung close to each other on a thin, rigid support and are
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ylbegeOjDzqLAMwXYv7yr9gk3ZKiUIYR/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

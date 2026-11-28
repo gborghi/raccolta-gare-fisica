@@ -38,6 +38,7 @@ Which of the above forces is/are acting on the monocle?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -87,6 +88,7 @@ The units of $\mu_0$ are
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -263,6 +265,7 @@ have the same kinetic energy. Which of the following statements is true?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -309,6 +312,7 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -358,6 +362,7 @@ is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -452,6 +457,7 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -525,6 +531,7 @@ USE THE ANSWER BOOKLET PROVIDED
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1DSvzqN80BhT9_p8uafoQ-jLY0bNkJOrw/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

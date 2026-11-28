@@ -29,6 +29,7 @@ If $a^x = b^y = c^z$ and $b^2 = ac$, then $y = ?$ [3]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -73,6 +74,7 @@ Each of the figures below, depict a constellation. Find the odd one out. [3]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -115,6 +117,7 @@ Gravitational force between two identical solid uniform gold spheres of radius $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -152,6 +155,7 @@ A copper cube and a wooden cube of same size are initially at room temperature. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -189,6 +193,7 @@ If the product of all the numbers from 1 to 100 is divisible by $2^n$, then what
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -226,6 +231,7 @@ A repairman on the T.V. tower finds his water bottle leaking at the rate of 5 ml
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -263,6 +269,7 @@ In which of the following cities, your shadow will be the shortest, on the 15th 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -305,6 +312,7 @@ In the following figure, A, B, C are three light source positions with respect t
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -352,6 +360,7 @@ Which of the following represents the correct speed-time graph, for a ball bounc
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -403,6 +412,7 @@ radius of the piston $A = 1.0$ cm and radius of piston $B = 1.5$ cm. A 30.0 gm o
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -451,6 +461,7 @@ Which of the following observations support the statement that "Every system ten
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Magnet (object)|Magnet]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -490,6 +501,7 @@ In one of the truly revolutionary finds of the 20th century, Howard Carter disco
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -527,6 +539,7 @@ There is a regular bus service between Pune and Mumbai (180 km apart) at every h
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -564,6 +577,7 @@ Which of the following statement(s) is(are) useful, in estimating distances in t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Z5SXql5m7d1MwWjdz8DszE3SdCy7YcWI/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/inaoJr2009-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

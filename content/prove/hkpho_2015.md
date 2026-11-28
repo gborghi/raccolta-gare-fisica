@@ -109,6 +109,7 @@ The orbital properties of a geostationary satellite include i) its orbit is dire
 - **(E)** $(1/9)^{1/3}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -283,6 +284,7 @@ A pendulum has a length of $1\ \text{m}$. How many swings does the pendulum perf
 - **(E)** $3600$.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -366,6 +368,7 @@ An electric water pump draws water from a well of depth $10\ \text{m}$ at a rate
 - **(E)** $20\ \text{kW}$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Fluid Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Continuity Equation (metodo)|Continuity Equation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -455,6 +458,7 @@ How much work is done in the following force ($F$) against distance ($x$) graph?
 - **(E)** $(5/3)\,\pi R^2$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -546,6 +550,7 @@ iii. The magnitude of the string tension is proportional to $\omega^2$.
 - **(E)** (i), (ii), and (iii).
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -635,6 +640,7 @@ A ball is projected at angle(s) $\theta$ and at speed $10\ \text{m/s}$, and even
 - **(E)** $50.75^\circ$ or $78.5^\circ$.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -722,6 +728,7 @@ A solid sphere is attached at one end of a cord (length $R$) and is set into mot
 - **(E)** $\sqrt{gR\tan\theta}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -802,6 +809,7 @@ If the potential energy of the spring at the equilibrium position is zero, what 
 - **(E)** $0.25\ \text{mJ}$.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]

@@ -143,6 +143,7 @@ above are constant.
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -226,6 +227,7 @@ chicken’s beak.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -272,6 +274,7 @@ currents $I_1$, $I_2$ and $I_3$ compare?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -325,6 +328,7 @@ Which of these statements is/are true?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -536,6 +540,7 @@ dimensionally correct?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/134axmjR0GWM6jmtXj5k8U4B-TPqZzMsr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

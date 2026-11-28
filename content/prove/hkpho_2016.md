@@ -64,6 +64,7 @@ The following figure illustrates a pulley system with masses $m_1$ and $m_2$, an
 - **(E)** None of the above, because relative motion exists between $m_1$, $m_2$, and/or $M$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -141,6 +142,7 @@ A man can generate a maximum propulsive power of 500 W during cycling. The air r
 - **(E)** $20\ \text{ms}^{-1}$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -184,6 +186,7 @@ The orbital parameters $\varepsilon$ and $\alpha$, respectively, are:
 - **(E)** $\varepsilon = 0.312$, $\alpha = 1.73$ AU.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -227,6 +230,7 @@ What is the period of the spacecraft as mentioned above (Problema 3)?
 - **(E)** 2.0 years.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -268,6 +272,7 @@ A point mass is hanged by 2 massless ropes, which make angles $\alpha$ and $\bet
 - **(E)** $\sin(\alpha)/\sin(\beta)$.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -311,6 +316,7 @@ A 4-wheel car is moving uphill without slipping, as shown in the figure. If the 
 - **(E)** Frictions do not act on the wheels because the car is moving at constant speed.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -431,6 +437,7 @@ A block (mass $m$) slides on an inclined plane (mass $M$, angle $45^\circ$ to th
 - **(E)** $\dfrac{m}{m+2M}\,g$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -545,6 +552,7 @@ Consider the following 3 planar circles with identical mass density per unit are
 - **(E)** $\dfrac{\sigma\pi R^2}{2(\sin\theta+\cos\theta)}(1-\tan\theta)^2\,g$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -633,6 +641,7 @@ A sphere (mass $m$ and radius $r$) is hanged vertically with a massless rope (le
 - **(E)** $\dfrac{2L^2\sigma^2\pi^2 r^4}{m^2 g^2 + \sigma^2\pi^2 r^4}$
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -676,6 +685,7 @@ A rope (mass $m$) is hanged between two supports (separation $2d$) at the same l
 - **(E)** $\dfrac{mg\cosh(\alpha d)}{2}$
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -721,6 +731,7 @@ The equivalent spring constant of this spring system is:
 - **(E)** $16k$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -764,6 +775,7 @@ If the total elongation of the spring system (Problema 14) is 10 cm, what is the
 - **(E)** 0.625 cm.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Elasticity & Materials]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -803,6 +815,7 @@ Two identical balls are projected up an incline (angle $\phi$) with initial spee
 - **(E)** $\dfrac{v_1}{v_2} = \dfrac{\cos\theta_1\,\cos\theta_2}{\sin(\theta_1-\phi)\,\sin(\theta_2-\phi)}$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -842,6 +855,7 @@ A helium-filled balloon is held on a horizontal floor of a MTR train by a massle
 - **(E)** $18^\circ$.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -883,6 +897,7 @@ A wooden block (mass 1 kg) is connected to 2 massless springs (Spring 1 with spr
 - **(E)** $\pi/8$ second.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -928,6 +943,7 @@ Find the center of gravity of the integrated shape in the $x$-$y$ coordinate sys
 - **(E)** $x = (40/63)\,r$, $y = 0$.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -973,6 +989,7 @@ A Newton kinetic ball stress reliever gadget contains 5 identical hard balls sup
 - **(E)** $v_{1f} = +(1/3)v$; $v_{45f} = +(2/3)v$.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1CHccFSp5F3rdiUmBQR3Zq2lj6cn486hH/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/436a089c829cfaddbaa576c174c0aba5.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]

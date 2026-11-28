@@ -139,6 +139,7 @@ preservação da natureza.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -295,6 +296,7 @@ Adaptado de (http://www.fueleconomy.gov/feg/atv.shtml
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -550,6 +552,7 @@ motor é simples e foi desenvolvido por Nicolaus Otto em 1862. Comece ler o cicl
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -709,6 +712,7 @@ dentro do cilindro é expressa pela fórmula:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -929,6 +933,7 @@ para gastar um tanque de 40 litros?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1036,6 +1041,7 @@ Em relação a estas afirmações dizemos que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1159,6 +1165,7 @@ discutido agora.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1248,6 +1255,7 @@ o raio.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **A, E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1373,6 +1381,7 @@ Em relação as afirmações acima dizemos que
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1851,6 +1860,7 @@ fluído é proporcional a velocidade.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1sS1CEQSTzrVV4j0vpLhcE2jmnd9KEOJP/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

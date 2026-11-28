@@ -44,6 +44,7 @@ do brinquedo sobre o carpete?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -127,6 +128,7 @@ Os fenômenos acima que influenciam o regime de marés descrito são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -199,6 +201,7 @@ da bola que colide com o caibro?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -273,6 +276,7 @@ atracadouro?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -334,6 +338,7 @@ para realizar a tarefa diretamente ou pelo plano inclinado e que não haja forç
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -399,6 +404,7 @@ depois de ter atingido os lados. A velocidade da onda, em m/s, é aproximadament
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -461,6 +467,7 @@ Celsius?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -527,6 +534,7 @@ sobre a variação das distâncias $d_1$ e $d_2$:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -594,6 +602,7 @@ correspondentes grandezas para as rodas externas. É correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -655,6 +664,7 @@ não é uma de suas unidades fundamentais, como, por exemplo, são o metro (m), 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -721,6 +731,7 @@ ambiente no qual as fotos foram tiradas?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -868,6 +879,7 @@ afirmar que
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -941,6 +953,7 @@ parafuso é $V_f/2$. É correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -994,6 +1007,7 @@ aceleração $a$ da partícula são:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1058,6 +1072,7 @@ Seja $d_o$ a distância horizontal real do peixe até a beirada,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1212,6 +1227,7 @@ a onda sonora produzida. É correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1278,6 +1294,7 @@ Em relação ao instante do início da frenagem é correto afirmar, aproximadame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1346,6 +1363,7 @@ conjunto imediatamente após colisão é:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1I-ZwxqXwH7TGhXzL7sc8LdOq7yfsHP1X/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

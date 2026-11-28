@@ -34,6 +34,7 @@ para chegar?
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -96,6 +97,7 @@ Celsius?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -158,6 +160,7 @@ atracadouro?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -217,6 +220,7 @@ depois de ter atingido os lados. A velocidade da onda, em m/s, é aproximadament
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -288,6 +292,7 @@ do brinquedo sobre o carpete?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -381,6 +386,7 @@ As afirmações verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -455,6 +461,7 @@ Sejam $\mu_A$, $\mu_M$ e $\mu_O$ suas respectivas viscosidades, podemos dizer qu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -529,6 +536,7 @@ química.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -611,6 +619,7 @@ e plástico, podemos afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -685,6 +694,7 @@ As assertivas verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -762,6 +772,7 @@ que a engrenagem C.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gear (object)|Gear]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -832,6 +843,7 @@ observador.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -909,6 +921,7 @@ As afirmativas verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -985,6 +998,7 @@ são, respectivamente:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1057,6 +1071,7 @@ ambiente no qual as fotos foram tiradas?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1137,6 +1152,7 @@ www.water-right.com/homeownerresources/how-does-a-well-work
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]], [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1205,6 +1221,7 @@ balde em equilíbrio estático?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Lever (object)|Lever]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1368,6 +1385,7 @@ As afirmativas verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12DBs4fh2vcp1nRlizVL83UgDy4S1TDWF/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

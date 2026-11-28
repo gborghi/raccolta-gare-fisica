@@ -36,6 +36,7 @@ a onda sonora produzida. É correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -171,6 +172,7 @@ depois de ter atingido os lados. A velocidade da onda, em m/s, é aproximadament
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -235,6 +237,7 @@ O número da figura que melhor representa o feixe transmitido pelo conjunto de p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -302,6 +305,7 @@ Ao realizar uma expansão adiabática quase estática, é correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -361,6 +365,7 @@ Questão 6. Qual das seguintes afirmações sobre a velocidade de propagação d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -418,6 +423,7 @@ a chave S, é correto afirmar que:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -479,6 +485,7 @@ aceleração $a$ da partícula são:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -539,6 +546,7 @@ preponderante combinado dessas interações entre as espiras produz:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -597,6 +605,7 @@ atracadouro?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -751,6 +760,7 @@ da bola que colide com o caibro?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -831,6 +841,7 @@ ambiente no qual as fotos foram tiradas?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -990,6 +1001,7 @@ Considerando que os dispositivos operam idealmente, é correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1060,6 +1072,7 @@ sobre a variação das distâncias $d_1$ e $d_2$:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1128,6 +1141,7 @@ Em relação ao instante do início da frenagem é correto afirmar, aproximadame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1196,6 +1210,7 @@ conjunto imediatamente após colisão é:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1272,6 +1287,7 @@ afirmar que
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1346,6 +1362,7 @@ Seja $d_o$ a distância horizontal real do peixe até a beirada,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FV2hJWoyiPq4M9lDRmJhO05wNfojjAyX/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>

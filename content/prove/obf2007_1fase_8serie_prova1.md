@@ -144,6 +144,7 @@ neve, nota-se um padrão geométrico comum, que é:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -214,6 +215,7 @@ intervalo 120 $\leq$ Q $\leq$ 220 respectivamente que:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -291,6 +293,7 @@ em Joules, respectivamente?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -646,6 +649,7 @@ esférica, Considere pi = 3?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -746,6 +750,7 @@ cortada tem 10 cm de diâmetro.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -921,6 +926,7 @@ III) O movimento das gotas devido a apenas a ação do
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1050,6 +1056,7 @@ média de um objeto no equador pi = 3?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1125,6 +1132,7 @@ translação é aproximadamente:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1208,6 +1216,7 @@ estação do ano representa a ilustração da questão 13?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1586,6 +1595,7 @@ levará o objeto para atingir o pára-brisa?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1745,6 +1755,7 @@ e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/10i9bLtqDXjgDAYiu7K_kyvwJ8SuHw5Za/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -37,6 +37,7 @@ a menor duração possível da viagem, em minutos.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -110,6 +111,7 @@ Quais dessas explicações estão corretas fisicamente?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -239,6 +241,7 @@ e a força exercida pela haste sobre o fulcro são, respectivamente:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -318,6 +321,7 @@ respectivamente:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -393,6 +397,7 @@ As sentenças verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -542,6 +547,7 @@ São corretas as afirmativas:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -613,6 +619,7 @@ consecutivos seria aproximadamente:
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -675,6 +682,7 @@ meno:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -742,6 +750,7 @@ A rapidez média (velocidade escalar média) do carrinho entre os instantes ti =
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -820,6 +829,7 @@ São verdadeiras apenas as afirmações:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -902,6 +912,7 @@ São verdadeiras apenas as afirmações:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -982,6 +993,7 @@ As mudanças que podem ser percebidas pelo estudante através da inclinação da
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1227,6 +1239,7 @@ São fisicamente corretas apenas as considerações:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1305,6 +1318,7 @@ As explicações que são fisicamente corretas são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1373,6 +1387,7 @@ no ar que, assim como as núvens no céu, são visíveis a olho nu.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1445,6 +1460,7 @@ movimento.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1tuCChUoT39JkRPiyTPhLp00GeApqR5Mz/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>

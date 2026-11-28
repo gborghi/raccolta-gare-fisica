@@ -37,6 +37,7 @@ Quando um corpo cai perto da superfície da Terra, a única força que sobre ele
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -102,6 +103,7 @@ Um ovo é colocado em uma solução de água e sal. O que pode acontecer?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -157,6 +159,7 @@ Considere a situação em que um satélite percorre em 4 horas uma órbita circu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -212,6 +215,7 @@ Uma pedra é lançada para cima, atinge sua altura máxima e retorna. Qual das a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -267,6 +271,7 @@ Velocidade e aceleração são grandezas vetoriais, logo é possível analisar, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -322,6 +327,7 @@ Em relação aos conceitos deslocamento e distância, para um movimento retilín
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -466,6 +472,7 @@ O que acontece se todo o sistema é imerso completamente na água?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -535,6 +542,7 @@ Sabendo que o calor latente de vaporização da água é $2{,}26 \times 10^6$ J/
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -597,6 +605,7 @@ Em relação a esse movimento podemos dizer que...
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -666,6 +675,7 @@ Um recipiente aberto ao ar, em um local ao nível do mar, contém 1 kg de água 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -721,6 +731,7 @@ O conta de energia elétrica de certo mês em uma residência apresenta um consu
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -776,6 +787,7 @@ Os núcleos de substâncias radioativas não são estáveis e podem se desintegr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -836,6 +848,7 @@ O gráfico mostra a massa de três objetos diferentes, em função do módulo do
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -901,6 +914,7 @@ Um satélite artificial de massa muito pequena (insignificante) respeito ao plan
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -956,6 +970,7 @@ Na física, a ordem de grandeza e as unidades de medida são muito importantes p
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1011,6 +1026,7 @@ O número de celulares ativos no mundo é aproximadamente igual ao da populaçã
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1066,6 +1082,7 @@ As grandezas vetoriais na física são grandezas que possuem, além de módulo, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1126,6 +1143,7 @@ Um sistema composto por uma mistura de água e gelo é aquecido. Qual dos gráfi
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1B83AUBKZMDkRwJLm6i9T2xRFLLeyktBf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

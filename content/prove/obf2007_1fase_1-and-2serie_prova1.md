@@ -46,6 +46,7 @@ Podemos dizer das quatro afirmações acima que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -133,6 +134,7 @@ Qual é a porcentagem aproximada de energia que chega às rodas do veículo e é
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -210,6 +212,7 @@ Podemos dizer das afirmações acima que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -304,6 +307,7 @@ Podemos dizer das três afirmações anteriores que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -399,6 +403,7 @@ Em relação a estas afirmações podemos dizer que:
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -474,6 +479,7 @@ O teste padronizado a seguir representa a movimentação de um automóvel numa e
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -529,6 +535,7 @@ Se um veículo na estrada está sendo acelerado, qual é a força que atua neste
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -590,6 +597,7 @@ Considere, por simplicidade, que o Prius tem uma área $A$ virtual de 3 m². Sup
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -663,6 +671,7 @@ Na figura abaixo, os dois veículos estão em MRU com a mesma velocidade e o aut
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -718,6 +727,7 @@ Considerando o coeficiente de atrito cinético ($\mu$) entre o asfalto e o pneu 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -773,6 +783,7 @@ Suponha que o automóvel Prius estava a 20 m/s e viu a lombada eletrônica que l
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -834,6 +845,7 @@ III) Em 1 está ganhando velocidade, em 2 está em MRU e em 3 está desacelerand
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -907,6 +919,7 @@ III) Numa estrada plana, ao aumentarmos a velocidade, obviamente estamos usando 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -974,6 +987,7 @@ Um automóvel está subindo com velocidade constante uma ladeira íngreme de inc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1035,6 +1049,7 @@ Após a subida referida na questão anterior, o motorista dirige com velocidade 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1090,6 +1105,7 @@ Aproximando-se a energia química contida em um litro de gasolina para $30 \time
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1218,6 +1234,7 @@ Em relação a estas afirmações podemos dizer que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1297,6 +1314,7 @@ Um dos aspectos de direção de curvas que gostaríamos de chamar atenção é q
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1360,6 +1378,7 @@ Havendo um choque inelástico, o conjunto ficou com que velocidade?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1435,6 +1454,7 @@ Em relação a este diálogo você pode afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1522,6 +1542,7 @@ O terceiro tempo é o momento da combustão da mistura ar e gasolina. No momento
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1585,6 +1606,7 @@ Em relação a estas afirmativas dizemos que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1662,6 +1684,7 @@ Vamos supor que o motor de 4 cilindros (texto 5) tenha eficiência de 0,21, como
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1723,6 +1746,7 @@ Conectado ao radiador através de uma mangueira, existe o tanque de expansão. E
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1778,6 +1802,7 @@ Muitas vezes quando vamos ao posto de gasolina para encher o tanque, aproveitamo
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1833,6 +1858,7 @@ Vejam a palavra AMBULÂNCIA escrita na foto abaixo de duas maneiras: àquela da 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1888,6 +1914,7 @@ Na figura abaixo se vê a luz emitida por um dos faróis dianteiro de um automó
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1943,6 +1970,7 @@ III) Os raios de luz que incidem paralelamente ao eixo principal são desviados,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2022,6 +2050,7 @@ Destas afirmações conclui-se que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1N8H-bWAyFbPUYIPwRGXP6RFC7MO42CSs/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>

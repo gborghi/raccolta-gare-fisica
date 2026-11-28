@@ -34,6 +34,7 @@ para chegar?
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -96,6 +97,7 @@ Celsius?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -158,6 +160,7 @@ atracadouro?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -217,6 +220,7 @@ depois de ter atingido os lados. A velocidade da onda, em m/s, é aproximadament
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -290,6 +294,7 @@ As afirmações verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -366,6 +371,7 @@ Sejam $\mu_A$, $\mu_M$ e $\mu_O$ suas respectivas viscosidades, podemos dizer qu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -431,6 +437,7 @@ não é uma de suas unidades fundamentais, como, por exemplo, são o metro (m), 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -502,6 +509,7 @@ do brinquedo sobre o carpete?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -585,6 +593,7 @@ Os fenômenos acima que influenciam o regime de marés descrito são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -652,6 +661,7 @@ para realizar a tarefa diretamente ou pelo plano inclinado e que não haja forç
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -722,6 +732,7 @@ placas de metal e plástico, podemos afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -800,6 +811,7 @@ As assertivas verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -878,6 +890,7 @@ correspondentes grandezas para as rodas externas. É correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -950,6 +963,7 @@ observador.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1026,6 +1040,7 @@ ambiente no qual as fotos foram tiradas?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1106,6 +1121,7 @@ www.water-right.com/homeownerresources/how-does-a-well-work
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]], [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1178,6 +1194,7 @@ balde em equilíbrio estático?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lever (object)|Lever]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1328,6 +1345,7 @@ parafuso é $V_f/2$. É correto afirmar que:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1395,6 +1413,7 @@ As afirmativas verdadeiras são:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1bWPE-Ur8S8ze3papg58zJ2w20eifIA2r/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

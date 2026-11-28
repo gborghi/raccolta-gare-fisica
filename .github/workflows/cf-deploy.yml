@@ -1,0 +1,43 @@
+name: Deploy Cloudflare
+
+# Cloudflare Pages = byte-exact mirror of GitHub Pages (branch gh-pages of this repo, written by
+# "Build GitHub Pages (reference) - single build"). Moved here from the private gborghi/Olifis
+# (its Actions fail on billing); this repo is public, so Actions are free.
+# Secrets (CLOUDFLARE_API_TOKEN, CLOUDFLARE_ACCOUNT_ID) are only exposed to runs triggered by the
+# build workflow on main, by hand, or by schedule -- never by pull_request / forks.
+on:
+  workflow_run:
+    workflows: ["Build GitHub Pages (reference) - single build"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"   # safety net: re-mirror every 6 h
+
+permissions:
+  contents: read
+
+concurrency:
+  group: cf-deploy
+  cancel-in-progress: false
+
+jobs:
+  cloudflare:
+    if: github.event_name != 'workflow_run' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: scripts
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Mirror gh-pages into public/ (+ _headers)
+        run: CF_MIRROR=1 node scripts/emit-cf-files.mjs
+      - name: Deploy Cloudflare Pages
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: pages deploy public --project-name raccolta-gare-fisica --branch main

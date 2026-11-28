@@ -169,3 +169,11 @@ Il core search di Quartz è disattivato (`quartz.config.yaml`): la lente della n
 - `contentIndex.json` / `contentIndexMobile.json` restano di `make-search-index.mjs` (grafo).
 - Anche /cerca e gli elenchi delle pagine concetto usano gli stessi livelli (modalità «testo completo»).
 - Sorgente della logica: `raccolta-gare-mate` (a4bb579, 347557d, 986442a, 19cbcec).
+
+## Deploy Cloudflare dai repo pubblici (dal 2026-11-28)
+
+Il mirror su Cloudflare Pages (progetto `raccolta-gare-fisica`) parte ora da qui: `.github/workflows/cf-deploy.yml`
+(dopo ogni «Build GitHub Pages» riuscita su main, a mano con workflow_dispatch, e ogni 6 ore). Fa `CF_MIRROR=1 node scripts/emit-cf-files.mjs`
+(copia esatta di gh-pages + `_headers`) e `wrangler-action pages deploy`. Segreti del repo: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`
+(mai su pull_request). Il workflow `Deploy` di gborghi/Olifis (privato, fallisce per billing GitHub) è lasciato com'è ma è superato:
+non serve più rilanciarlo.

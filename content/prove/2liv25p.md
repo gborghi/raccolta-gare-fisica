@@ -175,6 +175,7 @@ Mantenendo chiuso l’interruttore A, l’interruttore B viene ora chiuso, corto
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mSsqAj7ZiWQx8HmiEOhOcYxIljCqgPj0/view)
+**Risposta:** **1) 2.31 µF; 260 µJ · 2) Q₁ = 34.6 µC, Q₂ = Q₃ = 13.8 µC, Q₄ = 20.8 µC · 3) V₁ = 11.5 V, V₂ = 2.31 V, V₃ = 1.15 V, V₄ = 3.46 V · 4) +29.7 µJ (aumenta) · 5) 3.96 µC**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -363,6 +364,7 @@ non usare il materiale, nemmeno parzialmente, per fini commerciali.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mSsqAj7ZiWQx8HmiEOhOcYxIljCqgPj0/view)
+**Risposta:** **1) $\Delta t_r = \Delta t_e + \Delta t_2 - \Delta t_1$ = 0.750 s · 2) 47.1 m s⁻¹ = 170 km/h · 3) 5.20 s · 4) 1.07 × 10³ m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 

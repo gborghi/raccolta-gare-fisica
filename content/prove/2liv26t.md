@@ -721,6 +721,7 @@ Si possono quindi vedere contemporaneamente le immagini riflesse dallo specchio 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
+**Risposta:** **1) Bianca (lato concavo) · 2) Alberto a 3.83 m, Bianca a 2.17 m · 3) 102 cm · 4) la propria immagine ingrandita, coincidente con la figura di Alberto · 5) sì, per ogni distanza con Bianca tra vertice e fuoco (ma cambiano le dimensioni)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
@@ -791,6 +792,7 @@ qualche secondo viene riprodotta la nota La$_4$ che ha una frequenza di $f = 440
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
+**Risposta:** **1) s ≈ 85.8 mm (82.3–89.3 mm); d ≈ 85.8 µm (82.3–89.3 µm); L ≈ 644 m (618–670 m) · 2) λ ≈ 0.814 mm (0.781–0.847 mm) · 3) a ≈ 22.3 g (21.4–23.2 g)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 

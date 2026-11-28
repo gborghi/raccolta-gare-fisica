@@ -172,6 +172,7 @@ velocità è data da $\langle u\rangle = \sqrt{\dfrac{2RT}{\pi m}}$ .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1GLVMilUOgLA6bxk3UGW--ZxlUZ3H_iEC/view)
+**Risposta:** **1) $p_1$ = 1.04 × 10⁵ Pa · 2) $h_1$ = 38.9 cm, $T_1$ = 275 K · 3) τ = 661 ms · 4) $T_2$ = 273 K, $h_2$ = 34.5 cm, $\tau_1$ = 659 ms · 5) |v| = 0.315 mm s⁻¹; d = 0.208 mm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1d1doLMv1XMSdXoy514xsm5UxXDrt_IL2/view)
 
 

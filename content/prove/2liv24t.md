@@ -758,6 +758,7 @@ esempio dei condensatori.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
+**Risposta:** **1) 0.840 kW h · 2) 67.7 kW h; almeno 81 batterie · 3) 0.145 kW h · 4) 562 kW (o 563 kW) · 5) 0.164 kW h; 51.2 % · 6) 5.31 kW h ⇒ 40.2 km**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
@@ -819,6 +820,7 @@ persona, considerando ancora la sola radiazione emessa dalla schiena.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
+**Risposta:** **1) $\lambda_{max}$ = 9.35 µm; P = 105 W · 2) 500 W m⁻² · 3) 3.98 × 10⁻² W m⁻²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
@@ -871,6 +873,7 @@ determinare il raggio del filo.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
+**Risposta:** **1) carica negativa · 2) 2.00 m s⁻¹ · 3) I = 1.81 A · 4) 4.19 mm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
@@ -924,6 +927,7 @@ alcune fasi della sua oscillazione?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
+**Risposta:** **1) $\Delta\ell_0 = Mg/k$ · 2) $\Delta\ell_{max} = Mg/k + v_0\sqrt{M/k}$ · 3) $\Delta\ell_0$ = 9.81 cm; $\Delta\ell_{max}$ = 11.8 cm · 4) $m_1/M < 1/2$**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 

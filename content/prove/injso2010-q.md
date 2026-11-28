@@ -29,6 +29,7 @@ Which of the following organelle is the site for ribosome synthesis?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -70,6 +71,7 @@ $$3\,\mathrm{Br_2} + 6\,\mathrm{CO_3^{2-}} + 3\,\mathrm{H_2O} \rightarrow 5\,\ma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -109,6 +111,7 @@ A flat mirror creates a virtual image of your face. Which of the following optic
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -146,6 +149,7 @@ Change in enthalpy ($\Delta H$) for combustion of fuel is:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -183,6 +187,7 @@ Phospholipid 'Cardiolipin' is unique to cell membranes of -
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -220,6 +225,7 @@ During aerobic respiration, energy is released in stepwise manner and ATP format
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -262,6 +268,7 @@ Consider the circuit below:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -304,6 +311,7 @@ All molecules in the following set are allotropes of carbon:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -346,6 +354,7 @@ A pendulum moves back and forth under the influence of gravity from $x = -A$ to 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -388,6 +397,7 @@ A solution of $\mathrm{H_2SO_4}$ is 80% by weight, having specific gravity 1.73.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -425,6 +435,7 @@ Which of the following complementary structures will be produced during replicat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -550,6 +561,7 @@ Given $1\,\mathrm{dm^3}$ of $0.15$ M HCl and $1\,\mathrm{dm^3}$ of $0.40$ M HCl.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -594,6 +606,7 @@ vi. Vasodilation of arterioles & increased capillary permeability causes redness
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -638,6 +651,7 @@ Baban arrives in your office for genetic counseling. Baban's brother Tapan dies 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -675,6 +689,7 @@ In the question above, if Baban's son Amar and Suman's daughter Asha are married
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -717,6 +732,7 @@ Four masses are located as shown in the figure. Acceleration due to gravity is s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -759,6 +775,7 @@ Calculate the mass of Lithium that contains same number of atoms as present in 8
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -796,6 +813,7 @@ Which of the following are insoluble in water but will dissolve in aqueous NaOH?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -870,6 +888,7 @@ Human blood pressure (B.P.) is represented by what is called a "pressure picture
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -907,6 +926,7 @@ Which of the following will be helpful in studying the details of surface textur
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -946,6 +966,7 @@ $$\mathrm{N_2(g) + 3H_2(g) \rightleftharpoons 2NH_3(g)}$$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -979,6 +1000,7 @@ A solution containing $\mathrm{Na_2CO_3}$ + NaOH requires 300 ml of 0.1N HCl usi
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1023,6 +1045,7 @@ An inverted prism is brought close to this prism as shown in the Fig.2, Both the
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1067,6 +1090,7 @@ Which of the following oxides is an acid anhydride?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1104,6 +1128,7 @@ In dispersive materials,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1148,6 +1173,7 @@ If two similar balls begin to move at same uniform velocity at the same time whi
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1192,6 +1218,7 @@ A human DNA molecule that was 6800Å long was cut into 5 equal sized pieces usin
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1229,6 +1256,7 @@ The relationship between respiration and photosynthesis is truly intricate. What
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1266,6 +1294,7 @@ A radioactive nuclide has a half life of 8 hours. Half life is the time in which
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1349,6 +1378,7 @@ iv. The gizzard of bird bears bristles which are absent in the gizzard of insect
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1391,6 +1421,7 @@ In a room there are four objects - a wooden dish, steel dish, glass dish and a c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1465,6 +1496,7 @@ Occasionally a baby is born with a defect in septum of the heart. A tiny rupture
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1502,6 +1534,7 @@ Occasionalmente un bambino nasce con un difetto del setto del cuore. Una piccola
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1539,6 +1572,7 @@ The elements most likely to conduct electricity are the ones where electrons are
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1576,6 +1610,7 @@ According to Darwin's theory of evolution, which of the following is a necessary
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1613,6 +1648,7 @@ If earth were to stop spinning then your weight on equator will be
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1650,6 +1686,7 @@ A dwarf pea plant is treated with a hormone gibberellic acid. It was found that 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1687,6 +1724,7 @@ The volume occupied by 1.6 g of oxygen at NTP conditions is:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1724,6 +1762,7 @@ A perfectly spherical elastic balloon of 0.2 meter diameter was filled with hydr
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1761,6 +1800,7 @@ A colourless crystalline solid 'B' dissolved easily in water. On addition of dil
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1803,6 +1843,7 @@ A trolley moves from point P to Q along a track, as shown in the figure. At poin
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1845,6 +1886,7 @@ Which of the following plant groups lack lignified cell walls in its cellular st
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1882,6 +1924,7 @@ Which of the following is not a simple harmonic motion?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Spring (object)|Spring]], [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1919,6 +1962,7 @@ Gas liquid chromatography cannot be used to separate components which
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1956,6 +2000,7 @@ We know that the total amount of DNA from mitochondria and chloroplast will be o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1993,6 +2038,7 @@ Which of the following statement is true regarding the Kirchoff's laws?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2030,6 +2076,7 @@ You have a large supply of light bulbs and a battery. You start with one light b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2067,6 +2114,7 @@ Avete una grande provvista di lampadine e una batteria. Iniziate con una lampadi
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2104,6 +2152,7 @@ Stem cells of an adult human being are said to be pluripotent because they have:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2141,6 +2190,7 @@ A ray of light is incident on the midpoint of a glass prism surface at an angle 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2178,6 +2228,7 @@ Which of the following has the smallest size?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2215,6 +2266,7 @@ A typical dicot possesses tap root system which has a primary root and many late
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2252,6 +2304,7 @@ The ionization energy of nitrogen is more than that of oxygen because of:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2326,6 +2379,7 @@ Human heart consisting of auricles and ventricles and muscular valves is an inte
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1FT5PU2aUzQPTewMijjj1DMDpQhd3YXrr/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2010-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

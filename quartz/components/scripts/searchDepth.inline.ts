@@ -391,7 +391,7 @@ function commitStop(stop: number): void {
 
 function renderTierSelector(host: HTMLElement): void {
   if (!host.querySelector(".sd-slider")) {
-    host.className = "sd-tiers"
+    host.classList.add("sd-tiers")
     host.innerHTML = `
       <legend class="sd-tiers-legend">Precisione della ricerca</legend>
       <div class="sd-slider-wrap">

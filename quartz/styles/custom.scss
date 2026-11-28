@@ -873,3 +873,7 @@ details.q-answer > p {
 .sd-tiers .sd-slider-label { font-size: 0.8rem; font-weight: 600; margin: 0.15rem 0 0; line-height: 1.3; }
 .sd-tiers .sd-tier-note { margin: 0; }
 .sd-tiers .sd-tier-note[hidden] { display: none; }
+/* /cerca on a phone: the results table is wider than the screen; scroll it inside its box instead of
+   widening the layout viewport (the page used to zoom/shift after picking a tag). */
+.cerca-results { max-width: 100%; overflow-x: auto; }
+

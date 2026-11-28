@@ -32,7 +32,7 @@ In un fiume avente larghezza $L = 143\ \mathrm{m}$ l'acqua fluisce parallelament
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **3.6903×10^2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -54,7 +54,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **3.6903×10^2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -75,7 +75,7 @@ Un aereo di linea entra in una zona lunga $7\ \mathrm{km}$ in cui soffia del ven
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.0667×10^1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -91,7 +91,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.0667×10^1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -118,7 +118,7 @@ Un oggetto $A$ di dimensioni trascurabili e massa $230\ \mathrm{g}$ è appoggiat
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.1912×10^1 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -140,7 +140,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.1912×10^1 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -193,7 +193,7 @@ Un'astronave viaggia a una velocità costante comparabile a quella della luce e 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **7.4237×10^2 nm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -209,7 +209,7 @@ The measurement unit is the measurement unit of the measurement unit. The follow
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **7.4237×10^2 nm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -238,7 +238,7 @@ In un grande recipiente aperto superiormente e pieno di acqua fino all'altezza d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.1276 cm^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -262,7 +262,7 @@ In a large container open above and filled with water up to $20\ \mathrm{cm}$ fr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.1276 cm^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -289,7 +289,7 @@ In un piccolo recipiente di forma cilindrica, chiuso sul fondo e con raggio di b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.3251×10^1 kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -311,7 +311,7 @@ The unit of measurement:  kg. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.3251×10^1 kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -332,7 +332,7 @@ Alle estremità di un'asta di lunghezza $l$ si trovano due corpi puntiformi aven
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **6.2770×10^{-1} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -348,7 +348,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **6.2770×10^{-1} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -369,7 +369,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **3.6619×10^1 °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -380,7 +380,7 @@ It is possible to build a thermometer using a generator of harmonic sounds and e
 
 **Units of measurement:** $^\circ\mathrm{C}$. **Required precision:** 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **3.6619×10^1 °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -442,7 +442,7 @@ Per caricare un condensatore piano internamente vuoto un generatore di tensione 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.1902×10^{-3} J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -458,7 +458,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.1902×10^{-3} J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -479,7 +479,7 @@ Il pendente di un lampadario ha forma sferica e dimensioni trascurabili. Un fasc
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.0459×10^{-2} rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -495,7 +495,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.0459×10^{-2} rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 
@@ -516,7 +516,7 @@ Il fabbisogno di ossigeno medio di una persona adulta può essere calcolato cons
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Risposta:** **1.0800×10^5 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -532,4 +532,4 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ygj8zXGqhL6vj6hq_nlIQvL8-rwoH3oH/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)
+**Answer:** **1.0800×10^5 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Shwz7b_nAS3nAc-F0oj22g2gIVazAbg9/view)

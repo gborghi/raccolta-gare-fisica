@@ -26,7 +26,7 @@ Uno scaldabagno può essere approssimato come un serbatoio di acqua con una resi
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **2.7880 ore** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ The unit of measurement:  hours. The following information is provided:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **2.7880 ore** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -103,7 +103,7 @@ Una guida metallica è costituita da due segmenti disposti a V che formano tra l
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **60°** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -159,7 +159,7 @@ A metal guide consists of two segments arranged in V forming an angle of $2\alph
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **60°** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -178,7 +178,7 @@ Un pianeta sferico di raggio $R$ con densità omogenea si trova molto distante d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **1.6180** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -192,7 +192,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **1.6180** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -213,7 +213,7 @@ Un cilindro viene posizionato con una base su un piano orizzontale talmente lisc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **90°** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -229,7 +229,7 @@ A cylinder is placed with a base on a horizontal plane so smooth that it produce
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **90°** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -250,7 +250,7 @@ Un bicchiere cilindrico di diametro interno $d = 10\ \mathrm{cm}$ e altezza $h =
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **3.3154×10^1 rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -266,7 +266,7 @@ The following shall be added to the list of the following: The following informa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **3.3154×10^1 rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -287,7 +287,7 @@ Tre molle di costante elastica $k_1 = 100\ \mathrm{N/m}$, $k_2 = 200\ \mathrm{N/
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **2.4052×10^1 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -303,7 +303,7 @@ The unit of measurement:  cm. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **2.4052×10^1 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -324,7 +324,7 @@ Giovanni è in vacanza e gradirebbe sorbire una tazza di tè, ma non ha nulla co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **6.9646×10^-2 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -340,7 +340,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **6.9646×10^-2 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -361,7 +361,7 @@ Si consideri un cubo, costituito da un materiale perfettamente assorbitore ed em
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **3.4275×10^1 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -377,7 +377,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **3.4275×10^1 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -403,7 +403,7 @@ $$3^2 + 4^2 = 5^2 \qquad 5^2 + 12^2 = 13^2$$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **4.0950** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -424,7 +424,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **4.0950** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -443,7 +443,7 @@ Generalmente, il calore specifico dei corpi non è costante. Esso, infatti, dipe
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **3.8808×10^2 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -457,7 +457,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **3.8808×10^2 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -478,7 +478,7 @@ Luca ha a disposizione un generatore di tensione costante da $12\ \mathrm{V}$ no
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **1.8000 W** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -494,7 +494,7 @@ The measuring unit:  W. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **1.8000 W** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -531,7 +531,7 @@ L'acceleratore di particelle è costituito da un percorso con tratti rettilinei 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **8.1993×10^2 $** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -563,7 +563,7 @@ The unit of measurement:  \$. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **8.1993×10^2 $** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 
@@ -584,7 +584,7 @@ Una particella puntiforme, di massa $m = 21\ \mathrm{g}$ e carica $q = 6.3\times
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Risposta:** **5.4621×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -600,4 +600,4 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1V9Ds75b8TCel4I_Mqll6c5ZZ2h4YkW_e/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)
+**Answer:** **5.4621×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1m3mxoH7S6G2oQhFnkTJBoPTixAXFGJuL/view)

@@ -25,7 +25,7 @@ che ha indice di rifrazione $n = 1.5$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **0.400 µm** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -40,7 +40,7 @@ which has a refractive index $n = 1.5$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **0.400 µm** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -119,7 +119,7 @@ Nota: Assumere che il sistema sia nel vuoto.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **94.0 pF** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -193,7 +193,7 @@ Note: Assume that the system is empty.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **94.0 pF** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -213,7 +213,7 @@ potenziale di 18 J quando è compressa di 5.0 cm rispetto alla sua lunghezza a r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **19.9 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -228,7 +228,7 @@ The maximum potential of 18 J when compressed by 5,0 cm compared to its length a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **19.9 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -247,7 +247,7 @@ Un laser a He-Ne emette una radiazione con una potenza di 1 mW alla lunghezza d�
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **7.96×10^{15}** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -261,7 +261,7 @@ A He-Ne laser emits a radiation with a power of 1 mW at a wavelength of 632.8 nm
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **7.96×10^{15}** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -284,7 +284,7 @@ Q5 Una mole di gas perfetto compie il ciclo termodinamico rappresentato in figur
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **-1.28 kJ** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -302,7 +302,7 @@ The following table shows the results of the calculations:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **-1.28 kJ** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -334,7 +334,7 @@ aggirare i pali. Che risultato trovano?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **62.2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -361,7 +361,7 @@ The following is a list of the waterways used for swimming in the river:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **62.2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -399,7 +399,7 @@ funzione di m e $\ell$.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Lever (object)|Lever]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **2/3 ℓ** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -417,7 +417,7 @@ A second body of mass
 *system of rods and bodies in equilibrium*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **2/3 ℓ** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -444,7 +444,7 @@ Si vuole che il sistema si muova senza che la fune si spezzi, qualunque sia il v
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **4.71 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -466,7 +466,7 @@ The system is to be moved without the rope breaking, whatever the value of $M > 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **4.71 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -487,7 +487,7 @@ esterno che eroga una potenza $P = 100$ W.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **60.0 kJ** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -503,7 +503,7 @@ an external power output of $P = 100$ W.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **60.0 kJ** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 
@@ -524,7 +524,7 @@ f.e.m. V e resistenza interna trascurabile.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Risposta:** **25/3** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -540,7 +540,7 @@ f.e.m. V and negligible internal resistance.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
+**Answer:** **25/3** · [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 
 

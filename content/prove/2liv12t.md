@@ -24,7 +24,7 @@ Due ciclisti fanno una gara ad inseguimento partendo da punti opposti di una pis
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **5.5 giri** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -38,7 +38,7 @@ Two cyclists are pursuing a race starting from opposite points of a circular tra
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **5.5 giri** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 
@@ -59,7 +59,7 @@ Un cavo d'acciaio ($\rho = 7700\ \mathrm{kg\,m^{-3}}$), del diametro di $8.6\ \m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **400 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -75,7 +75,7 @@ A steel cable ($\rho = 7700\ \mathrm{kg\,m^{-3}}$) of $8.6\ \mathrm{mm}$ diamete
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **400 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 
@@ -94,7 +94,7 @@ Un campione di isotopo radioattivo contiene inizialmente $n_0 = 10^{20}$ atomi.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **8×10^{-13} J** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -108,7 +108,7 @@ A radioactive isotope sample initially contains $n_0 = 10^{20}$ atoms.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **8×10^{-13} J** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 
@@ -132,7 +132,7 @@ Il sistema in figura rappresenta due dischi di raggi $R_1 = R$ ed $R_2 = R/2$ ch
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **2Mg** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -151,7 +151,7 @@ The system in the figure represents two discs of $R_1 = R$ and $R_2 = R/2$ rays 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **2Mg** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 
@@ -368,7 +368,7 @@ Una goccia di pioggia di massa $m$ sta scendendo verticalmente a velocità costa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **m^2 g/(2k)** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -382,7 +382,7 @@ A drop of rain mass $m$ is descending vertically at a constant speed due to the 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **m^2 g/(2k)** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 
@@ -453,7 +453,7 @@ Nella regione di spazio indicata in figura è presente un campo elettrico unifor
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **21 V/m** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -519,7 +519,7 @@ What's the electric field at P?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **21 V/m** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 
@@ -540,7 +540,7 @@ Un motorino elettrico ha capacità termica $C = 67\ \mathrm{J\,K^{-1}}$. Esso vi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Risposta:** **3.5 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -556,7 +556,7 @@ How much does the temperature of the electric motor increase as a result of this
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
+**Answer:** **3.5 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
 

@@ -179,7 +179,7 @@ su di essi e l’origine nel vertice comune.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Risposta:** **26.6 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -210,7 +210,7 @@ It is useful to set up a Cartesian coordinate system so that the legs lie on its
 *right triangle with inscribed circle*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Answer:** **26.6 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
 
@@ -240,7 +240,7 @@ posizione di equilibrio.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Risposta:** **2π√(m/k)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -265,7 +265,7 @@ The position of balance.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Answer:** **2π√(m/k)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
 
@@ -292,7 +292,7 @@ tabella delle costanti.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Risposta:** **2.12×10^6 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -314,7 +314,7 @@ the table of constants.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
+**Answer:** **2.12×10^6 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
 

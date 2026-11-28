@@ -948,7 +948,7 @@ $$x = 1.71\ \text{cm}.$$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Risposta:** **1.71 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -982,7 +982,7 @@ $$x = 1.71\ \text{cm}.$$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
+**Answer:** **1.71 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1JNoK0SW8jTnkaQtfQBRKRJqP8HfWP5G6/view)
 
 
 

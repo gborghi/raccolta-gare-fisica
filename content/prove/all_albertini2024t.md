@@ -26,7 +26,7 @@ Unità di misura: J. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **1.6200 × 10^7 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ Unit of measurement: J. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **1.6200 × 10^7 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -95,7 +95,7 @@ Unità di misura: m. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **7.8193 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -106,7 +106,7 @@ In the evening, after a boat trip on the lake, a friend of yours realizes he has
 
 Unit of measurement: m. Required precision: 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **7.8193 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -127,7 +127,7 @@ Unità di misura: C. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **2.1996 × 10^{-7} C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -143,7 +143,7 @@ Unit of measurement: C. Precision required: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **2.1996 × 10^{-7} C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -166,7 +166,7 @@ Unità di misura: s. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **1.8421 × 10^1 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -184,7 +184,7 @@ Measuring unit: s. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **1.8421 × 10^1 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -205,7 +205,7 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **1.2500 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -216,7 +216,7 @@ To go from home to school, Marco moves at a constant speed of $6\,\text{km/h}$ f
 
 Unit of measurement: m/s. Required precision: 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **1.2500 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -243,7 +243,7 @@ Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **3.2645 × 10^{-1} m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -265,7 +265,7 @@ The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **3.2645 × 10^{-1} m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -292,7 +292,7 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **3.4304 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -314,7 +314,7 @@ The following shall be added: Precision required: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **3.4304 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -341,7 +341,7 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **2.9043 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -363,7 +363,7 @@ The following shall be added: Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **2.9043 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -384,7 +384,7 @@ Unità di misura: rad. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **2.8780 × 10^{-1} rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -400,7 +400,7 @@ Unit of measurement: rad. Precision required: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **2.8780 × 10^{-1} rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -421,7 +421,7 @@ Unità di misura: m. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **1.6860 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -437,7 +437,7 @@ Unit of measurement: m. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **1.6860 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -464,7 +464,7 @@ Unità di misura: T. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **6.6456 × 10^{-1} T** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -486,7 +486,7 @@ The unit of measurement: T. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **6.6456 × 10^{-1} T** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -509,7 +509,7 @@ Unità di misura: min. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **8.0472 min** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -527,7 +527,7 @@ The following shall be added: Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **8.0472 min** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 
@@ -602,7 +602,7 @@ Unità di misura: m. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Risposta:** **-8.3543 × 10^{-1} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -623,4 +623,4 @@ Unit of measurement: m. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1KzKrPRfAznVXeniZ35S9ouOyfDddg3y3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)
+**Answer:** **-8.3543 × 10^{-1} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZWmHDFCOaXFlo-6BnQ1F_p4XoTr2Og7K/view)

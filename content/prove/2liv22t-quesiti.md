@@ -128,7 +128,7 @@ Qual è la lunghezza delle molle?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FOgupzhLh6AHQ1AocoVdS-b9d4d8wx91/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+**Risposta:** **30 cm** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -150,7 +150,7 @@ What is the length of the springs?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FOgupzhLh6AHQ1AocoVdS-b9d4d8wx91/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
+**Answer:** **30 cm** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
 

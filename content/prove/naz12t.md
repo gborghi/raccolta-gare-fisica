@@ -189,7 +189,7 @@ grande di particelle. Qual è il valore medio della forza che le particelle eser
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Sphere (object)|Sphere]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Risposta:** **Iπ(R+r)² m v** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -202,7 +202,7 @@ It's a large particle. What is the average value of the force that particles exe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Sphere (object)|Sphere]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Answer:** **Iπ(R+r)² m v** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
 
@@ -538,7 +538,7 @@ determinando, in presenza del campo $\vec{B}$, una forza non nulla sull’anello
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Risposta:** **RI + L dI/dt = π a² α B_0 v** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -554,7 +554,7 @@ determining, in the presence of the $\vec{B}$ field, a non-zero force on the rin
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
+**Answer:** **RI + L dI/dt = π a² α B_0 v** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
 

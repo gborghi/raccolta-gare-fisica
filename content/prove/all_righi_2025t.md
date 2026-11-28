@@ -31,7 +31,7 @@ Una formica cammina sulla superficie laterale di una lattina di forma cilindrica
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **0.35184 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -52,7 +52,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **0.35184 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -73,7 +73,7 @@ La grafite contenuta nelle matite è costituita da piani (più o meno) paralleli
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **3.4113×10^{-10} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -89,7 +89,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **3.4113×10^{-10} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -193,7 +193,7 @@ A Francesco piace cominciare la giornata nel migliore dei modi. In particolare, 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **9.6810 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -255,7 +255,7 @@ The unit of measurement: * cm. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **9.6810 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -311,7 +311,7 @@ In figura è mostrato un recipiente cilindrico chiuso, completamente pieno d'acq
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **14.785 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -362,7 +362,7 @@ The unit of measurement: * cm. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **14.785 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -383,7 +383,7 @@ Due piscine contengono $750\ \text{L}$ di acqua, la prima a temperatura $T_1$, l
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **51809** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -399,7 +399,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **51809** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -420,7 +420,7 @@ Una piscina olimpionica è riempita di acqua a $29\ °\text{C}$. La gara non pu�
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **9.3000 \times 10^{5}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -436,7 +436,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **9.3000 \times 10^{5}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -494,7 +494,7 @@ Lorenzo ha appena finito il corso di termodinamica e, mentre era in laboratorio 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **-138.56 °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -510,7 +510,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **-138.56 °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -537,7 +537,7 @@ Un sistema ottico è costituito da un "anello" miniaturizzato schematizzato in f
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **1.0072** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -553,7 +553,7 @@ An optical system consists of a miniaturized "ring" schematized in the figure. A
 *optical ring with points A B C D and laser beams*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **1.0072** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -616,7 +616,7 @@ Francesco sta costruendo un impianto elettrico e ha esaurito il suo cavo di rame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **84** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -637,7 +637,7 @@ Francesco sta costruendo un impianto elettrico e ha esaurito il suo cavo di rame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **84** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -660,7 +660,7 @@ Sofia è appena tornata da un mercatino dell'usato dove ha comprato un oggetto m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **3.5449 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -678,7 +678,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **3.5449 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 
@@ -699,7 +699,7 @@ Penelope sta per partire per un lungo viaggio intergalattico con la sua astronav
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Risposta:** **5058 h** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -715,4 +715,4 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1CEuMKH0qUiljLYHTcZK4KkXSLM2MGpuK/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)
+**Answer:** **5058 h** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-JKdqBTMpm7RhEgWeHyRijUqzHySsG9G/view)

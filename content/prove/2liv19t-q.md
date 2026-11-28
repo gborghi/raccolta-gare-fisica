@@ -298,7 +298,7 @@ maniera uniforme da 80 mT a 20 mT in 4 s .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Risposta:** **0.126 V** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -314,7 +314,7 @@ uniformly from 80 mT to 20 mT in 4 seconds .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Answer:** **0.126 V** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 
@@ -334,7 +334,7 @@ Sulle due lastre vengono poste rispettivamente le cariche $Q_A = 3 Q$ e $Q_B = -
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Risposta:** **4Q/(ε_0 S)** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -349,7 +349,7 @@ The two plates shall be loaded with $Q_A = 3 Q$ and $Q_B = -5 Q$ with $Q > 0$ re
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Answer:** **4Q/(ε_0 S)** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 
@@ -471,7 +471,7 @@ alternarsi 50 frange d’interferenza.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Mirror (object)|Mirror]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Risposta:** **640 nm** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -486,7 +486,7 @@ A micrometer screw allows mirror $S_1$ to be moved perpendicularly to itself. In
 *Michelson interferometer with mirrors*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Answer:** **640 nm** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 
@@ -508,7 +508,7 @@ $\mu = 0.70$ .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Risposta:** **14.8 m/s** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -525,7 +525,7 @@ $\mu = 0.70$ .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Answer:** **14.8 m/s** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 
@@ -545,7 +545,7 @@ alla prima mediante un sottile filo, di massa trascurabile. Il sistema è in equ
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Risposta:** **5.38 m/s^2** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -560,7 +560,7 @@ The first one is by a thin thread of negligible mass. The system is in static eq
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
+**Answer:** **5.38 m/s^2** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 
 

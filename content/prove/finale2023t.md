@@ -26,7 +26,7 @@ Martin il pescatore si sporge dalla sua barca, riempie un bicchiere con $0.25\ \
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **3.16503** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -37,7 +37,7 @@ Martin the fisherman leans over from his boat, fills a glass with $0.25\ \text{L
 
 *Unit of measurement:* dimensionless. *Required precision:* $4.0\%$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **3.16503** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -70,7 +70,7 @@ Simona si trova su un pianeta sconosciuto e vuole misurarne l'accelerazione di g
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **3.06212 m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -98,7 +98,7 @@ Simona is on an unknown planet and wants to measure its acceleration by gravity 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **3.06212 m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -119,7 +119,7 @@ Sei fili di rame identici, di resistività $1.7 \times 10^{-8}\ \Omega\,\text{m}
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **3.39618 mA** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -135,7 +135,7 @@ Six identical copper wires, resistivity $1.7 \times 10^{-8}\ \Omega\,\text{m}$, 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **3.39618 mA** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -156,7 +156,7 @@ Una particolare bombola è costituita di una gomma speciale, progettata per espa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **411.88751 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -172,7 +172,7 @@ A particular pump consists of a special rubber, designed to expand exactly linea
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **411.88751 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -193,7 +193,7 @@ Un pianeta di raggio $2.0 \times 10^4\ \text{km}$ ruota con velocità angolare $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **4769.40195 kg/m^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -209,7 +209,7 @@ A planet with a radius $2.0 \times 10^4\ \text{km}$ rotates at angular velocity 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **4769.40195 kg/m^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -315,7 +315,7 @@ Un oggetto puntiforme di massa $200\ \text{g}$ è appeso ad un filo inestensibil
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **75.90132°** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -379,7 +379,7 @@ A pointed object of $200\ \text{g}$ mass is suspended from an unextended wire of
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **75.90132°** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -406,7 +406,7 @@ quanto vale l'errore relativo percentuale della misura ottenuta da Francesco, ri
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **8.94196** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -428,7 +428,7 @@ What is the relative error percentage of the measure obtained by Francis, compar
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **8.94196** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -451,7 +451,7 @@ Da un punto sull'equatore terrestre viene lanciato un razzo che, dopo essersi mo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **1.02031 ore** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -469,7 +469,7 @@ From a point on the Earth's equator, a rocket is launched that, after moving alo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **1.02031 ore** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -490,7 +490,7 @@ Una corda chiusa ad anello ha massa $1.00\ \text{kg}$, circonferenza $37.7\ \tex
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **1.17150 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -506,7 +506,7 @@ A ring-locked rope has a mass $1.00\ \text{kg}$, a circumference $37.7\ \text{cm
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **1.17150 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -532,7 +532,7 @@ Sapendo che tutte le resistenze del circuito in figura sono uguali e pari a $1\ 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **0.80000 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -553,7 +553,7 @@ Knowing that all the resistors of the circuit in the figure are equal to $1\ \Om
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **0.80000 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -574,7 +574,7 @@ Una certa stella, facilmente visibile a occhio nudo, produce un flusso luminoso 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **56276.60708 s^-1** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -590,7 +590,7 @@ A certain star, easily visible to the naked eye, produces a luminous flux on the
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **56276.60708 s^-1** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -611,7 +611,7 @@ Una particella di massa $1.0\ \text{GeV}/c^2$ si muove di moto rettilineo unifor
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **4.22022 GeV/c^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -627,7 +627,7 @@ A particle of mass $1.0\ \text{GeV}/c^2$ moves in a uniform straight motion at a
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **4.22022 GeV/c^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -648,7 +648,7 @@ quanto vale uno StatCoulomb?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **0.33356 × 10^{-9} C** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -664,7 +664,7 @@ How much is a StatCoulomb worth?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **0.33356 × 10^{-9} C** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -688,7 +688,7 @@ $$\int\frac{1}{\sqrt{x^2 - 1}}\,dx = \cosh^{-1}(x) + \text{cost.},\qquad \cosh^{
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **1413.03770 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -707,7 +707,7 @@ $$\int\frac{1}{\sqrt{x^2 - 1}}\,dx = \cosh^{-1}(x) + \text{cost.},\qquad \cosh^{
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **1413.03770 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 
@@ -733,7 +733,7 @@ Un oggetto sferico effettua un giro della morte su un supporto circolare di ragg
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Risposta:** **0.76749** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -754,4 +754,4 @@ A spherical object makes a death spin on a circular $R = 5.0\ \text{m}$ radius s
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BKqxiGR9lRA8DzGHuxnBq3hkBj7LXocZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)
+**Answer:** **0.76749** · [Soluzioni (PDF)](https://drive.google.com/file/d/1IEamltKsQ1nnjPdZEdGm-LA6Eljwg-wY/view)

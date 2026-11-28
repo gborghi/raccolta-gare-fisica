@@ -120,7 +120,7 @@ dall’oggetto.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Risposta:** **6.0 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -230,7 +230,7 @@ The following table shows the acceleration rate of the vehicle:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Answer:** **6.0 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 
@@ -258,7 +258,7 @@ Determinare la capacità del condensatore.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Risposta:** **50.0 µF** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -281,7 +281,7 @@ The following table shows the results of the calculations:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Answer:** **50.0 µF** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 
@@ -302,7 +302,7 @@ Determinare la lunghezza d’onda del raggio nel vetro.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Risposta:** **345 nm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -318,7 +318,7 @@ Determine the wavelength of the beam in the glass.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Answer:** **345 nm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 
@@ -374,7 +374,7 @@ Determinare, motivando la risposta, il potenziale elettrostatico nel centro dell
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Risposta:** **211.8 V** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -425,7 +425,7 @@ Determine, by reasoning the response, the electrostatic potential in the center 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Answer:** **211.8 V** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 
@@ -458,7 +458,7 @@ fiume.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Risposta:** **43.5 %** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -486,7 +486,7 @@ The river.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Answer:** **43.5 %** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 
@@ -517,7 +517,7 @@ trattando la cabina stessa come un punto materiale.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Risposta:** **4.54 kN** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -534,7 +534,7 @@ Panoramic wheel with rotating cabin
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
+**Answer:** **4.54 kN** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 <span class="atom-split" id="q07" data-atom="q07" data-title="OII 2020 2° Livello — Problema 7" data-tags="nazione/italia,tipo-gara/individuale,livello/2-livello,difficolta/3,multidisciplina/mono,topic/magnetism,argomento/elettromagnetismo,object/wire"></span>
 

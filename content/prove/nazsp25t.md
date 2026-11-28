@@ -386,7 +386,7 @@ R ̸= 3.0 cm e, in particolare, per i valori di R utilizzati nelle misure di Q.2
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JChhNfqv_GO2swuF3VQ4ZHKZy3iaAkhv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1R6RWwHd6e_e5MfmSphPvkjUYWC4qadSL/view)
+**Risposta:** **5.39×10^{-2} s cm^{-7/2}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1R6RWwHd6e_e5MfmSphPvkjUYWC4qadSL/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -402,7 +402,7 @@ R = 3.0 cm and in particular for the R values used in Q.2 measurements.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JChhNfqv_GO2swuF3VQ4ZHKZy3iaAkhv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1R6RWwHd6e_e5MfmSphPvkjUYWC4qadSL/view)
+**Answer:** **5.39×10^{-2} s cm^{-7/2}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1R6RWwHd6e_e5MfmSphPvkjUYWC4qadSL/view)
 
 
 

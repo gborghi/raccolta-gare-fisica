@@ -65,7 +65,7 @@ con la verticale, come mostrato in figura.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Risposta:** **2.21 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -112,7 +112,7 @@ The small sphere is released from rest from a position A such that the taut stri
 *pendulum with angle and points A B*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Answer:** **2.21 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 
@@ -133,7 +133,7 @@ interna e quella presente sulla superficie esterna del guscio.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Risposta:** **-(1+α)^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -149,7 +149,7 @@ the inner and outer surface of the shell.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Answer:** **-(1+α)^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 
@@ -376,7 +376,7 @@ e $R_3$ è collegata in parallelo a $R_1$ e a un generatore di f.e.m. $V$ che ha
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Risposta:** **8.33** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -391,7 +391,7 @@ and $R_3$ is connected in parallel to $R_1$ and to an f.e.m. generator. $V$ che 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Answer:** **8.33** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 
@@ -411,7 +411,7 @@ alla profondità $h = 324\ \text{m}$ e il segnale riflesso viene ricevuto dopo u
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Risposta:** **1.29 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -420,7 +420,7 @@ q7
 A sonar sends from a stationary ship a sound signal of frequency $f = 1.18\ \text{kHz}$ toward the seabed at depth $h = 324\ \text{m}$, and the reflected signal is received after a time $t = 0.425\ \text{s}$.
 • Determine the wavelength of the sound signal in water.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Answer:** **1.29 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 
@@ -523,7 +523,7 @@ l’ebollizione?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Risposta:** **518 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -621,7 +621,7 @@ The boiling?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Answer:** **518 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 
@@ -683,7 +683,7 @@ Si trascurino la viscosità dell’acqua e l’attrito con l’aria.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Risposta:** **3.56 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -701,7 +701,7 @@ The viscosity of water and air friction are neglected.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
+**Answer:** **3.56 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 
 

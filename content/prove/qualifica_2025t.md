@@ -26,7 +26,7 @@ Usando un innovativo sistema di accelerazione laser, gli scienziati del futuro h
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **4.2827×10^7 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ The following is the maximum amount of the measurement: The following informatio
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **4.2827×10^7 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -63,7 +63,7 @@ Due pianeti orbitano circolarmente, sullo stesso piano e nello stesso verso, att
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **2.5198** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -79,7 +79,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **2.5198** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -107,7 +107,7 @@ Una mole di gas ideale è contenuta in un tubo disposto verticalmente, la cui fo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.0909 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -130,7 +130,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.0909 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -149,7 +149,7 @@ Gli elettroni liberi all'interno di un conduttore possono oscillare collettivame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.7321** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -163,7 +163,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.7321** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -184,7 +184,7 @@ Il giocattolo preferito di Manuele è caduto in fondo a una piscina di dimension
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.7045×10^7** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -195,7 +195,7 @@ Manuele's favorite toy has fallen to the bottom of a swimming pool with dimensio
 
 *Unit of measurement:* dimensionless. *Required precision:* 100.0%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.7045×10^7** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -218,7 +218,7 @@ Sul fondo di un lago profondo $60\ \text{m}$, la cui superficie è sottoposta al
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.3379 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -236,7 +236,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.3379 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -257,7 +257,7 @@ Quando Lorenzo viaggia, è solito raccogliere l'aria dei posti che visita con un
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.2114** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -273,7 +273,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.2114** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -331,7 +331,7 @@ Uno stato eccitato (che chiameremo "stato 0") di un certo atomo può decadere in
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **2.1000×10^1 giorni** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -347,7 +347,7 @@ The unit of measurement: * days. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **2.1000×10^1 giorni** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -375,7 +375,7 @@ Una sfera di raggio $R = 2\ \text{cm}$, composta di materiale isolante, è posiz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **5.4950×10^{-10} C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -398,7 +398,7 @@ A radius sphere $R = 2\ \text{cm}$, composed of insulating material, is position
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **5.4950×10^{-10} C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -419,7 +419,7 @@ Il Capitano Barbossa ha un cannocchiale speciale, composto da due lenti sottili 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **7.7500** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -435,7 +435,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **7.7500** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -456,7 +456,7 @@ Una pila ministilo si può schematizzare come un generatore di tensione ideale p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.8750×10^6 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -472,7 +472,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.8750×10^6 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -498,7 +498,7 @@ In una competizione automobilistica, i concorrenti percorrono una pista perfetta
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.2061** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -519,7 +519,7 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.2061** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 
@@ -577,7 +577,7 @@ Se due osservatori sono separati da una differenza di energia potenziale gravita
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Risposta:** **1.5806 anni** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -593,4 +593,4 @@ The unit of measurement: * years. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1vNs6vkepIxstvXt4taMBfTBlYAPhN-f3/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)
+**Answer:** **1.5806 anni** · [Soluzioni (PDF)](https://drive.google.com/file/d/1J4tcCpghJK3HB7maeU7ICvbCpdkT7O0d/view)

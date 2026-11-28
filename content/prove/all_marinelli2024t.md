@@ -106,7 +106,7 @@ Unità di misura: kg. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Risposta:** **1.6059×10^{29} kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -122,7 +122,7 @@ Unit of measurement: kg. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Answer:** **1.6059×10^{29} kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 
@@ -143,7 +143,7 @@ Unità di misura: J/K. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Risposta:** **4.3930×10^{1} J/K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -159,7 +159,7 @@ The unit of measurement: J/K. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Answer:** **4.3930×10^{1} J/K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 
@@ -235,7 +235,7 @@ Unità di misura: $\text{m/s}^2$. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Risposta:** **2.8563×10^{-1} m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -257,7 +257,7 @@ The unit of measurement: $\text{m/s}^2$. Precision required: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Answer:** **2.8563×10^{-1} m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 
@@ -370,7 +370,7 @@ Unità di misura: °. Precisione richiesta: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Risposta:** **1.6455×10^{2} °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -392,7 +392,7 @@ Unit of measurement: °. Required precision: 0.5%.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Answer:** **1.6455×10^{2} °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 <span class="atom-split" id="q10" data-atom="q10" data-title="GaS 2024 Allenamento Online — Problema 10" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/mono,topic/geometric-optics,argomento/meccanica"></span>
 
@@ -470,7 +470,7 @@ Unità di misura: m. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Risposta:** **7.8330 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -488,7 +488,7 @@ Unit of measurement: m. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Answer:** **7.8330 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 
@@ -514,7 +514,7 @@ Unità di misura: C. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Risposta:** **2.9039×10^{-4} C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -535,4 +535,4 @@ Unit of measurement: C. Precision required: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1EJFT8hzYV_nJIPsGRLXj5mgZ_Ay1lKTv/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)
+**Answer:** **2.9039×10^{-4} C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1-o-xoIN6r-7UStD3zsEfFEL11-QslvVK/view)

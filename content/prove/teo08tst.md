@@ -73,7 +73,7 @@ Il volume del gas è inizialmente raddoppiato mediante una trasformazione isoter
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1RqrohBHoaNS8_7Tke77qJZUINMwVPDXV/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Risposta:** **13.4%** · [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -88,7 +88,7 @@ The volume of the gas is initially doubled through a quasi-static isothermal tra
 
 ![[teo08tst_Q02_f1.png]]
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Answer:** **13.4%** · [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
 

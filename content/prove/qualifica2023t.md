@@ -26,7 +26,7 @@ Dario spezzetta tutta la calotta antartica, che ha approssimativamente diametro 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **21.27506** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ Dario breaks up the entire Antarctic ice cap, which has approximately diameter $
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **21.27506** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -63,7 +63,7 @@ L'asse terrestre è inclinato di $23°27'$ rispetto alla normale al piano dell'o
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **2.30534** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -79,7 +79,7 @@ The Earth's axis is tilted $23°27'$ from the normal to the plane of orbit. Two 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **2.30534** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -100,7 +100,7 @@ La regione $x > 0,\ y > 0$ di spazio tridimensionale è occupata da un materiale
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **1.41421** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -116,7 +116,7 @@ The $x > 0,\ y > 0$ region of three-dimensional space is occupied by a refractiv
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **1.41421** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -137,7 +137,7 @@ Un soldato vuole costruire un'antenna mono-direzionale, in modo da poter comunic
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **0.25000 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -153,7 +153,7 @@ A soldier wants to build a one-way antenna so he can communicate with his own ba
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **0.25000 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -174,7 +174,7 @@ Un'enorme navicella spaziale ha la forma di un cilindro cavo di raggio $1.00\ \t
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **1.35634 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -185,7 +185,7 @@ An enormous spacecraft has the shape of a hollow cylinder of radius $1.00\ \text
 
 *Unit of measurement:* m. *Required precision:* $0.5\%$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **1.35634 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -206,7 +206,7 @@ Si supponga che l'atmosfera terrestre sia composta da $N$ molecole identiche, ci
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **44.02185** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -222,7 +222,7 @@ Suppose that the Earth's atmosphere is composed of $N$ identical molecules, each
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **44.02185** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 <span class="atom-split" id="q07" data-atom="q07" data-title="GaS 2023 Qualifica Teorica — Problema 7" data-tags="nazione/italia,tipo-gara/squadre,livello/qualifica,difficolta/2,multidisciplina/mono,topic/circuits,argomento/meccanica,object/resistor"></span>
 
@@ -247,7 +247,7 @@ Si consideri il circuito in figura. Tutte le resistenze $R$ sono uguali e valgon
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **110.00000 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -269,7 +269,7 @@ Consider the circuit in the figure. All resistances $R$ are equal and are $R = 2
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **110.00000 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -290,7 +290,7 @@ Francesco gioca con un bracciale, di circonferenza $30\ \text{cm}$, facendolo ro
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **9.54930** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -306,7 +306,7 @@ Francesco plays with a bracelet, of $30\ \text{cm}$ circumference, making it rot
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **9.54930** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -327,7 +327,7 @@ Un satellite è inizialmente in orbita circolare di raggio $4.00 \times 10^8\ \t
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **10.00000** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -343,7 +343,7 @@ A satellite is initially in a radius $4.00 \times 10^8\ \text{m}$ circular orbit
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **10.00000** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -364,7 +364,7 @@ Una carica elettrica $q$ sottoposta ad una accelerazione di modulo $a$ irraggia 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **15.56192** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -380,7 +380,7 @@ An electric charge $q$ subjected to an acceleration of the $a$ module irradiates
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **15.56192** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -401,7 +401,7 @@ Superman tenta di bere l'acqua di un lago usando una cannuccia lunga più di $2\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **10.33227 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -412,7 +412,7 @@ Superman tries to drink the water of a lake using a straw longer than $2\ \text{
 
 *Unit of measurement:* m. *Required precision:* $0.5\%$.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **10.33227 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 
@@ -433,7 +433,7 @@ All'interno di un tubo verticale di altezza $h$ e raggio $R \ll h$ viene lasciat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **6.95041** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -449,7 +449,7 @@ Inside a vertical tube of height $h$ and radius $R \ll h$, a ball of mass $M$ is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **6.95041** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2023 Qualifica Teorica — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/qualifica,difficolta/2,multidisciplina/bi,topic/rotational-dynamics,topic/gravitation,argomento/meccanica,object/planet"></span>
 
@@ -466,7 +466,7 @@ Il piccolo principe, di massa $50\ \text{kg}$, vive su un asteroide sferico unif
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **1.92178** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -480,7 +480,7 @@ The Little Prince, with mass $50\ \text{kg}$, lives on a uniform spherical aster
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **1.92178** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 <span class="atom-split" id="q14" data-atom="q14" data-title="GaS 2023 Qualifica Teorica — Problema 14" data-tags="nazione/italia,tipo-gara/squadre,livello/qualifica,difficolta/2,multidisciplina/mono,topic/thermodynamics,argomento/meccanica,object/gas,object/piston,object/tank-container"></span>
 
@@ -518,7 +518,7 @@ Uno scienziato americano ha sintetizzato un nuovo gas e ne vuole studiare le pro
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Risposta:** **1.53640** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -553,4 +553,4 @@ An American scientist has synthesized a new gas and wants to study its thermodyn
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JmbiUk4Kt2bJ4K49BIpjgIc4tBqbzvhZ/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)
+**Answer:** **1.53640** · [Soluzioni (PDF)](https://drive.google.com/file/d/1kZILTlQlWrYJqdIwIStqIjlX62mXDgjd/view)

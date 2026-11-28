@@ -32,7 +32,7 @@ Secondo la teoria VSEPR, che associa alle molecole una determinata geometria, l'
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **3.6240×10^{-11} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -54,7 +54,7 @@ The value of the underlying assets shall be reported in the following column:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **3.6240×10^{-11} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -75,7 +75,7 @@ Da un ponte situato a $4.75\ \mathrm{m}$ sopra il livello del mare, Luca lascia 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **6.2770 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -91,7 +91,7 @@ From a bridge located at $4.75\ \mathrm{m}$ above sea level, Luca drops a ball w
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **6.2770 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 <span class="atom-split" id="q03" data-atom="q03" data-title="GaS 2026 Locale Squadre — Problema 3" data-tags="nazione/italia,tipo-gara/squadre,livello/locale,difficolta/3,multidisciplina/mono,topic/thermodynamics,argomento/meccanica,object/tank-container"></span>
 
@@ -110,7 +110,7 @@ Giada prepara la sua abituale colazione a base di caffè e latte, che beve separ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **1.6164 J/K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -126,7 +126,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **1.6164 J/K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -147,7 +147,7 @@ Un battello naviga sul lago con velocità costante pari a $v_B = 10\ \mathrm{m/s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **2.5958×10^{2} Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -163,7 +163,7 @@ The unit of measurement:  Hz. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **2.5958×10^{2} Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -262,7 +262,7 @@ Per proteggersi dal freddo invernale, Francesco fa realizzare le pareti della pr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **2.3397×10^{1} °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -356,7 +356,7 @@ To protect himself from the cold of winter, Francis makes the walls of his home 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **2.3397×10^{1} °C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -377,7 +377,7 @@ Protoni e neutroni tendono a legarsi formando nuclei atomici, con conseguente pe
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **4.1000×10^{16} kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -393,7 +393,7 @@ The unit of measurement:  kg. The following information is provided:
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **4.1000×10^{16} kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -420,7 +420,7 @@ Due sfere di masse $M_1 = 4\ \mathrm{kg}$ e $M_2 = 3\ \mathrm{kg}$ e raggi $R_1 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **2.2970×10^{1} N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -436,7 +436,7 @@ Two spheres of masses $M_1 = 4\ \mathrm{kg}$ and $M_2 = 3\ \mathrm{kg}$ and radi
 *Two spheres connected by a rope on an inclined plane*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **2.2970×10^{1} N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -463,7 +463,7 @@ Marco sta giocando con delle biglie magnetiche di masse diverse che, quando veng
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **5.7735 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -485,7 +485,7 @@ The following is the maximum amount of the measurement: The following informatio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **5.7735 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -506,7 +506,7 @@ Un telescopio spaziale scatta una fotografia di una stella che emette una potenz
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **7.5000×10^{2} s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -522,7 +522,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **7.5000×10^{2} s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -549,7 +549,7 @@ Uno strato di alcool etilico, a contatto con l'aria (indice di rifrazione $n_\ma
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **1.2353×10^{1} cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -571,7 +571,7 @@ The following table shows the results of the calculation of the total weight of 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **1.2353×10^{1} cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -596,7 +596,7 @@ Chiara dispone due lenti sottili convergenti a contatto e in modo che abbiano lo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **3.7500×10^{1} cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -616,7 +616,7 @@ The unit of measurement:  cm. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **3.7500×10^{1} cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -637,7 +637,7 @@ Il *Large Zenith Telescope* (LZT) è un telescopio canadese molto particolare: s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **7.3820×10^{-1} rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -648,7 +648,7 @@ The *Large Zenith Telescope* (LZT) is a very unusual Canadian telescope: it is a
 
 **Units of measurement:** $\mathrm{rad\,s^{-1}}$. **Required precision:** 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **7.3820×10^{-1} rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 
@@ -671,7 +671,7 @@ Sei cariche puntiformi, tre positive e tre negative, tutte di uguale modulo $q$,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **6.4421×10^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -689,7 +689,7 @@ Six point charges—three positive and three negative—all with the same magnit
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **6.4421×10^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 <span class="atom-split" id="q14" data-atom="q14" data-title="GaS 2026 Locale Squadre — Problema 14" data-tags="nazione/italia,tipo-gara/squadre,livello/locale,difficolta/3,multidisciplina/mono,topic/electrostatics,argomento/meccanica,object/conducting-sphere"></span>
 
@@ -713,7 +713,7 @@ Una sfera conduttrice di raggio $R_1 = 4\ \mathrm{cm}$ si trova al centro di un 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Risposta:** **5.6290×10^{5} V** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -734,4 +734,4 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1m5yyGcN3l8qPP3VGPX8AszsuYlWWQheD/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)
+**Answer:** **5.6290×10^{5} V** · [Soluzioni (PDF)](https://drive.google.com/file/d/1MTNQIk0MrN5Zjtkl8phVm_KfYh9z5Rc-/view)

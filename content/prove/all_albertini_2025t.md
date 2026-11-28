@@ -26,7 +26,7 @@ Batman, a bordo della sua Bat-mobile relativistica in moto con velocità costant
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **6.0738×10^7 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -37,7 +37,7 @@ Batman, aboard his relativistic Bat-mobile moving with constant speed of magnitu
 
 *Unit of measurement:* m/s. *Required precision:* 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **6.0738×10^7 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -64,7 +64,7 @@ A Chiara, appassionata di elettronica, viene regalato un kit con una batteria da
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Wire (object)|Wire]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **3.0000 A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -86,7 +86,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Wire (object)|Wire]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **3.0000 A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -107,7 +107,7 @@ Un aereo Boeing 747 sta sorvolando i Caraibi cercando di trovare un'isoletta dov
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **1.3040 m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -123,7 +123,7 @@ A Boeing 747 is flying over the Caribbean trying to find a small island to land 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **1.3040 m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -144,7 +144,7 @@ Chiara sta passeggiando quando vede una fontanella in piazza e decide di riempir
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **1.0836×10^2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -155,7 +155,7 @@ Chiara is walking when she sees a drinking fountain in the square and decides to
 
 *Unit of measurement:* s. *Required precision:* 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **1.0836×10^2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -182,7 +182,7 @@ In una fiera, Maria viene attratta da uno stand dove si gioca al tiro al bersagl
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **1.6901×10^1 rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -204,7 +204,7 @@ The following shall be added to the list of the following: The following informa
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **1.6901×10^1 rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -231,7 +231,7 @@ Felice decide di costruire in laboratorio un'altalena magnetica. Prende una sbar
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Battery (object)|Battery]], [[Switch (object)|Switch]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **2.4649×10^1 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -253,7 +253,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Battery (object)|Battery]], [[Switch (object)|Switch]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **2.4649×10^1 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -274,7 +274,7 @@ L'ingegnere Weber ha costruito il seguente dispositivo: un sistema di quattro ma
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **1.2500×10^2 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -290,7 +290,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **1.2500×10^2 K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -315,7 +315,7 @@ dove $a = 1\ \text{km/h}$, $b = 1\ \text{km/h}^2$, $c = 1\ \text{km}$ e $t \ge 0
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **2.0616×10^3 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -335,7 +335,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **2.0616×10^3 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -391,7 +391,7 @@ Un blocco di massa $M = 5\ \text{kg}$ è tenuto in contatto con un muro tramite 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **1.1811×10^1 m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -442,7 +442,7 @@ A block of mass $M = 5\ \text{kg}$ is held in contact with a wall by the use of 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **1.1811×10^1 m/s^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -463,7 +463,7 @@ Una navicella spaziale in viaggio nello spazio si sta allontanando dalla Terra a
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **9.7200×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -479,7 +479,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **9.7200×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -500,7 +500,7 @@ Un punto materiale di massa $50\ \text{g}$ e carica $12\ \mu\text{C}$ si muove s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **1.7398 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -516,7 +516,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **1.7398 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -537,7 +537,7 @@ Il pianeta Venere è uno dei pianeti più caldi del sistema solare, con accelera
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **2.5945 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -553,7 +553,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **2.5945 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -580,7 +580,7 @@ Due altoparlanti identici sono posti nei punti $A$ e $B$ della figura. Gli altop
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **3.8586 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -602,7 +602,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **3.8586 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -638,7 +638,7 @@ Chiara ricava le altre due costanti elastiche e combinando opportunamente in ser
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **5.5851 N/m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -664,7 +664,7 @@ Chiara derives the other two spring constants and, by suitably combining two of 
 
 *Units of measurement:* N/m. *Required precision:* 1.0%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **5.5851 N/m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 
@@ -685,7 +685,7 @@ Le dimensioni medie di una cella fotovoltaica quadrata si aggirano intorno ai $1
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Risposta:** **3.7514×10^35** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -701,4 +701,4 @@ The measuring unit: * additional dimension. The following information is provide
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jafZEnAtMT-bpgsq_0oYSupT0dwOOKyh/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)
+**Answer:** **3.7514×10^35** · [Soluzioni (PDF)](https://drive.google.com/file/d/1v6VqBCHxyqgD3SI3m2odm96aGq30PPcA/view)

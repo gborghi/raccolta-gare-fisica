@@ -58,7 +58,7 @@ Siano: $\ell = 1.5\,\text{m}$, $\delta = 2.0\,\text{kg m}^{-1}$, $F = 38\,\text{
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **48 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -106,7 +106,7 @@ Siano: $\ell = 1.5\,\text{m}$, $\delta = 2.0\,\text{kg m}^{-1}$, $F = 38\,\text{
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **48 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -125,7 +125,7 @@ Un cilindro con pistone a tenuta contiene 2 mol di elio alla temperatura di $100
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **-2.4×10^3 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -139,7 +139,7 @@ A cylinder with a piston hold contains 2 mol of helium at $100\,^\circ\text{C}$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **-2.4×10^3 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -158,7 +158,7 @@ Due ciclisti in fuga corrono lungo una strada, ciascuno a velocità costante. Il
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **35 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -172,7 +172,7 @@ How long before the second rider gets to the first?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **35 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -191,7 +191,7 @@ Ponendo un piccolo oggetto sull'asse ottico di una lente sottile convergente, a 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **all'infinito** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -205,7 +205,7 @@ By placing a small object on the optical axis of a thin converging lens, at $15\
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **all'infinito** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -229,7 +229,7 @@ Nel circuito in figura un condensatore, che al tempo $t = 0$ è scarico, viene c
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **50 µF** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -248,7 +248,7 @@ Determine the capacitance of the capacitor.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **50 µF** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -267,7 +267,7 @@ In un termostato sono inseriti due recipienti rigidi che contengono due gas perf
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **129 kPa** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -281,7 +281,7 @@ Two rigid containers are inserted into a thermostat containing two perfect gases
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **129 kPa** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -374,7 +374,7 @@ Una goccia d'acqua ha un diametro di $0.1\,\text{mm}$ ed è carica negativamente
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **3.7×10^4 V/m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -388,7 +388,7 @@ A drop of water has a diameter of $0.1\,\text{mm}$ and is negatively charged. Th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **3.7×10^4 V/m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 
@@ -412,7 +412,7 @@ Un corpo di massa $m = 400\,\text{g}$ è in equilibrio, appeso ad una molla di c
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Risposta:** **0.45 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -431,7 +431,7 @@ A mass body $m = 400\,\text{g}$ is in equilibrium, suspended from a spring of co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
+**Answer:** **0.45 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
 

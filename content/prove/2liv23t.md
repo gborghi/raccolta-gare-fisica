@@ -26,7 +26,7 @@ muovono nella direzione iniziale del primo corpo, in versi opposti, con velocit�
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Risposta:** **3m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ They move in the initial direction of the first body, in opposite directions, wi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Answer:** **3m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 
@@ -400,7 +400,7 @@ $A = 100\ \text{cm}^2$ e la lamina ha spessore $s = 2\ \text{mm}$ ?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Risposta:** **10.2 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -417,7 +417,7 @@ $A = 100\ \text{cm}^2$ and the sheet has a thickness $s = 2\ \text{mm}$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Answer:** **10.2 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 
@@ -443,7 +443,7 @@ $T_B = 2T_A$, $T_C = 6T_A$ e $T_D = 3T_A$ .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Risposta:** **2nRT_A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -464,7 +464,7 @@ $T_B = 2T_A$, $T_C = 6T_A$ e $T_D = 3T_A$ .
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Answer:** **2nRT_A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 
@@ -487,7 +487,7 @@ Trascurare tutti gli attriti.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Risposta:** **5.81 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -505,7 +505,7 @@ Ignore all the friction.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Answer:** **5.81 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 
@@ -571,7 +571,7 @@ della prima molla?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Risposta:** **9.0 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -593,7 +593,7 @@ The first spring?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Answer:** **9.0 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 
@@ -616,7 +616,7 @@ La parete viene spostata di un tratto pari a $L/2$ e tenuta ferma.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Risposta:** **(4/3) S p_0** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -634,7 +634,7 @@ The wall is moved by a stroke equal to $L/2$ and held firm.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
+**Answer:** **(4/3) S p_0** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
 

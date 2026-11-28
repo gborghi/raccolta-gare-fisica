@@ -642,7 +642,7 @@ Notare che il valore della capacità elettrica di transizione non dipende dirett
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Risposta:** **8.5 pF** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -664,7 +664,7 @@ Note that the value of the transition electrical capacity does not depend direct
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Answer:** **8.5 pF** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 
@@ -780,7 +780,7 @@ $$y'(0) = \left.\frac{2h_0}{d^2}(d - x)\right|_{x=0} = \frac{2h_0}{d} = \frac{h_
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Risposta:** **400 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -809,7 +809,7 @@ The light beam shall be measured in the direction of the beam.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
+**Answer:** **400 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1Nwgjy1B4t0gfmzcSOomNqmnnaiRSRXtb/view)
 
 
 

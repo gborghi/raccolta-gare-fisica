@@ -26,7 +26,7 @@ Marco ha un orologio molto particolare: la lancetta che segna l'ora ruota in sen
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **3.3231×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -37,7 +37,7 @@ Marco has a very particular clock: the hand that indicates the hour rotates coun
 
 *Unit of measurement:* s. *Required precision:* 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **3.3231×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -58,7 +58,7 @@ Un contenitore cilindrico di altezza $1\ \text{m}$ poggia sul pavimento tramite 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **4.2692×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -74,7 +74,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **4.2692×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -101,7 +101,7 @@ Cinque resistori sono collegati tra loro in modo da costituire gli spigoli di un
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **1.4167×10^1 A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -123,7 +123,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **1.4167×10^1 A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -150,7 +150,7 @@ Antonio vuole lanciare una palla di gomma a Bruno, che abita tre piani sotto di 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **1.3183×10^1 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -166,7 +166,7 @@ Antonio wants to throw a rubber ball to Bruno, who lives three floors below him.
 *two parallel walls windows A B C bounce*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **1.3183×10^1 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -191,7 +191,7 @@ dove $p_0$ è la pressione atmosferica, $k$ è una costante che vale $0.0178\ \t
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **1.5924 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -211,7 +211,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **1.5924 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -238,7 +238,7 @@ Un cilindro di raggio di base $r$ viene posto su due blocchi cubici identici di 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **5.7740×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -254,7 +254,7 @@ A cylinder with base radius $r$ is placed on two identical cubic blocks with sid
 *cylinder on two cubes at distance d=r*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **5.7740×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -281,7 +281,7 @@ In figura è illustrata una schematizzazione della *fontana di Erone*, dispositi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **4.3595×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -303,7 +303,7 @@ The figure illustrates a schematic representation of *Hero's Fountain*, a device
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **4.3595×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 <span class="atom-split" id="q08" data-atom="q08" data-title="GaS 2025 Allenamento Quiz — Problema 8" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/mono,topic/wave-optics,argomento/meccanica,object/slit,object/screen"></span>
 
@@ -331,7 +331,7 @@ In un laboratorio viene svolto l'esperimento delle due fenditure, usando una sor
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **5.9029×10^-7 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -356,7 +356,7 @@ In a laboratory, the double-slit experiment is carried out using a monochromatic
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **5.9029×10^-7 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 <span class="atom-split" id="q09" data-atom="q09" data-title="GaS 2025 Allenamento Quiz — Problema 9" data-tags="nazione/italia,tipo-gara/squadre,livello/allenamento,difficolta/2,multidisciplina/bi,topic/electrostatics,topic/gravitation,argomento/meccanica,object/conducting-sphere"></span>
 
@@ -375,7 +375,7 @@ Due sfere perfettamente conduttrici e uguali, di massa $1\ \text{kg}$, posseggon
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **8.6173×10^-11 C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -391,7 +391,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **8.6173×10^-11 C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -412,7 +412,7 @@ Nel libro *Come Ti Rovino La Fisica*, gli scienziati del pianeta NANA-SANT inven
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **1.1329×10^-1 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -428,7 +428,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **1.1329×10^-1 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -508,7 +508,7 @@ Dal bocchettone di un pozzo artesiano, avente apertura circolare di raggio $7.5\
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **5.0336×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -528,7 +528,7 @@ From the mouth of an artesian well, having a circular opening of radius $7.5\ \t
 *hyperbolic orbit asteroid planet parameter b*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **5.0336×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 
@@ -554,7 +554,7 @@ Un asteroide di massa $8.2 \times 10^{10}\ \text{kg}$ si avvicina a un pianeta s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Risposta:** **3.0480×10^25 kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -575,4 +575,4 @@ The unit of measurement: * kg. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1P-zj6ceZswp7OlBy5G70UjjWvjNOZSGu/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)
+**Answer:** **3.0480×10^25 kg** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AOnhGEpkg8t6PC2D_FsvqkcXd9Q40xHg/view)

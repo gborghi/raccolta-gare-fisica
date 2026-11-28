@@ -889,6 +889,7 @@ $$^{235}\text{U} + n + (\text{Initial Energy}) \rightarrow {}^{144}\text{Ba} + {
 **You are my Sunshine 1.** Calculate the kinetic energy (in MeV) released by the products in one fusion reaction.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **17.5 MeV** · *risposta dedotta, non ufficiale*
 **Topic:** [[Nuclear & Particle Physics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation Laws (metodo)|Conservation Laws]],
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]

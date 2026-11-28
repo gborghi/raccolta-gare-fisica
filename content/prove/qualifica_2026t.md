@@ -26,7 +26,7 @@ In un tratto di ferrovia sono presenti due binari dritti e paralleli. Su di essi
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **3.2589 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **3.2589 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -63,7 +63,7 @@ Martina sta fotografando un albero posto a $10\ \mathrm{m}$ dall'obiettivo della
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **1.8182×10^2 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -74,7 +74,7 @@ Martina is photographing a tree located $10\ \mathrm{m}$ from the camera lens, w
 
 **Units of measurement:** $^\circ$. **Required precision:** 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **1.8182×10^2 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -95,7 +95,7 @@ Due gas perfetti, di moli $n_a = 2.5\ \mathrm{mol}$ e $n_b = 9.5\ \mathrm{mol}$,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **5.1058×10^1 J/K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -111,7 +111,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **5.1058×10^1 J/K** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -134,7 +134,7 @@ Un semplice termometro è composto da un'ampolla, che contiene un liquido, e da 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **3.3280×10^1 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -152,7 +152,7 @@ The unit of measurement:  mm. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **3.3280×10^1 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -205,7 +205,7 @@ Tre punti materiali, di carica elettrica $q$, $3q$ e $3q$, sono vincolati a muov
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **2.5636 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -221,7 +221,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **2.5636 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -242,7 +242,7 @@ Gli alieni del pianeta elektron hanno migliorato il loro bizzarro modo di imprig
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **1.7842×10^8 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -253,7 +253,7 @@ The aliens from the planet elektron have improved their bizarre way of imprisoni
 
 **Unit of measurement:** m/s. **Required precision:** 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **1.7842×10^8 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -280,7 +280,7 @@ Due cilindri, di raggio $R = 10\ \mathrm{cm}$ e massa $m = 1\ \mathrm{kg}$, sono
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **3.0189 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -302,7 +302,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **3.0189 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -323,7 +323,7 @@ Il momento d'inerzia di un cubo con densità uniforme, rispetto a un asse congiu
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **1.6666** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -339,7 +339,7 @@ The moment of inertia of a cube with uniform density, about an axis joining the 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **1.6666** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 <span class="atom-split" id="q10" data-atom="q10" data-title="GaS 2026 Locale Squadre — Problema 10" data-tags="nazione/italia,tipo-gara/squadre,livello/locale,difficolta/3,multidisciplina/mono,topic/newtonian-mechanics,argomento/meccanica,object/wheel"></span>
 
@@ -358,7 +358,7 @@ Un automobilista distratto si accorge troppo tardi di un ostacolo sulla sua trai
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **9.6381×10^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -374,7 +374,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **9.6381×10^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -395,7 +395,7 @@ Si consideri un circuito con $30$ nodi, in cui ogni nodo è collegato a ogni alt
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **2.0000×10^{-1} Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -411,7 +411,7 @@ Consider a circuit with $30$ nodes, where each node is connected to each other n
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **2.0000×10^{-1} Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -467,7 +467,7 @@ Tre cilindri identici, chiamati $A$, $B$ e $C$, sono alti $76\ \mathrm{cm}$ e co
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **-3.7168×10^{-2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -491,7 +491,7 @@ Three identical cylinders, called $A$, $B$, and $C$, are $76\ \mathrm{cm}$ high 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **-3.7168×10^{-2} m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2026 Locale Squadre — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/locale,difficolta/3,multidisciplina/mono,topic/fluid-mechanics,argomento/meccanica,object/ball"></span>
 
@@ -510,7 +510,7 @@ In una delle sue strabilianti avventure, il Barone di Münchhausen si trova in u
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **1.7665×10^5 m^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -526,7 +526,7 @@ In one of his stunning adventures, the Baron of Münchhausen is in a lake, aboar
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **1.7665×10^5 m^2** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 
@@ -547,7 +547,7 @@ Un satellite si muove su un'orbita circolare attorno a un pianeta sferico di rag
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1VnBqd3MjwH3Z_IDdeRHAJrMf-jzk1fd_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Risposta:** **1.4633×10^4 km** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -558,4 +558,4 @@ A satellite moves on a circular orbit around a spherical planet of radius $2\tim
 
 **Unit of measurement:** km. **Required precision:** 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)
+**Answer:** **1.4633×10^4 km** · [Soluzioni (PDF)](https://drive.google.com/file/d/1CTFjBtJieE3fBBoXb3OQPdGuHpZVBZq2/view)

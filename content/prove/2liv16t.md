@@ -33,7 +33,7 @@ che il piano esercita sulla massa M ?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Risposta:** **0 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -47,7 +47,7 @@ In the system shown in the figure, which is in equilibrium, the angle $\alpha$ i
 *inclined plane with pulley and mass*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Answer:** **0 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 
@@ -119,7 +119,7 @@ tra lo schermo e le fenditure è pari a 2 m.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Risposta:** **0.393 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -137,7 +137,7 @@ It's about 2 meters between the screen and the cracks.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Answer:** **0.393 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 
@@ -157,7 +157,7 @@ positiva q.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Risposta:** **\frac{1}{4\pi\varepsilon_0}\frac{q}{L^2}\frac{\sqrt{5+2\sqrt{2}}}{2}** · *risposta dedotta, non ufficiale* · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -172,7 +172,7 @@ The positive q.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Answer:** **\frac{1}{4\pi\varepsilon_0}\frac{q}{L^2}\frac{\sqrt{5+2\sqrt{2}}}{2}** · *deduced answer, not official* · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 
@@ -265,7 +265,7 @@ Un’automobile che sta viaggiando a 90 km/h decelera in modo uniforme per 5 s.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Risposta:** **97.2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -279,7 +279,7 @@ A car travelling at 90 km/h slows down evenly for 5 seconds.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Answer:** **97.2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 
@@ -298,7 +298,7 @@ Un condensatore di capacità 1 mF è caricato con una carica di $15\ \mu\text{C}
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Risposta:** **0.6 mA** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -312,7 +312,7 @@ A capacitor of 1 mF shall be loaded with a load of $15\ \mu\text{C}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Answer:** **0.6 mA** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 
@@ -369,7 +369,7 @@ Q10 Un laser a He-Ne irraggia una potenza di 1 mW alla lunghezza d’onda di 632
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Risposta:** **6.37×10^15** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -382,7 +382,7 @@ Q10 A laser with He-Ne irradiates a power of 1 mW at a wavelength of 632.8 nm.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
+**Answer:** **6.37×10^15** · [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
 

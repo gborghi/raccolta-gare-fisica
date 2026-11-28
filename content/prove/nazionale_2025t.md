@@ -26,7 +26,7 @@ Fabio sta cercando di accordare una corda della sua chitarra. Per farlo, si aiut
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tuning Fork (object)|Tuning Fork]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **4.3885×10^2 Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -42,7 +42,7 @@ The unit of measurement: * Hz. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tuning Fork (object)|Tuning Fork]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **4.3885×10^2 Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -65,7 +65,7 @@ Un satellite viene lanciato dalla superficie terrestre in direzione radiale, con
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **6.9493×10^2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -78,7 +78,7 @@ A satellite is launched from the Earth's surface in the radial direction, with t
 
 *Unit of measurement:* s. *Required precision:* 0.5%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **6.9493×10^2 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -106,7 +106,7 @@ Un contenitore sigillato, a forma di "J" con angoli squadrati come in figura (si
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **1.9613×10^3 Pa** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -129,7 +129,7 @@ The unit of measurement: * Pa. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **1.9613×10^3 Pa** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -150,7 +150,7 @@ Un guscio sferico, avente raggio esterno $r$, spessore $2\ \text{mm}$ e densità
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **2.2899×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -166,7 +166,7 @@ A spherical shell with an outer radius of $r$, a thickness of $2\ \text{mm}$, an
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **2.2899×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 <span class="atom-split" id="q05" data-atom="q05" data-title="GaS 2025 Nazionale Quiz — Problema 5" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/bi,topic/special-relativity,topic/oscillations-e-waves,argomento/meccanica,object/mirror"></span>
 
@@ -185,7 +185,7 @@ Marco punta un laser, che emette luce di lunghezza d'onda $460\ \text{nm}$, cont
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **6.9000×10^2 nm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -201,7 +201,7 @@ The measurement unit is the measurement unit of the measurement unit. The follow
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **6.9000×10^2 nm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -227,7 +227,7 @@ Un punto materiale di massa $100\ \text{g}$, immerso nel campo gravitazionale te
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **5.7360×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -248,7 +248,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **5.7360×10^-2 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -269,7 +269,7 @@ Il pendolo di un orologio, progettato per funzionare correttamente quando si tro
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **-1.0798×10^1 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -285,7 +285,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **-1.0798×10^1 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -306,7 +306,7 @@ Un pianeta orbita circolarmente attorno a una stella con periodo di $500$ giorni
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **1.6281×10^3 kg/m^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -322,7 +322,7 @@ A planet orbiting a star in a circular orbit with a period of $500$ Earth days. 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **1.6281×10^3 kg/m^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -345,7 +345,7 @@ Una molecola composta da due atomi di idrogeno può vibrare in modo che la dista
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **1.1432×10^14 Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -363,7 +363,7 @@ The unit of measurement: * Hz. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **1.1432×10^14 Hz** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -384,7 +384,7 @@ Due cariche puntiformi di segno opposto, $q_1$ e $q_2 = -10q_1$, sono posizionat
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **4.5103×10^-1 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -400,7 +400,7 @@ Two point charges of opposite sign, $q_1$ and $q_2 = -10q_1$, are positioned at 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **4.5103×10^-1 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 <span class="atom-split" id="q11" data-atom="q11" data-title="GaS 2025 Nazionale Quiz — Problema 11" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/bi,topic/astrophysics,topic/newtonian-mechanics,argomento/meccanica,object/planet"></span>
 
@@ -419,7 +419,7 @@ I simpatici abitanti del pianeta E.T.1982 sanno bene che ogni anno dura esattame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **1.0051 giorni ETiani** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -435,7 +435,7 @@ I simpatici abitanti del pianeta E.T.1982 sanno bene che ogni anno dura esattame
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **1.0051 giorni ETiani** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -456,7 +456,7 @@ La batteria di alcuni dispositivi presenta uno strano comportamento: meno essa �
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **1.0800×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -472,7 +472,7 @@ The following shall be added to the list of the units: The following information
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **1.0800×10^3 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -498,7 +498,7 @@ Una porta di larghezza $2L = 0.80\ \text{m}$ (rappresentata in figura con una pr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **2.8984×10^2 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -519,7 +519,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **2.8984×10^2 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -540,7 +540,7 @@ Un vento a $30\ \text{km/h}$ spira diretto da Alice verso Barbara, entrambe sedu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **9.0660×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -556,7 +556,7 @@ Un vento a $30\ \text{km/h}$ spira diretto da Alice verso Barbara, entrambe sedu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **9.0660×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 
@@ -577,7 +577,7 @@ Un frigorifero, posizionato in un ambiente con una temperatura di $22\ °\text{C
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Risposta:** **1.0205×10^2 W** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -593,4 +593,4 @@ The measuring unit: * W. The following information is provided:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BYQ8b3CJbc-ZLhJ-FDMdNgW1YHNz95D_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)
+**Answer:** **1.0205×10^2 W** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZbmcrfsbPXTgbM47oMFg98SBf2dKxQxa/view)

@@ -64,7 +64,7 @@ su una strada rettilinea piana.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Risposta:** **8.58×10^3 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -81,7 +81,7 @@ on a straight path.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Answer:** **8.58×10^3 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 
@@ -108,7 +108,7 @@ tra la lettera l (elle) e la cifra 1 (uno).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Risposta:** **267 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -119,7 +119,7 @@ A cylinder with volume 2 L (∗) and length 40 cm contains a perfect gas at a pr
 (∗)
 It is recalled that since 1979 (as a derogation from the convention according to which only symbols beginning with a capital letter are those derived from proper names) it was decided to adopt, as the SI symbol for the litre, also the capital L, to avoid a possible confusion between the letter l (ell) and the digit 1 (one).
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Answer:** **267 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 
@@ -180,7 +180,7 @@ stabile?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Risposta:** **1.67 rad s^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -199,7 +199,7 @@ stable?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Answer:** **1.67 rad s^{-1}** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 
@@ -219,7 +219,7 @@ La resistenza di un filo conduttore è 1.78 $\Omega$; il filo viene tirato finch
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Risposta:** **1.812 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -229,7 +229,7 @@ The resistance of a conducting wire is 1.78 $\Omega$; the wire is stretched unti
 0.9%, in an environment kept at constant temperature.
 • What is the resistance of the stretched wire?
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Answer:** **1.812 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 
@@ -250,7 +250,7 @@ massa compatta di ghiaccio a $0\ ^\circ\text{C}$ fino a un certo livello. Dopo u
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Risposta:** **1.85×10^5 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -266,7 +266,7 @@ It has been transformed into water at $0\ ^\circ\text{C}$ and the level has drop
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Answer:** **1.85×10^5 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 
@@ -285,7 +285,7 @@ Tre resistori, rispettivamente da 1 $\Omega$, 2 $\Omega$ e 5 $\Omega$, sono coll
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Risposta:** **2.94 A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -299,7 +299,7 @@ Three resistors, 1 $\Omega$, 2 $\Omega$ and 5 $\Omega$ respectively, are connect
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
+**Answer:** **2.94 A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
 

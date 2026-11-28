@@ -24,7 +24,7 @@ Sapendo che la boa è fatta di una lega di ferro con densità $\rho_\text{Fe} = 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **1.7 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -38,7 +38,7 @@ Since the boa is made of a metal alloy with a density of $\rho_\text{Fe} = 7{,}9
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **1.7 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -57,7 +57,7 @@ Quanto vale la distanza $d$ tra le lenti?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **15 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -71,7 +71,7 @@ What is the distance $d$ between the lenses?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **15 cm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -90,7 +90,7 @@ Quanta energia meccanica si dissipa per raggiungere l'equilibrio?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **1.23 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -104,7 +104,7 @@ How much mechanical energy is dissipated to achieve balance?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **1.23 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -121,7 +121,7 @@ Determinare la velocità $v$ di una particella relativistica la cui energia è p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **2.597×10^8 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -133,7 +133,7 @@ Determine the $v$ velocity of a relativistic particle whose energy is twice its 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **2.597×10^8 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -157,7 +157,7 @@ Trovare la lunghezza $\ell$ della molla quando è in rotazione.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **kℓ_0/(k-mω^2)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -176,7 +176,7 @@ Find the length $\ell$ of the spring when it is rotating.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **kℓ_0/(k-mω^2)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -255,7 +255,7 @@ Quanto vale la resistenza $R'$ se la resistenza misurata tra i punti $A$ e $B$ �
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **63 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -329,7 +329,7 @@ What is the $R'$ resistance if the resistance measured between the $A$ and $B$ p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **63 Ω** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -350,7 +350,7 @@ Calcolare la lunghezza d'onda delle onde al largo.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **17.3 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -366,7 +366,7 @@ Calculate the wavelength of the waves off shore.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **17.3 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -429,7 +429,7 @@ Qual è la distanza $D$ tra i punti $S_1$ e $S_2$?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Particle Beam (object)|Particle Beam]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **2.30 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -487,7 +487,7 @@ The following information is provided for the purpose of this Regulation:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Particle Beam (object)|Particle Beam]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **2.30 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 
@@ -701,7 +701,7 @@ Assumendo che il Sole emetta come un corpo nero, trova la temperatura della foto
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Risposta:** **5.81 kK** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -715,7 +715,7 @@ Assuming that the Sun emits as a black body, it finds the temperature of the pho
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
+**Answer:** **5.81 kK** · [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
 

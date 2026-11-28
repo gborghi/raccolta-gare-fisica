@@ -32,7 +32,7 @@ Un oggetto di massa $m = 1\ \text{kg}$ si muove senza attrito e sotto l'effetto 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **3.11127 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -54,7 +54,7 @@ An object of mass $m = 1\ \text{kg}$ moves without friction and under the influe
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **3.11127 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -81,7 +81,7 @@ Si assuma che tutte le palline siano identiche, che nessuna abbia sbattuto sui b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **3.93016 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -103,7 +103,7 @@ It assumes that all balls are identical, that none have hit the edges, that the 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **3.93016 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -124,7 +124,7 @@ Consideriamo una bottiglietta rigida alla temperatura di $300\ \text{K}$, il cui
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **0.52490** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -140,7 +140,7 @@ Consider a bottle rigid at $300\ \text{K}$, the volume of which is occupied for 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **0.52490** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -161,7 +161,7 @@ Un secchio cilindrico, con area di base pari ad $A$, è riempito di acqua fino a
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **169.44300 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -177,7 +177,7 @@ A cylindrical bucket with a base area of $A$ shall be filled with water up to an
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **169.44300 s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -204,7 +204,7 @@ Un cilindro cavo, di raggio $r = 10\ \text{cm}$, rotola senza strisciare su una 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **1.04720 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -220,7 +220,7 @@ A hollow cylinder, of radius $r = 10\ \text{cm}$, rolls without slipping on a fi
 *hollow cylinder on fixed semicylinder, angle θ*
 <!--fig:end-->
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **1.04720 rad** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -255,7 +255,7 @@ dove $I_0$ e $\eta$ sono costanti che dipendono dallo specifico diodo, $e$ è la
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **1.91211 mA** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -285,7 +285,7 @@ where $I_0$ and $\eta$ are diode-specific constants, $e$ is the elementary charg
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Curve Fitting (competenza)|Curve Fitting]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **1.91211 mA** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -312,7 +312,7 @@ In un mezzo trasparente di indice di rifrazione $n$ è possibile che una partice
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **52.13635 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -334,7 +334,7 @@ In a transparent medium of refractive index $n$ it is possible for a particle to
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **52.13635 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -355,7 +355,7 @@ $10^{19}$ particelle uguali di massa $m = 1\ \mu\text{g}$ sono vincolate a muove
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **4.14195 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -371,7 +371,7 @@ $10^{19}$ particles of equal mass $m = 1\ \mu\text{g}$ are bound to move over a 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **4.14195 N** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -397,7 +397,7 @@ Una piattaforma circolare, di densità uniforme, massa $M = 50\ \text{kg}$ e rag
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **1.70000 rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -418,7 +418,7 @@ A circular platform, of uniform density, mass $M = 50\ \text{kg}$ and radius $R 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **1.70000 rad/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -476,7 +476,7 @@ Superman riesce a volare più veloce del suono (che ha velocità $c_s = 340\ \te
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **346.86869 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -492,7 +492,7 @@ Superman can fly faster than sound (which has a speed of $c_s = 340\ \text{m/s}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **346.86869 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 
@@ -518,7 +518,7 @@ Si consideri la "scaletta" di resistenze in figura, dove $R = 330\ \Omega$. Nel 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Risposta:** **33.00000 V** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -539,4 +539,4 @@ Consider the resistance 'scale' in the figure, where $R = 330\ \Omega$. Inject a
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1R77cF9qrSKliTk4sHoW7OD5zPAH9H9ix/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)
+**Answer:** **33.00000 V** · [Soluzioni (PDF)](https://drive.google.com/file/d/1UVtLo-tuBRb0CbEDf1ZlsnHMmQ7wY2hV/view)

@@ -28,7 +28,7 @@ Il 25% della massa barionica dell'universo osservabile è composta da $^4\mathrm
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **7.0000** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -46,7 +46,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **7.0000** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -67,7 +67,7 @@ Gabriele ha a disposizione tre piccole sfere, di masse $40\ \mathrm{g}$, $60\ \m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **1.3014 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -83,7 +83,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **1.3014 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -106,7 +106,7 @@ Un cilindro cavo, di raggio $10\ \mathrm{cm}$ e altezza $30\ \mathrm{cm}$, è ch
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **1.7280×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -124,7 +124,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **1.7280×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -145,7 +145,7 @@ Una particella di massa $3m$ si muove in un piano con velocità $\vec v_0$. Essa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **1.9107×10^1 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -161,7 +161,7 @@ A particle of mass $3m$ moves in a plane with speed $\vec v_0$. It elastically h
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **1.9107×10^1 °** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -219,7 +219,7 @@ Due punti materiali, di cui uno avente massa trascurabile rispetto all'altro, si
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **8.8127×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -235,7 +235,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **8.8127×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -256,7 +256,7 @@ Un ricercatore lavora presso una stazione di rilevamento terremoti, dotata di ap
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **7.0766×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -272,7 +272,7 @@ A researcher works at an earthquake detection station, equipped with highly sens
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **7.0766×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -293,7 +293,7 @@ Una macchina termica compie un ciclo termodinamico quasi-statico il quale, nel p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **8.7980×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -309,7 +309,7 @@ The measuring unit:  additional dimension. The following information is provided
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **8.7980×10^-1** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -330,7 +330,7 @@ Francesco dispone di due condensatori identici e un generatore di tensione ideal
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **5.3160×10^1 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -346,7 +346,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **5.3160×10^1 J** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -369,7 +369,7 @@ Un'auto da corsa è progettata in modo che la *deportanza* (ossia la componente 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **8.8471×10^1 km/h** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -387,7 +387,7 @@ The unit of measurement:  km/h. The following information is provided:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **8.8471×10^1 km/h** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -447,7 +447,7 @@ Quanto vale, come minimo, $E_\gamma$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **1.4469×10^2 MeV** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -463,7 +463,7 @@ Consider a proton $p$, initially at rest, that is struck by a photon $\gamma$ wi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **1.4469×10^2 MeV** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 <span class="atom-split" id="q13" data-atom="q13" data-title="GaS 2026 Nazionale Squadre — Problema 13" data-tags="nazione/italia,tipo-gara/squadre,livello/nazionale,difficolta/4,multidisciplina/bi,topic/rotational-dynamics,topic/conservation-of-energy,argomento/meccanica,object/ball"></span>
 
@@ -488,7 +488,7 @@ Una palla da tennis e una palla da biliardo scendono su una guida come in figura
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **2.1834×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -510,7 +510,7 @@ The following table shows the results of the tests:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **2.1834×10^-1 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -533,7 +533,7 @@ Due elettroni sono vincolati a muoversi in un piano ortogonale a un campo magnet
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **1.6830×10^-5 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -551,7 +551,7 @@ The following is the list of the measurement units: The following information is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **1.6830×10^-5 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 
@@ -572,7 +572,7 @@ Le più avanzate indagini astronomiche riescono a rilevare oggetti che hanno una
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1y34RZDzWQuwnPjUc1rCA1ynxGcsVXr2f/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Risposta:** **6.5845×10^13 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -583,4 +583,4 @@ The most advanced astronomical surveys are able to detect objects that have an a
 
 **Unit of measurement:** m. **Required precision:** 45.0%.
 
-**Solution:** [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)
+**Answer:** **6.5845×10^13 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1bOuc16yWGpi7Vz70TczIJH9Ckbl7zhi8/view)

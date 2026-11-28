@@ -64,6 +64,7 @@ distanza $L$ tra di essi.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1RWEaN6IQFmgca_7t1c1MnlZ1U9eVaEsS/view)
+**Risposta:** **1) f = f₀/(1 − v/c) > f₀ · 2) f(φ) = f₀/(1 − (v/c) cos φ): maggiore per cos φ > 0, minore per cos φ < 0, uguale per φ = π/2 e 3π/2 · 3) f_A,max = f₀/(1 − v/c) in M₁ (φ = 0), f_A,min = f₀/(1 + v/c) in M₂ (φ = π) · 4) v = 68 m/s, f₀ = 1.32 kHz · 5) r = 390 m, a = 551 m, M₁A = 390 m · 6) fuori dal tracciato max e min sarebbero uguali a quelli di A; f_B,max = f₀/(1 − (v/c)(b/r)), f_B,min = f₀/(1 + (v/c)(b/r)) · 7) b = 275 m, N₁B = 275 m · 8) θ = 123°, L = 739 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1trN4f0o9s734RrgsCyPWkYo39djazXzl/view)
 
 
@@ -212,6 +213,7 @@ massa e $R$ è il raggio. Sia $\delta = 7.85\times10^3\ \text{kg m}^{-3}$ la den
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Conducting Sphere (object)|Conducting Sphere]], [[Point Charge (object)|Point Charge]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1RWEaN6IQFmgca_7t1c1MnlZ1U9eVaEsS/view)
+**Risposta:** **A1) C = 1.90 nF · A2) Q_max = 114 µC · A3) t_E = 1.31 µs · B1) v(r) = v₀√(1 − a/r), v₀ = √(2qΔV·b/(m(b − a))) · B2) T = 0.322 ms (con b ≫ a: 0.326 ms) · C1) |ℰ| = πR²B sin θ·√(4g(1 − cos θ)/(3R)) · C2) I_max = 32.0 mA (per θ = 90°) · C3) η ≈ 1.04 × 10⁻⁷**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1trN4f0o9s734RrgsCyPWkYo39djazXzl/view)
 
 

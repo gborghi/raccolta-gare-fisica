@@ -51,6 +51,7 @@ posizione della pallina B, nel riferimento della pallina A, fino all’istante i
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mSsqAj7ZiWQx8HmiEOhOcYxIljCqgPj0/view)
+**Risposta:** **1) T = √(6r/g) · 2) condizione gT > πr/(2T), cioè 12/π > 1: verificata · 3) v_A = gT(1 − π/6), v_B = gT(1 + π/6) · 4) t_A,B = (12 ∓ π + √(48 + π² ∓ 12π))·T/6 (segno superiore per A) · 5) v_B(A) = πgT/3 = 2πr/T; dal grafico t_A ≈ 2.22 T, z_B(t_A) ≈ 7.70 r**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -305,6 +306,7 @@ determinare il rapporto tra l’irradianza nei due punti: $\eta = E(\text{P})/E(
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mSsqAj7ZiWQx8HmiEOhOcYxIljCqgPj0/view)
+**Risposta:** **1) dimostrazione (BV = 2r) · 2) E = E₀/4, uniforme · 3) η = 1/5 = 0.200**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 

@@ -589,6 +589,7 @@ alla sua bruciatura. Si verifichi inoltre che l’energia cinetica $K_0$ richies
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1kWOajbzvoLr3_5i44wHBK0u2q38mDJ6Z/view)
+**Risposta:** **1) 90° ≤ θ ≤ 180° (cos θ = −v²/(gR), sopra O) · 2) K₁ = ½ mgR(2 + 3 sin α) · 3) v_α = cos α·√(gR/(2 sin α(1 − sin α))) = √(gR(1 + sin α)/(2 sin α)) · 4) K₀ = mgR(1 + sin α)(1 + 4 sin α)/(4 sin α) = (9/4) mgR > K₁ = (7/4) mgR: il filo resta teso (e K₀ < K₂ = (5/2) mgR)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/101h-wfvzH_DauIBj-Fb9sPeyKbzKGiT2/view)
 
 

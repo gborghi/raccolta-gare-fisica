@@ -147,6 +147,7 @@ aceleração da queda, em $\text{m/s}^2$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UE843YfmdLKeMiKJfATKfXwMRGbgFQHS/view)
+**Risposta:** **8,33 m/s²**
 
 
 <div class="qlang-split" data-lang="it"></div>

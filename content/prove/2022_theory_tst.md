@@ -385,6 +385,7 @@ a body so that the escape velocity would be equal to the speed of light $c$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IOAWfHqE-0RckmydENAPm5PS2qL8KvS_/view)
+**Risposta:** **2GM/c^2** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

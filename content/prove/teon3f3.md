@@ -242,6 +242,7 @@ $p=3/4$. Qual a probabilidade de um grupo de 6 átomos apresentar a magnetizaç�
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1n06TVogn3A609pkFCpDzd4v5CU8UIvTi/view)
+**Risposta:** **1215/4096** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

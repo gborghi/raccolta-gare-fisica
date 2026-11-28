@@ -81,6 +81,7 @@ Qual a temperatura do laboratório na escala Celsius? Todo o experimento foi rea
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1B0fUj0TGx516z2pFUd1-Yi2juSP2lvaL/view)
+**Risposta:** **40°C** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -395,6 +396,7 @@ Sabendo que a velocidade média real do automóvel era $v_{\text{real}} = 100\,\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1B0fUj0TGx516z2pFUd1-Yi2juSP2lvaL/view)
+**Risposta:** **1/9** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

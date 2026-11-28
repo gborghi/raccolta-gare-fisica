@@ -354,6 +354,7 @@ Imagine que um sinal sonoro foi emitido de um navio, perpendicularmente ao fundo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1o6R24uO-nk64R6rk_zHluq0CO1eYJx1t/view)
+**Risposta:** **7500 m** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

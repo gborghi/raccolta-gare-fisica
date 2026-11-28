@@ -371,6 +371,7 @@ do raio e a massa é 16 vezes menor que a massa da Terra?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1q-mEG4I4Gxufamzqkk2DoumX565_0bHN/view)
+**Risposta:** **20 s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -475,6 +476,7 @@ banco?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1q-mEG4I4Gxufamzqkk2DoumX565_0bHN/view)
+**Risposta:** **600 N** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

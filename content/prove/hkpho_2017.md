@@ -1180,6 +1180,7 @@ Un blocco di massa $M$ e lunghezza $L$ si scivola sulla tavola senza attrito e s
 A space station orbits around the Earth at the height $h$ above the Earth's surface. A small satellite of mass $m$ is launched from the space station to arrive at a geostationary orbit, such that the satellite is constantly above a fixed location on Earth's surface. Find the energy required to launch the satellite. The Earth has mass $M$, radius $R$, and angular velocity $\Omega$. The gravitational constant is $G$.
 
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **\frac{GMm}{2(R+h)}-\frac{m}{2}(GM\Omega)^{2/3}** · *risposta dedotta, non ufficiale*
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Kepler's Laws (metodo)|Kepler's Laws]]

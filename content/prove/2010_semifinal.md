@@ -69,6 +69,7 @@ Ignore any effects due to magnetism or radiation; do not assume that $b - a$ is 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1csTx6W_OBnUpb377Ya-76yxdK_PcMRI9/view)
+**Risposta:** **q_0(1-e^{-t/(\epsilon_0\rho)})** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -163,6 +163,7 @@ Let $T_p$ be the period of simple harmonic motion for the planetoid for small di
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Ktw_nATUxGcg9c05skww9-YF41-bE3Tp/view)
+**Risposta:** **1/(2√2)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

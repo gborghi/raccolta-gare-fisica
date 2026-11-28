@@ -177,3 +177,18 @@ Il mirror su Cloudflare Pages (progetto `raccolta-gare-fisica`) parte ora da qui
 (copia esatta di gh-pages + `_headers`) e `wrangler-action pages deploy`. Segreti del repo: `CLOUDFLARE_API_TOKEN`, `CLOUDFLARE_ACCOUNT_ID`
 (mai su pull_request). Il workflow `Deploy` di gborghi/Olifis (privato, fallisce per billing GitHub) è lasciato com'è ma è superato:
 non serve più rilanciarlo.
+
+## Cache degli asset e lente su telefono (2026-11-28)
+
+`index.css`, `prescript.js` e `postscript.js` mantengono lo stesso nome a ogni release, ma `_headers`
+li serve `Cache-Control: max-age=604800, immutable` su Cloudflare. Un telefono già visitato teneva il
+vecchio `postscript.js` accanto all'HTML nuovo: la lente toccava un pulsante che il vecchio script non
+aveva (la modale di ricerca nasce in `searchDepth.inline.ts`) e non si apriva niente. Rimedio:
+`scripts/version-assets.mjs` (chiamato da `scripts/build-pages.sh` dopo `fix-404`) aggiunge
+`?v=<sha256[:10]>` ai tre riferimenti in ogni pagina HTML, quindi una nuova release = un nuovo URL.
+In più la lente (script inline di `Navbar.tsx`) imposta `window.__rgmSearchPending`; la modale lo azzera
+quando si apre, altrimenti dopo 2 s si va a `/cerca` (mai un tocco morto).
+
+Ricerca: lo slider "Precisione della ricerca" (Rapido → Standard → Quesiti → Completo, cumulativo;
+scelta in `localStorage` chiave `rgm-search-tiers` come array `[0..N]`) sostituisce le caselle.
+Su telefono si ferma a Quesiti (t3 troppo pesante) e parte da Standard; desktop parte da Quesiti.

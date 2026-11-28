@@ -10,6 +10,10 @@ import {
   normalizeTiers,
   parseStoredTiers,
   mergeDesiredTiers,
+  maxStop,
+  tiersForStop,
+  clampTierStop,
+  cumulativeBytes,
   formatBytes,
   mergeSelectedEntries,
   MOBILE_MAX_TIER,
@@ -69,33 +73,55 @@ describe("fieldsMatchQuery / mergeTier / clampStop", () => {
   })
 })
 
-describe("normalizeTiers / storage", () => {
-  test("default is 0+1+2 on desktop and mobile", () => {
+describe("cumulative slider helpers / storage", () => {
+  test("defaults: desktop 0+1+2 (Quesiti), phone 0+1 (Standard)", () => {
     assert.deepEqual(defaultTiers(false), [0, 1, 2])
-    assert.deepEqual(defaultTiers(true), [0, 1, 2])
+    assert.deepEqual(defaultTiers(true), [0, 1])
     assert.equal(MOBILE_MAX_TIER, 2)
+    assert.equal(maxStop(false), 3)
+    assert.equal(maxStop(true), 2)
   })
-  test("desktop accepts any combination, sorted and unique", () => {
-    assert.deepEqual(normalizeTiers([3, 0, 3, 2], false), [0, 2, 3])
-    assert.deepEqual(normalizeTiers([1], false), [1])
+  test("a stop means tiers 0..N", () => {
+    assert.deepEqual(tiersForStop(0), [0])
+    assert.deepEqual(tiersForStop(3), [0, 1, 2, 3])
+    assert.equal(clampTierStop(3, true), 2)
+    assert.equal(clampTierStop(3, false), 3)
+    assert.equal(clampTierStop(-1, false), 0)
+    assert.equal(clampTierStop("x", false), 0)
   })
-  test("mobile drops t3 and falls back to default if nothing remains", () => {
+  test("old checkbox selections map to the highest tier, cumulative", () => {
+    assert.deepEqual(normalizeTiers([3, 0, 3, 2], false), [0, 1, 2, 3])
+    assert.deepEqual(normalizeTiers([1], false), [0, 1])
+    assert.deepEqual(normalizeTiers([0, 3], false), [0, 1, 2, 3])
+  })
+  test("a phone is capped at t2 (t3 → t2, never t3)", () => {
     assert.deepEqual(normalizeTiers([0, 1, 2, 3], true), [0, 1, 2])
     assert.deepEqual(normalizeTiers([3], true), [0, 1, 2])
-    assert.deepEqual(normalizeTiers([2], true), [2])
+    assert.deepEqual(normalizeTiers([2], true), [0, 1, 2])
   })
-  test("invalid or empty input uses the default", () => {
+  test("invalid or empty input uses the device default", () => {
     assert.deepEqual(normalizeTiers(null, false), [0, 1, 2])
     assert.deepEqual(normalizeTiers("nope", false), [0, 1, 2])
-    assert.deepEqual(normalizeTiers([], false), [0, 1, 2])
+    assert.deepEqual(normalizeTiers([], true), [0, 1])
+    assert.deepEqual(parseStoredTiers(null, true), [0, 1])
     assert.deepEqual(parseStoredTiers(null, false), [0, 1, 2])
-    assert.deepEqual(parseStoredTiers("[0,3]", false), [0, 3])
-    assert.deepEqual(parseStoredTiers("[0,3]", true), [0])
-    assert.deepEqual(parseStoredTiers("not-json", true), [0, 1, 2])
+    assert.deepEqual(parseStoredTiers("[0,1,2,3]", false), [0, 1, 2, 3])
+    assert.deepEqual(parseStoredTiers("[0,1]", false), [0, 1])
+    assert.deepEqual(parseStoredTiers("not-json", true), [0, 1])
   })
-  test("saving from a phone keeps a previously chosen t3", () => {
-    assert.deepEqual(mergeDesiredTiers([0, 2], [0, 1, 2, 3], true), [0, 2, 3])
-    assert.deepEqual(mergeDesiredTiers([0, 3], [0, 3], false), [0, 3])
+  test("persisted value round-trips", () => {
+    for (const mobile of [false, true]) {
+      for (let s = 0; s <= maxStop(mobile); s++) {
+        const saved = JSON.stringify(mergeDesiredTiers(tiersForStop(s), [], mobile))
+        assert.deepEqual(parseStoredTiers(saved, mobile), tiersForStop(s))
+      }
+    }
+  })
+  test("cumulativeBytes sums shards 0..stop", () => {
+    const t = [{ id: 0, bytes: 10 }, { id: 1, bytes: 20 }, { id: 2, bytes: 300 }, { id: 3, bytes: 4000 }]
+    assert.equal(cumulativeBytes(t, 0), 10)
+    assert.equal(cumulativeBytes(t, 2), 330)
+    assert.equal(cumulativeBytes(t, 3), 4330)
   })
 })
 

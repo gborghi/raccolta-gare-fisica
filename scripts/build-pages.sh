@@ -29,6 +29,10 @@ node scripts/build-search-tiers.mjs          # tiered search: static/search-t{0.
 node shrink_build.mjs
 : > public/.nojekyll
 node scripts/fix-404.mjs
+# index.css/prescript.js/postscript.js keep their names on every release but Cloudflare serves them
+# `immutable` for a week: a phone with an old cached postscript.js next to the new HTML got a lens
+# that opened nothing. ?v=<hash> in every HTML page => new release = new URL.
+node scripts/version-assets.mjs public
 
 if [ "${PUBLISH:-0}" = 1 ]; then
   # figures -> olifis-assets (ADD/UPDATE only, never deletes), BEFORE they are stripped

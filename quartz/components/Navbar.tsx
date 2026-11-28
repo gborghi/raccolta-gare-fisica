@@ -113,13 +113,26 @@ const NAV_SCRIPT = `
     }
     if (t.closest("#nav-search")){
       e.preventDefault();
-      // Open the search plugin overlay. Clicking its own button is the reliable
-      // trigger (a synthetic Ctrl+K keydown is ignored); the button lives in the
-      // hidden drawer but .click() still fires its handler and the position:fixed
-      // overlay opens centered on the viewport.
+      // Open the tiered search modal (built by searchDepth.inline.ts). The modal clears
+      // __rgmSearchPending when it opens. If the script is stale/slow/broken and nothing
+      // opens within 2 s, fall back to the /cerca page, which carries the same search
+      // (never a dead tap: a phone that kept an old cached postscript.js hit exactly that).
+      window.__rgmSearchPending = true;
       var sb = document.querySelector(".search-button");
       if (sb) { sb.click(); }
-      else { document.dispatchEvent(new KeyboardEvent("keydown", { key: "k", ctrlKey: true, bubbles: true, cancelable: true })); }
+      setTimeout(function(){
+        if (!window.__rgmSearchPending) return;
+        window.__rgmSearchPending = false;
+        var cta = document.querySelector(".navbar-cta");
+        var href = cta ? cta.href : "";
+        var pn = location.pathname.split(".html").join("");
+        if (pn.slice(-6) === "/cerca" || pn.slice(-7) === "/cerca/") {
+          var ci = document.querySelector(".cerca-searchbar input");
+          if (ci) ci.focus();
+        } else if (href) {
+          location.assign(href);
+        }
+      }, 2000);
       return;
     }
   });

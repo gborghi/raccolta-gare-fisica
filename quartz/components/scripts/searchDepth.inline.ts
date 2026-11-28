@@ -20,6 +20,11 @@ import {
   normalizeTiers,
   parseStoredTiers,
   mergeDesiredTiers,
+  tiersForStop,
+  clampTierStop,
+  cumulativeBytes,
+  MOBILE_MAX_TIER,
+  HEAVY_BYTES,
   mergeSelectedEntries,
   formatBytes,
   type BoolOp,
@@ -49,9 +54,9 @@ let ensureGen = 0
 
 function readDesired(): number[] {
   try {
-    return parseStoredTiers(localStorage.getItem(STORAGE_KEY_TIERS), false)
+    return parseStoredTiers(localStorage.getItem(STORAGE_KEY_TIERS), isMobile())
   } catch {
-    return defaultTiers(false)
+    return defaultTiers(isMobile())
   }
 }
 
@@ -156,6 +161,8 @@ async function ensureTiers(want?: number[]): Promise<void> {
   })
   ensureChain = job.catch((err) => {
     console.error("search tiers", err)
+    tiersLoading = false
+    refreshSelectors()
   })
   await job
 }
@@ -309,46 +316,136 @@ function bytesFor(id: number): number {
   return manifest?.tiers.find((t) => t.id === id)?.bytes ?? 0
 }
 
-function renderTierSelector(host: HTMLElement): void {
-  const mobile = isMobile()
-  const effective = effectiveTiers()
-  host.className = "sd-tiers"
-  host.innerHTML = `<legend class="sd-tiers-legend">Livelli di ricerca</legend>`
-  for (const info of TIER_INFO) {
-    const allowed = !mobile || info.mobile
-    const size = bytesFor(info.id)
-    const sizeTxt = size ? formatBytes(size) : ""
-    const checked = allowed && effective.includes(info.id)
-    const label = document.createElement("label")
-    label.className = "sd-tier" + (allowed ? "" : " sd-tier-disabled")
-    label.innerHTML = `
-      <input type="checkbox" data-tier="${info.id}" ${checked ? "checked" : ""} ${allowed ? "" : "disabled"} />
-      <span class="sd-tier-text">
-        <span class="sd-tier-name">${esc(info.name)}${sizeTxt ? ` <span class="sd-tier-size">${esc(sizeTxt)}</span>` : ""}</span>
-        <span class="sd-tier-desc">${esc(info.label)}</span>
-        ${allowed ? "" : `<span class="sd-tier-note">Troppo pesante per il telefono${sizeTxt ? ` (${esc(sizeTxt)})` : ""}</span>`}
-      </span>`
-    host.appendChild(label)
+// ---- Depth SLIDER (cumulative: Rapido → +Standard → +Quesiti → +Completo) ---------------
+// One element tree per host (the modal and the /cerca page each mount one). It is built once
+// and then only repainted, so a repaint (searchdepth-loaded) never replaces the thumb the
+// user is dragging. The slider always spans the 4 stops; on a phone it stops at t2 (t3 is
+// too heavy) and says so. Choice persists in localStorage via setTiers().
+function currentStop(): number {
+  const eff = effectiveTiers()
+  return eff.length ? eff[eff.length - 1] : 0
+}
+
+let tiersLoading = false
+
+function describeStop(stop: number): string {
+  const info = TIER_INFO[stop]
+  const bytes = manifest ? cumulativeBytes(manifest.tiers, stop) : 0
+  return `${info.name}${bytes ? ` · ${formatBytes(bytes)}` : ""} — ${info.label}`
+}
+
+function stopNote(stop: number, mobile: boolean): string {
+  const full = bytesFor(3) ? ` (${formatBytes(bytesFor(3))})` : ""
+  if (mobile) {
+    const bytes = manifest ? cumulativeBytes(manifest.tiers, stop) : 0
+    const heavy = bytes >= HEAVY_BYTES
+    const warn = heavy
+      ? `Attenzione: questo livello scarica ${formatBytes(bytes)} e su telefono può essere lento. `
+      : ""
+    return `${warn}«Completo»${full} non è disponibile sul telefono: troppo pesante.`
   }
-  host.querySelectorAll<HTMLInputElement>("input[data-tier]").forEach((box) => {
-    box.addEventListener("change", () => {
-      const next = [...host.querySelectorAll<HTMLInputElement>("input[data-tier]:checked:not(:disabled)")].map(
-        (el) => Number(el.dataset.tier),
-      )
-      if (!next.length) {
-        box.checked = true
-        return
-      }
-      host.classList.add("sd-tiers-loading")
-      void setTiers(next).finally(() => host.classList.remove("sd-tiers-loading"))
-    })
+  if (stop === 3) return `Completo${full}: il primo caricamento può richiedere qualche secondo.`
+  return ""
+}
+
+function paintSelector(host: HTMLElement, shownStop?: number): void {
+  const slider = host.querySelector<HTMLInputElement>(".sd-slider")
+  if (!slider) return
+  const mobile = isMobile()
+  const stop = shownStop ?? currentStop()
+  if (host.dataset.dragging !== "1" && shownStop === undefined) slider.value = String(stop)
+  slider.setAttribute("aria-valuetext", TIER_INFO[stop].name)
+  host.querySelectorAll<HTMLButtonElement>(".sd-mark").forEach((m) => {
+    const id = Number(m.dataset.stop)
+    const off = mobile && id > MOBILE_MAX_TIER
+    m.classList.toggle("sd-mark-active", id === stop)
+    m.classList.toggle("sd-mark-off", off)
+    m.setAttribute("aria-disabled", off ? "true" : "false")
+    m.setAttribute("aria-pressed", id === stop ? "true" : "false")
   })
+  const label = host.querySelector<HTMLElement>(".sd-slider-label")
+  if (label) label.textContent = describeStop(stop)
+  const note = host.querySelector<HTMLElement>(".sd-tier-note")
+  if (note) {
+    const t = stopNote(stop, mobile)
+    note.textContent = t
+    note.hidden = !t
+  }
+  const spin = host.querySelector<HTMLElement>(".sd-spin")
+  if (spin) spin.hidden = !tiersLoading
+  host.classList.toggle("sd-tiers-loading", tiersLoading)
+}
+
+function commitStop(stop: number): void {
+  const want = clampTierStop(stop, isMobile())
+  if (want === currentStop() && index && loadedKey === selectionKey(effectiveTiers())) {
+    desiredTiers = mergeDesiredTiers(tiersForStop(want), desiredTiers, isMobile())
+    persistDesired()
+    refreshSelectors()
+    return
+  }
+  tiersLoading = true
+  void setTiers(tiersForStop(want))
+  refreshSelectors()
+}
+
+function renderTierSelector(host: HTMLElement): void {
+  if (!host.querySelector(".sd-slider")) {
+    host.className = "sd-tiers"
+    host.innerHTML = `
+      <legend class="sd-tiers-legend">Precisione della ricerca</legend>
+      <div class="sd-slider-wrap">
+        <input class="sd-slider" type="range" min="0" max="${TIER_INFO.length - 1}" step="1" value="${currentStop()}" aria-label="Precisione della ricerca" />
+        <span class="sd-spin" hidden aria-hidden="true"></span>
+      </div>
+      <div class="sd-slider-marks" role="group" aria-label="Livelli di ricerca">${TIER_INFO.map(
+        (i) => `<button type="button" class="sd-mark" data-stop="${i.id}">${esc(i.name)}</button>`,
+      ).join("")}</div>
+      <p class="sd-slider-label"></p>
+      <p class="sd-tier-note" hidden></p>`
+    const slider = host.querySelector<HTMLInputElement>(".sd-slider")!
+    const clampShown = () => {
+      let s = Number(slider.value)
+      if (isMobile() && s > MOBILE_MAX_TIER) {
+        s = MOBILE_MAX_TIER
+        slider.value = String(s)
+      }
+      return s
+    }
+    const drag = (on: boolean) => () => {
+      host.dataset.dragging = on ? "1" : "0"
+    }
+    slider.addEventListener("pointerdown", drag(true))
+    slider.addEventListener("touchstart", drag(true), { passive: true })
+    slider.addEventListener("pointerup", drag(false))
+    slider.addEventListener("pointercancel", drag(false))
+    slider.addEventListener("touchend", drag(false))
+    slider.addEventListener("input", () => paintSelector(host, clampShown()))
+    slider.addEventListener("change", () => {
+      host.dataset.dragging = "0"
+      commitStop(clampShown())
+    })
+    host.querySelectorAll<HTMLButtonElement>(".sd-mark").forEach((m) => {
+      m.addEventListener("click", () => {
+        const id = Number(m.dataset.stop)
+        if (isMobile() && id > MOBILE_MAX_TIER) {
+          slider.value = String(MOBILE_MAX_TIER)
+          paintSelector(host, MOBILE_MAX_TIER)
+          return
+        }
+        slider.value = String(id)
+        commitStop(id)
+      })
+    })
+  }
+  paintSelector(host)
 }
 
 const selectorHosts = new Set<HTMLElement>()
 
 async function mountTierSelector(host: HTMLElement): Promise<void> {
   selectorHosts.add(host)
+  renderTierSelector(host)
   await loadManifest()
   renderTierSelector(host)
 }
@@ -359,7 +456,10 @@ function refreshSelectors(): void {
   }
 }
 
-document.addEventListener("searchdepth-loaded", () => refreshSelectors())
+document.addEventListener("searchdepth-loaded", (e) => {
+  if (!(e as CustomEvent).detail?.fields) tiersLoading = false
+  refreshSelectors()
+})
 
 function ensureUI(): void {
   if (document.querySelector(".sd-button")) return
@@ -466,6 +566,7 @@ function ensureUI(): void {
   })
 
   const open = () => {
+    ;(window as any).__rgmSearchPending = false
     modal.classList.add("active")
     document.documentElement.style.overflow = "hidden"
     currentPage = 0
@@ -490,6 +591,8 @@ function ensureUI(): void {
     document.documentElement.style.overflow = ""
   }
   btn.addEventListener("click", open)
+  // A lens tap that arrived before this UI existed (Navbar inline script) is honoured now.
+  if ((window as any).__rgmSearchPending) open()
   modal.addEventListener("click", (e) => {
     if (e.target === modal) close()
   })
@@ -553,3 +656,6 @@ function init(): void {
 }
 
 document.addEventListener("nav", init)
+// Build the UI as soon as the script runs (not only on the first "nav"), so the masthead
+// lens has something to open as early as possible.
+if (document.body) init()

@@ -343,11 +343,16 @@ export function unionIds(lists: string[][]): string[] {
   return out
 }
 
-// ---- Multi-select tiers (desktop: any combination; mobile: only those that fit) ----
+// ---- Cumulative depth slider (stops: Rapido t0 → +Standard t1 → +Quesiti t2 → +Completo t3) ----
+// A stop N means "load tiers 0..N". The choice is stored under the historical key as the
+// array [0..N] (so values saved by the old checkbox selector still parse: the highest
+// tier wins). A phone may reach at most MOBILE_MAX_TIER (t3 «Completo» is too large).
 
 export const STORAGE_KEY_TIERS = "rgm-search-tiers"
 /** Highest tier a phone may load (t3 «Completo» is too large). */
 export const MOBILE_MAX_TIER = 2
+/** From this cumulative size a phone gets a weight warning on the slider. */
+export const HEAVY_BYTES = 10e6
 
 export type TierInfo = {
   id: number
@@ -383,24 +388,44 @@ export const TIER_INFO: TierInfo[] = [
   },
 ]
 
-/** Current default: modal depth «Profondo» = tiers 0+1+2 (cumulative). */
+export function maxStop(mobile: boolean): number {
+  return mobile ? MOBILE_MAX_TIER : TIER_INFO.length - 1
+}
+
+/** Integer in [0, maxStop]; garbage → 0. */
+export function clampTierStop(n: unknown, mobile: boolean): number {
+  const v = Math.floor(Number(n))
+  if (!Number.isFinite(v) || v < 0) return 0
+  return Math.min(v, maxStop(mobile))
+}
+
+/** Stop N = tiers 0..N. */
+export function tiersForStop(stop: number): number[] {
+  const out: number[] = []
+  for (let i = 0; i <= stop; i++) out.push(i)
+  return out
+}
+
+/** Default stop: desktop «Quesiti» (0+1+2); a phone starts one step lighter («Standard»). */
+export function defaultStop(mobile: boolean): number {
+  return mobile ? 1 : 2
+}
+
 export function defaultTiers(mobile: boolean): number[] {
-  const all = [0, 1, 2]
-  return mobile ? all.filter((id) => id <= MOBILE_MAX_TIER) : all
+  return tiersForStop(defaultStop(mobile))
 }
 
 export function allowedTiers(mobile: boolean): number[] {
-  return TIER_INFO.filter((t) => !mobile || t.mobile).map((t) => t.id)
+  return tiersForStop(maxStop(mobile))
 }
 
-/** Unique, sorted, inside the allowed set. Empty or invalid → default. */
+/** Cumulative: the highest valid tier of `raw` wins, capped at what the device may load. */
 export function normalizeTiers(raw: unknown, mobile: boolean): number[] {
-  const allowed = new Set(allowedTiers(mobile))
   const ids = (Array.isArray(raw) ? raw : [])
     .map((n) => Number(n))
-    .filter((n) => allowed.has(n))
-  const uniq = [...new Set(ids)].sort((a, b) => a - b)
-  return uniq.length ? uniq : defaultTiers(mobile)
+    .filter((n) => Number.isInteger(n) && n >= 0 && n < TIER_INFO.length)
+  if (!ids.length) return defaultTiers(mobile)
+  return tiersForStop(clampTierStop(Math.max(...ids), mobile))
 }
 
 export function parseStoredTiers(raw: string | null, mobile: boolean): number[] {
@@ -412,16 +437,14 @@ export function parseStoredTiers(raw: string | null, mobile: boolean): number[] 
   }
 }
 
-/** Persist the intended set. `previous` keeps desktop-only tiers when saving from a phone. */
-export function mergeDesiredTiers(effective: number[], previous: number[], mobile: boolean): number[] {
-  const next = new Set(effective)
-  if (mobile) {
-    for (const id of previous) {
-      const info = TIER_INFO.find((t) => t.id === id)
-      if (info && !info.mobile) next.add(id)
-    }
-  }
-  return [...next].sort((a, b) => a - b)
+/** The value to persist for a chosen set (kept for API compatibility; `previous` is ignored). */
+export function mergeDesiredTiers(effective: number[], _previous: number[], mobile: boolean): number[] {
+  return normalizeTiers(effective, mobile)
+}
+
+/** Bytes to download for a stop (sum of the shards 0..stop). */
+export function cumulativeBytes(tiers: { id: number; bytes: number }[], stop: number): number {
+  return tiers.filter((t) => t.id <= stop).reduce((a, t) => a + (t.bytes || 0), 0)
 }
 
 export function formatBytes(n: number): string {

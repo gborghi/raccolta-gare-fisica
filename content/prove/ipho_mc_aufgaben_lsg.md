@@ -33,6 +33,7 @@ When a solid body of density $1{,}80\,\text{g\,cm}^{-3}$ sinks at constant veloc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -76,6 +77,7 @@ How does the cork move relative to the bucket immediately after the rope and the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -123,6 +125,7 @@ To bring the balance back into equilibrium, one must …
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -164,6 +167,7 @@ What can be said about the water levels in the glasses immediately after the ice
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -209,6 +213,7 @@ By what distance has the ruler moved relative to the table when the can has comp
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -248,6 +253,7 @@ Which of the following graphs correctly represents the velocity $v$ of the body 
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -287,6 +293,7 @@ Which of the following statements is correct?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -334,6 +341,7 @@ Which of the graphs correctly represents the distance $x$ of the impact point as
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -381,6 +389,7 @@ How does the orbital speed of the puck behave during the motion?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -428,6 +437,7 @@ The exoplanet has …
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -474,6 +484,7 @@ What is the corresponding moment of inertia of a cube made of the same material 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -520,6 +531,7 @@ How must the length $\ell'$ of the string pendulum in the left cabin be chosen s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -561,6 +573,7 @@ State which of the figures is correct and justify your answer.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -608,6 +621,7 @@ The mass of the black hole most closely corresponds to …
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Black Hole (object)|Black Hole]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.19](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -657,6 +671,7 @@ Which of the following figures shows the position of the ball $1{,}5\,\text{s}$ 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -700,6 +715,7 @@ What is the oscillation frequency (natural frequency) of the system shown below,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.22](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -747,6 +763,7 @@ What is now approximately the force between them?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.24](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -794,6 +811,7 @@ At how many of the marked points A, B and C do the magnetic fields produced by t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.25](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -843,6 +861,7 @@ What is the voltage $U$ with which the particle was initially accelerated?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.26](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -884,6 +903,7 @@ What is the speed of one of the positively charged dust particles relative to th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.27](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -929,6 +949,7 @@ How do the voltages $U_a$ to $U_d$ induced in the loops directly upon entering t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.29](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -983,6 +1004,7 @@ What value for the electrical conductivity $\sigma_\text{Messing}$ is obtained a
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Magnet (object)|Magnet]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.30](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1037,6 +1059,7 @@ Which of the graphs shows a physically possible process?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.31](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1082,6 +1105,7 @@ What is the smallest current magnitude that flows through the ammeter in this ca
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.34](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1127,6 +1151,7 @@ Which statement is correct if two of these batteries are used to operate two of 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.35](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1174,6 +1199,7 @@ Which resistance values best match the measured values shown?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.36](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1217,6 +1243,7 @@ What is the oscillation frequency $f_{12}$ (natural frequency) of the following 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.38](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1266,6 +1293,7 @@ Which of the following circuit diagrams correctly represents the circuit used?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]]
 **Fonte:** [Testo (PDF) — p.40](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1313,6 +1341,7 @@ What happens during heating?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1358,6 +1387,7 @@ Which temperature in $°\text{C}$ corresponds most closely to $0\,\text{Nups}$?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.42](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1397,6 +1427,7 @@ Which substance has the highest specific heat capacity?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.43](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1436,6 +1467,7 @@ What was the mass of the ice cube when it was dropped into the water?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.44](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1477,6 +1509,7 @@ Which of the following statements is then correct for the melting of the ice in 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.46](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1522,6 +1555,7 @@ How do the heat powers $P_\text{I}$, $P_\text{II}$, and $P_\text{III}$ transmitt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.48](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1570,6 +1604,7 @@ What are the approximate values of the two resistors?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.49](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1614,6 +1649,7 @@ What is the radiated power when the temperature of the metal is raised to $1100\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.51](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1659,6 +1695,7 @@ By approximately how much could the mean temperature $T$ at the Earth's surface,
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.52](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1700,6 +1737,7 @@ Which of the following graphs correctly represent the cyclic process?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.53](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1749,6 +1787,7 @@ How much water vapour (in $\text{g\,m}^{-3}$) is present in the air in the bathr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.54](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1792,6 +1831,7 @@ Angle of incidence: $45°$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.55](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1839,6 +1879,7 @@ What is the distance $x$ of the entry point from the upper boundary surface of t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.57](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1884,6 +1925,7 @@ At what distance from the lens is the image formed when the distance between the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.59](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1939,6 +1981,7 @@ Which lens(es) was/were used in each of the experiments?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.60](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2003,6 +2046,7 @@ What is the focal length of the lens? (Positive focal lengths denote converging 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.62](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2068,6 +2112,7 @@ What is the wavelength of the laser light emitted by the second laser?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Diffraction Grating (object)|Diffraction Grating]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.64](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2126,6 +2171,7 @@ At what rate does the thickness $d$ of the water layer on the glass decrease?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.65](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2167,6 +2213,7 @@ What is the frequency $f$ of the radiation?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.67](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2212,6 +2259,7 @@ How thick must the lead glass window be so that the intensity of the radiation b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.68](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2261,6 +2309,7 @@ Which of the spectra shown below, scaled linearly in wavelength, correctly repre
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.69](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2310,6 +2359,7 @@ Which of the three nuclide pairs belongs to which diagram?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.70](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2361,6 +2411,7 @@ How long must the inhabitants of Earth wait between the launch of the spaceship 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.72](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2411,6 +2462,7 @@ What power made available by the wind to the turbine results when the wind speed
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.73](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2463,6 +2515,7 @@ Which of the following expressions could be a suitable expression for the power 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.74](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2514,6 +2567,7 @@ What are the values of the exponents $\alpha$, $\beta$, and $\gamma$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.75](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2563,6 +2617,7 @@ Which of the following expressions could be a suitable expression for the force 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.77](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/19divT9ssqQuKVOuxd3AOHpBdHXfIT7JH/view)
 
 
 <div class="qlang-split" data-lang="it"></div>

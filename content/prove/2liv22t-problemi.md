@@ -44,6 +44,7 @@ l’istante $t = T_c$ .
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KvJAZ0vhURB06N2s9ufrOxxd_Q7vBO8n/view)
+**Risposta:** **1) servirebbe F_a = mF/(M + m) = 3.83 N > F_a,max = µ_s mg = 3.53 N: scorre · 2) a = µ_d g = 2.06 m s⁻², A = (F − µ_d mg)/M = 3.58 m s⁻², T_c = 0.939 s · 3) v = 1.93 m/s, V = 3.36 m/s, entrambe verso destra · 4) Δx_cm = 1.41 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
@@ -114,6 +115,7 @@ modello può essere ritenuto valido.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Gas (object)|Gas]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KvJAZ0vhURB06N2s9ufrOxxd_Q7vBO8n/view)
+**Risposta:** **A1) p_C = 2^(−3/2) p_A = 0.354 p_A, V_C = 2√2 V_A = 2.83 V_A · A2) η = 1 − ln 2 = 30.7 % · A3) P = 1.38 kW · B1) P = 3.88 × 10²⁶ W · B2) Δt = 6.15 × 10¹⁰ s ≈ 1950 anni: modello non realistico**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 
@@ -197,6 +199,7 @@ utili per realizzare il partitore di tensione.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KvJAZ0vhURB06N2s9ufrOxxd_Q7vBO8n/view)
+**Risposta:** **1) R = t/(C ln 4) = 4.33 kΩ · 2) U_C/U_G = 3/8 = 0.375 · 3) serie di due resistenze da 2 kΩ e del parallelo delle tre da 1 kΩ · 4) R₂/R₁ = 3 · 5) per esempio due da 1 kΩ e una da 2 kΩ (rapporto 3:1)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 

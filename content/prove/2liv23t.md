@@ -682,6 +682,7 @@ macchina di Carnot che operi fra le stesse temperature.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
+**Risposta:** **A1) F_B = −k(r_B − r_A) · A2) P₁ = (b, 0, h₁), P₂ = (0, b, h₂), P₃ = (−b, 0, h₃), P₄ = (0, −b, h₄), P = (x, y, h₀) · A3) x = y = 0, h₀ = (h₁ + h₂ + h₃ + h₄)/4 · B) w = 10.6 km/h, α = 41.2° · C1) Q_f = 8.36 × 10⁶ J · C2) Δt = 3.23 × 10⁴ s ≈ 9 h**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
@@ -740,6 +741,7 @@ sempre $\Delta V$ costante.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
+**Risposta:** **1) F = ε₀AΔV²/(2d²) · 2) ΔU = −ε₀AΔV²/(4d) · 3) L = ε₀AΔV²/(4d)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 
@@ -787,6 +789,7 @@ determinare lo spessore della lamina.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1kRdB-HLl_WkPcD-T54UAf1-zoE5b-WHy/view)
+**Risposta:** **1) Δt = (n − 1)s/c · 2) Δx ≈ (n − 1)sD/d, verso il lato della lamina · 3) s = Nλ/(n − 1) = 250 µm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iwg6bCTCjmJmwBV-wUW6g3zog_oBtpT3/view)
 
 

@@ -419,6 +419,7 @@ al pianeta, si stacchi?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
+**Risposta:** **1) ω = √(GM/r³) · 2) N = GMµ(r − a)/r³ − GMµ/(r − a)² + Gmµ/a² (µ massa del granello) · 3) M(r − a)/r³ − M/(r − a)² + m/a² ≥ 0 · 4) r₀ = (3M/m)^(1/3) a · 5) r₀ = 1.198 × 10⁴ km**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
@@ -479,6 +480,7 @@ dell’altezza h e della velocità $v_0$ alla base della corda.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
+**Risposta:** **1) v = √(F/(ρA)) · 2) F(h) = F₀ + ρAgh · 3) v(h) = √(F₀/(ρA) + gh) = √(v₀² + gh) · 4) a = g/2, verso l'alto**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 
@@ -553,6 +555,7 @@ $m = 5$ g.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1-BBSCFd9iT4X1HzKrHQp1t3vkoJwA-Fj/view)
+**Risposta:** **1) C(θ) = ε₀(π − |θ|)R/(2η) · 2) U_es(θ) = ε₀π²RV₀²/(4η(π − |θ|)) · 3) in θ = 0 sia l'energia gravitazionale sia quella elettrostatica sono minime · 4) tg θ₀ = 3π/4, θ₀ = 67.0° · 5) attorno a θ₀ l'energia elettrostatica cresce con θ: il sistema ruota verso angoli minori · 6) θ⋆ ≈ 64°**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1na4-ZfY22DZFXcDsqh0HOZI4fiGnQToq/view)
 
 

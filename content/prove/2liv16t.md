@@ -420,6 +420,7 @@ un unico specchio sferico. Dev’essere concavo o convesso? Quale dev’essere i
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
+**Risposta:** **1) x₀ = 83.9 cm (q₁ = 51.0 cm): reale, capovolta, I₁ = −1.55 · 2) x₁ = 41.9 cm: reale e capovolta · 3) x₂ ≈ 49 cm (ingrandimento complessivo ≈ −2.8) · 4) specchio sferico concavo di raggio r = 92.5 cm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
@@ -480,6 +481,7 @@ con la rotaia?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
+**Risposta:** **1) v₀ ≥ 2√(Rg(1 − cos α)) · 2) dimostrazione · 3) v₀ ≤ √(Rg(2 − cos α)) · 4) α > α_max = arccos(2/3) ≈ 48.2°**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
@@ -581,6 +583,7 @@ alla carica sull’anello.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
+**Risposta:** **1) V(x) = Q/(4πε₀√(r² + x²)) · 2) m = 6.65 × 10⁻²⁷ kg**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 
@@ -696,6 +699,7 @@ estratto nessun elettrone (soglia fotoelettrica per il potassio).
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/18VesFtCCdLT85no0cUenlaZ3UcUvOfBI/view)
+**Risposta:** **1) x = frequenza ν, y = d.d.p. di arresto V (eV = hν − Φ) · 2) Φ = hν₀ ≈ 3.2 × 10⁻¹⁹ J = 2.0 eV (ν₀ ≈ 4.8 × 10¹⁴ Hz) · 3) λ₀ = c/ν₀ ≈ 625 nm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vvzJ83s7xFWap_v_pOTHJvknTZDS3uYI/view)
 
 

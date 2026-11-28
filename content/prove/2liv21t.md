@@ -871,6 +871,7 @@ Si supponga ora che i due piani siano di materiale conduttore e che vengano coll
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
+**Risposta:** **1) V(x) = −3E₀(x + a) per x ≤ 0; −E₀(x + 3a) per 0 ≤ x ≤ a; 3E₀(x − 7a/3) per x ≥ a, con E₀ = |σ|/(2ε₀) · 2) x = 7a/3 · 3) in x = a, v = 2√(2qE₀a/m) · 4) i₀ = aE₀/R · 5) σ′ = 3σ/2**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
@@ -920,6 +921,7 @@ Esprimere, in funzione dei dati del problema:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
+**Risposta:** **1) L = ½m(v_f² − v₀²) · 2) h = (v₀² + v_f²)/(4g) · 3) α = arcsen((v₀² + v_f²)/(4gd)), µ = (v₀² − v_f²)/√((4gd)² − (v₀² + v_f²)²) · 4) (v₀² − v_f²)/√((4gd)² − (v₀² + v_f²)²) < µ_s < (v₀² + v_f²)/√((4gd)² − (v₀² + v_f²)²)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 
@@ -1029,6 +1031,7 @@ per fini commerciali.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
+**Risposta:** **1) R = 2r₅²/((2k − 1)λ) = 9.43 m · 2) f = 18.9 m · 3) r₃ = 3.73 mm · 4) le frange si stringono e scompaiono al centro · 5) k = 343, sono passate N = 339 frange**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 

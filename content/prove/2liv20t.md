@@ -815,6 +815,7 @@ di Monza?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
+**Risposta:** **1) v = √(rg tg α) = 50.1 m/s = 180 km/h · 2) v_max = √(rg (tg α + µ_s)/(1 − µ_s tg α)) = 138 m/s ≈ 500 km/h · 3) v_min = √(rg (tg α − µ_s)/(1 + µ_s tg α)); qui µ_s ≥ tg α, quindi nessun limite inferiore (v_min = 0) · 4) µ_s = 1/tg α = 1.25**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
@@ -867,6 +868,7 @@ di $m_r$ e $m_v$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Diffraction Grating (object)|Diffraction Grating]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
+**Risposta:** **1) m_v/m_r = 1.50 · 2) m_v = 3, m_r = 2 · 3) p = 3.00 µm · 4) m_max = 4**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
@@ -1014,6 +1016,7 @@ punto della sua superficie.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
+**Risposta:** **1) b = 1.200 m⁻¹ · 2) E(B) = 768 V/m · 3) Q = 8ε₀E₀ℓ³(aℓ² + b) = 49.9 nC · 4) ρ(O) = ε₀E₀b = 1.59 nC m⁻³**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 
@@ -1168,6 +1171,7 @@ durante la carica del condensatore 1?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1jMJwbjSWVn10SwdC3e6vg6469XXwV6id/view)
+**Risposta:** **1) dimostrazione: V_C1 = (q₀ + C₂E)/(C₁ + C₂) · 2) C₂ = 2C₁ = 2 mF (C₂ caricato a 18 V con le due batterie in serie) · 3) U_J = 0.432 J**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AoE8KtHnggqduPQnAW3_Hz7BEZDh3AiJ/view)
 
 

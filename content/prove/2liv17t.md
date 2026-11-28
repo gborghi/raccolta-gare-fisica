@@ -744,6 +744,7 @@ All'amico stupito della rapidità della risposta, $B$ spiega come ha fatto: «Ho
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
+**Risposta:** **1) δt = 60 s − t < 6 s · 2) v_max = 360/54 km/h = 6.67 km/h**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
@@ -884,6 +885,7 @@ Si pone una fenditura di larghezza $a$ davanti a un laser a He-Ne che emette un 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
+**Risposta:** **1) fenditura orizzontale sul percorso del fascio, perpendicolare allo schermo · 2) distanza tra minimi adiacenti Δx = 6.58 mm · 3) a = λD/Δx = 144 µm · 4) dimostrazione (Δφ = ±2nπ) · 5) Δφ(P) = 3π ≈ 9.42 rad**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 
@@ -943,6 +945,7 @@ L'esperimento viene ora ripetuto lasciando la sferetta superiore libera di muove
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1tlxY7w6ZwtAxWVM-wR210Eh5By6Mml8Y/view)
+**Risposta:** **1) Q = d₀√(mg/(4k)) = d₀√(πε₀mg) = 52.2 nC · 2) d = 4.09 cm · 3) d = 4.95 cm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1To76uMHbKd2E3r2yeGFSi5yqI_Tu_hHn/view)
 
 

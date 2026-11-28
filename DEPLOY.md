@@ -157,3 +157,15 @@ Annotare qui ogni figura che usa uno di questi meccanismi.
 **Regola concordata (Kepler/Plato, 2026-10-02):** finché Kepler non conferma che le PR di contenuto (#6, #8 della
 fisica) e le traduzioni sono nel vault Dropbox con diff zero, **nessuna build o deploy può eseguire `preprocess.mjs`**:
 si costruisce solo dal `content/` committato (i workflow CI non lo chiamano).
+
+## Ricerca a quattro livelli (dal 2026-11-28)
+
+Il core search di Quartz è disattivato (`quartz.config.yaml`): la lente della navbar e Ctrl/Cmd+K aprono la modale
+`quartz/components/scripts/searchDepth.inline.ts`, che carica solo gli shard scelti (FlexSearch, lazy).
+- Shard: `scripts/build-search-tiers.mjs` (chiamato da `build-pages.sh` dopo `make-search-index.mjs`) legge `content/`
+  (ogni lingua dei quesiti, tag, pagine concetto; risposte mai indicizzate) e scrive `static/search-t0..t3.json` + `search-tiers.json`
+  (t0 Rapido ~1 MB, t1 Standard ~1,3 MB, t2 Quesiti ~22 MB, t3 Completo ~40 MB in 2 file < 25 MiB). Il master TF-IDF `data/search-full-index.json` non si pubblica.
+- Desktop: qualsiasi combinazione di livelli, salvata in `localStorage` (`rgm-search-tiers`). Telefono: t3 escluso.
+- `contentIndex.json` / `contentIndexMobile.json` restano di `make-search-index.mjs` (grafo).
+- Anche /cerca e gli elenchi delle pagine concetto usano gli stessi livelli (modalità «testo completo»).
+- Sorgente della logica: `raccolta-gare-mate` (a4bb579, 347557d, 986442a, 19cbcec).

@@ -302,6 +302,7 @@ A partir de las pendientes máxima y mínima obtenidas en el apartado anterior, 
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
+**Risposta:** **0,014**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -452,6 +453,7 @@ Determine el valor de la incertidumbre del índice de refracción, $\Delta n$.
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fgpYjZXqXA8jNdYrot_VbAAld7mWuSdx/view)
+**Risposta:** **0,056**
 
 
 <div class="qlang-split" data-lang="it"></div>

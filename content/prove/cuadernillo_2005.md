@@ -3821,6 +3821,7 @@ con silicona. Los tubos operan a 220V y tienen una resistencia de 1,2x103Ω.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Risposta:** **1258,4 W** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -12858,6 +12859,7 @@ PT109. Eduardo Castex, La Pampa. Azul.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1X8FR4VscFffNWSBBnEwlA8c3FIND0pLn/view)
+**Risposta:** **42 kg** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

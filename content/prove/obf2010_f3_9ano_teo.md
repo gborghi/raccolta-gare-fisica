@@ -84,6 +84,7 @@ Sistema Internacional.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)
+**Risposta:** **m³·kg⁻¹·s⁻²** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -228,6 +228,7 @@ Um certo planeta tem massa $M$ que é o dobro da massa da Terra. Neste planeta, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1m7UtzZBLkaKco5Fe2i_py6P75asE5giQ/view)
+**Risposta:** **2 R_T** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -265,6 +266,7 @@ Uma bola de futebol de 450 g está se movendo a 2,0 m/s quando um jogador a chut
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1m7UtzZBLkaKco5Fe2i_py6P75asE5giQ/view)
+**Risposta:** **0,020 s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

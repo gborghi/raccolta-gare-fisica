@@ -37,6 +37,7 @@ El estudio de las profundidades marinas se llama batimetría. Las primeras técn
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **0,91 Pe**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -97,6 +98,7 @@ En el siglo XX surgieron las **ecosondas**, sistemas de sonar que emiten ultraso
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **1800 m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -154,6 +156,7 @@ Por simplicidad, considere que Zelandia es un disco plano situado a una profundi
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **4,4·10^19 kg**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -207,6 +210,7 @@ Dato: $G = 6{,}67 \times 10^{-11}$ N·m²/kg².
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ZJf6H5LIPMvAFWXK7a1NUe_x4tex2-gB/view)
+**Risposta:** **0,00377 m/s²**
 
 
 <div class="qlang-split" data-lang="it"></div>

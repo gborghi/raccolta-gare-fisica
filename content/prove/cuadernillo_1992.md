@@ -2342,6 +2342,7 @@ Datos: $v = 1$ (m/s); $h = (1.8$ m); $H = (3.8$ M).
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VikMjHE5GcRO14VweyVt72qm81pdUCvD/view)
+**Risposta:** **1.9 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

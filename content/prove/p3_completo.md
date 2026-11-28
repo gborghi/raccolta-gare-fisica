@@ -127,6 +127,7 @@ Estudiaremos a continuación el movimiento orbital de dos agujeros negros de igu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Black Hole (object)|Black Hole]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1bQHLWur1iwftsF8JIKw7xle5jPKX3jxd/view)
+**Risposta:** **(2GM/R^{3})^{1/2}** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

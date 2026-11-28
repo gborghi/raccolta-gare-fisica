@@ -231,6 +231,7 @@ Determine o valor do segmento $\overline{ABC}$ como função dos parâmetros $d$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Wie0mDG7GT52NNr320BHiPMeAB_qQ1Ll/view)
+**Risposta:** **2d sin θ** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

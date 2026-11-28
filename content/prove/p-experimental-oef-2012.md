@@ -492,6 +492,7 @@ donde $I_s$ es la corriente de saturación, $k$ la constante de Boltzmann, $T$ l
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1RRCLWFu6H3pcgcKqHwFIVZsww5tathI5/view)
+**Risposta:** **1,78**
 
 
 <div class="qlang-split" data-lang="it"></div>

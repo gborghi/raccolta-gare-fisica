@@ -157,6 +157,7 @@ Two beads, each of mass $m$, are free to slide on a rigid, vertical hoop of mass
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.2](https://drive.google.com/file/d/1Cl-xqrrthVYiTk_2R_ig0HV3WrJg6MFh/view)
+**Risposta:** **3/2** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

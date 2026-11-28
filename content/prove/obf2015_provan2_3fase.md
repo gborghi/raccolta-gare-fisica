@@ -737,6 +737,7 @@ determine a densidade do outro liquido.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G3ONxam6EzZiqfwefos-DOcBHBMmEfEU/view)
+**Risposta:** **1750 kg/m^3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

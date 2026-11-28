@@ -334,6 +334,7 @@ The following table shows the results of the calculations:
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **58,5 m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -491,6 +492,7 @@ Datos: Masa de Júpiter: $M = 1{,}9 \times 10^{27}$ kg, $G = 6{,}67 \times 10^{-
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **1,6·10^{13} W**
 
 
 <div class="qlang-split" data-lang="it"></div>

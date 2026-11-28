@@ -7307,6 +7307,7 @@ los 100 ºC, sabiendo que el calor especifico del cobre es de 0.093 cal/gºC?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1GoWx-RT_v_bGc5fYYWJ4G1tn15KuigDa/view)
+**Risposta:** **213.9 cal** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

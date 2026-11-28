@@ -15339,6 +15339,7 @@ agua a  es 34 °C de 2,42 . 106 J/kg.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.116](https://drive.google.com/file/d/1WMSiADggCCMmz9e8kCECIeunILn_brYf/view)
+**Risposta:** **3,45 L** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

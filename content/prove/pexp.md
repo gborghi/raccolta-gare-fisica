@@ -235,6 +235,7 @@ para el color rojo. Si es posible, intente obtener n con tres decimales. (2 p.)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1WeevHGmlfM3FohhJTuVL0NEgmXFqSqB_/view)
+**Risposta:** **1,516**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -547,6 +548,7 @@ n
 **Competenze:** [[Error Propagation (competenza)|Error Propagation]], [[Significant Figures (competenza)|Significant Figures]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1WeevHGmlfM3FohhJTuVL0NEgmXFqSqB_/view)
+**Risposta:** **1,516 ± 0,003**
 
 
 <div class="qlang-split" data-lang="it"></div>

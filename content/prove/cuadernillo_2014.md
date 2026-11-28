@@ -7301,6 +7301,7 @@ de la luna en un punto ubicado a 1738km. arriba de la superficie.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1U2wmejf2JxAe7MVlFioD3q2SzgaD8bdV/view)
+**Risposta:** **0.405 m/s²** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

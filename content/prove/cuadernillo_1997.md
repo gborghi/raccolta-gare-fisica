@@ -10331,6 +10331,7 @@ PROBLEMAS EXPERIMENTALES. LUGAR Y CATEGORÍA.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **600 W** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

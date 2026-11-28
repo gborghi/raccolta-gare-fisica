@@ -1141,6 +1141,7 @@ A very narrow beam of sound from a directional loudspeaker was directed towards 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **1500 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>

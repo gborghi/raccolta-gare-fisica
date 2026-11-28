@@ -193,6 +193,7 @@ The time between when a pulse is emitted and returned is $0.32\,\text{ms}$. How 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **48 km**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -236,6 +237,7 @@ Refractive index of air $= 1.00$; Refractive index of water $= 1.33$; Refractive
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **2.01%**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -270,6 +272,7 @@ Refractive index of air $= 1.00$; Refractive index of water $= 1.33$; Refractive
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **1.80%**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -572,6 +575,7 @@ Calculate the received frequency by the radar for precipitation moving at $10.00
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.600000104 GHz**
 
 
 <div class="qlang-split" data-lang="it"></div>

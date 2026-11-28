@@ -54,6 +54,7 @@ La torre tiene que estar bien ventilada para evitar el excesivo calentamiento de
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **6,69 J**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -216,6 +217,7 @@ $$F_r = \frac{1}{4}\pi R^2 \rho_a v^2$$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **25,1 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -287,6 +289,7 @@ $$V = \frac{v_0 + v_L}{2} = \frac{v_L}{2}, \qquad T = \frac{T_i + T_f}{2}$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **1,76 W**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -370,6 +373,7 @@ con $h$ dado por la relación empírica del apartado (d).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BxYm3gr6JfStbk9VY-1ofLws--Ubga_h/view)
+**Risposta:** **48 m**
 
 
 <div class="qlang-split" data-lang="it"></div>

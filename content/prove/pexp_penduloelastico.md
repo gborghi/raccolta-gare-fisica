@@ -414,6 +414,7 @@ expresión (5). (1 punto)
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1NlRO_Jpx4pJ8u-pNuRjKF7j4iejwH8Qt/view)
+**Risposta:** **2**
 
 
 <div class="qlang-split" data-lang="it"></div>

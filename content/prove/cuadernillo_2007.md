@@ -3470,6 +3470,7 @@ llega es de 20,4 [°C]. Calcular el calor específico de la aleación.          
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ttSnlnx821BYqT1Kfnm3GHbfJJOmoLjf/view)
+**Risposta:** **20/199 cal/(g·°C)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -11147,6 +11148,7 @@ es de \$1 por Joule. Calculen cuanto cuesta para levantar un piano de 300 N hast
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ttSnlnx821BYqT1Kfnm3GHbfJJOmoLjf/view)
+**Risposta:** **3000 $** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

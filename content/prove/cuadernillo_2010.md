@@ -10399,6 +10399,7 @@ F2=6N
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HQRoqeQzVl4JpCj6TAMOHaP-nRvTjxCI/view)
+**Risposta:** **(2√13)/3 m/s²** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

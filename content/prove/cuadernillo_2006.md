@@ -12289,6 +12289,7 @@ segundos.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jxPXeGOj2n_2p75v8k3QhrstSCcYYJS1/view)
+**Risposta:** **60 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -15124,6 +15125,7 @@ fuerza aplicada.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jxPXeGOj2n_2p75v8k3QhrstSCcYYJS1/view)
+**Risposta:** **40 N** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -15715,6 +15717,7 @@ del líquido. ¿Cuál es la densidad del alcohol?.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jxPXeGOj2n_2p75v8k3QhrstSCcYYJS1/view)
+**Risposta:** **800 kg/m³** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

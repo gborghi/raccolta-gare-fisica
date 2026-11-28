@@ -604,6 +604,7 @@ El orificio de entrada de la caja se encuentra en el centro de la cara mientras 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Bx-_DKC8LcZ__VlQdYWe_hirDt6YfzZL/view)
+**Risposta:** **600 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1647,6 +1648,7 @@ Una bala de 15g se dispara con una velocidad de 300 m/s sobre un bloque de mader
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Bx-_DKC8LcZ__VlQdYWe_hirDt6YfzZL/view)
+**Risposta:** **13500 N** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2755,6 +2757,7 @@ Dos pequenos pendulos electricos estan sujetos del mismo punto y sus respectivos
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Bx-_DKC8LcZ__VlQdYWe_hirDt6YfzZL/view)
+**Risposta:** **1-√(√3/6)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -3596,6 +3599,7 @@ Un cuerpo homogeneo de material, cuya densidad es de 1,33 $g/cm^3$ a $0^\circ C$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Bx-_DKC8LcZ__VlQdYWe_hirDt6YfzZL/view)
+**Risposta:** **1/7800 °C^{-1}** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

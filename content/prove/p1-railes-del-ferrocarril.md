@@ -81,6 +81,7 @@ b) Calcula el ancho mínimo que han de tener las juntas sabiendo que en esa regi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jJcOW1Dq8AXNi6EYvigJ6gBunOtoThJR/view)
+**Risposta:** **5,76·10^{-3} m**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -314,6 +314,7 @@ Calcule el valor de la potencia generada por el vaciado del agua del embalse.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_svOKk4WmHYqS-4Oy8fBYzkvjA0Ik-7o/view)
+**Risposta:** **0,9 GW**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -439,6 +440,7 @@ Calcule el caudal del río.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1_svOKk4WmHYqS-4Oy8fBYzkvjA0Ik-7o/view)
+**Risposta:** **195 m³/s**
 
 
 <div class="qlang-split" data-lang="it"></div>

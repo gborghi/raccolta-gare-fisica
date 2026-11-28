@@ -82,6 +82,7 @@ Gara Nazionale Prova teorica – 22 aprile 2022
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Jgm5fK2ART4nJP-BHln1A1vD7aK-XKZT/view)
+**Risposta:** **1) r_e = g/(ω² tg α), equilibrio instabile · 2) dp_z = −ρg dz · 3) dp_r = ρω²r dr · 4) S_r = −ρVω²r, S_z = ρVg · 5) r_A = g/(ω² tg α), instabile · 6) r_B = g/(ω² tg α), stabile · 7) A e B alla stessa distanza r, A sulla parete inferiore e B su quella superiore · 8) ω_min = √(g cos α/L)/sen α**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1NfmHTFOubpdWoPbVCbCvewiVP9VFio/view)
 
 
@@ -222,6 +223,7 @@ Gara Nazionale Prova teorica – 22 aprile 2022
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Jgm5fK2ART4nJP-BHln1A1vD7aK-XKZT/view)
+**Risposta:** **1) dimostrazione · 2) q₁ < mg/E_A · 3) E⊥ = αφ con α = λr²/(2πε₀(r² + ℓ²)^(3/2)) · 4) f = −(mg − αq₁)φ · 5) equilibrio in A′ con il pendolo capovolto; q₂ > 0 (forza repulsiva maggiore del peso) · 6) f = −(αq₂ − mg)φ · 7) T_A = 2π√(mℓ/(mg − αq)), T_A′ = 2π√(mℓ/(αq − mg)); per q₁ > 0: T = √3 T₀ = 1.732 s; per q₁ < 0: T = T₀/√3 = 0.577 s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1NfmHTFOubpdWoPbVCbCvewiVP9VFio/view)
 
 
@@ -301,6 +303,7 @@ temperature massima e minima.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Jgm5fK2ART4nJP-BHln1A1vD7aK-XKZT/view)
+**Risposta:** **1) p_B = 0.105 kPa · 2) p = mV + q con m = −0.155 kPa dm⁻³, q = 3.825 kPa · 3) T massima in X: V = 12.34 dm³, p = 1.912 kPa; T minima in B (p_B = 0.105 kPa) · 4) Y: V_Y = −5q/(8m) = 15.42 dm³, p_Y = 3q/8 = 1.434 kPa · 5) η = 52.3 % (Q_ass = 47.8 J, L = 25.0 J) · 6) η_C = 89.3 %**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1l1NfmHTFOubpdWoPbVCbCvewiVP9VFio/view)
 
 

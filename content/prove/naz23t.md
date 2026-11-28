@@ -59,6 +59,7 @@ a risalire sulla semisfera; disegnare queste due situazioni.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1wwDDkJxD89mfdsRBURMYjAkddC7XWNk6/view)
+**Risposta:** **1) forze su m: peso P e reazione normale N · 2) cos θ₀ = (3/2) cos θ₁ = 3/4, θ₀ = 41.4° · 3) T = mg(3 cos θ − 2) sen θ · 4) T/mg = (3 cos θ − 2) sen θ: nulla per θ = 0 e θ_dist ≈ 48.2°, massimo (T/mg)_max = 0.305 per θ ≈ 26.7° · 5) diagramma delle forze (P, N, T) e discussione qualitativa · 6) F = (M + m)g/tg θ · 7) F = (M + m)g tg θ**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
 
 
@@ -159,6 +160,7 @@ massimo di tale rapporto per $\nu = \nu_1$ determinata al punto 8.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1wwDDkJxD89mfdsRBURMYjAkddC7XWNk6/view)
+**Risposta:** **1) E = (m/e) g · 2) ΔV_max = mgh/e = 5.58 × 10⁻¹¹ V · 3) ρ = 0 · 4) sì: σ > 0 nella metà superiore e σ < 0 in quella inferiore, con carica superficiale totale nulla · 5) E(r) = (m/e) ω² r · 6) ⟨ρ⟩ = 2ε₀ω²m/e, uniforme · 7) per la neutralità: Q_sup = −Q_int = −2πR²hε₀ω²m/e · 8) ΔV_max = mω²R²/(2e); ν₁ = (1/2π)√(2eΔV_max/(mR²)) = 1.888 × 10⁶ Hz · 9) B(r) = −µ₀ε₀(m/e) ω³ r² (opposto a ω); F_L/F_E = v²/c², massimo sul bordo = 3.91 × 10⁻⁶**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
 
 
@@ -428,6 +430,7 @@ Salvo diversa indicazione esplicita, questi dati si potranno utilizzare anche ad
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1wwDDkJxD89mfdsRBURMYjAkddC7XWNk6/view)
+**Risposta:** **1) dimostrazione · 2) I(t)/C = cos²(4πt/Δt), con v = 2λ/Δt = 150 nm/s · 3) δf/f ≈ 2v/c = 10⁻¹⁵: l'effetto Doppler non è rilevabile · 4) λ₁ ≈ 3750 nm, λ₂ ≈ 432 nm · 5) n₁ = 8, n₂ = 2 (transizioni con il livello 5)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1mRasVjTYxObNd-qYFug_voSp5UxkJLbg/view)
 
 

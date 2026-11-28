@@ -434,6 +434,7 @@ Un sistema costituito da $0{,}08\,\text{mol}$ di gas perfetto biatomico percorre
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **1) A: V = 0.69 L, p = 1.20 MPa, T = 1250 K; B: V = 1.97 L, p = 277 kPa, T = 821 K; C: V = 1.97 L, T = 300 K (p_C dato); D: V = 0.69 L, p = 439 kPa, T = 457 K · 2) η = (T_A − T_B + T_C − T_D)/(T_A − T_D) = 0.34 = 34 %**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -482,6 +483,7 @@ Si lascia cadere una gocciolina di massa $q = 0{,}1\,\text{mg}$ di acido palmiti
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **1) m = 4.26 × 10⁻²⁵ kg, v = 4.99 × 10⁻²⁸ m³ · 2) verticale: lo spessore della macchia (3.7 nm) supera lo spigolo del cubo equivalente (0.79 nm)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -536,6 +538,7 @@ $^*$ Significa che la corrente nel voltmetro e la d.d.p. ai capi dell'amperometr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **1) ℰ = 60 V, r = 5 Ω · 2) ΔI = 0.60 A (da 2.40 A a 3.00 A) · 3) 6.0 A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 

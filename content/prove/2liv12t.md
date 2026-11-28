@@ -696,6 +696,7 @@ Per un esperimento si vuole lanciare, dalla sonda spaziale verso la Terra, un og
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
+**Risposta:** **1) T_s = T_g (r_s/r_g)^(3/2) ≈ 103 min · 2) α ≈ 169° · 3) v_r = √(v₀² + v_s²) ≈ 7.6 km/s · 4) v = √(v₀² + 2gR_T²(h_s − h)/((R_T + h)(R_T + h_s))) = 4.16 km/s (con g costante ≈ 4.42 km/s)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
@@ -807,6 +808,7 @@ Determinare in funzione di $n$, $R$ e $T_0$:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
+**Risposta:** **1) T_d = 3T₀/2 · 2) lavoro sul gas = nRT₀ (lavoro del gas L = −nRT₀) · 3) T_s = 21T₀/4 · 4) Q = 19nRT₀/2**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 
@@ -915,6 +917,7 @@ Una lampadina da $20\ \mathrm{W}$ di potenza nominale deve essere alimentata a $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Fs-wmTr8VZasdvG3n3_FfVVRvT6D8G8V/view)
+**Risposta:** **1) R₂ = R₁/3 = 5.0 Ω · 2) V_p = 7.9 V, P = 8.6 W · 3) R₂ = 16.4 Ω · 4) senza R₂ (R₂ → ∞) e R₁ = (V − V₀)V₀/W₀ = 21.6 Ω**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/14cn4jNH0N9Np876y1z_EK4jIEZYUtfa7/view)
 
 

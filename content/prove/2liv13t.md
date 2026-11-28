@@ -534,6 +534,7 @@ Si consideri adesso la situazione illustrata nella figura a destra, in cui la mo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
+**Risposta:** **1) dimostrazione · 2) E = mgy + ½k(ℓ − ℓ₀)²; E_B = 1.8 J, E_A = 20.8 J · 3) ω_min = (2/r)√(gr + kd(r − ℓ₀)/m) = 8.7 rad/s · 4) cos α = 0.193, α = 78.9°**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 
@@ -654,6 +655,7 @@ Si vuole determinare la corrente misurata dal milliamperometro in queste condizi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Resistor (object)|Resistor]], [[Galvanometer (object)|Galvanometer]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1zsXpmeQH44RWKKaKePBZBcM8f7fyDyHA/view)
+**Risposta:** **A1) q₂/q₁ = 4/9 · A2) F′/F ≈ 1.62 · B1) il milliamperometro ha resistenza trascurabile: i suoi capi sono allo stesso potenziale · B2) I₁ = 3I₀/4, I₂ = I₀/4, I₃ = 2I₀/3, I₄ = I₀/3 · B3) I = I₀/12 = 30 mA**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iWrY46a88P5N15v3VRcizanPQhH8rX8-/view)
 
 

@@ -48,6 +48,7 @@ In qualche caso si osserva che, quando l'estremità destra della sbarra urta il 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
+**Risposta:** **1) v₀ = √(2gh) · 2) m(v₁ + v₀) = FΔt; Iω₁ = (ℓ/2) cos α · FΔt; ½mv₀² = ½mv₁² + ½Iω₁² (urto elastico) · 3) v₁ = v₀(1 − 3 cos² α)/(1 + 3 cos² α), verticale; ω₁ = 12 v₀ cos α/(ℓ(1 + 3 cos² α)) · 4) moto rettilineo uniformemente accelerato verticale con accelerazione g; due casi: v₁ verso l'alto o verso il basso · 5) impossibile per 0 < α < 54.7° (v₁ < 0) · 6) h/ℓ = α(1 + 3 cos² α)²/(24 cos α(1 − 3 cos² α)), per 54.7° < α < 90° · 7) h = 2.14 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
 
 
@@ -128,6 +129,7 @@ Il riscaldatore viene spento, e il servomeccanismo arrestato, quando il volume d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
+**Risposta:** **1) V₀ = 1000 cm³, p₀ = 367.0 kPa, T₀ = 293.15 K · 2) V_f = 2000 cm³, p_f = 234.2 kPa, T_f = 374.1 K · 3) p(V) = p₀ − k(V − V₀), k = 10ρ_Hg g/S = 1.328 × 10⁸ Pa m⁻³ · 4) L = 300.6 J, ΔU = 253.3 J, Q = 553.9 J · 5) Δt = Q/P = 276.9 s · 6) T(V) = T₀V(p₀ + kV₀ − kV)/(p₀V₀); T_max = 375.6 K per V = 1881 cm³ · 7) v_f = 2P/((7p₀ − 17kV₀)S) = 1.29 mm/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
 
 
@@ -204,6 +206,7 @@ Si supponga che nella reazione chimica che avviene nella pila ogni molecola di e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Sphere (object)|Sphere]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1_XYByEaEgD8Gp9Q7xkoOtFu7HGXe64vf/view)
+**Risposta:** **1) Q_A = 4πε₀rV = 4.451 nC, Q_B = 0 · 2) q₁ = 2Q_A/3 = 2.967 nC, q₂ = Q_A/3 = 1.484 nC · 3) I = Q_A/(3T) = 2.349 nA, R_e = V/I = 851 GΩ · 4) I_p = V/R_p = 200.0 nA, circa 85 volte I: domina la corrente parassita · 5) Q_t = VΔt(4πε₀r/(3T) + 1/R_p) = 6.39 C; n = Q_t/(2eN_A) = 33.1 µmol · 6) E = I_t V T = 256 µJ**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1e4KlXZNPC7xeq8GdCRwNTha-yICqynz7/view)
 
 

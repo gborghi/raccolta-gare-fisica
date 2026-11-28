@@ -60,6 +60,7 @@ Si consideri un piano $\sigma$ parallelo alla parete, a distanza $x$ da essa, co
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1v41jP5F22XWBHF5b4LxwmwM0uHHwpeRl/view)
+**Risposta:** **1) dal grafico di ln µ in funzione di 1/T: µ₀ ≈ 0.53 mPa s, E ≈ 2.66 × 10³ J/mol · 2) P = ρgℓh(s − x) · 3) F = µℓh dv/dx · 4) v(x) = (ρg/µ)(sx − x²/2) · 5) Q = ρgℓs³/(3µ)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18Cy4mmNLddGLALeu-RcWUBqaEOWUkEY2/view)
 
 
@@ -141,6 +142,7 @@ Relativamente alla distribuzione delle cariche indotte, sarà sufficiente studia
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1v41jP5F22XWBHF5b4LxwmwM0uHHwpeRl/view)
+**Risposta:** **1) nel conduttore E = 0: il campo delle cariche indotte annulla quello di q · 2) E₁ è il campo di una carica puntiforme −q posta in (−a, 0, 0) · 3) E(A) = kq(−2 î + (5√5 − 1) ĵ)/(5√5 a²) · 4) E = −2kqa î/(a² + r²)^(3/2) · 5) σ(r) = −qa/(2π(a² + r²)^(3/2)); massimo in modulo per r = 0: σ₀ = −q/(2πa²) · 6) q = ±2a√(mg tg α/k) · 7) Q_ind = −q**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18Cy4mmNLddGLALeu-RcWUBqaEOWUkEY2/view)
 
 
@@ -203,6 +205,7 @@ La radiazione inoltre è completamente polarizzata circolarmente in verso destro
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Photon (object)|Photon]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1v41jP5F22XWBHF5b4LxwmwM0uHHwpeRl/view)
+**Risposta:** **1) P_rad = 4πr²σT₀⁴ = 13.2 µW, uguale a quella assorbita dall'ambiente · 2) P_ass = 4Pr²/d² = 80.0 W; P_ass/P_rad = 6.08 × 10⁶ · 3) t₁₀₀ = CΔT d²/(4Pr²) = 1.80 µs · 4) a = 47.2 m s⁻², verso l'alto · 5) α = 9.60 × 10⁴ rad s⁻² · 6) passo costante H = 2πa/α = 3.09 mm · 7) v = 84.9 µm/s, ω = 0.173 rad/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18Cy4mmNLddGLALeu-RcWUBqaEOWUkEY2/view)
 
 

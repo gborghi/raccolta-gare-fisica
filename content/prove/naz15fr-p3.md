@@ -44,6 +44,7 @@ Si supponga ora che ci sia un attrito non trascurabile e che i coefficienti stat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1osqnovsWDLFk05CkkMxZWImTMZdX-ouE/view)
+**Risposta:** **1) F_R = −mg sen α per x ≥ ℓ₀ (blocco staccato); F_R = k(ℓ₀ − x) − mg sen α per x < ℓ₀; si annulla in x₀ = ℓ₀ − (mg/k) sen α = 26.73 cm · 2) x₁ = x₀ = 26.73 cm · 3) U(x) = mgx sen α per x ≥ ℓ₀, U(x) = ½k(ℓ₀ − x)² + mgx sen α per x < ℓ₀; E_k = mg(x_A − x) sen α per x ≥ ℓ₀, E_k = mg(x_A − x) sen α − ½k(ℓ₀ − x)² per x < ℓ₀ · 4) x₂ = 10.2 cm · 5) tg 30° = 0.58 > µ_s = 0.56, quindi scivola; x₃ = 24.6 cm · 6) E(x) = mg[µ_d cos α(x − x_A) + x_A sen α] · 7) x₄ = ℓ₀ − (mg/k)(sen α − µ_d cos α) = 29.7 cm · 8) in x₃ |A_s| = 0.65 N < µ_s mg cos α = 0.951 N: si arresta in x₅ = x₃ = 24.6 cm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SAia3L9MOqLCZaPu73Fs-jNqYQiQkPyi/view)
 
 

@@ -49,6 +49,7 @@ Si supponga ora di collocare un rivelatore, cioè un dispositivo che conta le pa
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Ball (object)|Ball]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1J-FBhe8va-0iaOoY_3f9TV6qaqzrg_B4/view)
+**Risposta:** **1) b = (R + r) sen(θ/2) · 2) dn_d = ½ Iπ(R + r)² sen θ dθ · 3) n_r = I(R + r)²ℓ/(4D²) · 4) proporzionale all'area sensibile e a 1/D², indipendente da θ: la sfera diffonde come una sorgente isotropa · 5) ⟨F⟩ = Iπ(R + r)² m v**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
@@ -211,6 +212,7 @@ Si consideri, d'ora in poi, che $R$ sia completamente trascurabile e quindi si p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1J-FBhe8va-0iaOoY_3f9TV6qaqzrg_B4/view)
+**Risposta:** **1) α = 2β · 2) RI + L dI/dt = πa²αB₀ v(t) · 3) con R = 0 si ha dΦ/dt = 0: Φ = πa²B₀(1 − αz) + LI costante · 4) I(t) = (παB₀a²/L) z(t) · 5) F_z = −kz con k = 4π²β²B₀²a⁴/L; mz̈ = −kz − mg: oscillatore armonico, T = √(mL)/(βB₀a²) · 6) z(t) = z₀(1 − cos ωt), z₀ = −mgL/(4π²β²B₀²a⁴) · 7) |I_max| = mg/(πβB₀a²), nella posizione più bassa z_min = 2z₀**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 

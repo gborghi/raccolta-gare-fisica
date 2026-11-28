@@ -46,6 +46,7 @@ raggiunta dal cuneo.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wedge (object)|Wedge]], [[Piston (object)|Piston]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Risposta:** **1) F_c = Mg/(2 sen α) = 18.78 N · 2) x_p = 2.33 cm, y_c = Mg/(2k tg² α) = 17.7 cm · 3) F_c = Mmg sen α/(M cos² α + 2m sen² α) = 0.257 N (reazione della guida sul pistone 1.995 N) · 4) moto armonico: A = 17.7 cm, T = 2π√((M + 2m tg² α)/(2k tg² α)) = 0.850 s, v_max = 1.308 m/s**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
 
 
@@ -114,6 +115,7 @@ minima. Si calcoli il valore di $S_\text{max} - S_\text{min}$ in funzione di $k$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Risposta:** **1) p_C = k^(7/5) p_A · 2) η = 1 − 7(k − 1)/(5(k^(7/5) − 1)) · 3) k ≈ 3.08 · 4) entropia massima lungo tutta l'adiabatica CA, minima in B; S_max − S_min = (7/2) nR ln k**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
 
 
@@ -195,6 +197,7 @@ $(*)$ Si intende la distanza in $\lambda$ tra i punti per cui la distribuzione v
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Atom (object)|Atom]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Risposta:** **1) v_x,qm = √(kT/m) = 351.6 m/s · 2) h_u = 1/(2v₀) · 3) Δv_x = 2v₀ = 2v_qm = 1218 m/s · 4) Δλ = 2λ₀v₀/c = 2.571 pm · 5) I(λ) gaussiana centrata in λ₀, con massimo I₀ = ch₀/λ₀ · 6) Δλ = (2λ₀/c)√(2kT ln 2/m) = 1.748 pm**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
 
 
@@ -298,6 +301,7 @@ per effetto Joule durante il moto in questo caso.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1t7SfTTeX8qgTiqGcUarrgn6vKk8HiqV0/view)
+**Risposta:** **1) |i(t)| = 2Bv₀²t/R per 0 < t < ℓ/v₀, poi i = 0 · 2) F_est = 4B²v₀x²/R; L = 4B²v₀ℓ³/(3R) · 3) U_J = 4B²v₀ℓ³/(3R) = L · 4) la forza magnetica si annulla con la velocità: la spira si ferma o entra tutta e prosegue di moto uniforme · 5) verifica: −4B²x²v/R = ma · 6) v₀ > v_cr = 4B²ℓ³/(3Rm); U_J = (4B²ℓ³/(3R))(v₀ − 2B²ℓ³/(3Rm))**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1tbNNBBeVyXH7JpOqXs_-BGe29-dmEaqK/view)
 
 

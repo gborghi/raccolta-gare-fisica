@@ -54,6 +54,7 @@ Si supponga che tutte le parti in legno della macchina siano fatte con lo stesso
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Gear (object)|Gear]], [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Risposta:** **1) N = 39; r = 9.31 mm; b = 22.15 mm = 2.38 r; ruota dentata R₁ = 3.56 r, h₁ = 0.593 r; vite senza fine R₂ = 0.690 r, h₂ = 3.09 r; manovella R₃ = 0.256 r, h₃ = 2.62 r · 2) F_min = Mgr/(Nb) = 0.0108 Mg < Mg: macchina utile · 3) F = 4Mgr/(Nb) = 0.0431 Mg < Mg: ancora utile · 4) in unità πρv²r³/4: K₁ ≈ 95 (ruota), K₂ ≈ 1060 (vite), K₃ ≈ 2950 (manovella): la manovella**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
@@ -142,6 +143,7 @@ Si consideri adesso il fenomeno delle onde stazionarie tra estremi fissi, applic
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Risposta:** **1) η = c²/(hΔν) = 1.4755… · 2) [h] = M L² T⁻¹ · 3) A = 4ℓmv · 4) n = 16mℓ²/(hT) ≈ 3.02 × 10³² · 5) n = 4mℓv/h = 3 · 6) E_n = h²n²/(32ℓ²m) · 7) ΔE = 3h²/(32ℓ²m) = 2.03 × 10⁻²³ J = 1.27 × 10⁻⁴ eV · 8) λ = h/p**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
@@ -237,6 +239,7 @@ Si prendano in considerazione due linee di campo che passano per gli estremi di 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Solenoid (object)|Solenoid]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Risposta:** **1) B′⊥ = −B⊥, B′∥ = B∥ · 2) B è diretto lungo l'asse del solenoide · 3) B′(P′) = B(P) · 4) B(P) = B₀/2 · 5) Φ = πR²B₀/2 · 6) Φ_lat = πR²B₀/2 · 7) S₁S₂ = 2R/√2 = √2 R · 8) schema grafico delle linee di campo**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 
@@ -358,6 +361,7 @@ Il raggio dell'alone è legato al valore di $\delta_0$ trovato alla domanda 5. P
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MYYzVhVf7ErTL6mmKJhvr2QrvPBKmV3y/view)
+**Risposta:** **1) n_min = 1/sen 60° = 1.155 · 2) η(i) = 1 − √3 sen i/√(n² − sen² i) · 3) i_min = arcsen[n sen(60° − arcsen(1/n))] = 13.5°, δ = 43.5° · 4) i_max = 90°, r′ = 13.5°, δ = 43.5° · 5) i₀ = arccos(n sen 30°) = 40.9°, δ₀ = 2i₀ − 60° = 21.8°: è un minimo · 6) a = −b/(2x₀) = 8.42 × 10⁻³ gradi⁻¹ (errori 0.7 % e 0.4 %) · 7) ρ ≈ 22 · 8) δ₀ è la deviazione minima: dentro l'alone il cielo è più scuro e la luce si concentra attorno a δ₀ ≈ 22°**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/16NR7JezlH-_z8SJ3G_KFzoWKm2cjRzbl/view)
 
 

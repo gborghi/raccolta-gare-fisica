@@ -51,6 +51,7 @@ Si consideri ora una situazione in cui la carrucola è sostituita da una ruota d
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Gear (object)|Gear]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/15LQxi6RmJFCPOikkL6znB9XbxORQ4WaX/view)
+**Risposta:** **1) serve un attrito A = m₁g = 8.34 N < A_max = µ_s Mg = 20.5 N: il sistema è in equilibrio · 2) Δt > 0.82 s: durata impossibile, il sistema non resta fermo · 3) V = m₂v/(m₁ + m₂ + M) = 0.554 m/s · 4) a = (m₁ + m₂ − µ_d M)g/(m₁ + m₂ + M) = −0.99 m s⁻² · 5) V′ = m₂v/(m₁ + m₂ + m₃/2 + M) = 0.510 m/s · 6) a′ = (m₁ + m₂ − µ_d M)g/(m₁ + m₂ + m₃/2 + M) = −0.91 m s⁻²**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
 
 
@@ -148,6 +149,7 @@ In presenza di un momento non nullo della forza, il momento angolare $L$ dell'el
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Solenoid (object)|Solenoid]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/15LQxi6RmJFCPOikkL6znB9XbxORQ4WaX/view)
+**Risposta:** **1) B_int = µ₀nI, Φ_int = πµ₀R²nI · 2) Φ_est = −Φ_int = −πµ₀R²nI · 3) F = −e v × B; traiettoria piana, nel piano mediano · 4) dimostrazione · 5) dL = −erB_est(r) dr = (e/2π) dΦ · 6) L(P) = µ₀R²enI_min/2 · 7) I_min = 2mv₀/(µ₀enR)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
 
 
@@ -249,6 +251,7 @@ Per rendere reversibile il processo di termalizzazione, con delle opportune modi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15LQxi6RmJFCPOikkL6znB9XbxORQ4WaX/view)
+**Risposta:** **1) W_r = ℰ²/r, T₁ = T₀ + 2ℰ²Δt/(3Rnr) · 2) W_d,max = (kℓ²/d)·2ℰ²Δt/(3Rnr) · 3) k ≪ 3Rnd/(2ℓ²Δt) · 4) F_b = ℰ²Δt/(3hr) · 5) T_eq = (T₀ + T₁)/2 · 6) ΔS = (3nR/2) ln((T₀ + T₁)²/(4T₀T₁)) > 0 · 7) parte del calore ceduto dal gas caldo diventa lavoro, quindi l'energia finale del gas è minore · 8) T_rev = √(T₀T₁)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xwYBM9D1JxIqUwMxLnH9ouojs2QlYTSm/view)
 
 

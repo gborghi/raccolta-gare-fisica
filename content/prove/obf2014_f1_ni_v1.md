@@ -32,6 +32,7 @@ Qual é a unidade de energia no sistema internacional de medidas (SI)?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -87,6 +88,7 @@ Qual das alternativas apresenta apenas fontes de energias consideradas renováve
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -149,6 +151,7 @@ Estime qual é a porcentagem de energia total oferecida que provém da biomassa.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -214,6 +217,7 @@ Dados: volume de um barril de petróleo $\approx 160\,\text{L}$ e densidade do p
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -275,6 +279,7 @@ Dados: Itaipu possui 20 turbinas; vazão de água necessária para acionar cada 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -334,6 +339,7 @@ A geração de energia elétrica nas usinas hidrelétricas baseia-se no fenômen
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C, D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -389,6 +395,7 @@ Pilhas ou baterias que compramos no supermercado convertem energia ____________ 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -444,6 +451,7 @@ _____________ é combustível alternativo e renovável produzido a partir de gor
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -512,6 +520,7 @@ Qual dos gráficos abaixo melhor descreve a potência em função da velocidade?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -595,6 +604,7 @@ Dados: $\rho = 1{,}2\,\text{kg/m}^3$, $v = 6\,\text{m/s}$, comprimento de cada h
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -656,6 +666,7 @@ Dados: $\rho = 1{,}2\,\text{kg/m}^3$, $v = 6\,\text{m/s}$, comprimento de cada h
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -715,6 +726,7 @@ Existe uma previsão de que essa turbina eólica possa gerar energia elétrica p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1QH2PwgQbDspFey3ZAVgOgRyBN_sdMRRf/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -50,6 +50,7 @@ Dados sobre o Sol:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -139,6 +140,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -194,6 +196,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -249,6 +252,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -304,6 +308,7 @@ Data about the Sun:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -366,6 +371,7 @@ Um ciclista percorre um percurso plano em linha reta. A distância por ele perco
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -435,6 +441,7 @@ The distance to the rider's time is 030 h*
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -490,6 +497,7 @@ The distance to the rider's time is 030 h*
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -545,6 +553,7 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -600,6 +609,7 @@ What was the total distance travelled by the rider in the 30 hours of the journe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -662,6 +672,7 @@ O gráfico a seguir descreve o movimento de um corpo de massa $M = 10$ kg ao lon
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -731,6 +742,7 @@ The distance vs body time M=10 kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -786,6 +798,7 @@ The distance vs body time M=10 kg
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -841,6 +854,7 @@ The distance vs body time M=10 kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -896,6 +910,7 @@ What is the force acting on this body:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -955,6 +970,7 @@ Responda as questões de 16 a 19 considerando que a temperatura da água nos oce
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1018,6 +1034,7 @@ Answer questions 16 to 19 considering that the temperature of water in the ocean
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1073,6 +1090,7 @@ Without considering the melting of the ice sheet at the poles, what can we say a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1128,6 +1146,7 @@ Without considering the melting of the ice sheet at the poles, what can we say a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1190,6 +1209,7 @@ Um telescópio chamado de luneta de Kepler é formado por duas lentes convergent
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1259,6 +1279,7 @@ The following is the list of the main types of locks in the LNG range:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1314,6 +1335,7 @@ It can be stated with absolute certainty that beams touching parallel to the opt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1369,6 +1391,7 @@ The rays will converge as they pass through the eye.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1431,6 +1454,7 @@ Um pêndulo simples é composto por um fio inextensível (de massa desprezível)
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1500,6 +1524,7 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1555,6 +1580,7 @@ A simple pendulum is made up of an unstretchable wire (of negligible mass) $L$ i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1617,6 +1643,7 @@ Um piano é afinado com um instrumento de sopro que produz uma nota Lá pura. Um
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1686,6 +1713,7 @@ Sound signal and time 02.8 ms
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1741,6 +1769,7 @@ Sound signal and time 02.8 ms
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1807,6 +1836,7 @@ onde $A$ é a quantidade de energia absorvida pela Terra, $C$ é uma constante, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1BfQ1fq-kFkqYqzHEsV2Jrc4MGaMmV3Nr/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -32,6 +32,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -87,6 +88,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -147,6 +149,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -216,6 +219,7 @@ $$x = 20 + 20t - 8t^2 \quad \text{e} \quad y = -10 - 19t + 6t^2$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -288,6 +292,7 @@ Está correto afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -366,6 +371,7 @@ The following table shows the number of pulleys:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -433,6 +439,7 @@ Portanto, é possível afirmar, relativamente aos seus movimentos de translaçõ
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -497,6 +504,7 @@ It is therefore possible to state, with regard to its translation movements in r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -567,6 +575,7 @@ The following table shows the results of the evaluation:
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -632,6 +641,7 @@ The following table shows the results of the tests:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -747,6 +757,7 @@ Apenas para mantê-lo em repouso no ar (não sobe e nem desce), o diâmetro dest
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -816,6 +827,7 @@ Está correto o que se afirma apenas em:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -901,6 +913,7 @@ Podemos assinalar que está(ão) correta(s) apenas a(s) afirmações:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -984,6 +997,7 @@ Podemos afirmar que está(ão) correta(s) apenas a(s) afirmação(ões):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1062,6 +1076,7 @@ Podemos afirmar que são sistemas ópticos convergentes:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1193,6 +1208,7 @@ We can say that they are convergent optical systems:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1382,6 +1398,7 @@ Destas afirmações é possível concluir que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1462,6 +1479,7 @@ From these statements it can be concluded that:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Slit (object)|Slit]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1527,6 +1545,7 @@ The following table shows the results of the tests:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JNkkMfqjGrACpHG4O3-FHCi5KlcE4Jmd/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -603,6 +603,7 @@ mostrados na figur
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1IZSob_EB3vMIkuhjUeiSuPH_yZhsU9Zk/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>

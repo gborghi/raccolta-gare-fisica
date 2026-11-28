@@ -238,6 +238,7 @@ LEIA ATENTAMENTE AS INSTRUÇÕES ABAIXO:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -506,6 +507,7 @@ acertadamente que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -769,6 +771,7 @@ representada pela seta na figura, capaz de manter o bloco em equilíbrio sobre o
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -833,6 +836,7 @@ intensidade. Se na situação mostrada na figura abaixo a talha possui três pol
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -898,6 +902,7 @@ e) Ao se iniciar o movimento, a energia cinética de A é sempre igual à energi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -940,6 +945,7 @@ conservativo, determine a altura máxima atingida.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1pUR0FqUMdvHsjonJhg31PKSGWEM2jzpZ/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

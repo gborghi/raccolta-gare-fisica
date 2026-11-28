@@ -546,6 +546,7 @@ a) $2{,}5\ \text{m/s}^2$ b) $0{,}5\ \text{m/s}^2$ c) $1{,}0\ \text{m/s}^2$ d) $2
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Pipe/Tube (object)|Pipe/Tube]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/107uOUlRnTK-Zh7PIas75XxhI_c3YaiJ-/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -811,6 +812,7 @@ Assinale a proposição CORRETA.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/107uOUlRnTK-Zh7PIas75XxhI_c3YaiJ-/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1015,6 +1017,7 @@ e) Cilíndricas e 2,5.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]], [[Spring (object)|Spring]], [[Lens (object)|Lens]], [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/107uOUlRnTK-Zh7PIas75XxhI_c3YaiJ-/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

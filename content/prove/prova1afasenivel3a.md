@@ -36,6 +36,7 @@ exercícios esse ventrículo terá bombeado:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -719,6 +720,7 @@ sabendo-se que o coeficiente de atrito cinético entre eles vale 0,2.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -783,6 +785,7 @@ para mantê-la em equilíbrio é de:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1172,6 +1175,7 @@ dos retrovisores e antena, que funcionam como um para-raios em sua carroceria.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MO1f5ATTanvFRmbn8n7dYey6CM2Zur0G/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

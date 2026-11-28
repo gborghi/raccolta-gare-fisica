@@ -34,6 +34,7 @@ Qual é a fonte de energia primária mais abundante na Terra?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -96,6 +97,7 @@ direta de qual forma de energia citada abaixo:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -164,6 +166,7 @@ O(s) fenômeno(s) diretamente relacionado(s) com a posição da Lua em relação
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -233,6 +236,7 @@ igual ao peso do fluído deslocado por este corpo. Esta afirmação é conhecida
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -291,6 +295,7 @@ As transferências de calor que ocorrem nestes fenômenos são respectivamente:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -353,6 +358,7 @@ a esta força, podemos afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -412,6 +418,7 @@ Pode-se afirmar que, em módulo, a força que A exerce sobre B é:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -488,6 +495,7 @@ III - O ouro flutua no mercúrio e afunda na água.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -583,6 +591,7 @@ formação de estações durante o ano.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -650,6 +659,7 @@ desta pedra durante a subida e a descida:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -707,6 +717,7 @@ quanto na Terra.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -767,6 +778,7 @@ uma bola. A folha de papel amassada chegou primeiro ao chão, por que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -825,6 +837,7 @@ duração das aulas neste dia no colégio foi:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -882,6 +895,7 @@ colisão, é correto afirmar que a força que a carreta exerce sobre o automóve
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -938,6 +952,7 @@ gasto de B à C.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -997,6 +1012,7 @@ representa o movimento corpo descrito pela equação horária anterior.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1122,6 +1138,7 @@ Assinale a alternativa correta com relação à interpretação do gráfico ante
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1185,6 +1202,7 @@ automóveis?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1317,6 +1335,7 @@ Para uso do Professor – Total de acertos_________________
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1hrx-MUOAFTmXGZiGaIXb3HbEsxs9hFoS/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -28,6 +28,7 @@ No seu movimento de translação, a Terra se movimenta em torno do Sol com uma v
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -83,6 +84,7 @@ Um corpo cai, nas proximidades da superfície da Terra, com uma aceleração apr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -144,6 +146,7 @@ Está correto apenas o que se afirma em:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -205,6 +208,7 @@ Na Terra, um astronauta tem peso de $900\ \text{N}$. Em Marte, seu peso seria em
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -255,6 +259,7 @@ Apenas estão corretas as observações:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -318,6 +323,7 @@ A convecção é uma forma de transferência de calor que pode ocorrer apenas:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -373,6 +379,7 @@ A energia recebida do Sol e que aqui se transforma em calor, chega até a Terra 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -438,6 +445,7 @@ A sequência numérica correta da segunda coluna é:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -511,6 +519,7 @@ Ao medir o peso de um objeto com um dinamômetro, num local onde a aceleração 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -566,6 +575,7 @@ Tomando como referência as grandezas físicas que se relacionam através da seg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -627,6 +637,7 @@ Está correto o que se afirma em:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -688,6 +699,7 @@ Um recipiente com $1\ \text{dm}^{3}$ de capacidade pode conter um litro de líqu
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -743,6 +755,7 @@ Durante o ano, existem dois dias em que o período diurno e o período noturno t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -802,6 +815,7 @@ em unidades do Sistema Internacional. Pode-se concluir que os valores da velocid
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -865,6 +879,7 @@ Viajando entre duas cidades, usualmente um veículo gasta $2$ horas e meia para 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -920,6 +935,7 @@ Sobre uma estação espacial em órbita em torno da Terra é correto afirmar que
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -975,6 +991,7 @@ Uma colher contém $50$ grãos de arroz que ocupam um volume igual a $8000\ \tex
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1036,6 +1053,7 @@ Está correto o que se afirma:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1099,6 +1117,7 @@ A lacuna fica completada corretamente com o valor contido na opção:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1158,6 +1177,7 @@ Um ferro elétrico de potência igual a $1\ \text{kW}$, quando ligado por uma ho
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mGzofzwQwpINIEBN0STz3mNbklAOqzq_/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

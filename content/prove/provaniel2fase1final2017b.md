@@ -108,6 +108,7 @@ contém vinte e cinco questões.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eegYPxZelWJqjIMQEYu4kExuE0T9ExFM/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -457,6 +458,7 @@ de um observador que percebe este movimento, é correto afirmar que:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]], [[Pendulum (object)|Pendulum]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eegYPxZelWJqjIMQEYu4kExuE0T9ExFM/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -950,6 +952,7 @@ ponto desejado, módulo aproximado dessa velocidade:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1eegYPxZelWJqjIMQEYu4kExuE0T9ExFM/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1156,6 +1159,7 @@ enxergarmos o relâmpago antes de ouvirmos o trovão por ele produzido pode ser 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1eegYPxZelWJqjIMQEYu4kExuE0T9ExFM/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1286,6 +1290,7 @@ radiação solar;
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1eegYPxZelWJqjIMQEYu4kExuE0T9ExFM/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>

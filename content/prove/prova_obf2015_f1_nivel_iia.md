@@ -32,6 +32,7 @@ tags:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -87,6 +88,7 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -147,6 +149,7 @@ Immaginate che un'informazione venga inviata con un laser al sistema Alfa Centau
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -210,6 +213,7 @@ onde $x$ é dado em metros e $t$ em segundos.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -272,6 +276,7 @@ where $x$ is given in meters and $t$ in seconds.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -336,6 +341,7 @@ Baseado nas leis de Newton, qual diagrama melhor representa a(s) força(s) que a
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -403,6 +409,7 @@ Qual a perda de energia mecânica, após a colisão?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -464,6 +471,7 @@ Qual a máxima altura que o conjunto (projétil + Bloco) atinge?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -525,6 +533,7 @@ Caso o bloco $M$ seja abandonado do repouso, qual a tração no fio?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -639,6 +648,7 @@ Dois planetas orbitam uma estrela (considere o movimento sendo uniforme). O plan
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -694,6 +704,7 @@ Em um espetáculo no teatro Santa Rosa, um número de mágica utiliza um contrap
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -827,6 +838,7 @@ Qual a energia absorvida pelo corpo em calorias, durante os 30 min?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -906,6 +918,7 @@ Com base nos dados apresentados na tabela (questões 14 e 15), qual alternativa 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -970,6 +983,7 @@ Considerando o processo de condução, tome uma barra de Liga 1 que está em con
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1035,6 +1049,7 @@ Uma máquina térmica opera conforme o ciclo de Carnot entre um reservatório de
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1095,6 +1110,7 @@ Em um laboratório didático há um corpo de 2,0 kg que está preso entre duas m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1160,6 +1176,7 @@ Usando uma lupa (considere uma lente convergente), um colecionador observa um se
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1215,6 +1232,7 @@ Uma barra metálica com comprimento de 100 cm é aquecida e observa-se que duran
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1270,6 +1288,7 @@ Considere a formação de imagens em um espelho côncavo. Um objeto encontra-se 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1325,6 +1344,7 @@ Considere um espelho côncavo com um raio de curvatura de 200,0 cm. Um objeto de
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1441,6 +1461,7 @@ Com base em seus conhecimentos, qual alternativa representa o valor do campo gra
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1513,6 +1534,7 @@ Considere dois feixes monocromáticos de comprimentos de onda diferentes, que in
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1nI3_a7t-FXgLk43JOcId-87exdD07Ik0/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

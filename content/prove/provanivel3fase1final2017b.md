@@ -37,6 +37,7 @@ do Ensino Técnico. Ela contém vinte questões.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -310,6 +311,7 @@ valor de cada resistência associada ao circuito.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Calorimeter (object)|Calorimeter]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -475,6 +477,7 @@ para que o elétron caia sobre a extremidade final da lâmina. Despreze a ação
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -535,6 +538,7 @@ no centro do quadrado, para que todo o sistema de cargas se encontre em equilíb
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -596,6 +600,7 @@ afirmar corretamente que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -639,6 +644,7 @@ atrito entre o bloco A e o plano inclinado.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -912,6 +918,7 @@ pressão.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -974,6 +981,7 @@ incidir um feixe de luz ultravioleta sobre a bola metálica do eletroscópio per
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1302,6 +1310,7 @@ aproximadamente, a temperatura final do anel, para que a adaptação fosse bem s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1PwEdt_DyPjjHZw4flY08F6t9VEnVl7s4/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

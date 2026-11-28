@@ -228,6 +228,7 @@ Determina il tempo $T$ che i protoni impiegano a passare attraverso questo campo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1qbou8RHKD6SM709xLBu2BjbIrPfyUAQA/view)
+**Risposta:** **2,18·10⁻⁷ s** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Ceup2ygIG6iTWFdE8OlJsb-p8yHg3xj5/view)
 
 

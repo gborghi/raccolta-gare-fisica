@@ -5667,6 +5667,7 @@ Ce Aluminio =  880 J/Kg. K     Ce polímero =1930 J/Kg. K
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Calorimeter (object)|Calorimeter]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/10NCgDucHDFMuORRKgMMrjBz90wa2XJ2X/view)
+**Risposta:** **2396 s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -138,6 +138,7 @@ The radius of the objective lens is $r = 5\ \text{cm}$. The limiting resolution 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Nu5RJ5nvrmpJTmOUfGWiHJG8WAdNKQds/view)
+**Risposta:** **≈0,4 mm** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18AlPXj7VF9TSheUZhTBjzsdjlzbbuWMw/view)
 
 

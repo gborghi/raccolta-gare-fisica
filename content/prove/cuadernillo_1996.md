@@ -4963,6 +4963,7 @@ energía cinética con que llega a golpear el poste.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1EYd_UR70qVhxXctrO-8ozUZw4Pxck5x3/view)
+**Risposta:** **1960 J** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -5225,6 +5226,7 @@ cuando llega a la base del plano.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/1EYd_UR70qVhxXctrO-8ozUZw4Pxck5x3/view)
+**Risposta:** **203 J** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -4630,6 +4630,7 @@ por el agitador y el termómetro.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **0,119 cal/(g·°C)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -10042,6 +10043,7 @@ que se encuentra el helicóptero. (g = 10 rn/s2).
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **375 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -10096,6 +10098,7 @@ del extremo superior que descansa sobre la mesa. Considérese g=10 m/s2.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **2,5 J** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -10161,6 +10164,7 @@ Calcular la potencia Entregada por el tipo. µd = 0,2.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **98 W** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -12470,6 +12474,7 @@ Hallar el diámetro del círculo luminoso que se forma sobre la mesa.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **0,969 cm** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -16959,6 +16964,7 @@ Considerando que no hay pérdidas de calor, determinar la temperatura final de l
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Calorimeter (object)|Calorimeter]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **41,2 °C** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -17423,6 +17429,7 @@ fuerza que soporta el cuerpo de dicha persona sabiendo que su superficie es de 1
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C3e_kV2nxea7l_iZUAXvFoaDSCaA7fun/view)
+**Risposta:** **1,52·10⁵ N** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -57,6 +57,7 @@ $$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Risposta:** **T_min = P/(4√3)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
@@ -635,6 +636,7 @@ Anche questo valore non è realistico per la stessa ragione precedente (per l'ac
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Risposta:** **2.2·10¹⁰ N/m²** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 
@@ -775,6 +777,7 @@ $$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
+**Risposta:** **Δ_min = 2CV_max²/(ε₀ε_r E_m²)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gFi1EOMfBGnilJvRN9Fpt5gjV0OVgCxD/view)
 
 

@@ -184,6 +184,7 @@ The time it took a kid to sledge down from an evenly sloped hill of height $h = 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **arcsin(2√5/21) ≈ 12°** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -353,6 +354,7 @@ Pictured below is a so-called vacuum cannon. To load it, a ball meant for ammuni
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Ball (object)|Ball]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **√(5000π) ≈ 125 m/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -557,6 +559,7 @@ An alpinist with a mass of $m = 75$ kg is fastened to an elastic rope with a len
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **(14375/8)g ≈ 1,8·10⁴ N/m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -749,6 +752,7 @@ What is the maximal angle of inclination $\alpha$ of a mountain so that it is po
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]], [[Gear (object)|Gear]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **arcsin(2mr₁r₃/(π(m+M)r₂r₄))** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; il risultato finale ufficiale stampa 2πmr₁r₃/((M+m)r₂r₄), in contrasto con la sua stessa equazione: refuso*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -899,6 +903,7 @@ In an indoors shooting range a target is shot at with a rifle, the speed of the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **8,6 cm** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1003,6 +1008,7 @@ Chlorine's molecule, which is moving with a velocity $v = 600$ m/s, absorbs a ph
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Photon (object)|Photon]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **4,0·10⁻¹⁹ J (2,5 eV)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1065,6 +1071,7 @@ What is the smallest kinetic energy $K_0$ of a free proton that is able to ioniz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **6,25 keV** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

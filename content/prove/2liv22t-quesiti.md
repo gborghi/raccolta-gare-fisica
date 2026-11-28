@@ -350,6 +350,7 @@ In condizioni stazionarie determinare $T_\text{G}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1FOgupzhLh6AHQ1AocoVdS-b9d4d8wx91/view)
+**Risposta:** **T_G = 50 °C** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/18S5KIElwRSHBZbN-FFH1Rr6mXB6J1rRY/view)
 
 

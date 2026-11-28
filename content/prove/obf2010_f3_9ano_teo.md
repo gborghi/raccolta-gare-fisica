@@ -280,6 +280,7 @@ máxima $(\Delta x)$ da mola? (desconsidere todos os efeitos de quaisquer tipos 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xeftShQep63jTu93WdSLIwHRPitxvyMY/view)
+**Risposta:** **v√(m/k)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -209,6 +209,7 @@ d) Obtén cuánto vale el desplazamiento lateral $\Delta y_R$ para la posición 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jJcOW1Dq8AXNi6EYvigJ6gBunOtoThJR/view)
+**Risposta:** **Δy_R=−a r₀/(2R tanβ)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>

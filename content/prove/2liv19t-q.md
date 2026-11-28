@@ -421,6 +421,7 @@ $\rho_\text{acc} = 7.9 \times 10^3\ \text{kg m}^{-3}$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/15I2Q_1IUJxLxWyqZEi8YTpfV4rNq_kRy/view)
+**Risposta:** **H_min = h = 9.48 mm** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1O_110z4xV0xp1_XRb_gJwYkSdk3VO7Nx/view)
 
 

@@ -1927,6 +1927,7 @@ Resistencia de la varilla = 1000 $Kg/cm^2$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Bx-_DKC8LcZ__VlQdYWe_hirDt6YfzZL/view)
+**Risposta:** **7√(5π) s ≈ 27,7 s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -4020,6 +4021,7 @@ La luz incide normalmente sobre la cara menor de un prisma cuyos angulos son $30
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Bx-_DKC8LcZ__VlQdYWe_hirDt6YfzZL/view)
+**Risposta:** **3√3/4 ≈ 1,30** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

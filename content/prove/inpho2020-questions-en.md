@@ -132,6 +132,7 @@ $$\omega =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **πσa³B_ex/(I+μ₀πσ²a⁴)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
 
@@ -355,6 +356,7 @@ $$T =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Rod (object)|Rod]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **(5mv₀²/4)(1/(18D)+1/(L√2))** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
 

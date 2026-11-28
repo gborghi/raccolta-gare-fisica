@@ -69,6 +69,7 @@ One end of a rope is fixed to a vertical wall, making an angle of 30° with the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
+**Risposta:** **3.53 kg** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -150,6 +151,7 @@ A tungsten filament rated at 250 W, 230 V, has a resistance of 20 $\Omega$ at 27
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
+**Risposta:** **2.2×10³ K** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -231,6 +233,7 @@ A plane mirror rotates about a vertical axis in its plane at 35 revs s$^{-1}$ an
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1BCPArNma90FHI4NxHm-d5dGkTT-bnp9x/view)
+**Risposta:** **3.0×10⁸ m/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

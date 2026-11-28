@@ -386,6 +386,7 @@ Problems in Relativity
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **φv/2 oppure v/(2φ)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>

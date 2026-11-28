@@ -140,6 +140,7 @@ deste líquido em $\text{g/cm}^3$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
+**Risposta:** **20 g/cm³** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -399,6 +400,7 @@ da Barra. Determine o valor de $V$ em função de $c$, $\alpha$ e $\beta$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1x6B8LO7mg8iCzmzMGfwvnTumRippAV4D/view)
+**Risposta:** **c√(1-tan²α/tan²β)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

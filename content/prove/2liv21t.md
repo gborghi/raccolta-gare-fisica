@@ -384,6 +384,7 @@ l’interruttore è aperto, in funzione del rapporto $\rho = r/R$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZCY5mYY4noa_pN7Nr128TMrqPwoEZInf/view)
+**Risposta:** **η = −1/(2(1+ρ))** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1kAEvQKETvH33h7bgsmGm8ylbu5pmBNDX/view)
 
 

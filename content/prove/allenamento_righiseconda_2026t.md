@@ -145,6 +145,7 @@ In realtà gli ingegneri stanno mentendo! Nel crash test condotto quanto può va
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1hbEj65AOkCxTe7AGvJRyTekJexkJGe5y/view)
+**Risposta:** **54.5 %** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>

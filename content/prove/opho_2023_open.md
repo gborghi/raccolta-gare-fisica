@@ -1016,6 +1016,7 @@ where $U$ is the rate of chemotherapy drug administrated to the patient body. Le
 ![[_attachments/OPhO_2023_Open/OPhO_2023_Open_p11_f1.png]]
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **3** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1112,6 +1113,7 @@ $$\int_{-\infty}^{\infty}\frac{u^2 \mathrm{d}u}{(1 + u^2)^5} = \frac{5\pi}{128}.
 **De-Terraforming.** In the far future, the Earth received an enormous amount of charge as a result of Mad Scientist eciIA's nefarious experiments. Specifically, the total charge on Earth is $Q = 1.0 \times 10^{11}$ C (compare this with the current $5 \times 10^5$ C). Estimate the maximum height of a "mountain" on Earth that has a circular base with diameter $w = 1.0$ km, if it has the shape of a spherical sector. You may assume that $h_{\max} \ll w$. The tensile strength of rock is 10 MPa.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **≈ 115 m (stima)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Electrostatics]], [[Elasticity & Materials]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1240,6 +1242,7 @@ Follin dà poi alla palla una carica di 0,15 nC. Supponendo che la carica sia di
 **Man In The Mirror 1.** What is the relative refractive index of the prism for that particular wavelength $\lambda$ with respect to the outside environment, given that $\alpha = 70°$.
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **1.54** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -1305,6 +1308,7 @@ where $\tau$ is the timescale of recovery, $\gamma$ is the consumption, and $\la
 *The title of this problem means "funicular up, funicular down".*
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
+**Risposta:** **0.04 μm²/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; la chiave ufficiale riporta l'unità «μm/s»: refuso*
 **Topic:** [[Biology]], [[Mathematics]]
 **Metodi:** [[Differential Equations (metodo)|Differential Equations]], [[Physical Modeling (metodo)|Physical Modeling]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

@@ -61,6 +61,7 @@ crescente con $H$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oBBvTQt_or4yKgqF1m8b1NSLVXQT0SEE/view)
+**Risposta:** **6,4·10⁻² m (6,4 cm)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -116,6 +117,7 @@ i neutroni con questi valori di $S$ possono attraversare la cavità.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1oBBvTQt_or4yKgqF1m8b1NSLVXQT0SEE/view)
+**Risposta:** **Nc(H) = (4/3)ρ√(2g)·H^(3/2)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>

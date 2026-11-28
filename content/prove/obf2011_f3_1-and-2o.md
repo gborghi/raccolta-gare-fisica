@@ -307,6 +307,7 @@ caixote em termos de $\mu_C$, $\theta$ e $g$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1bpoOWh73CeFIRdcVnNyhQepC0mxfWFXe/view)
+**Risposta:** **g(sinθ−√2 μ_C cosθ)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -505,6 +506,7 @@ Calcule então $v'$, em função de $v$ e $u$, assumindo que todas essas velocid
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bpoOWh73CeFIRdcVnNyhQepC0mxfWFXe/view)
+**Risposta:** **v+2u** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

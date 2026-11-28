@@ -115,6 +115,7 @@ Fig. 2
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **H−2μd** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -520,6 +521,7 @@ Fig.6
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **0,5 cm/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

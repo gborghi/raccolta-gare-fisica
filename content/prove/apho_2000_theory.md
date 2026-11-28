@@ -176,6 +176,7 @@ Consider a great number of rings, with the radius $\tau$ each, made of a thin me
 At some moment the cylinder starts a rotational movement around its symmetry axis with an acceleration $\alpha$. Find the value of the magnetic field $B$ at the center of the cylinder (after a sufficiently long time). We assume that the electric charge $e$ of an electron, and the electron mass $m$, are known.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1QBS6HAofuGHSTerMOu7itI0Yvka8s3DD/view)
+**Risposta:** **2πμ₀nmατ²/(eR)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Electromagnetic Induction]], [[Magnetism]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Ampère's Law (metodo)|Ampère's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]

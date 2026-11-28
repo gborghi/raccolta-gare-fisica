@@ -272,6 +272,7 @@ smartphone estiver em queda livre?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SmxMbJPRRGco46MzjwezZaRXJXt6DvEf/view)
+**Risposta:** **0 m/s²** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -321,6 +322,7 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SmxMbJPRRGco46MzjwezZaRXJXt6DvEf/view)
+**Risposta:** **35,3 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

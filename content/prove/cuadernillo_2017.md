@@ -18831,6 +18831,7 @@ que quiere dicho gas, si el volumen disminuye a ¼  de litro y la temperatura au
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bJZAoRVCvwSVOZRe6fN2zGWhmFhsVA9v/view)
+**Risposta:** **2,39 atm** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -23976,6 +23977,7 @@ mismo?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bJZAoRVCvwSVOZRe6fN2zGWhmFhsVA9v/view)
+**Risposta:** **13,6 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -24130,6 +24132,7 @@ Problemas Experimentales
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bJZAoRVCvwSVOZRe6fN2zGWhmFhsVA9v/view)
+**Risposta:** **g(10−3√3)/20 ≈ 2,35 m/s²** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

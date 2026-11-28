@@ -532,6 +532,7 @@ Dados: $m_\text{Lua}/m_\text{Terra} = 0{,}012$; $m_\text{Sol}/m_\text{Terra} = 3
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1FjZ2JWRV4T_rmji0AngkMSgWNzOaTD13/view)
+**Risposta:** **≈1,7·10⁻⁷** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

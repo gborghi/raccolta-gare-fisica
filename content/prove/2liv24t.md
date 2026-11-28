@@ -296,6 +296,7 @@ forza d’attrito costante, $\vec{A}$.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/14DSR1KiACFXHzY9RIE8_BLJIyqvfco2o/view)
+**Risposta:** **a = ((m₂−m₁)g − A)/(m₁+m₂)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HThrhTvjwEXyQemAYM8CVI_KdctyjDYx/view)
 
 

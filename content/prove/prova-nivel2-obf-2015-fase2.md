@@ -310,6 +310,7 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1CNSXpEQPuPYS7mBM8ZNwon0c_d00nU1G/view)
+**Risposta:** **35,3 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

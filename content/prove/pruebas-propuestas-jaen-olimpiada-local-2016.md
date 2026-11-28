@@ -31,6 +31,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
+**Risposta:** **F ≥ μ(m₁+m₂)g** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -83,6 +84,7 @@ As shown in Figure, on a body $A$, of mass $m_1$, a body $B$, of mass $m_2$ is f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1LREM0aLn6zwoEyTeFWPp4FI51qQp7Pol/view)
+**Risposta:** **−R/6** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>

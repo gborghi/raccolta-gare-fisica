@@ -34,6 +34,7 @@ Fig. 1
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **vH/(H−h)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1440,6 +1441,7 @@ foto impressa a altura do goleiro é de 2,5 cm, qual é sua altura real?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **1,8 m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

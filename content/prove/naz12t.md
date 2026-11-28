@@ -503,6 +503,7 @@ alimentato dalla f.e.m. indotta.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
+**Risposta:** **α = 2β** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 
@@ -663,6 +664,7 @@ lasciato da fermo in $z = 0$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1yFjUapFQw8JYDAUlLA0wg2MsXAIzi8Dn/view)
+**Risposta:** **z(t) = z₀(1 − cos ωt), z₀ = −mgL/(4π²β²B₀²a⁴), ω² = 4π²β²B₀²a⁴/(mL)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1vuc0nT_XQn2pfXwhJxskKqshPjf8tj0S/view)
 
 

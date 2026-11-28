@@ -321,6 +321,7 @@ the cone?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **(√3/2)v₀** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>

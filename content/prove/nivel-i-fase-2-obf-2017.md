@@ -282,6 +282,7 @@ Um carrinho, de $500\ \text{g}$ de massa, estava se deslocando numa superfície 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **8 m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

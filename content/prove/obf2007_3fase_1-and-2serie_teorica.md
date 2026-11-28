@@ -632,6 +632,7 @@ Um balão está no fundo de um lago de $90\,\text{m}$ de profundidade e para tra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1viPNOlVvdg1DoO4zGJsHdy54csqzr2ze/view)
+**Risposta:** **1 m³** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -990,6 +991,7 @@ Uma moeda se encontra exatamente na parte central do fundo de um tanque de água
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1viPNOlVvdg1DoO4zGJsHdy54csqzr2ze/view)
+**Risposta:** **g·tan30°=(√3/3)g≈5.8 m/s²** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

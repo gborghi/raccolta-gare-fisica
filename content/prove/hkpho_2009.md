@@ -945,6 +945,7 @@ Un satellite di massa $m$ è a distanza $a$ da una stella di massa $M$. La veloc
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1GGv0_4PvgFVdyI_f4JsdRqVFwLhJJ7OL/view)
+**Risposta:** **(1+√5)/2 Ω** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -1133,6 +1134,7 @@ $$x = \left(\frac{\sqrt{1 + 8\left(1 + 1/A\right)} - 1}{2B}\right)^{1/3}.$$
 <!--fig:end-->
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1GGv0_4PvgFVdyI_f4JsdRqVFwLhJJ7OL/view)
+**Risposta:** **1+⌊(L/h)√(2m)(√E₀−√(E₀−mgL))⌋** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; la soluzione ufficiale dà N ≈ (L/h)√(2m)(√E₀ − √(E₀ − mgL)), senza parte intera né +1*
 
 **Topic:** [[Modern-Quantum Physics]], [[Wave Optics]]
 **Metodi:** [[de Broglie Relation (metodo)|de Broglie Relation]], [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]]

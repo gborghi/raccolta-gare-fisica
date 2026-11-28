@@ -95,6 +95,7 @@ o volume do cubo.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **100 J** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -315,6 +316,7 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **1,3 N** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

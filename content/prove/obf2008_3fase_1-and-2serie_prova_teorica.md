@@ -381,6 +381,7 @@ carros é de 10 km, em que instante eles irão se encontrar?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **0,2 h** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

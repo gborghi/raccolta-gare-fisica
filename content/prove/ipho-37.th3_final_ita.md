@@ -63,6 +63,7 @@ Considera la stessa macchina fotografica digitale con chip CCD quadrato di lato 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Risposta:** **≈823 Mpix (≈8·10² Mpix)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -98,6 +99,7 @@ Considera ora una macchina fotografica con $N_p = 16$ Mpix e con il lato del chi
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Risposta:** **F# = 11** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -179,6 +181,7 @@ Un uovo, preso direttamente dal frigorifero ad una temperatura $T_0 = 4\,°\text
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Risposta:** **≈1,7·10⁴ J** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -215,6 +218,7 @@ Un uovo (raggio $R = 2.5$ cm, conducibilità termica $\kappa = 0.64$ W K$^{-1}$ 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Risposta:** **≈2,5·10³ W/m²** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -250,6 +254,7 @@ Un uovo (raggio $R = 2.5$ cm) è immerso in acqua a $T_w = 100\,°\text{C}$.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Risposta:** **≈19 W** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -285,6 +290,7 @@ Un uovo, preso dal frigorifero a $T_0 = 4\,°\text{C}$, è immerso in acqua a $T
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wWTEH9nGvCM7ye_SeNbYjDx3_PFqFlZn/view)
+**Risposta:** **≈870 s (≈14,5 min)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>

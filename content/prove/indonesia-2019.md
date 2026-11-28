@@ -256,6 +256,7 @@ small value of x, $\cos x \approx 1 - x^2/2$),
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IOvFQiWRzIySXzT4F60Xpf-eqpS6CJty/view)
+**Risposta:** **√(2MH/((M+m)g))** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

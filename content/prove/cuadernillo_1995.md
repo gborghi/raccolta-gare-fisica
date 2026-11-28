@@ -4837,6 +4837,7 @@ Una pequeña lámpara está instalada en la parte central del fondo de una pisci
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yHQBGSQvLmMG7YYTf4WbgzzP-UmgW4ph/view)
+**Risposta:** **2,28 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

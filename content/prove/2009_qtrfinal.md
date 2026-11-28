@@ -154,6 +154,7 @@ to the plates. How much work has been done on the metal slab while it is being i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/10bslAILnuZmWRB9pHTAI4Q_TRl-MqCSJ/view)
+**Risposta:** **−ε₀AV₀²/(4d)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>

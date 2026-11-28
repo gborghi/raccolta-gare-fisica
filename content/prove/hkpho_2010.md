@@ -1156,6 +1156,7 @@ As shown in the figure, the pages of two identical books $A$ and $B$ are overlap
 
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **1173 N** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Newtonian Mechanics]] ; [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1257,6 +1258,7 @@ As shown in the figure, an astronaut of total mass $m = 110\ \mathrm{kg}$ was do
 > ![[HKPhO_2010_p24_f1.png]]
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **0.0507 N** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Gravitation]] ; [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]

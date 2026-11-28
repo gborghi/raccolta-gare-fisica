@@ -115,6 +115,7 @@ satélite, determine a temperatura de equilíbrio T do satélite.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1wuoeLLljN_T0ejf2lawoLbSPfoiSvnWt/view)
+**Risposta:** **289 K** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

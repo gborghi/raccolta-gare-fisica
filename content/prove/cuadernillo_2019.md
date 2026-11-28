@@ -9844,6 +9844,7 @@ la aceleración angular α de la noria. Expresar el resultado en función de R y
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]], [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.116](https://drive.google.com/file/d/1WMSiADggCCMmz9e8kCECIeunILn_brYf/view)
+**Risposta:** **g/(πR)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

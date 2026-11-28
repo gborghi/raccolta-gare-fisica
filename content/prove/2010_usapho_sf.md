@@ -59,6 +59,7 @@ A spherical shell of inner radius $a$ and outer radius $b$ is made of a material
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **q₀(1 − exp(−t/(ε₀ρ)))** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

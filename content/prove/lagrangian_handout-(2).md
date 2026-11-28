@@ -26,6 +26,7 @@ tags:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Manometer (object)|Manometer]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
+**Risposta:** **(1/2π)√(2g/L)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -47,6 +48,7 @@ tags:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
+**Risposta:** **2gx/L** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -101,6 +103,7 @@ The laser beam makes an angle of $\varphi$ with a radial line at point $P$, whic
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
+**Risposta:** **r₀√(sinφ)−R** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -181,6 +184,7 @@ Il raggio laser forma un angolo di $\varphi$ con una linea radiale nel punto $P$
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
+**Risposta:** **arctan(2/5)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -249,6 +253,7 @@ Un angolo di equilibrio corrisponde all'angolo rispetto alla verticale in cui c'
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wedge (object)|Wedge]], [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
+**Risposta:** **(m₁ sinα₁ − m₂ sinα₂)(m₁ cosα₁ + m₂ cosα₂)g / [(m₁+m₂)(M+m₁+m₂) − (m₁ cosα₁ + m₂ cosα₂)²]** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -275,6 +280,7 @@ Un angolo di equilibrio corrisponde all'angolo rispetto alla verticale in cui c'
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1IAnPqiAawr-zbbRJxq17s5lfirgVRaw2/view)
+**Risposta:** **Ω√(1+3cos²φ)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

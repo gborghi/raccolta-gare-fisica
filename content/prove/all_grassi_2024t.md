@@ -389,6 +389,7 @@ Unità di misura: m/s. Precisione richiesta: 0.5%.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **8.89·10⁻³ m/s** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -432,6 +433,7 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **5.31·10⁻³** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -469,6 +471,7 @@ Unità di misura: $\text{C/m}^3$. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **1.77·10⁻¹² C/m³** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -506,6 +509,7 @@ Unità di misura: primi di arco (′). Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **3806′ (63.43°)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -543,6 +547,7 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **159.5** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -580,6 +585,7 @@ Unità di misura: adimensionale. Precisione richiesta: 0.5%.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **0.8165** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 
@@ -627,6 +633,7 @@ Unità di misura: $\text{m/s}^2$. Precisione richiesta: 1.0%.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Curve Fitting (competenza)|Curve Fitting]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YFo3zjTcG_1JPmPho0fhzZwb0ygHOUPe/view)
+**Risposta:** **15.5 m/s²** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1wW5LP6EjZzJ-dXfud4IbaXet5GR-fGyR/view)
 
 

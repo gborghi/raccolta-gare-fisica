@@ -308,6 +308,7 @@ Uma partícula é lançada verticalmente para cima com velocidade inicial $\vec{
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Risposta:** **v₀√(v₀² − 4gh)/g** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

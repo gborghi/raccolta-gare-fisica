@@ -133,6 +133,7 @@ Ayuda: obtenga con la ecuación (1) el alargamiento unitario $\varepsilon(x)$ y 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **ΔL=GMρL₀²/(2Y r₀²)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -180,6 +181,7 @@ Ayuda: la dilatación lineal para un incremento de temperatura $\Delta T$ viene 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **Q=GMmρC_eL₀/(2Yα r₀²)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -284,6 +286,7 @@ Now orbital motion is considered, without the pivot. The rod has its center at $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1yYuxPlIM506cNzliKw2hMTbjvTSv31v4/view)
+**Risposta:** **ΔL=GMρL₀³/(12Y r₀³)** \* · *risposta dubbia: presa dal PDF delle soluzioni, da confermare*
 
 
 <div class="qlang-split" data-lang="it"></div>

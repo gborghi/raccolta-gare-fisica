@@ -66,6 +66,7 @@ il gas come perfetto.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xjivKiSf5wl_c5Dau5Vd3A87DYuBaY98/view)
+**Risposta:** **1.18·10⁻⁷ m³ (0.118 cm³)** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -106,6 +107,7 @@ centrale del sistema dei due solenoidi?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xjivKiSf5wl_c5Dau5Vd3A87DYuBaY98/view)
+**Risposta:** **1.26·10⁻³ T** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -305,6 +307,7 @@ iniziale quando il volume è raddoppiato.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xjivKiSf5wl_c5Dau5Vd3A87DYuBaY98/view)
+**Risposta:** **376 K** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -373,6 +376,7 @@ La densità superficiale del cartone è $\sigma = 200\ \text{g}\ \text{m}^{-2}$.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1xjivKiSf5wl_c5Dau5Vd3A87DYuBaY98/view)
+**Risposta:** **0.182** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -473,6 +477,7 @@ ha per origine l’asse del disco.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xjivKiSf5wl_c5Dau5Vd3A87DYuBaY98/view)
+**Risposta:** **I = nqp** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 
@@ -552,6 +557,7 @@ Si supponga che la situazione sia di regime stazionario.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xjivKiSf5wl_c5Dau5Vd3A87DYuBaY98/view)
+**Risposta:** **24.1 m³/s** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1gXL_kgxazSAfd4aebV-Mi7et7ZlGTXZc/view)
 
 

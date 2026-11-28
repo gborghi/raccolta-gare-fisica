@@ -75,6 +75,7 @@ Sabendo que as dimensões da permissividade elétrica são $[\varepsilon_0] = \m
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Risposta:** **N·s²·C⁻²** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -187,6 +188,7 @@ Calcule a quantidade de calor (em calorias) que deve ser fornecida para ferver a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Risposta:** **850 cal** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -511,6 +513,7 @@ A velocidade de lançamento de um projétil é quatro vezes maior que a velocida
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jarEyaTdsQ95FsN8Jou74IfxTYHcaLn8/view)
+**Risposta:** **arccos(1/4)≈75,5°** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

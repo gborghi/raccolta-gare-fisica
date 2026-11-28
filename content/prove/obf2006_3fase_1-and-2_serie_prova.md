@@ -722,6 +722,7 @@ após a colisão.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Risposta:** **87/20 ≈ 4,3** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -772,6 +773,7 @@ densidade do alumínio igual a $2{,}50\ \text{g/cm}^3$ e a densidade do ouro igu
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Risposta:** **3/7 kg** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1226,6 +1228,7 @@ planeta é igual a 10 dias terrestres (dia de 24h).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1j_QQ2X3k1iWS51ViAPfjjb7TPhU9WFVu/view)
+**Risposta:** **6,51 m/s²** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

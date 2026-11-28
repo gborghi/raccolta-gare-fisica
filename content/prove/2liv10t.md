@@ -24,6 +24,7 @@ Sapendo che il corpo si muove con un'accelerazione di $2\,\text{m s}^{-2}$, calc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **18.7 N** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -90,6 +91,7 @@ Sapendo che la temperatura non è variata, calcolare di quanto è diminuita (in 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **23.1 %** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -123,6 +125,7 @@ Calcolare il raggio di curvatura dello specchio.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **0.60 m** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -189,6 +192,7 @@ Qual è la velocità di propagazione delle vibrazioni meccaniche longitudinali n
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **5.11·10³ m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 
@@ -298,6 +302,7 @@ Quanto lavoro esegue il gas?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1uOtDtc7y-KZuQzkpwY-th090vgqL81mM/view)
+**Risposta:** **4.00 kJ** \* · *risposta dubbia: dedotta, non ufficiale*
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1iAQKewu81dAv6KiHAsUDwmV8u_dY_J4F/view)
 
 

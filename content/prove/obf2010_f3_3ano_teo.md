@@ -27,6 +27,7 @@ Determine o valor da velocidade de escape para um corpo na superfície da Terra.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YkryFgWcnVlZ4xqhsb7d1TIU5yQqhdS2/view)
+**Risposta:** **≈1,1·10⁴ m/s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

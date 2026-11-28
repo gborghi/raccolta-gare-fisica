@@ -420,6 +420,7 @@ Considere: $h = 6{,}6\times10^{-34}$ Js, $c = 3\times10^8$ m/s e $\pi \approx 3$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1r20kP0mMyEHWinj96iPgffAXNePIxcsg/view)
+**Risposta:** **1,9** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -488,6 +489,7 @@ $x \ll 1$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1r20kP0mMyEHWinj96iPgffAXNePIxcsg/view)
+**Risposta:** **1,005** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -527,6 +529,7 @@ eV, a função trabalho do metal usado. Use $1\,\text{eV} = 1{,}6\times10^{-19}\
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1r20kP0mMyEHWinj96iPgffAXNePIxcsg/view)
+**Risposta:** **1,475 eV** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

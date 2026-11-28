@@ -150,6 +150,7 @@ Non farmi arrivare al mio punto di arrivo. Questa domanda è stata rimossa dall'
 In the movie *2012*, neutrinos have mutated and now are completely absorbed by the Earth's inner core, heating it up. Model the inner core as a sphere of radius $1200\text{ km}$, density $12.8\text{ g/cm}^3$, and a specific heat of $0.400\text{ J/g}\cdot\text{K}$. The time scale, in seconds, that it will take to heat up the inner core by $1\,^\circ\text{C}$ is $t = 1 \times 10^N$ where $N$ is an integer. What is the value of $N$?
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **N = 11 (t ≈ 1.0·10¹¹ s)** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale; la chiave ufficiale OPhO stampa 1×10¹⁴ s (N = 14) con la stessa formula: refuso*
 **Topic:** [[Order-of-Magnitude Estimation]], [[Thermodynamics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
@@ -935,6 +936,7 @@ $$^{235}\text{U} + n + (\text{Initial Energy}) \rightarrow {}^{144}\text{Ba} + {
 **You are my Sunshine 2.** Calculate the energy produced in the core of the Sun per second from helium fusion. Answer in Joules.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **2.53·10²⁶ J** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 **Topic:** [[Nuclear & Particle Physics]], [[Astrophysics]]
 **Metodi:** [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]],
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
@@ -983,6 +985,7 @@ Calcola l'energia prodotta nel nucleo del Sole al secondo dalla fusione di elio.
 **Braking Up.** A particle of rest mass $m$ moving at a speed $v = 0.7c$ decomposes into two photons which fly off at a separated angle $\theta$. What is the minimum value of the angle of separation assuming that the two photons have equal wavelength. (Answer in degrees)
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **91.1°** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Special Relativity]], [[Nuclear & Particle Physics]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Mass-Energy Equivalence (metodo)|Mass-Energy Equivalence]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -1059,6 +1062,7 @@ The teacup Ethan is sitting on (as always) is malfunctional and can only rotate 
 Note: [N $60^\circ$ E] means $60^\circ$ clockwise from north e.g. $60^\circ$ east of north.
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **2 m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1627,6 +1631,7 @@ Nota: il diagramma sopra è una vista da cima a basso.
 **Sandwiched!** A point charge $+q$ is placed a distance $a$ away from an infinitely large conducting plate. The force of the electrostatic interaction is $F_0$. Then, an identical conducting plate is placed a distance $3a$ from the charge, parallel to the first one such that the charge is "sandwiched in." The new electrostatic force the particle feels is $F'$. What is $F'/F_0$? Round to the nearest hundredths.
 
 **Fonte:** [Testo (PDF) — p.20](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **0.92** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Coulomb's Law (metodo)|Coulomb's Law]], [[Superposition Principle (metodo)|Superposition Principle]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -1658,6 +1663,7 @@ Nota: il diagramma sopra è una vista da cima a basso.
 **Tom and Jerry 1.** Let the magnitude of velocity (in m/s) and acceleration (in $\text{m/s}^2$) of Jerry at the moment when the (acute) angle between the two velocity vectors is $\theta = 60^\circ$ be $\alpha$ and $\beta$ respectively. Compute $\alpha^2 + \beta^2$.
 
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
+**Risposta:** **10.94** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]], [[Differential Equations (metodo)|Differential Equations]]

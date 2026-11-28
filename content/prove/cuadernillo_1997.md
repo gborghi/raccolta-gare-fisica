@@ -4330,6 +4330,7 @@ realiza el caballo mientras la barca recorre una distancia de 0,03 km.?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **1477 kgf·m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -4423,6 +4424,7 @@ posición de la imagen final.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **25,7 cm a destra della seconda lente** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -4744,6 +4746,7 @@ Una esfera de corcho (peso específico = 0,2 kg/dm3) se sumerge en agua a una pr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **5/7 s ≈ 0,71 s** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -4789,6 +4792,7 @@ Determinar el diámetro de ese círculo.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **2,28 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -4998,6 +5002,7 @@ experimentado ?.Se desprecia la superficie de la balsa.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **−3·10⁻⁴ m (il livello scende di 0,3 mm)** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -5103,6 +5108,7 @@ de 70 Kgf sin que la escalera se mueva.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **3,12 m** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -5752,6 +5758,7 @@ Determinar el diámetro de ese círculo.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **228 cm** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -7131,6 +7138,7 @@ Determine el ángulo de refracción.  Dato: el indice de refracción del agua es
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1S3VUKxZZOj0mq-1McHpKCLEkAMp8B_a3/view)
+**Risposta:** **25,5°** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

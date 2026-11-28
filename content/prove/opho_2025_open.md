@@ -78,6 +78,7 @@ tags:
 **The Cake is a Lie.** Two identical rectangular portals are set horizontally in a watertight chamber such that no water can escape. A solid cylindrical water wheel with mass $m = 10\ \mathrm{kg}$ and radius $R$ is mounted such that its horizontal axle is halfway between the two portals. Each paddle of the wheel extends a small distance $r \ll R$ and the wheel is positioned so that when a paddle is horizontal it fits entirely between the portals and exactly lines up with the portal openings. Water entering a portal is instantaneously transported to the corresponding location on the other portal and emerges with the same velocity it had upon entry. The portals do not interact with the water wheel. At time $t = 0$, a horizontal slab of water with mass $m$, initially at rest, is released from directly under the top portal. Determine the energy of the wheel after $5929$ minutes.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **1.35·10¹³ J** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Rotational Dynamics]], [[Conservation of Momentum]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -107,6 +108,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **Fiber Optics.** A laser emitting light of wavelength in vacuum $\lambda = 1\ \mu\mathrm{m}$ is coupled with a straight optical fibre of refractive index $n = 1.5$, radius $r = 0.1\ \mathrm{mm}$ and length $l = 100\ \mathrm{m}$. The laser periodically transmits impulses of very narrow width. Find the maximum frequency of pulse transmission that can guarantee that the receiver on the other end of the fibre can distinguish between pulses without interference.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **4·10⁶ Hz** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -158,6 +160,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **Water Droplet.** Find the maximum height of a water droplet on a flat table. The density of water is $\rho = 1000\ \mathrm{kg/m^3}$ and the surface tension between water and air is $\gamma = 7.28 \cdot 10^{-2}\ \mathrm{N/m}$. Assume that the surface tensions between the table and air or water are $0$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **3.85 mm** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -187,6 +190,7 @@ MSK1/> Due portali rettangolari identici sono disposti orizzontalmente in una ca
 **A Balancing Act.** A pencil of uniform density and length $\ell = 10\ \mathrm{cm}$ is vertically oriented and a frictionless pivot is put a distance $d$ below the midpoint of the pencil. The pencil is then let go. Find the maximum $d$ such that the pencil will remain stably upright. Neglect all forces except gravitational forces and the normal force from the pivot. Treat the Earth as spherically symmetric with radius $6378\ \mathrm{km}$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XNUYuh0_1VRk85vL4MNn2Zs8aHhknH7b/view)
+**Risposta:** **3.92·10⁻¹⁰ m** \* · *risposta dubbia: dedotta e confrontata con la soluzione ufficiale*
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]

@@ -4140,6 +4140,7 @@ Calcule el \'indice de Refracci\'on del Diamante.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18ewwpeH64mS__wB-U_-iFhtBLY9-XHsX/view)
+**Risposta:** **2** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -4916,6 +4917,7 @@ Dos esferillas iguales e igualmente cargadas de 0,1 g. de masa se suspenden de u
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/18ewwpeH64mS__wB-U_-iFhtBLY9-XHsX/view)
+**Risposta:** **2,13·10⁻⁸ C** \* · *risposta dubbia: dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

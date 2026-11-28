@@ -95,6 +95,7 @@ Choose the correct statement.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -141,6 +142,7 @@ A newly hatched chick grows to fully adult male or female in about 18 weeks' tim
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -185,6 +187,7 @@ During extensive activity, there is accumulation of lactic acid in muscles. This
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -237,6 +240,7 @@ Which reaction/s represent/s autotrophic nutrition?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -293,6 +297,7 @@ Animals I – IV most likely could be respectively:
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -346,6 +351,7 @@ It was 3.30 in the afternoon when Ajay reached the cinema hall after 20 minutes 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -390,6 +396,7 @@ In case of kidney failure, dialysis is recommended using artificial kidneys. An 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -433,6 +440,7 @@ A researcher centrifuged human blood at low speed to separate the red blood cell
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -483,6 +491,7 @@ One of the actions of thyroid hormone is to increase the basal metabolic rate (B
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -529,6 +538,7 @@ Consider a hypothetical situation where the mass of neutron in argon is made hal
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -568,6 +578,7 @@ One spoon of a sample of common salt weighs approximately 0.5 g. It contains 40%
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -607,6 +618,7 @@ An LPG gas cylinder regularly used in the household contains a mixture of butane
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -646,6 +658,7 @@ In a chemistry laboratory, a student found a bottle labeled 'Acid'. As it was a 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -685,6 +698,7 @@ The graph that indicates the relation between the variables $P$ and $V$ for an i
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -724,6 +738,7 @@ The position of some metals in the electrochemical series in decreasing electrop
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -763,6 +778,7 @@ A white compound P was dissolved in water and electricity was passed through it 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -806,6 +822,7 @@ When properly balanced with the simplest set of whole number coefficients, the s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -849,6 +866,7 @@ A disproportionation reaction occurs with a simultaneous oxidation and reduction
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -888,6 +906,7 @@ Some metals impart very bright colours such as red, pink, yellow to the flame wh
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -927,6 +946,7 @@ A particle is travelling with uniform acceleration of magnitude $a$. During succ
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -973,6 +993,7 @@ Choose the correct statement.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1019,6 +1040,7 @@ A stone of mass $m$ falls from a height $h$ on soft muddy ground and sinks to a 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1063,6 +1085,7 @@ A wire of length $L$ and resistance $R$ has uniform cross section. A potential d
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Galvanometer (object)|Galvanometer]], [[Battery (object)|Battery]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1107,6 +1130,7 @@ A concave mirror of focal length $f$ and diameter $d$ ($d \ll f$) is kept horizo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1165,6 +1189,7 @@ The total number of images of the object formed by the mirrors will be:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1223,6 +1248,7 @@ A 420.0 W heater is used to raise the temperature of water flowing through a tub
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1262,6 +1288,7 @@ Consider two arrangements of $N$ identical resistors, one in parallel and the ot
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1301,6 +1328,7 @@ White light from a distant extended source is incident on a convex lens. Its ima
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 
@@ -1345,6 +1373,7 @@ In Rutherford's experiment the correct plot for the number ($N$) of alpha partic
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1avNymlEldgyquhSFaIkKELQc0ZrnDURm/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1J10JLwJtHGmEgbaIwBEsQukG5CGDv6rJ/view)
 
 

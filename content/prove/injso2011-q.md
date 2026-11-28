@@ -68,6 +68,7 @@ Separate solutions of HCl (aq) and $\text{H}_2\text{SO}_4$ of the same molar con
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -110,6 +111,7 @@ The figure below gives the level of ovarian and gonadotropic hormone in a blood 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -152,6 +154,7 @@ Muscles containing large amounts of Myoglobin are likely to be found in a... [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -189,6 +192,7 @@ The maximum number of Hydrogen bonds in which hydrogen fluoride molecule can par
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -263,6 +267,7 @@ When unequal number of unpaired electrons are aligned in opposite direction, the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -300,6 +305,7 @@ A man of height $h$ walking away from a lamp post finds his shadow to be equal t
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -337,6 +343,7 @@ Anil, an 8th grade student, was asked to draw a figure explaining how the mammal
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -374,6 +381,7 @@ In a housing society, a water pump of efficiency 80% is used to lift water upto 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -411,6 +419,7 @@ When a compressed gas is allowed to expand through a small orifice cooling effec
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -448,6 +457,7 @@ As we know, a code of three nitrogen bases is responsible for specifying one ami
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -485,6 +495,7 @@ A student adds 5.85 gm of NaCl to 1 litre of water (the pH of which was measured
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -522,6 +533,7 @@ Some epiphytes are also referred to as "space parasites" because they [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -565,6 +577,7 @@ Which of the above is/are in correct? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -608,6 +621,7 @@ Two species live in the same locale but each one reproduces at different time of
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -645,6 +659,7 @@ A crystalline substance 'A' gave a precipitate when treated with barium nitrate.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -687,6 +702,7 @@ A vehicle is moving on a road. Ink drops are falling, one at a time, on the road
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -729,6 +745,7 @@ A space station is made to spin about an axis such that the astronauts inside fe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -766,6 +783,7 @@ A few pairs of fruits are mentioned below. Using the criteria of classification 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -803,6 +821,7 @@ Which of the following solutions will have pH close to 1.0? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -840,6 +859,7 @@ A block of mass 5 kg is to be dragged along a rough horizontal surface having $\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -877,6 +897,7 @@ The pKa of aspirin, a weak acid, is 3.5. The pH of gastric juice in the human st
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -919,6 +940,7 @@ In the following cross, the character indicated by males (darkened squares) and 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -961,6 +983,7 @@ Had Newton and Einstein shaken their hands, which fundamental force they would h
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -998,6 +1021,7 @@ The compound whose 0.1 M solution is basic is [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1035,6 +1059,7 @@ A DNA molecule has the sequence CAT CAT CAT. If a guanine base is added at the b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1072,6 +1097,7 @@ What will be the volume of $\text{Cl}_2$ at STP produced during electrolysis of 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1108,6 +1134,7 @@ Calculate equivalent resistance between points A and B in the following circuit.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1150,6 +1177,7 @@ It is known that among corn plants, a tall plant (T) trait is dominant over dwar
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1192,6 +1220,7 @@ Each of the following four visuals represent food chains. The lowermost dot in e
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1234,6 +1263,7 @@ A certain quantity of a gas occupies a volume of 0.1 L when collected over water
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1271,6 +1301,7 @@ Force (F), velocity (v), time (T) and temperature ($\theta$) are chosen as funda
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1313,6 +1344,7 @@ Velocity time graph of four athletes for a given interval of time are as given b
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1355,6 +1387,7 @@ A certain sample of concentrated hydrochloric acid contains 50% HCl by mass and 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1397,6 +1430,7 @@ The diagram below represents the 'Central Dogma' of molecular biology. Choose th
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1439,6 +1473,7 @@ Which of the following is an *ex situ* method of conservation? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1476,6 +1511,7 @@ Three plane mirrors are kept mutually perpendicular. From a certain point in fro
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1516,6 +1552,7 @@ ii) $\text{ZnS (s)} + \text{4O}_2\text{(g)} \longrightarrow \text{ZnSO}_4\text{(
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1556,6 +1593,7 @@ Alum helps in purifying water by [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1601,6 +1639,7 @@ Assume that there is a set of triplets in which two of them were identical, sepa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1646,6 +1685,7 @@ Three identical electric bulbs are connected parallel to each other. On connecti
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1720,6 +1760,7 @@ Rust is a mixture of [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1764,6 +1805,7 @@ Shirin had been on a holiday to Ooty. In her school, she has studied about the i
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1808,6 +1850,7 @@ If the product of the gas constant R and NTP temperature (in Kelvin) is 22.4, th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1845,6 +1888,7 @@ From a distance much greater than 2R (R = Radius of curvature), a real object is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1882,6 +1926,7 @@ A pure dwarf *Pisum sativum* (pea) plant was treated with Gibberellic acid (GA3)
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1926,6 +1971,7 @@ In the following table, column A represents different proteins and column B has 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1979,6 +2025,7 @@ Which of the above options are correct? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2025,6 +2072,7 @@ In the Haber process for the synthesis of ammonia, amount of ammonia formed will
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2062,6 +2110,7 @@ Which of the following sequence is correct in terms of the polarity of bond [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2099,6 +2148,7 @@ Which of the following does not happen during the Calvin cycle? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2136,6 +2186,7 @@ Two solid cylinders 1 and 2 (mass $M_1 > M_2$ and radius $R_1 > R_2$) roll down 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2180,6 +2231,7 @@ Immunity can be gained actively or passively. When the antibodies to antigens ar
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2224,6 +2276,7 @@ If HCl molecule is completely ionic the $\text{H}^+$ and $\text{Cl}^-$ ions woul
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2268,6 +2321,7 @@ A reel rests on a friction less surface. Two forces each of magnitude F are appl
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2312,6 +2366,7 @@ The pH of solution X is 2 and that of Y is 4. Which statement is correct about t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2354,6 +2409,7 @@ In the figure given below what is the value of R between points A and B? [1]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -2396,6 +2452,7 @@ The average molecular weight of a standard amino acid is 128 dalton. Assume that
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1_g_vgFbBhK_uZPWQax-GZdu3Qyooef75/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2011-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

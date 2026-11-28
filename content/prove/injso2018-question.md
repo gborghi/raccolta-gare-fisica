@@ -29,6 +29,7 @@ Natural water contains about 0.02% D$_2$O (heavy water). When it is enriched to 
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -70,6 +71,7 @@ A piece of alloy of Al and Zn weighing 1.67 g was completely dissolved in acid a
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -109,6 +111,7 @@ The DNA sequence of the genome of a virus is known and contains equal number of 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -148,6 +151,7 @@ An astronaut has to burn 40g of glucose in his body per hour to get the required
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -194,6 +198,7 @@ Therefore, conclusions
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -240,6 +245,7 @@ Titration is carried out for 3 moles of a mixture of ferrous and ferric sulphate
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -279,6 +285,7 @@ Many proteins of the chloroplast are encoded by the nuclear genome. In these cas
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -323,6 +330,7 @@ A ray of light passes through a thick glass sheet with some angle of incidence $
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -367,6 +375,7 @@ A sample of clay was partially dried and then found to contain 60% silica and 8%
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -406,6 +415,7 @@ A plant has pink flowers. When this plant was self pollinated, there were three 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -445,6 +455,7 @@ A beaker of mass 50 g, with 262 g of water in it, is kept on a weighing machine.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -486,6 +497,7 @@ Consider a block of mass 100 kg placed on a level surface. If one person tries t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -527,6 +539,7 @@ The elements A, B, C and D belong to the groups 1, 2, 14, and 17 respectively of
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -566,6 +579,7 @@ How many molecules of water of hydration are present in 252 mg of oxalic acid (C
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -605,6 +619,7 @@ Which of the following is NOT a component of the theory of natural selection whe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -644,6 +659,7 @@ Some people face problems seeing distant objects clearly. They, however, have no
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -768,6 +784,7 @@ A falcon and its trainer are exactly midway between two vertical & parallel hill
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -807,6 +824,7 @@ At time $t = 0$, an object is dropped from point A that rebounds (losing some of
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -851,6 +869,7 @@ Observe the following diagram carefully. Concentration of solution in each test 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -904,6 +923,7 @@ In the above condition, which one of the following options best represents the m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -952,6 +972,7 @@ When 0.7 L of Hydrogen at 0.8 bar and 1.5 L of Oxygen at 0.6 bar are introduced 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -998,6 +1019,7 @@ Which of the cone cell(s) will respond to wavelengths in the orange region?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1099,6 +1121,7 @@ Plant tissues recover carbon dioxide that occurs as 'source'. The product(s) is/
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1145,6 +1168,7 @@ Which of the above are examples of passive immunity?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1191,6 +1215,7 @@ A student titrated a mixture of NaHCO$_3$ and Na$_2$CO$_3$ against a standard so
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1230,6 +1255,7 @@ The organism body develops from two germ layers are called diploblastic, whereas
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1274,6 +1300,7 @@ Two identical circular rings are placed in a plane such a way that they pass thr
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 
@@ -1323,6 +1350,7 @@ In the circuit shown below, the internal resistance of the battery is 1.5 Ω and
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1SB3wIdMXQzGUKTe6k9BqWEN9i7Kpbm1g/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1HtYsRIZkygCweQIe9Gg3A8pMiYHHYZah/view)
 
 

@@ -34,6 +34,7 @@ vi. Pupil dilation
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -87,6 +88,7 @@ When a person starts exercising, many body parameters change from the original s
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -140,6 +142,7 @@ I, II, III, and IV respectively represent:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -186,6 +189,7 @@ Raja's mother collects all the kitchen waste every day and puts it in a pot. She
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -232,6 +236,7 @@ The order in which she will see images of the toys is:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -278,6 +283,7 @@ A heating element in the form of a wire with uniform circular cross sectional ar
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -323,6 +329,7 @@ Choose the correct statement among the following.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -375,6 +382,7 @@ The correct statement about the trajectories is:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -421,6 +429,7 @@ When water changes phase from liquid to vapor, some bonds are broken. The correc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -460,6 +469,7 @@ Jyoti was asked by her mother to add a pinch of potassium permanganate to water 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -499,6 +509,7 @@ Ramen collected rain water and measured its electrical conductivity. He boiled t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
@@ -543,6 +554,7 @@ Consider a setup in which two graphite rods are immersed in a 2 M NaCl (aq.) sol
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 

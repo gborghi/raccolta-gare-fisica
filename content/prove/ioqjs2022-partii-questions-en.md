@@ -29,6 +29,7 @@ Based on the above information, the statement that is true is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -70,6 +71,7 @@ A student took a sandy soil sample from a desert area, put it in a bucket and po
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -109,6 +111,7 @@ When silver metal is heated, its electrical conductivity decreases. But the elec
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -154,6 +157,7 @@ Of the following substances present in this system, those which can be heated to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -199,6 +203,7 @@ A thin aluminium foil is often placed on a bowl of food to keep the food warm. T
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -238,6 +243,7 @@ On a windy day, standing on your balcony, you hear the whistle of a stationary t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -277,6 +283,7 @@ Madhav assembled a toy cart with two wheels which were unequal in size. The left
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -316,6 +323,7 @@ A wooden block is floating, partially submerged in a cup of water. If the setup 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -355,6 +363,7 @@ A mutation has been found in gene X of mice. The expression of this gene is test
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -394,6 +403,7 @@ The muscular endurance of an athlete is his/her ability to perform certain physi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -444,6 +454,7 @@ On the basis of the data, identify the group of organisms:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
@@ -494,6 +505,7 @@ If the gamete of a tetraploid plant contains 26 chromosomes, the number of chrom
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 

@@ -29,6 +29,7 @@ In an old Sherlock Holmes movie, a criminal kept a 12.5 cm long knife (mass 1 kg
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -75,6 +76,7 @@ The focal length of a biconvex lens made of a soft material can be changed by ch
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -119,6 +121,7 @@ A black dot has a mass of about one femtogram. Assuming that the dot is made up 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -158,6 +161,7 @@ Among the following, the third strongest energy is highest for which one of the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -197,6 +201,7 @@ In a hypothetical situation, a cell was found to lack rough endoplasmic reticulu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -241,6 +246,7 @@ In a laboratory, a plane mirror and a student move with velocities as shown in t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -285,6 +291,7 @@ In their transplantation, the first three months after the most care and post-su
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -324,6 +331,7 @@ While driving on a level road at 72 kmph, Vinayak observes the traffic signal tu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -363,6 +371,7 @@ When a mixture of 80mL of carbon monoxide and 40mL of oxygen is sparked, mixture
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -402,6 +411,7 @@ A convex mirror of radius of curvature 12 cm has its principal axis horizontal. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -441,6 +451,7 @@ Choose the correct sequence of the following ions in increasing order of their i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -485,6 +496,7 @@ A point source of light B is placed at a distance $d$ in front of the centre of 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -536,6 +548,7 @@ While they were putting the animals in the jar with sea water, they noticed that
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -582,6 +595,7 @@ A buoy, of height 2 m, is floating in the sea. A wave of amplitude 0.5 m and wav
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -621,6 +635,7 @@ A compound exists in the gaseous state both as monomer (A) and dimer (A$_2$). Th
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -670,6 +685,7 @@ IV) Particles F, L and R are possessing maximum kinetic energy at the given inst
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -775,6 +791,7 @@ Which of the above statements are correct?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -821,6 +838,7 @@ A solution of pure ferric sulphate containing 0.140g of ferric ions is treated w
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -870,6 +888,7 @@ Then the chemicals are
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -926,6 +945,7 @@ Which one of the following strategies will Salmon adopt in order to manage the p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -979,6 +999,7 @@ Four metals are different in their activity series, extraction of these metals f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1025,6 +1046,7 @@ In a hypothetical experiment the outer tissues of the woody part of the stem of 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1085,6 +1107,7 @@ Which of the above is correct?
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1150,6 +1173,7 @@ Bones, ligaments and muscles are structures that are considered to be lever syst
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1209,6 +1233,7 @@ Which one of the following is a correct match between (P to S) with (i to v).
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1263,6 +1288,7 @@ If 22 g of nitrogen gas, 44 g of oxygen gas and 38 g of carbon dioxide gas are k
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1312,6 +1338,7 @@ IV) The (equivalent) pole at the end P if slider S of rheostat is moved from B t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Wire (object)|Wire]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1361,6 +1388,7 @@ Which of the following statements is true about the fate of glucose, following o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 
@@ -1407,6 +1435,7 @@ She observed hydrogen gas is not produced in:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1a_9o2uVc4uPDyPykREh76S3gFoQ-0b-Z/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1nY_zcQefvj1aw1jYxNsocuqsA7ATu8g2/view)
 
 

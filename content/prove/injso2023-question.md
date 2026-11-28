@@ -29,6 +29,7 @@ One of the major challenges in creating "Dolly" the first cloned organism/animal
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -70,6 +71,7 @@ Which of these phenomena has not yet been observed in wild chimpanzees?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -116,6 +118,7 @@ Based on the growth patterns shown after 24 hrs, pick the correct option:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -171,6 +174,7 @@ Now, consider the following pictorial demonstration of a cross. Which of the fol
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -226,6 +230,7 @@ Based on the results, which of the following is true?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -280,6 +285,7 @@ The salts X & Y, respectively, are ...
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -329,6 +335,7 @@ Compounds $\alpha$, $\beta$ and $\gamma$, respectively, are:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -378,6 +385,7 @@ Of the above, the true statement/s is/are:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -425,6 +433,7 @@ Find the number of moles of hydrogen gas liberated when 39 g of potassium is tre
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -464,6 +473,7 @@ A closed container has a mixture of 48 g of sodium hydroxide, 52 g of water and 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -505,6 +515,7 @@ If someone observes the Moon from the equator of the Earth, it takes nearly 2 mi
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -551,6 +562,7 @@ Two identical iron balls of mass 10 g each are moving in space at speeds 10 m/s 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -595,6 +607,7 @@ A car X starts moving with initial velocity $u$ and acceleration $a$. Simultaneo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -634,6 +647,7 @@ A thin convex lens forms real image of an object on a screen. If you add another
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -675,6 +689,7 @@ On consuming a certain prescribed diet, the body temperature of Balvinder of mas
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -725,6 +740,7 @@ Consider the two pyramids shown below and from the options, identify what they w
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -788,6 +804,7 @@ Choose the correct option(s) that describe(s) the condition for each annotated p
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -842,6 +859,7 @@ In temperate regions, woody plants undergo dormant condition to adapt to the ext
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, b**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -893,6 +911,7 @@ Following table gives information on naturally occurring stable isotopes of thre
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -944,6 +963,7 @@ With a solution of I$^-_{(aq)}$, chlorine (Cl$_2$) would react more vigorously a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -983,6 +1003,7 @@ A member of alkene series X has a molecular mass 28 amu. A small quantity of X (
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1022,6 +1043,7 @@ A pulse of sound is generated at the centre of a room of rectangular cross secti
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, b, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1066,6 +1088,7 @@ The figure shows an electron projected from O, with velocity $v$ along the posit
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **a, b, c**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 
@@ -1110,6 +1133,7 @@ Prajakta is riding her cycle on a level road. She applies brake and the cycle sl
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1HIntvjlapwvC-2ATuOuVJVRzveZBfP9l/view)
+**Risposta:** **b, d**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1k-8LUpjTfcgmSm9rDcGpMPuXLhhtWmGW/view)
 
 

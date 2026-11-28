@@ -31,6 +31,7 @@ Ingestion, digestion, absorption, assimilation and egestion are the steps in foo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -78,6 +79,7 @@ There is a regular bus service between Pune and Mumbai (180 km apart) at every h
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -123,6 +125,7 @@ Arun is electrolyzing a mildly acidic aqueous solution containing a mixture of C
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -164,6 +167,7 @@ Vector $\vec{C}$ is the resultant of vectors $\vec{A}$ and $\vec{B}$. Select cor
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -205,6 +209,7 @@ A colourless solution of compound 'A' gives white precipitate, 'B', when treated
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -246,6 +251,7 @@ To overcome the problem of water shortage, most urban cities in India promote th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -292,6 +298,7 @@ IV. Such satellites have to be positioned vertically above the equator.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -345,6 +352,7 @@ Which one is the most correct combination of the above statements?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -397,6 +405,7 @@ III. Constant current will flow for very short duration of time.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -442,6 +451,7 @@ For a concave lens of focal length is *f*. In terms of *f*, the separation betwe
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -483,6 +493,7 @@ Following is a hypothetical example. In the forests of a mainland, jungle fowls 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -526,6 +537,7 @@ The density of air at STP is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -569,6 +581,7 @@ Sahita took out 100cm³ of X molar aqueous solution of hydrogen peroxide from th
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -610,6 +623,7 @@ Weights of a metal ball recorded in air, in water and in a liquid are 56 N, 49 N
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -653,6 +667,7 @@ $$2\,\text{Pb(NO}_3)_2 \xrightarrow{\Delta} 2\text{PbO} + 4\text{NO}_2 + \text{O
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -788,6 +803,7 @@ Two plane mirrors are kept with their reflecting surfaces inclined at 100°. A m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -831,6 +847,7 @@ I. NH₄NO₃    II. NH₄ClO₃    III. (NH₄)₂Cr₂O₇    IV. (NH₄)₂SO
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -874,6 +891,7 @@ A star is seen rising from Kolkata (23.5° N, 92° E) at 7:00 pm IST, at about w
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -920,6 +938,7 @@ IV. 75ml of (M/5) acid and 25ml of (M/5) alkali.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -966,6 +985,7 @@ The "chief cells" of stomach secrete hydrochloric acid. Consider a hypothetical 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1013,6 +1033,7 @@ Which of the above statement(s) is/are correct from the above observations?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1060,6 +1081,7 @@ A piece of ice, with a stone (denser than water) embedded inside, is kept in a v
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1108,6 +1130,7 @@ Identify the nature of the solutions A, B, C and D.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1156,6 +1179,7 @@ Miska combined one litre oxygen gas and one litre hydrogen gas by applying an el
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1204,6 +1228,7 @@ VI. Thick cuticle
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1263,6 +1288,7 @@ Deduce the blood group of Landsteiner (Landst.).
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1315,6 +1341,7 @@ Evaporation of (sweat) water is an essential mechanism in human beings for maint
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2016-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

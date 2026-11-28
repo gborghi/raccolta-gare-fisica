@@ -36,6 +36,7 @@ Observe the graphs carefully and infer which of the following options given belo
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -89,6 +90,7 @@ Among the above statements
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -133,6 +135,7 @@ Steel is an alloy of carbon and iron which is used in many utensils. Iron extrac
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -170,6 +173,7 @@ A plant (parental) bearing red flowers is self-pollinated and two kinds of proge
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -207,6 +211,7 @@ A gas is obtained by fractional distillation of liquid air. The same gas can als
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -249,6 +254,7 @@ iv) Energy of the photons decreases.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -301,6 +307,7 @@ Rajesh was performing the thermometric titration with caustic potash and oil of 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -348,6 +355,7 @@ Cabbage, Broccoli, Brussels sprouts are all derived from one species of wild mus
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -390,6 +398,7 @@ Air of density $\rho$, moving with velocity $v$ strikes normally on an inclined 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wedge (object)|Wedge]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -432,6 +441,7 @@ Virulent forms (Methicillin-resistant) of the bacterium *Staphylococcus aureus* 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -477,6 +487,7 @@ Difference in heat content of reactant and product for reaction 2 $= -111$ kJ/mo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -529,6 +540,7 @@ He now repeats the experiment with the same gas in the same volume, but with dif
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -573,6 +585,7 @@ Seed of an angiosperm is composed of cells
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -610,6 +623,7 @@ If the atomic number of a noble gas element is Z, then the element that has the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -652,6 +666,7 @@ A mass hanging with a spring suspended from a ceiling is pulled down and release
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -701,6 +716,7 @@ What percentage of the energy in the caterpillar's food is actually used for sec
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -750,6 +766,7 @@ Figure given below shows a small boat, containing some iron balls, floating on a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -792,6 +809,7 @@ Sudha was studying the reaction between aluminium and iodine using 1.2 g alumini
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -829,6 +847,7 @@ Students were studying cellular processes such as osmosis and plasmolysis. To ma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -911,6 +930,7 @@ In Maize plant grafting cannot be done successfully because in this plant:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -958,6 +978,7 @@ iv) Clockwise current will be set up in the loop, in the situation of figure 4.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1005,6 +1026,7 @@ Minute arm and hour arm of a clock come together after every 65 minutes as measu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1090,6 +1112,7 @@ The above ray diagram represents
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1134,6 +1157,7 @@ A bottle of 200 ml of hydrogen peroxide was accidentally left open for long time
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1176,6 +1200,7 @@ Three filament bulbs made from a metal of low thermal coefficient of resistivity
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1225,6 +1250,7 @@ Alka was walking through a forest. A leech caught one of her legs. It sucked blo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1274,6 +1300,7 @@ An equiconvex lens of focal length f is cut into two equal halves which are past
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1316,6 +1343,7 @@ Sunanda was experimenting with an electrolytic cell. She took an aqueous solutio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1AITi6iecw3iLR1b_RZ1v4JAHdOJSKyQE/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://olympiads.hbcse.tifr.res.in/wp-content/uploads/2026/10/injso2015-S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -29,6 +29,7 @@ A body with a density $\rho$ is attached to a spring that is known to stretch li
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -72,6 +73,7 @@ A wire made of a conductor, with $\alpha < 0$, is subjected to a constant voltag
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -113,6 +115,7 @@ On a standard chess board with $(8 \times 8)$ squares, a chess piece starts to m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -152,6 +155,7 @@ A train is moving at a speed of $v = 108\,\text{km/h}$ towards a person standing
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -196,6 +200,7 @@ A current carrying wire is bent in the shape shown below. Direction of current i
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -240,6 +245,7 @@ In the balanced chemical equation of the thermal decomposition of lead(II) nitra
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -279,6 +285,7 @@ Metals react with oxygen to form metal oxides. If the metals considered are K, C
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -325,6 +332,7 @@ The height $h$ would be the highest when X is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Membrane (object)|Membrane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -410,6 +418,7 @@ Soaps are sodium salts of fatty acids. Which of the following can be added to a 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **A**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -492,6 +501,7 @@ Two populations of a land species were effectively isolated from each other for 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -542,6 +552,7 @@ Among the graphs shown below (W, X, Y, Z), one represents the trend shown by the
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -592,6 +603,7 @@ Chromophores are commonly used as biological stains to view cell organelles bett
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -633,6 +645,7 @@ A cross is made between two pea plants, one bearing round seeds and the other be
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -683,6 +696,7 @@ A student was given this situation and was asked to draw lines of force through 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **A, C**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -731,6 +745,7 @@ A 5 cm long needle is placed along the principal axis of a concave mirror of a f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B, C, D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -770,6 +785,7 @@ A body is performing one dimensional motion. After time instant $t = t_1$, the b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **A, B, C, D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -809,6 +825,7 @@ Un corpo sta compiendo un movimento unidimensional. Dopo un istante di tempo $t 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B, C, D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -848,6 +865,7 @@ One mole of ${}^{14}_7\text{N}^{3-}$ ions contains
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **A, C, D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 
@@ -889,6 +907,7 @@ Q, X, Z, J, E, L and G are some unknown elements. The pair(s) that show similar 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1N1Gpy0WUvyEkkOwGWl1kCNy5BuLIonUy/view)
+**Risposta:** **B, D**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1KIJU-A7amtqSWZCQdQp90Rf6Lz16jASd/view)
 
 

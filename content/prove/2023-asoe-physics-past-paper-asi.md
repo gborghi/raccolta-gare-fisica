@@ -603,6 +603,7 @@ Calculate the received frequency by the radar for precipitation moving at $10.00
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.599999067 GHz**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -675,6 +676,7 @@ What is the received frequency from the pulse reflected by the precipitation $20
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.600000388 GHz**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -702,6 +704,7 @@ What is the received frequency from the pulse reflected by the precipitation $70
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **5.599999404 GHz**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1213,6 +1216,7 @@ If a Secchi disk is at a depth $d$ below the surface of the water, write an expr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.18](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **2d**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1425,6 +1429,7 @@ Assume that the fluid has a reflectance of $R_f = 0.2$ and that the disk remains
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.21](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **0.72/m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1635,6 +1640,7 @@ Determine the length of the spring while the trailer is being towed on flat grou
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **2.23m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1662,6 +1668,7 @@ Determine the length of the spring while the trailer is being towed on the incli
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.23](https://drive.google.com/file/d/11zBiBIAVJt8AoGqUpvDqswz8-P_LvNKa/view)
+**Risposta:** **10.5 m**
 
 
 <div class="qlang-split" data-lang="it"></div>

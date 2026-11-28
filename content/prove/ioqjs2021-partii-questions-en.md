@@ -582,7 +582,7 @@ Si consideri un'impostazione in cui due barre di grafite sono immerse in una sol
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
+**Risposta:** **61.1%** · [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -594,7 +594,7 @@ Si consideri un'impostazione in cui due barre di grafite sono immerse in una sol
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
+**Risposta:** **61.1%** · [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
 
@@ -1114,7 +1114,7 @@ Calculate the distance *d* (in m). Show the main steps of your calculation.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
+**Risposta:** **8.35 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1135,7 +1135,7 @@ Calcolare la distanza *d* (in m). Mostra i principali passaggi del calcolo.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1SvRoQp5fbHiIudscqoaVKfjZAP3tihU_/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
+**Risposta:** **8.35 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1w6SatE4gxumwoazJWSo5D5hL_8xMqeV_/view)
 
 
 

@@ -102,7 +102,7 @@ Il filo è inestensibile e flessibile. Si supponga che le spire dell'avvolgiment
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W9RrZaqw92z9IneR3BXY4CmcJtJsYfmF/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
+**Risposta:** **u(2πN + 1)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -123,7 +123,7 @@ The thread is inextendable and flexible. Suppose that the turns of the thread ar
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W9RrZaqw92z9IneR3BXY4CmcJtJsYfmF/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
+**Answer:** **u(2πN + 1)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
 
 
 
@@ -146,7 +146,7 @@ Sulla base dei dati forniti, stimare (con l'accuratezza di ca 20%) la distanza $
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W9RrZaqw92z9IneR3BXY4CmcJtJsYfmF/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
+**Risposta:** **80 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -166,4 +166,4 @@ Based on the given data, estimate (with the accuracy of ca 20%) the distance $h$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1W9RrZaqw92z9IneR3BXY4CmcJtJsYfmF/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)
+**Answer:** **80 mm** · [Soluzioni (PDF)](https://drive.google.com/file/d/1LUfIZMn0kIxO1uqU1DkRdsp4uzhLO0kn/view)

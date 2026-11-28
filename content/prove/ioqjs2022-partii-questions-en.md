@@ -1012,7 +1012,7 @@ Assume that absorption is happening predominantly on the microvilli surfaces. Ca
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
+**Risposta:** **64.4%** · [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1033,7 +1033,7 @@ Supponiamo che l'assorbimento si verifichi prevalentemente sulle superfici dei m
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1He-dSGJtNQccn3-iQes-oxyhc2Z2DNq2/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
+**Risposta:** **64.4%** · [Soluzioni (PDF)](https://drive.google.com/file/d/11QiYbHQKrr6BG-7HVNWBFK48LBZBIVw6/view)
 
 
 

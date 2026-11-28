@@ -24,7 +24,7 @@ Two friends, 'A' (a follower of Newton) and 'B' (a follower of Einstein), were o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1W4FQqv-zxMNxj-or0n8uNpxvPCDIXzYF/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YhLw0CxX4khuD3pYWCkZ9ksrzMSdggT_/view)
+**Risposta:** **20.49''** · [Soluzioni (PDF)](https://drive.google.com/file/d/1YhLw0CxX4khuD3pYWCkZ9ksrzMSdggT_/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -38,7 +38,7 @@ Due amici, 'A' (un seguace di Newton) e 'B' (un seguace di Einstein), una volta 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1W4FQqv-zxMNxj-or0n8uNpxvPCDIXzYF/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1YhLw0CxX4khuD3pYWCkZ9ksrzMSdggT_/view)
+**Risposta:** **20.49''** · [Soluzioni (PDF)](https://drive.google.com/file/d/1YhLw0CxX4khuD3pYWCkZ9ksrzMSdggT_/view)
 
 
 

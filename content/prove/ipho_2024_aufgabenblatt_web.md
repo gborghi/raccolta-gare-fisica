@@ -31,6 +31,7 @@ Determine the density $\rho$ of the upper sphere.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1DV4Okr2D1OX-Wt_85m2TI0GnOr3Oc4aL/view)
+**Risposta:** **1300/3 kg/m³** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

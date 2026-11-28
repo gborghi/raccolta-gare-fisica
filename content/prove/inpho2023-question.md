@@ -35,7 +35,7 @@ Make reasonable assumptions, when the ball hits the floor and calculate the heig
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **3.06 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -60,7 +60,7 @@ Fate ipotesi ragionevoli, quando la palla colpisce il pavimento e calcolate l'al
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1VvUPICFBSWCOYqVNtAwzaOEUAWIOa0tm/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
+**Risposta:** **3.06 m** · [Soluzioni (PDF)](https://drive.google.com/file/d/1a2zPO4mmwgmYkikFTfkL0l24rMCOXJAV/view)
 
 
 

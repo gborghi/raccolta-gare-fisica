@@ -574,7 +574,7 @@ A powerful luminous source is orbiting almost touching to the surface (at equato
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1rsHilOcrBY3k8eEqGzqtzqeiCrbA1acC/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_jG86pOczdpbDRnN0H_y1UE5f-k8GSS1/view)
+**Risposta:** **(2.20 ± 0.01)×10^9 kg/m^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1_jG86pOczdpbDRnN0H_y1UE5f-k8GSS1/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -586,7 +586,7 @@ Una potente fonte luminosa sta orbitando quasi toccando la superficie (all'equat
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1rsHilOcrBY3k8eEqGzqtzqeiCrbA1acC/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1_jG86pOczdpbDRnN0H_y1UE5f-k8GSS1/view)
+**Risposta:** **(2.20 ± 0.01)×10^9 kg/m^3** · [Soluzioni (PDF)](https://drive.google.com/file/d/1_jG86pOczdpbDRnN0H_y1UE5f-k8GSS1/view)
 
 
 

@@ -152,6 +152,7 @@ Juku found a hemispherical rock sticking up from the ground. Measuring its circu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **1/√3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -587,6 +588,7 @@ Juku with a mass $m = 60$ kg and his father Juhan with a mass $M = 90$ kg decide
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **11√70 s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -649,6 +651,7 @@ A car is driving on a road, the road's change of height per road length is $k = 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **14 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -680,6 +683,7 @@ Juku calculated during a school lesson that the maximal height of a cannonball t
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **1280/3 km** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -711,6 +715,7 @@ A pendulum made from a string and a weight is swinging so that at the amplitude 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **4** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -966,6 +971,7 @@ A truck is driving with a uniform speed on a roundabout of radius $R$. Find the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **sqrt(g*R*l/(2*h))** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1131,6 +1137,7 @@ An initially resting rod of mass $M$ and length $L$ is hanging from the ceiling 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **L√(M/(3 m_1))** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1197,6 +1204,7 @@ Small balls are fixed to both ends of a spring, the first ball's mass is $M$ and
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **2π√(M/k)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1397,6 +1405,7 @@ Find the maximal acceleration of a front-wheel drive car. The car's mass is $m$,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1dLddqRMa-IlT8QIdk0C3W43I1JlkqAB9/view)
+**Risposta:** **μ s g/(b+μ h)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

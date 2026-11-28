@@ -1888,6 +1888,7 @@ Two projectiles are fired simultaneously from ground level with same initial spe
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.17](https://drive.google.com/file/d/114odO-Z05Ji81x8rvogGG6RLKgyUqOZx/view)
+**Risposta:** **50 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

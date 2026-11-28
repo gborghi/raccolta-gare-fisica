@@ -165,6 +165,7 @@ mass of the new particle. (Note that $m_p$ is the rest mass of the proton, and $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KXLgyYr-nUoqnHqLJqBs3OqVKaFXcGlJ/view)
+**Risposta:** **2√2 m_p** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -196,6 +197,7 @@ of oscillation of an object which falls into this mine. Let $R_\text{Earth} = 64
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KXLgyYr-nUoqnHqLJqBs3OqVKaFXcGlJ/view)
+**Risposta:** **5024 s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

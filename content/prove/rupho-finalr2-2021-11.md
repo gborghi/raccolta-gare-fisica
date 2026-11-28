@@ -92,6 +92,7 @@ powers $n = N_2/N_1$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ELkiveZukTlXZDunW6F2esK9zkDqFjmE/view)
+**Risposta:** **4** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

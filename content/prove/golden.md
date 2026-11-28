@@ -157,6 +157,7 @@ $\cos\theta = 1/\phi$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **\cos\theta=1/\phi**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -324,6 +325,7 @@ Solving for $h_\text{max}$ directly yields $h_\text{max} = \phi H$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **\phi** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -444,6 +446,7 @@ This value needs to be smaller than $c$ so we can solve for $v$ to be: $v < \dfr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **c/\phi** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -546,6 +549,7 @@ Electromagnetism
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **c/\phi** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -594,6 +598,7 @@ The root is therefore $a = \phi$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **\phi \mathrm{ or } 1/\phi**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -724,6 +729,7 @@ Solution: Again, we can simply use the self similarity principle and obtain the 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **ϕr**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -763,6 +769,7 @@ which appear to be going in order of the Fibonacci sequence. Thus the ratio will
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1IF7PfLE9j_mBh0b02i3AtpLjGKEgUiH_/view)
+**Risposta:** **ϕr**
 
 
 <div class="qlang-split" data-lang="it"></div>

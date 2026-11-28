@@ -151,7 +151,7 @@ Usando questa figura, determina la velocità d'uscita $v$ dell'acqua se l'accele
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1R3AZ7KipvUr8N2VaBtDZ_VbqDsWKKDqT/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AME_jcq5jvUUiornE3WMcwCrRCjoB0va/view)
+**Risposta:** **≈ 12 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AME_jcq5jvUUiornE3WMcwCrRCjoB0va/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -167,4 +167,4 @@ Using this figure, determine the exit speed $v$ if the free fall acceleration is
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1R3AZ7KipvUr8N2VaBtDZ_VbqDsWKKDqT/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AME_jcq5jvUUiornE3WMcwCrRCjoB0va/view)
+**Answer:** **≈ 12 m/s** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AME_jcq5jvUUiornE3WMcwCrRCjoB0va/view)

@@ -32,7 +32,7 @@ Jumper jumps after the hinge is released. Determine the maximum height $h$ reach
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)]]
 **Fonte:** [Testo (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_ENG.pdf)
-**Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)
+**Risposta:** **0.780 k/(mg)** · [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -46,7 +46,7 @@ Il sistema è posto su una superficie piana orizzontale con le estremità libere
 
 Il saltatore salta dopo che la cerniera è stata rilasciata. Determina l'altezza massima $h$ raggiunta dal centro di massa del sistema con una precisione migliore di $1\%$.
 
-**Soluzione:** [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)
+**Risposta:** **0.780 k/(mg)** · [Soluzioni (PDF)](https://eupho.ee/wp-content/uploads/2026/06/EuPhO_2026_Theory_AC__Copy_v1.0.pdf)
 
 
 

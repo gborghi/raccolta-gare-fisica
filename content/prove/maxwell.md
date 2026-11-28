@@ -235,6 +235,7 @@ and temperature $T$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
+**Risposta:** **nkT** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -273,6 +274,7 @@ Assume that none of the atoms flow back.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
+**Risposta:** **4/3** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -512,6 +514,7 @@ For the solution of OPhO problem 7 check this Aops forum
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Particle Beam (object)|Particle Beam]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1FtoyvpwS8oCQJa2aWxiNL2hRYY5XyMke/view)
+**Risposta:** **μv_0^2/(4R)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

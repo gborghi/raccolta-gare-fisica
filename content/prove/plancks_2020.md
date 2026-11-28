@@ -99,6 +99,7 @@ Ottenere:
 *Dr Sam Carr — University of Kent*
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1UJ6vpTaRQH0l7CG2v_hz5x1a2mtffa3V/view)
+**Risposta:** **147/10** · *risposta dedotta, non ufficiale*
 **Topic:** [[Mathematics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]

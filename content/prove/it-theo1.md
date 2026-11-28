@@ -113,6 +113,7 @@ Le quantità $d_L$ e $d_V$ rappresentano le distanze medie fra le molecole di ac
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rqWeeCgKGYUTpoRvetJ6HraSuu5HwfEF/view)
+**Risposta:** **12** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="en"></div>

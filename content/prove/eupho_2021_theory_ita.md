@@ -79,7 +79,7 @@ dove $\operatorname{arcsinh}x \equiv \ln\!\left(x + \sqrt{1+x^2}\right)$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1OLha_oW7YUyuMg1lEVJ2BhzC4rtGUoMO/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xsJ3vr5tw2RF4V4fBa7QcLigYdYEAbv2/view)
+**Risposta:** **πR√(1+(πμ)²)+(R/μ)arcsinh(πμ)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1xsJ3vr5tw2RF4V4fBa7QcLigYdYEAbv2/view)
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -99,7 +99,7 @@ where $\operatorname{arcsinh}x \equiv \ln\!\left(x + \sqrt{1+x^2}\right)$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1OLha_oW7YUyuMg1lEVJ2BhzC4rtGUoMO/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1xsJ3vr5tw2RF4V4fBa7QcLigYdYEAbv2/view)
+**Answer:** **πR√(1+(πμ)²)+(R/μ)arcsinh(πμ)** · [Soluzioni (PDF)](https://drive.google.com/file/d/1xsJ3vr5tw2RF4V4fBa7QcLigYdYEAbv2/view)
 
 
 

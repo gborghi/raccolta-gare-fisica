@@ -22,7 +22,7 @@ tags:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1N0sE5AY3fh_irtQljl9W06zZfIL0OmIa/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SIXdX4jLJwJ5bzyLfoh9nadgq-kQuKU1/view)
+**Risposta:** **04:30** · [Soluzioni (PDF)](https://drive.google.com/file/d/1SIXdX4jLJwJ5bzyLfoh9nadgq-kQuKU1/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -34,7 +34,7 @@ tags:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1N0sE5AY3fh_irtQljl9W06zZfIL0OmIa/view)
-**Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1SIXdX4jLJwJ5bzyLfoh9nadgq-kQuKU1/view)
+**Risposta:** **04:30** · [Soluzioni (PDF)](https://drive.google.com/file/d/1SIXdX4jLJwJ5bzyLfoh9nadgq-kQuKU1/view)
 
 
 

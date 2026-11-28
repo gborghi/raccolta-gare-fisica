@@ -190,6 +190,7 @@ A thick glass plate is coated by a thin transparent film. The transmission spect
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
+**Risposta:** **50 µm**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -408,6 +409,7 @@ Consider a rectangular loop of wire with dimensions $a = 0.03$ m and $b = 1.0$ m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1eK_HrySXA8SdAAEHuDoPEy4RUssL9IHY/view)
+**Risposta:** **280 µWb**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -36,6 +36,7 @@ where $r$ is in meters and $t$ in seconds. When does the object cross the x-axis
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -84,6 +85,7 @@ The graph shows velocity as a function of time for a car. What was the accelerat
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -128,6 +130,7 @@ The coordinate of an object is given as a function of time by $x = 8t - 3t^2$, w
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -167,6 +170,7 @@ An object is released from rest and falls a distance $h$ during the first second
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -206,6 +210,7 @@ A crate of toys remains at rest on a sleigh as the sleigh is pulled up a hill wi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -245,6 +250,7 @@ At time $t = 0$ a drag racer starts from rest at the origin and moves along a st
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -284,6 +290,7 @@ The chemical potential energy stored in a battery is converted into kinetic ener
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -323,6 +330,7 @@ When two stars are very far apart their gravitational potential energy is zero; 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -367,6 +375,7 @@ A large wedge rests on a horizontal frictionless surface, as shown. A block star
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Wedge (object)|Wedge]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -416,6 +425,7 @@ Two wheels with fixed hubs, each having a mass of 1 kg, start from rest, and for
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -465,6 +475,7 @@ A uniform disk, a thin hoop, and a uniform sphere, all with the same mass and sa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Disk (object)|Disk]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -514,6 +525,7 @@ A 2-kg rock is suspended by a massless string from one end of a uniform 1-meter 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -600,6 +612,7 @@ When the speed of a rear-drive car is increasing on a horizontal road, the direc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -649,6 +662,7 @@ A uniform disk ($I = \frac{1}{2}MR^2$) of mass 8.0 kg can rotate without frictio
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -698,6 +712,7 @@ A baseball is dropped on top of a basketball. The basketball hits the ground, re
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -742,6 +757,7 @@ A small point-like object is thrown horizontally off of a 50.0-m high building w
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -786,6 +802,7 @@ A small chunk of ice falls from rest down a frictionless parabolic ice sheet sho
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -835,6 +852,7 @@ A non-Hookean spring has force $F = -kx^2$, where $k$ is the spring constant and
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -879,6 +897,7 @@ A point-like mass moves horizontally between two walls on a frictionless surface
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -918,6 +937,7 @@ If the rotational inertia of a sphere about an axis through the center of the sp
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -957,6 +977,7 @@ Two rockets are in space in a negligible gravitational field. All observations a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -996,6 +1017,7 @@ If a planet of radius $R$ spins with an angular velocity $\omega$ about an axis 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1029,6 +1051,7 @@ A ball of mass $m$ is launched into the air. Ignore air resistance, but assume t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1068,6 +1091,7 @@ Find the period of small oscillations of a water pogo, which is a stick of mass 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1107,6 +1131,7 @@ A sled loaded with children starts from rest and slides down a snowy $25°$ (wit
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1151,6 +1176,7 @@ A space station consists of two living modules attached to a central hub on oppo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1204,6 +1230,7 @@ What is the maximum value of $\mu$ so that both tires remain in contact with the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1252,6 +1279,7 @@ Qual è il valore massimo di $\mu$ in modo che entrambi i pneumatici rimangano i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1293,6 +1321,7 @@ Assume that both tires are skidding: sliding without rotating. What is the maxim
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1336,6 +1365,7 @@ Find the ratio $L/d$. (3 pts)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1379,6 +1409,7 @@ Find an expression for $\beta$ in terms of $k$. (7 pts)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1420,6 +1451,7 @@ Find the maximum value of $\beta$. (5 pts)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1466,6 +1498,7 @@ What is the angular momentum of the object with respect to the axis of the cylin
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1512,6 +1545,7 @@ What is the kinetic energy of the object at the instant that the rope breaks? (4
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1551,6 +1585,7 @@ What is the length (not yet wound) of the rope at the instant it breaks? (6 pts)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1592,6 +1627,7 @@ Find $v_f/v_0$. (7 pts)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1633,6 +1669,7 @@ Find the ratio of the total kinetic energy of the system of two masses after the
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1s28niqv2Ww_w8YAql8aTwuZncujT-Bfg/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2007_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

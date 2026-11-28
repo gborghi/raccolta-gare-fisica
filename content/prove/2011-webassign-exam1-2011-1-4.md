@@ -34,6 +34,7 @@ of time. Each object is moving only in one dimension.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -80,6 +81,7 @@ Le domande da 2 a 4 si riferiscono ai tre grafici che mostrano la velocità di t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -123,6 +125,7 @@ Le domande da 2 a 4 si riferiscono ai tre grafici che mostrano la velocità di t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -160,6 +163,7 @@ Le domande da 2 a 4 si riferiscono ai tre grafici che mostrano la velocità di t
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -198,6 +202,7 @@ of 150,000,000 km from the Sun. Which of the following is the closest for the ac
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -238,6 +243,7 @@ velocity of the couple after the collision?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -279,6 +285,7 @@ any external torque. What is the ratio of her final rotational kinetic energy to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -320,6 +327,7 @@ then be visible above the surface of the water when the block is floating?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -361,6 +369,7 @@ one end of the spring with a force of 3.0 newtons. Bob is pulling on the opposit
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -400,6 +409,7 @@ una estremità della primavera con una forza di 3,0 newtons. Bob sta tirando sul
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -499,6 +509,7 @@ force in the rod is $F$. Next, three balls and three rods are placed at the vert
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -555,6 +566,7 @@ $\theta$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Disk (object)|Disk]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -667,6 +679,7 @@ Assume a massless rope.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -716,6 +729,7 @@ Supponiamo una corda senza massa.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -756,6 +770,7 @@ normal force does not change.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -799,6 +814,7 @@ the second ramp?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -845,6 +861,7 @@ $\vec{v} = (3.00\ \text{m/s})\hat{i} + (4.00\ \text{m/s})\hat{j}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -888,6 +905,7 @@ $\vec{v} = (3.00\ \text{m/s})\hat{i} + (4.00\ \text{m/s})\hat{j}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -929,6 +947,7 @@ tensile strength of the metal $\sigma$ (measured in $\text{N/m}^2$). Which of th
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -978,6 +997,7 @@ At what engine RPM (revolutions per minute) does the engine produce maximum powe
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1082,6 +1102,7 @@ the coefficient of friction of the Teflon surface. Engineers propose two solutio
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1132,6 +1153,7 @@ coefficient of kinetic friction between the block and the plane?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1cNZ3REiPZxoMWzSsu_ygHhqoMgt1HrkX/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2011_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

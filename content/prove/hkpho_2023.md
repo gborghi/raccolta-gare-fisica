@@ -26,6 +26,7 @@ Suppose that all collisions are instantaneous and **completely elastic**. After 
 - **(E)** The center block is at rest somewhere to the right of its initial position.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -67,6 +68,7 @@ Suppose, instead, that all collisions are instantaneous and **perfectly inelasti
 - **(E)** The center block is at rest somewhere to the right of its initial position.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -108,6 +110,7 @@ An object is thrown with a fixed initial speed $v_0$ at angle $\alpha$ relative 
 - **(E)** None of the above.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -224,6 +227,7 @@ A mass is suspended from the ceiling of a box by an ideal spring. The mass is gi
 - **(E)** The maximum height reached by the mass
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -535,6 +539,7 @@ Two identical triangles with mass $m$ are placed on a frictional horizontal surf
 - **(E)** $\dfrac{M}{2m+M}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -588,6 +593,7 @@ If the angle, $\phi$, between the cable and the string hanging the mass is $90^\
 - **(E)** $2mg$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -636,6 +642,7 @@ If the mass is accelerating down along the dotted line, what is the minimum valu
 - **(E)** $120^\circ$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -677,6 +684,7 @@ Consider a mass $m$ which is hanging vertically by a spring with spring constant
 - **(E)** $m\omega^2 A + mg$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -723,6 +731,7 @@ A constant force $F = 800\ \text{N}$ applied horizontally to a block with mass $
 - **(E)** $481\ \text{J}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17SlnmO-pgEe2lsyhUnF3J-sNe9JKQlck/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202306/bbc3e2f1c8a8e9708b1d38d000b75e5c.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]

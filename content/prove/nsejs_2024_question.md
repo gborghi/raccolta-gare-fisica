@@ -27,6 +27,7 @@ In bilaterally symmetrical animals, segmentation of body into a linear series of
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -66,6 +67,7 @@ While discussing human evolution generally Hominid stocks, Prehistoric and speci
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -119,6 +121,7 @@ Correlate the above referred characteristics (i)–(iv) with the parts labeled (
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -172,6 +175,7 @@ Many insects are serious pests of crop plants. Sap-sucking insects can be contro
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -211,6 +215,7 @@ What kind of joint is found between the odontoid process of the 2nd vertebra of 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -257,6 +262,7 @@ Match the items given under Column-1 with those of Column-2:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -303,6 +309,7 @@ The tympanic cavity is connected with the auditory capsule through very fine ope
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -342,6 +349,7 @@ Currently, all new vehicles sold and registered in India should be compliant wit
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -388,6 +396,7 @@ Give the correct sequence of diseases caused by accumulation of products marked 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -443,6 +452,7 @@ Choose the correct option:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -496,6 +506,7 @@ Under the electron microscope 'Chromatin' appears to have a string of bead like 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -544,6 +555,7 @@ Two statements marked as ASSERTION (A) and REASON (R) are given below. Choose th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -592,6 +604,7 @@ In the diagram given below, what are the maximum kinds of ploidy levels of the v
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -636,6 +649,7 @@ According to Cohesion Theory for the ascent of sap in tall trees, all the forces
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -675,6 +689,7 @@ Some human males show hypertrichosis of ear pinna. Which of the following is the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -714,6 +729,7 @@ Which of the following is the agreement to protect the stratospheric ozone layer
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -753,6 +769,7 @@ A sample of 1.0 liter milk weighs 1.032 kg. The milk contains 4% milk fat by vol
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -792,6 +809,7 @@ A research scholar requires 50 milliliter aqueous $\text{NaNO}_3$ solution conta
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -831,6 +849,7 @@ One structural isomer of $\text{C}_2\text{H}_4\text{I}_2$ contains both the Iodi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -909,6 +928,7 @@ How many moles of the so called 'electron gas' weighs one kilogram?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -950,6 +970,7 @@ Two tiny spherical balls of carbon ${}^{12}_6\text{C}$ weighing 1 g each are kep
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -998,6 +1019,7 @@ The correct choice for the properties of the atomic species shown in the followi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1046,6 +1068,7 @@ During the routine checkup of some patient, a doctor measures the temperature of
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1087,6 +1110,7 @@ The pH of neutral pure water at 25°C is 7. When water is heated to 70°C the pH
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1126,6 +1150,7 @@ The concentration (mole/liter) of hydronium ion $[\text{H}_3\text{O}^+]$ for a s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1173,6 +1198,7 @@ Compound B: $\text{H}_2\text{C}=\text{CCl}_2$ (1,1-dichloroethylene)
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1220,6 +1246,7 @@ Which of the following is the strongest material (in terms of tensile strength)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1259,6 +1286,7 @@ Which pair of the following group 13 elements represents the pair of the most st
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1298,6 +1326,7 @@ To have a secured and safe travel, air bags are being used in modern vehicles/au
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1337,6 +1366,7 @@ Most predominantly used metal in magnetic resonance imaging (MRI) contrast solut
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1380,6 +1410,7 @@ The fate of the labelled oxygen ($\text{O}^{18}$) atom in the product is:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1423,6 +1454,7 @@ Which of the following motions has largest magnitude of acceleration? Assume tha
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1467,6 +1499,7 @@ A sound wave is propagating in a medium in the $+x$ direction at a speed of 360 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1518,6 +1551,7 @@ If $F_1$ and $F_2$ are buoyant forces acting on the sphere in the two situations
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1571,6 +1605,7 @@ Now choose the correct option:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1617,6 +1652,7 @@ A particle is moving along circular path of diameter $D = 14$ cm with constant s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1663,6 +1699,7 @@ Let $P_a$, $P_b$ and $P_c$ are the values of liquid pressure on the base of vess
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1716,6 +1753,7 @@ Now, choose the correct option:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1762,6 +1800,7 @@ Which of the following cannot be used as a unit of electric current ($i$)?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1801,6 +1840,7 @@ From the famous Einstein mass-energy equivalence relation, energy equivalent to 
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1845,6 +1885,7 @@ Each resistance in the electrical network shown as a tetrahedron in the adjacent
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1889,6 +1930,7 @@ Two particles of mass 1 kg and 4 kg are moving with equal kinetic energy. Ratio 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1933,6 +1975,7 @@ In the following figures, all the conducting coils are in the $Y$-$Z$ plane. The
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Coil (object)|Coil]], [[Magnet (object)|Magnet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -1977,6 +2020,7 @@ The heater filament of an electric kettle is made up of a conducting wire of len
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2016,6 +2060,7 @@ On straight rails a train is moving with constant velocity $v$. Suddenly a wagon
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2055,6 +2100,7 @@ A person with short-sightedness (myopia) cannot see objects clearly, beyond 2.5 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2094,6 +2140,7 @@ The mass and radius of planet-one are $M$ and $R$ respectively. The mass and rad
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2133,6 +2180,7 @@ Which of the following plant(s) has/have edible aril?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2172,6 +2220,7 @@ Which of the following statement(s) regarding Viruses is/are incorrect?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2211,6 +2260,7 @@ Which of the following major Division(s) of Algae is/are characterised by two fl
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2250,6 +2300,7 @@ Which of the following statement(s) is/are true?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2289,6 +2340,7 @@ Which of the following colloids is/are medicines?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2328,6 +2380,7 @@ In which of the following process, the N-atom is reduced?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2367,6 +2420,7 @@ Which of the following statement(s) is/are true, if one mole of $\text{H}_3\text
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2406,6 +2460,7 @@ Select the correct statement(s) regarding an element having 2K, 8L, 9M and 2N el
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2450,6 +2505,7 @@ The screen S is placed at a distance of 75 cm in front of an illuminated object 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2501,6 +2557,7 @@ Choose the correct option(s):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2547,6 +2604,7 @@ A train, moving on a straight horizontal track with constant speed of 108 km/hou
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 
@@ -2593,6 +2651,7 @@ Graph OAB is $v$-$t$ graph for athlete Ramesh, graph DE is $v$-$t$ graph for ath
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1Cqldjckpw6rnYZhvT74Hu_1n3xPvbmid/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1p-krqWJv717ciNXmuPH2yGRaElNMefiv/view)
 
 

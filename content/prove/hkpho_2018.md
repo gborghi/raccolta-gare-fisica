@@ -135,6 +135,7 @@ Two identical blocks with uniform mass and length $L$ are stacked at the table e
 - **(E)** $L$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -387,6 +388,7 @@ A uniform ladder of mass $M = 10\ \text{kg}$ and length $L = 1\ \text{m}$ is lea
 - **(E)** $0.55$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -438,6 +440,7 @@ A homogeneous cylinder of radius $R$ and height $H$ floats at the interface of t
 - **(E)** $\dfrac{2H}{3}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -489,6 +492,7 @@ Peter is planning to sail a boat across a river. He can sail the boat at a speed
 - **(E)** $149^\circ$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -750,6 +754,7 @@ A massless rope is passed over a frictionless tree branch. A box of mass 12 kg i
 - **(E)** Climb with a constant speed.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -796,6 +801,7 @@ As shown in the figure, masses $m_1 = m$ and $m_2 = 2m$ are connected by a strin
 - **(E)** $\dfrac{9}{17}g$ upward
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -1071,6 +1077,7 @@ Three small balls of the same size but different masses are hung side-by-side in
 - **(E)** $m_1$
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1fyzUg6M6suSjdVS1Qke7IfNCiISP7aBb/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/4863ae39ea8c8c2618916078bc65fc41.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]

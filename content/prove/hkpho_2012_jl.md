@@ -29,6 +29,7 @@ As shown in Fig. 1, a boy is riding on a bus. The bus moves with a uniform speed
 > ![[HKPhO_2012_JL_p4_f1.png]]
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -73,6 +74,7 @@ A tennis ball machine is installed on the bus in Fig. 1. It projects tennis ball
 - **(E)** curves slightly inclined towards the backward direction of the bus
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -114,6 +116,7 @@ A man sits in the back of a canoe in still water. He then moves to the front of 
 - **(E)** rearward of its original position and not moving
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -155,6 +158,7 @@ A boat is about to cross a river to the opposite bank. The river water flows at 
 - **(E)** $90^\circ$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -196,6 +200,7 @@ Una barca sta per attraversare un fiume per la riva opposta. L'acqua del fiume s
 - **(E)** $17.6\ \mathrm{m/s}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -240,6 +245,7 @@ As shown in Fig. 3, the block-spring system is in equilibrium provided that the 
 > ![[HKPhO_2012_JL_p5_f3.png]]
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -287,6 +293,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 > ![[HKPhO_2012_JL_p6_f4.png]]
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -334,6 +341,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 > ![[HKPhO_2012_JL_p6_f5.png]]
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -378,6 +386,7 @@ It is given that the mass of Earth is $a$ times that of Moon, and the radius of 
 - **(E)** $\dfrac{b}{\sqrt{a}}\,T$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -421,6 +430,7 @@ There exist some triple star systems in the universe. They are more distant from
 *(End of Multiple Choice questions.)*
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1gQkQt9K58A-5_1FoF22Q1NwPP7ePVK45/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/23a92326f7143209420cdbd117922508.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Symmetry Argument (metodo)|Symmetry Argument]]

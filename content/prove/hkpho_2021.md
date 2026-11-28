@@ -26,6 +26,7 @@ A mass $m$ hangs from a massless spring connected to the roof of a lift. When th
 - **(E)** $\omega$ will increase or decrease depending on the values of $m$ and the spring constant of the massless spring.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -533,6 +534,7 @@ Consider a pulse with an upward displacement of a half-cosine shape is travellin
 - **(E)** None of the above.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Wave Equation (metodo)|Wave Equation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -623,6 +625,7 @@ A projectile is launched with speed $v$ off the edge of a cliff of height $h > 0
 - **(E)** Insufficient information. Depending on the values of $h$ and $v$.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -668,6 +671,7 @@ A massless rope passes over a frictionless pulley. Particles of mass $m$ and $m 
 - **(E)** Increases to infinity
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -713,6 +717,7 @@ If the solar system scales down such that the average distance between the earth
 - **(E)** $4$ years
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -758,6 +763,7 @@ A block of mass $m$ is launched horizontally onto a curved wedge of mass $M$ at 
 - **(E)** $\dfrac{M}{m+M}\dfrac{v^2}{2g}$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/0bd1138693e75ce148795be1fcbe38f3.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]

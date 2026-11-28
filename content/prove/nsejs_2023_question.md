@@ -27,6 +27,7 @@ In animals, heart is the main pumping station, supplying and collecting blood fr
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -66,6 +67,7 @@ Which of the following refer to the units involved in most of the Reflex Arcs?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -105,6 +107,7 @@ Through the process of cross-breeding/imitation breeding or cytoplasmic hybridiz
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -144,6 +147,7 @@ In a kind of animal tissue all cells rest on a basement membrane, but the basal 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -183,6 +187,7 @@ Phenylthiocarbamide (PTC) has a bitter taste. Non-tasting ability is reported to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -227,6 +232,7 @@ The diagram presented here is a sectional view of an endocrine gland. Its histol
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -271,6 +277,7 @@ Which of the following eye defects, arises due to gradual weakening of the cilia
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -310,6 +317,7 @@ Which of the following is an Angiosperm grain moth, causing severe damage to the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -349,6 +357,7 @@ To effect fertilization in angiosperms, pollen grains germinate on the stigma an
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -388,6 +397,7 @@ In the Kingdom Plantae, which of the following examples is considered peculiar f
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -427,6 +437,7 @@ The secondary constriction on the chromosomes always has a constant position. Th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -466,6 +477,7 @@ In some plants the secondary cell wall has depressions or pits. Adjacent pits ar
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -510,6 +522,7 @@ The arrangement of flowers and their mode of distribution on the shoot system is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -554,6 +567,7 @@ Genes that are normally important in mammalian embryogenesis include members of 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -593,6 +607,7 @@ During a type of Carbon dioxide fixation occurring at night while the stomata ar
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -632,6 +647,7 @@ Some plants are specifically called hemiparasitic epiphytes. Included among them
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -671,6 +687,7 @@ During the formation of which of the following ionic species, the process will b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -710,6 +727,7 @@ $\text{H}_2$ reacts faster with $\text{Cl}_2$ at 13 times faster rate than $\tex
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -758,6 +776,7 @@ The option containing all correct statements is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -806,6 +825,7 @@ The compound which is used to purify air in space shuttles, submarines and breat
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -845,6 +865,7 @@ The total number of lone pairs of electrons in $\text{I}_3^-$ is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -884,6 +905,7 @@ Among the elements of atomic number ($Z$) from 1 to 92 (i.e., from H to U), the 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -923,6 +945,7 @@ What kind of matter exists at very high temperature and at very low temperature 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -967,6 +990,7 @@ The bond which will break in first step when following compound reacts with $\te
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1018,6 +1042,7 @@ The option containing correct increasing order is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1064,6 +1089,7 @@ The maximum number of –CH$_3$ groups which may be present in alkane $\text{C}_
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1103,6 +1129,7 @@ A glass bulb of 1 liter capacity contains 4 g methane. The bulb is so as to burs
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1142,6 +1169,7 @@ The pH of $10^{-8}\,M$ HCl is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1181,6 +1209,7 @@ An element X has two natural isotopes: $^{10}_{5}\text{X}$ (atomic mass 10.013 u
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1220,6 +1249,7 @@ A mass 0.75 g of the mixture of $\text{Na}_2\text{CO}_3$ and $\text{K}_2\text{CO
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1260,6 +1290,7 @@ Given – (1 carat = 200 mg)
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1300,6 +1331,7 @@ Which of the following will form foam in water containing $\text{Ca}^{2+}$ and $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1389,6 +1421,7 @@ Statement S$_2$: Ratio of magnitude of linear momentum of A to that of B is 1 : 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1478,6 +1511,7 @@ The mass of a straight copper wire is 20.95 g and its electrical resistance is 0
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1517,6 +1551,7 @@ It is known that the speed of sound in a gas is directly proportional to the squ
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1556,6 +1591,7 @@ A small bar magnet is allowed to fall vertically through a metal ring lying in a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnet (object)|Magnet]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1600,6 +1636,7 @@ A U-tube of uniform cross section contains two different liquids in its limbs na
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Manometer (object)|Manometer]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1644,6 +1681,7 @@ An object pin is placed at a distance 10 cm from the first focus of a thin conve
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1688,6 +1726,7 @@ A bullet of mass 0.25 kg moving horizontally with velocity $v$ (m/s) strikes a s
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1737,6 +1776,7 @@ The equivalent resistance between points A and B in the following electrical net
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1781,6 +1821,7 @@ The order of magnitude of the pressure (in pascal) exerted by an adult human on 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1825,6 +1866,7 @@ On the board of an experiment, three bulbs B1 (100 W, 200 V), B2 (60 W, 200 V) a
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1869,6 +1911,7 @@ An ant is sitting on the principal axis of a convex mirror of focal length $f$, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1908,6 +1951,7 @@ You are given three resistances of values 2 Ω, 4 Ω and 6 Ω. Which of the foll
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -1952,6 +1996,7 @@ ABC is a 0.8 m long curved wire track in a vertical plane. A bead of mass 3 g is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2040,6 +2085,7 @@ Two long straight conductors 1 and 2, carrying parallel currents $I_1$ and $I_2$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2123,6 +2169,7 @@ A doctor measures the temperature of a patient by a digital thermometer as 37.3�
 **Competenze:** [[Significant Figures (competenza)|Significant Figures]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2162,6 +2209,7 @@ Two planets P1 and P2 are moving around the Sun, in circular orbits of radii $10
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2210,6 +2258,7 @@ Choose the option(s) that has the correct match in the above table.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2258,6 +2307,7 @@ Continuous inheritance of some characteristics in certain human families had att
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2297,6 +2347,7 @@ An important feature of plants is the ability to adapt their growth towards or a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2336,6 +2387,7 @@ Photosynthesis is the process in which the phosphorylation of ADP to generate AT
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2375,6 +2427,7 @@ Select the correct statement(s) pertaining to Bohr model of an atom.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2414,6 +2467,7 @@ The correct order(s) of first ionization energy for the following pairs is/are:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2457,6 +2511,7 @@ $$2\text{H}_2\text{SO}_4 \rightleftharpoons \text{H}_2\text{SO}_4^+ + \text{HSO}
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2500,6 +2555,7 @@ The reaction $\text{KI} + \text{I}_2 \rightarrow \text{KI}_3$ involves
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2539,6 +2595,7 @@ Crane A and crane B take 1 minute and 2 minutes respectively to lift a car of ma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2583,6 +2640,7 @@ Two tungsten filament bulbs with rating 100 W, 200 V and 60 W, 200 V are connect
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2627,6 +2685,7 @@ A solid sphere of radius $R = 10\,\text{cm}$ floats in water with 60% of its vol
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 
@@ -2671,6 +2730,7 @@ A particle starts moving from origin O along the $x$-axis. The velocity–time g
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1G-cLieRWQ-FJUZW_at5shYFlzYGkCNHg/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1AGzR71KM5EXYQ04zw8MnLuipqWu5249q/view)
 
 

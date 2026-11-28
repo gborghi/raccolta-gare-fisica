@@ -44,6 +44,7 @@ A seqüência correta é dada por:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -123,6 +124,7 @@ The correct sequence is given by:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -182,6 +184,7 @@ A respeito dessa situação pode-se afirmar que:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -245,6 +248,7 @@ In this respect, it can be stated that:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -302,6 +306,7 @@ Assinale a alternativa que esclarece a situação:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -416,6 +421,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -471,6 +477,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -531,6 +538,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -596,6 +604,7 @@ In fact, when the balloon rises, its gravitational potential energy is reduced b
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -653,6 +662,7 @@ Os termos usados são respectivamente:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -712,6 +722,7 @@ The terms used are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -773,6 +784,7 @@ A pressão mínima que corta um determinado arame por esmagamento é igual a $1,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -851,6 +863,7 @@ Somente está(ão) correta(s) a(s) afirmação(ões):
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -941,6 +954,7 @@ Está(ão) correta(s) a(s) afirmativa(s):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1028,6 +1042,7 @@ Esta(ão) correta(s) a(s) afirmativa(s):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1096,6 +1111,7 @@ A partir dessa observação e tomando a velocidade de propagação do som como 3
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1154,6 +1170,7 @@ As expressões que completam corretamente as lacunas são respectivamente:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1211,6 +1228,7 @@ The expressions correctly filling the gaps are respectively:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1jSh6kbg4EMe8z-l0okHGfGXi-TzGPCmZ/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

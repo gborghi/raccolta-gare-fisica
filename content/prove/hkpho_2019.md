@@ -104,6 +104,7 @@ You are standing in a moving bus, facing forward, and you suddenly fall forward 
 - **(E)** No forces acting on you to cause you to fall.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -204,6 +205,7 @@ A Newton's cradle consists of four solid balls of equal mass hung on a bar. When
 - **(E)** none of the above
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -247,6 +249,7 @@ A bunch of bananas hangs at the end of a rope which passes over a pulley fixed t
 - **(E)** They move up at speed $v$.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -380,6 +383,7 @@ Two discs $A$ and $B$ of the same density and height with radii $3r$ and $2r$ re
 - **(E)** $14.40\ \mathrm{m/s}$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -466,6 +470,7 @@ As shown in the figure below, on a smooth horizontal plane there is a rectangula
 - **(E)** $\sqrt{2\mu g L\left(1 + \dfrac{2m}{M}\right)}$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -550,6 +555,7 @@ Following the previous problem, when the block stops sliding on the rectangular 
 - **(E)** $\left(\dfrac{m}{m+M}\right) L$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]]
@@ -591,6 +597,7 @@ Train stations A and B are separated by a distance of $100\ \mathrm{km}$. At 12 
 - **(E)** 1:00 pm
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -634,6 +641,7 @@ Three star medals hang from the (stationary) assembly of massless pulleys and co
 - **(E)** $48\ \mathrm{N}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -709,6 +717,7 @@ As shown in the figure, a train with a length of $100\ \mathrm{m}$ rests on a ho
 - **(E)** $22\ \mathrm{ms^{-1}}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -784,6 +793,7 @@ A pile of $N$ one-dollar coins rest on a table. The mass, radius and thickness o
 - **(E)** $\dfrac{2 N\mu\sqrt{2 g T}}{u}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -827,6 +837,7 @@ A pendulum is formed by a particle of mass $m = 0.1\ \mathrm{kg}$ and a massless
 - **(E)** $1.24\ \mathrm{N}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1JGn6bulaMLpmjQ4tQnW70OgPknsk_DtA/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/a260e1c52fb290cf63f38e1fae0ee322.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

@@ -67,6 +67,7 @@ A uniform metal ball (mass $m$) is tied to the end of a string (massless, length
 - **(E)** $\dfrac{mv_o^2}{2L} + mg(2\cos\theta - 1)$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -151,6 +152,7 @@ A dam (height $H$, width $W$, one wall inclined at angle $\theta$) is fully fill
 - **(E)** $(\rho g H W)/(\sin\theta + \cos\theta)$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -239,6 +241,7 @@ Suppose you are standing in an elevator, the elevator is moving upward at a cons
 - **(E)** your weight.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -321,6 +324,7 @@ A ball (mass $m_2$) is hanging at rest from a wire (negligible mass). A head-on 
 - **(E)** $\dfrac{2}{g}\left(\dfrac{m_1}{m_2}\right)^2 v_1^2$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -405,6 +409,7 @@ A car (mass $m$) undergoes a circular horizontal track (radius $r$) at constant 
 - **(E)** $N_1 = \dfrac{mg}{2} + \dfrac{hfmv^2}{ar}$, $N_2 = \dfrac{mg}{2} - \dfrac{hfmv^2}{ar}$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -493,6 +498,7 @@ A binary star system consists of 2 stars orbiting around their common center of 
 - **(E)** $40.4$ Solar Mass
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Astrophysics]], [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -587,6 +593,7 @@ A rock is launched vertically on the Earth's surface at $8\ \text{km/s}$. Ignori
 - **(E)** $40{,}328\ \text{km}$.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Gravitation]], [[Conservation of Energy]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -671,6 +678,7 @@ As shown in the figure, a ball (mass $m_1$) and a block (mass $m_2$) are attache
 - **(E)** $(\sin\theta + \cos\theta) > m_1/m_2$.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -894,6 +902,7 @@ The figure shows a "L" shape object of uniform mass per unit area $\rho$. Where 
 - **(E)** $\vec{r}_G = a(\hat{i} + \hat{j})$.
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/17xkm5vvLpnWhIeBVNjro8JWnyknzQtlR/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/b91bfef319d494133c63f19f0f8c4328.pdf)
 
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]], [[Symmetry Argument (metodo)|Symmetry Argument]]

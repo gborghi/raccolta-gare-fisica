@@ -35,6 +35,7 @@ Which of the following is/are the correct definition? Select one:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -85,6 +86,7 @@ In which of these situations is your weight substantially different to when you 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -133,6 +135,7 @@ What is the weight of the block? Select one:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -208,6 +211,7 @@ What is the weight of the block on the bottom? Select one:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -279,6 +283,7 @@ Qual è il peso del blocco sul fondo? Scegli una:
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -321,6 +326,7 @@ What is the slope of a plot of $\frac{1}{t}$ vs $v$? Assume that all other quant
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -363,6 +369,7 @@ Qual è la pendenza di un plot di $\frac{1}{t}$ vs $v$? Supponiamo che tutte le 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -403,6 +410,7 @@ Select one:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.8](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -445,6 +453,7 @@ Select one:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.8](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -487,6 +496,7 @@ Scegli una:
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.9](https://drive.google.com/file/d/17LT4mC05GdfO-7NqA8J4PIrJS32Qhu3F/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>

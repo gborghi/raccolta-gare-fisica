@@ -32,6 +32,7 @@ covering a distance of 40 m. What is the magnitude of the acceleration of the bi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -72,6 +73,7 @@ right hand corner, what is the magnitude of the displacement of the cockroach?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -133,6 +135,7 @@ Time (s)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -192,6 +195,7 @@ Tempo (s)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -330,6 +334,7 @@ horizontal? Ignore air resistance.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -372,6 +377,7 @@ new speed of the sled? Neglect any effects of friction.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -416,6 +422,7 @@ down the wall?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -488,6 +495,7 @@ acceleration $a$ in meters/second$^2$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -556,6 +564,7 @@ Accelerazione $a$ in metri/secondo$^2$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -593,6 +602,7 @@ Accelerazione $a$ in metri/secondo$^2$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -632,6 +642,7 @@ an axis on the edge of the disk (still normal to the plane of the disk), what is
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -674,6 +685,7 @@ amplitude of the resulting oscillation?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -717,6 +729,7 @@ added until the device rotates at angular velocity $2\omega$. What is the new ki
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -763,6 +776,7 @@ carpenter on the table is vertical and at the edge of the table.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -811,6 +825,7 @@ acceleration of free fall.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -845,6 +860,7 @@ position of the mass move to the bottom of the box?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -889,6 +905,7 @@ speed of the particle?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -931,6 +948,7 @@ $t = t_0$ its acceleration is $a_0$. What is its acceleration at $t = 2t_0$? Ign
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -974,6 +992,7 @@ problem by eliminating implausible answers. All of the choices are dimensionally
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1064,6 +1083,7 @@ vertical loop.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1106,6 +1126,7 @@ center.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1150,6 +1171,7 @@ of the ball with the ground is negligible.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1195,6 +1217,7 @@ distance between the second satellite and the planet over the course of its orbi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1YWJCGUBZlhqvijgsvgq7bQAeV55Khm-3/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2008_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

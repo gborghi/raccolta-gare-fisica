@@ -26,6 +26,7 @@ An accelerometer is a device to measure acceleration. At the earth sea level, th
 - **(E)** $x = 1\,g,\ y = 1\,g,\ z = 1\,g$.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A o D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -67,6 +68,7 @@ A toy rocket is launched upward from rest with a net acceleration of $2.5\,g$, w
 - **(E)** $(159\,g)\ \mathrm{m}$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -110,6 +112,7 @@ A car (mass $200\ \mathrm{kg}$) is travelling clockwisely around a flat roundabo
 - **(E)** $10\ \mathrm{m/s^2}$ West
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -153,6 +156,7 @@ A machine gun fires bullets ($10\ \mathrm{g}$ each) at a rate of 200 bullets per
 - **(E)** $100\ \mathrm{N}$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
@@ -194,6 +198,7 @@ Tides are mainly resulted from the difference in the Moon's gravitational field 
 - **(E)** $9\%$.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -237,6 +242,7 @@ As shown in the following figure, a mass ($0.5\ \mathrm{kg}$) is tied to two wir
 - **(E)** $115\ \mathrm{N}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -280,6 +286,7 @@ A person is pulling a heavy box with a $50\ \mathrm{N}$ force on a horizontal fl
 - **(E)** $375\ \mathrm{J}$.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -321,6 +328,7 @@ A mass $m_1$ at one end of a spring establishes simple harmonic motion with a pe
 - **(E)** $T_1\sqrt{m_2/m_1}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -364,6 +372,7 @@ As shown in the following figure, two pendulums are constructed with identical m
 - **(E)** $\sqrt{\dfrac{2g}{l}+\dfrac{K}{2m}}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -407,6 +416,7 @@ What is the minimum rotation period of a spherical neutron star with uniform mas
 - **(E)** $\left(\dfrac{3}{8\pi G}\right)^{1/2}$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -448,6 +458,7 @@ A solid ball weighs $10\ \mathrm{N}$ in air, but $6\ \mathrm{N}$ when it is subm
 - **(E)** $3.0$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
@@ -489,6 +500,7 @@ A bullet (mass $10\ \mathrm{g}$) is shot vertically and upward into a brick ($2\
 - **(E)** $25\ \mathrm{J}$.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -530,6 +542,7 @@ A ball is hit from an inclined plane making an angle $\theta$ with the horizonta
 - **(E)** $\dfrac{4v_o^{\,2}\cot\theta}{g}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B o C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -571,6 +584,7 @@ Three identical blocks of mass $m$ are stacked vertically. Block 1 is on top and
 - **(E)** $3\ \mathrm{N}$.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -614,6 +628,7 @@ The following figure is a spherical styrofoam of radius $R$. A cavity of radius 
 - **(E)** $R/6$ upward from the center of the styrofoam sphere.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -657,6 +672,7 @@ What is the potential energy for a tide cycle per square meter of ocean surface,
 - **(E)** $1.8\,h^2$ Watt-hour.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -698,6 +714,7 @@ The weight of an object on the Moon surface is $1/6$ of that on the Earth surfac
 - **(E)** $6\ \mathrm{s}$.
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
@@ -739,6 +756,7 @@ Geostationary satellite is its orbital period the same as the Earth's rotation p
 - **(E)** $\dfrac{1231\times\left(G\cdot M_\mathrm{Earth}\right)^{2/3}}{\pi^{1/3}}+R_\mathrm{Earth}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
@@ -780,6 +798,7 @@ In comparison of a pendulum with large-angle oscillations (period $T_L$ and magn
 - **(E)** $T_L = T_S$ and $F_L = F_S$.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -823,6 +842,7 @@ The following figure is most probably a plot of
 - **(E)** distance of a planet from the Galactic Center in Astronomical Unit against the mass of a planet.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1fGPi5j_LaEL_waft6JtShz1PLKnbumtC/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/5a3a882639028826eec09df0701ac408.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Graph Linearization (metodo)|Graph Linearization]]

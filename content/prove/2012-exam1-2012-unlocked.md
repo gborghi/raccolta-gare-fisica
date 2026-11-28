@@ -33,6 +33,7 @@ in the air be right as a drop hits the sink?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -74,6 +75,7 @@ horizontal distance R that it will travel when it returns to the ground?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -107,6 +109,7 @@ toppling?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -147,6 +150,7 @@ at a right angle to each other with equal speed v. What is the speed of the thir
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -192,6 +196,7 @@ both fire. The muzzle velocity of the lower cannon is 25m/s and the muzzle veloc
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -227,6 +232,7 @@ Due cannoni sono disposti verticalmente, con il cannone inferiore puntato verso 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -264,6 +270,7 @@ Due cannoni sono disposti verticalmente, con il cannone inferiore puntato verso 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -303,6 +310,7 @@ speed of 2.0 m/s when it first comes in contact with the spring. How far will th
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -343,6 +351,7 @@ velocity of a particle from the planet’s surface?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -388,6 +397,7 @@ is measured. Which of the following statements is correct?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Sphere (object)|Sphere]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -435,6 +445,7 @@ is correct?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -493,6 +504,7 @@ $T_1$ and $T_2$ in the two strings is correct?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -558,6 +570,7 @@ x (meters)
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -616,6 +629,7 @@ of the force is closest to:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -666,6 +680,7 @@ maximum constant speed $v_\text{max}$ that this car can drive up a long incline 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -713,6 +728,7 @@ of the block.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]], [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -768,6 +784,7 @@ According to the data, the relationship between period T and amplitude A is best
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -818,6 +835,7 @@ when the box is released? Ignore air resistance.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -861,6 +879,7 @@ of the pipe? The density of water is $\rho = 1000\ \text{kg/m}^3$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -914,6 +933,7 @@ What is the resulting reading on the scales?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -975,6 +995,7 @@ The ball is placed here
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1024,6 +1045,7 @@ meters, and seconds, this is equivalent to
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1063,6 +1085,7 @@ gravity (g)?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Spring (object)|Spring]], [[Rod (object)|Rod]], [[Inclined Plane (object)|Inclined Plane]], [[Projectile (object)|Projectile]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1103,6 +1126,7 @@ masses form a triangle with side length 2l. What is the spring constant k of the
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1152,6 +1176,7 @@ is correct?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/12jBuvsPapWU1zY8RCcNOhxIn2paJZ2Gq/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://physicswithstefan.com/wp-content/uploads/2025/07/Fma_2012_S.pdf)
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -28,6 +28,7 @@ As shown below, Bob is using the rope through a fixed pulley to move a box with 
 - **(E)** The pressure of the box on the ground is constant.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1aZM3O769F8j80mJzjgu7BM5a3ly91fNc/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202210/4c7f5d733b598f53909b9618974283c0.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -100,6 +101,7 @@ A basketball is dropped from the height and bounces on the ground. Considering o
 - **(E)** The momentum of the ball is not conserved.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1aZM3O769F8j80mJzjgu7BM5a3ly91fNc/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202210/4c7f5d733b598f53909b9618974283c0.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -370,6 +372,7 @@ III. The tension on the rope in both cases are the same.
 - **(E)** None of them
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1aZM3O769F8j80mJzjgu7BM5a3ly91fNc/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202210/4c7f5d733b598f53909b9618974283c0.pdf)
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1046,6 +1049,7 @@ IV. $\vec{a}_A = 2\hat{\imath} - 2\hat{\jmath}, \quad \vec{a}_B = -3\hat{\imath}
 - **(E)** I, II, III, and IV
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1aZM3O769F8j80mJzjgu7BM5a3ly91fNc/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202210/4c7f5d733b598f53909b9618974283c0.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1101,6 +1105,7 @@ IV. $A/2$
 - **(E)** II or III
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1aZM3O769F8j80mJzjgu7BM5a3ly91fNc/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202210/4c7f5d733b598f53909b9618974283c0.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -1148,6 +1153,7 @@ Two tennis balls A and B with the same mass, move with respective velocities $u_
 - **(E)** $\dfrac{u_A - u_B}{2} \le v_A \le \dfrac{u_A + u_B}{2}$
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1aZM3O769F8j80mJzjgu7BM5a3ly91fNc/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202210/4c7f5d733b598f53909b9618974283c0.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]

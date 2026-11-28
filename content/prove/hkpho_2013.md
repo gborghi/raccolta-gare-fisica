@@ -28,6 +28,7 @@ A massive rope of mass $m$ and length $L$, as shown in the figure, rests on a ho
 - **(E)** $\dfrac{2}{3}\mu_s$
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -71,6 +72,7 @@ As shown in the figure, a rigid sphere of mass $m$ and radius $R$ is held at res
 - **(E)** $1-\cos\theta$
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -112,6 +114,7 @@ A simple pendulum of length $L$ is mounted in a massive cart that slides down a 
 - **(E)** $2\pi\sqrt{\dfrac{L}{g(1+\sin\theta)}}$
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -151,6 +154,7 @@ A stone of mass $M$ is tied to a string. It is whirled in a vertical circle of r
 - **(E)** $M\left(\dfrac{v^2}{L}-g\right)$
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -219,6 +223,7 @@ A ring with mass $m$ is hung vertically at the lower end of a uniform chain of t
 - **(E)** $\dfrac{3}{2}mgL$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Calculus-Integration (metodo)|Calculus-Integration]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -287,6 +292,7 @@ In a spacecraft orbiting around the Earth, an astronaut has a feeling of weightl
 - **(E)** there is no change in the momentum of the astronaut.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -328,6 +334,7 @@ In the figure, a mass $m$ is hung by a light spring and a light string at the ce
 - **(E)** $\dfrac{g}{2}\cos\theta$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -407,6 +414,7 @@ A particle is projected horizontally from the edge of a smooth table with initia
 - **(E)** $v$ and $\dfrac{1}{\sqrt{D}}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Graph Linearization (metodo)|Graph Linearization]]
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
@@ -488,6 +496,7 @@ Which of the following facts is/are direct evidence(s) supporting Newton's first
 - **(E)** (1), (2) and (3)
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -533,6 +542,7 @@ Two masses, $m_A$ and $m_B$ ($m_B > m_A$) are put on a smooth horizontal table a
 - **(E)** $F_1 < F_2/2$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -574,6 +584,7 @@ Planet P is moving in a circular orbit around a star X, while in another stellar
 - **(E)** $1:2$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -619,6 +630,7 @@ A bus is turning around a corner on a horizontal road. The diagram shows the rea
 (See figure: options A–C in the top row, D–E in the bottom row.)
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -666,6 +678,7 @@ A cylindrical trough is placed on a horizontal plane. The two edges of the troug
 - **(E)** passes $A$ and reaches the height $2h$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -707,6 +720,7 @@ Consider a satellite of mass $m$ orbiting around the Earth in a circular orbit o
 - **(E)** $mgR_E\left(\dfrac{R_S}{R_E}-1\right)$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -781,6 +795,7 @@ It is known that the gravitational acceleration is $g = GM_E/R_E^2$ and is direc
 - **(E)** $f > g$ and $f$ has an Eastward component
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -822,6 +837,7 @@ A uniform rod floats in water. A ball with weight $W$ is attached to one end of 
 - **(E)** $W/(n-1)$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -865,6 +881,7 @@ A block has an initial kinetic energy of $128\ \text{J}$. It slides up from poin
 - **(E)** $128\ \text{J}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -906,6 +923,7 @@ A block of mass $m$ is placed on a smooth horizontal surface and is attached to 
 - **(E)** $\sqrt{6}\ \text{m/s}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -947,6 +965,7 @@ As shown in the figure, a block of mass $m$ is hung from the ceiling by the syst
 - **(E)** $\dfrac{1}{2\pi}\sqrt{\dfrac{5k}{2m}}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/44ad1d561313da0bcbbefd9f21a030a3.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]

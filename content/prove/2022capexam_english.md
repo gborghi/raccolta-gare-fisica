@@ -32,6 +32,7 @@ A bullet hits a moving block of wood, which was thrown up in the air as a target
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -71,6 +72,7 @@ Tom is riding a hot air balloon by himself. There is a rope ladder hanging from 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -112,6 +114,7 @@ Ann and Betty are good at throwing and catching balls. They can always throw a b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -153,6 +156,7 @@ Two objects are lying at rest on a flat, smooth surface. Suppose the mass of obj
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -191,6 +195,7 @@ Air resistance affects a satellite orbiting the Earth in a nearly circular orbit
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -233,6 +238,7 @@ A metal rod of length $L$ is inclined on the rails in a uniform magnetic field o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -280,6 +286,7 @@ The graph below shows the wavefronts of a plane wave with frequency $3\,\text{Hz
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -323,6 +330,7 @@ A uniform wire of cross-sectional area $1\,\text{mm}^2$ has resistance $3\,\Omeg
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Wire (object)|Wire]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -362,6 +370,7 @@ Two metal balls of the same diameter but different mass are dropped simultaneous
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -401,6 +410,7 @@ A person biking down a $5^\circ$ slope without pedaling or braking noticed that 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -440,6 +450,7 @@ A level (a device for establishing a horizontal plane, which consists of a small
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -483,6 +494,7 @@ People were watching a movie showing a car driving inside a big cylinder on a ve
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -531,6 +543,7 @@ A diver shines a beam of light from a laser at $80^\circ$ to the surface as show
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -580,6 +593,7 @@ If he directs the beam (from the previous question) to be $20^\circ$ to the surf
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -624,6 +638,7 @@ We are using X-rays (wavelength of the order of $0.1\,\text{nm}$) to measure the
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -668,6 +683,7 @@ What is the voltage across the resistor $R_1$ in the circuit below?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -711,6 +727,7 @@ A child sitting on an inflatable mattress in a swimming pool had a $20\,\text{kg
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -754,6 +771,7 @@ A polarizer is a device that lets the component of light parallel to the polariz
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -803,6 +821,7 @@ The figure below shows two rectangular spaceships, one at rest and the other one
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -847,6 +866,7 @@ A car has maximum acceleration of $a$ and maximum deceleration of $-a$. The shor
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -886,6 +906,7 @@ A uniform spring is fixed at one end. A mass is attached to the other end and th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -925,6 +946,7 @@ A car travels with constant speed on a circular road on level ground as shown be
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -964,6 +986,7 @@ What is the speed of a particle observed to have a momentum of $5\,\text{MeV}/c$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1003,6 +1026,7 @@ Cherie is doing an experiment; she needs to heat a small sample to $700\,\text{K
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1051,6 +1075,7 @@ A bead slides on a wire with the shape of a helix as shown above, whose symmetry
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1JA1NP33qXJlrYjnt12Wf99yRejvd1hTQ/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://drive.google.com/file/d/1ZYFI2UmBmUl3OFG2rq8k7npLuiNLVTdl/view)
 
 
 <div class="qlang-split" data-lang="it"></div>

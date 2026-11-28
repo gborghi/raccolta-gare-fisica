@@ -32,6 +32,7 @@ Numa indústria há uma bancada com 10 lixadeiras de metal próximas uma das out
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -87,6 +88,7 @@ O oxigênio de uma instalação hospitalar é armazenado em "cilindros" de aço 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -150,6 +152,7 @@ A alternativa que atende a solicitação é:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Prism (object)|Prism]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -227,6 +230,7 @@ A alternativa correta é:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -358,6 +362,7 @@ III - Como o efeito da fricção nessa altitude é praticamente desprezível, os
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -430,6 +435,7 @@ O diagrama mostra um arranjo com os corpos "A", "B" e "C" de massas iguais a 5,0
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pulley (object)|Pulley]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -501,6 +507,7 @@ Destas afirmações está(ão) correta(s):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -643,6 +650,7 @@ Utilizando os dados fornecidos, assinale a alternativa correta:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -767,6 +775,7 @@ Está(ão) correta(s):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -840,6 +849,7 @@ Assinale a afirmativa correta:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -967,6 +977,7 @@ Dois estudantes decidiram medir a velocidade das águas de um rio usando apenas 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1022,6 +1033,7 @@ Para suspender um objeto de 4,0 kg de massa até o primeiro piso de uma constru�
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1077,6 +1089,7 @@ Estando a segurar uma placa de madeira apertando-a entre as suas mãos, uma pess
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1139,6 +1152,7 @@ Está(ão) correta(s):
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1210,6 +1224,7 @@ No manual de um aparelho de TV, por exemplo, na situação de prontidão (stand 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1269,6 +1284,7 @@ Um tanque em forma de paralelepípedo reto mede 4 m por 5 m por 3 m e está tota
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1329,6 +1345,7 @@ Uma esfera metálica é solta e cai até o chão. As relações entre a posiçã
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **E**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1394,6 +1411,7 @@ Usando um dinamômetro, um aluno está tentando suspender uma caixa de massa 6,0
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1456,6 +1474,7 @@ Estão corretas apenas as afirmações:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1530,6 +1549,7 @@ Uma tábua de 4,0 m de comprimento pesando 400 N, simplesmente apoiada nos ponto
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1658,6 +1678,7 @@ No sistema representado ao lado, a massa da polia e da corda são desprezíveis,
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pulley (object)|Pulley]], [[Rope/String (object)|Rope/String]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1728,6 +1749,7 @@ Um carrinho de mão carregado, com peso total $P$, é mantido em equilíbrio por
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]], [[Lever (object)|Lever]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1797,6 +1819,7 @@ Assinale a única alternativa correta:
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **D**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1865,6 +1888,7 @@ Os quadriculados representam canteiros de um jardim. O módulo do deslocamento d
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1935,6 +1959,7 @@ Estando em uma trajetória retilínea, um móvel tem as suas posições $x$ assi
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1U9HKAmWN1QLD7U2Wcur7FdUj69Xh2Q1u/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>

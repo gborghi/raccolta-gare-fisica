@@ -27,6 +27,7 @@ A point mass $m$ moves in a straight line under a retardation $kv^2$ [where $k$ 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -95,6 +96,7 @@ In the arrangement shown in figure, $a$ represents the magnitude of acceleration
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -168,6 +170,7 @@ A thin uniform circular ring of mass $m$ is rolling without slipping down an inc
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -250,6 +253,7 @@ A bullet of mass $m$ can penetrate a target (a heavy block of mass $M$) up to a 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -329,6 +333,7 @@ in MeV is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -417,6 +422,7 @@ A block of mass $m$, lying on a rough horizontal plane, is acted upon by a horiz
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -503,6 +509,7 @@ Knowing that the acceleration due to gravity on the Earth surface is $g$ and the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -542,6 +549,7 @@ At some instant, a motor car is moving on a circular path of radius 600 m, with 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -581,6 +589,7 @@ A cricket ball, thrown across a field, is at heights of $h_1$ and $h_2$ above th
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -625,6 +634,7 @@ A plate of mass $M$ is placed on a horizontal frictionless surface $S$. A block 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -669,6 +679,7 @@ A simple pendulum, with a bob of mass $m$, oscillates in a vertical plane, with 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -708,6 +719,7 @@ Because of their mutual gravitational attraction, four identical planets each of
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -812,6 +824,7 @@ A rigid square sheet of size $2\,\text{m}\times 2\,\text{m}$ is hinged at the mi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -916,6 +929,7 @@ A major artery in human body, with radius 0.4 cm, carries blood at a flow rate o
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -955,6 +969,7 @@ If $P$ represents radiation pressure, $E$ represents radiation energy striking p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -994,6 +1009,7 @@ A large tank, open at the top, has two small holes in the vertical wall. One is 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1038,6 +1054,7 @@ A pendulum consists of a heavy but very small bob of mass $M$ suspended at the e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1087,6 +1104,7 @@ A transverse wave is travelling along a long stretched string from left to right
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1136,6 +1154,7 @@ Two tuning forks, with natural frequency 700 Hz each, move relative to a station
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tuning Fork (object)|Tuning Fork]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1180,6 +1199,7 @@ The speed of sound in a mixture of 1 mole of Helium (molar mass = 4 g) and 2 mol
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1219,6 +1239,7 @@ Three identical large metal plates are kept parallel and close to each other. Ea
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1307,6 +1328,7 @@ A thin uniform circular disc of radius $a$ is placed in the $XY$ plane with its 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1395,6 +1417,7 @@ One mole of an ideal monoatomic gas, contained in a cylinder fitted with movable
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1524,6 +1547,7 @@ A non-conducting solid sphere, of radius $R$, with its center at A, has a spheri
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1653,6 +1677,7 @@ Energy from the Sun falls on the Earth surface at the rate of $1400\ \text{W/m}^
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1769,6 +1794,7 @@ The figure below depicts the voltage wave forms of binary input signals A and B 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1885,6 +1911,7 @@ Two electric charges, $+q$ at the origin O $(0,0)$ and $-2q$ at the point A $(6,
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -1929,6 +1956,7 @@ In the circuit shown, the Zener diode is an ideal one with breakdown voltage of 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2028,6 +2056,7 @@ In an accelerator the electrons are accelerated up to an energy of 50 MeV. The e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2166,6 +2195,7 @@ Two infinitely long straight parallel wires perpendicular to the plane of the pa
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2249,6 +2279,7 @@ Charge $q$ is uniformly distributed over the surface of a thin non-conducting an
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2293,6 +2324,7 @@ For a resistance $R$ and capacitance $C$ in series, the impedance is twice that 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2337,6 +2369,7 @@ In an experiment on photoelectric effect on a metal surface, one finds a stoppin
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2463,6 +2496,7 @@ Then
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2594,6 +2628,7 @@ A transparent and homogeneous sphere of glass of radius $r$ is immersed in water
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2638,6 +2673,7 @@ A certain substance, with a dielectric constant $k = 2.5$ and the dielectric str
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2737,6 +2773,7 @@ A uniform solid sphere of radius $R$ rolls without slipping on a rough horizonta
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2836,6 +2873,7 @@ The magnetic field $B$ produced by the current $i$ flowing through the sides of 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2880,6 +2918,7 @@ A linear positive charge distribution, with linear charge density $\lambda$ coul
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2924,6 +2963,7 @@ Imagine a situation, in which an infinite sheet with positive charge $+\sigma$ p
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -2965,6 +3005,7 @@ one can say that
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3011,6 +3052,7 @@ A typical network of resistances $R_1$ and $R_2$ shown below extends to infinity
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3060,6 +3102,7 @@ A cylindrical cavity of diameter $a$ exists inside a long solid cylinder of diam
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3113,6 +3156,7 @@ Statement (2): In equilibrium the energy stored in the spring is 0.039 J.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3161,6 +3205,7 @@ The electric flux through a certain area of a dielectric medium is $\Phi = 8.00\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3205,6 +3250,7 @@ A thin equi-convex lens of flint glass (refractive index $\mu_1$) is kept coaxia
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3249,6 +3295,7 @@ Two identical large thin metal plates carrying charges $+q_1$ and $+q_2$ ($q_1 >
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3293,6 +3340,7 @@ In a certain electrical network, the three nodes A, B and C are each at a potent
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3339,6 +3387,7 @@ A thin uniform metallic rod, of length $\ell = 1.0\ \text{m}$ and area of cross 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3385,6 +3434,7 @@ One end of a long and thin rope, stretched horizontally with a tension $T = 8\ \
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pulley (object)|Pulley]], [[Solenoid (object)|Solenoid]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3429,6 +3479,7 @@ Nuclei of a radioactive element A are being produced at a constant rate $\alpha$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3473,6 +3524,7 @@ In Young's double slit experiment, a fine beam of coherent monochromatic light o
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3522,6 +3574,7 @@ An insulated non-conducting solid sphere of radius $a$, carrying a positive char
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]], [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, c, d o c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3566,6 +3619,7 @@ A single electron orbits around a stationary nucleus of charge $+Ze$ in a hydrog
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]], [[Nucleus (object)|Nucleus]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3610,6 +3664,7 @@ One mole of an ideal monoatomic gas of molecular mass $M$ undergoes a cyclic pro
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3659,6 +3714,7 @@ Two ideal inductors $L_1 = L_2 = L$ and three identical resistors $R_1 = R_2 = R
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3703,6 +3759,7 @@ A particle of mass $m$ moves along the $x$ axis with its potential energy as $U(
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3747,6 +3804,7 @@ Two blocks A and B, of masses $M$ and $2M$, respectively, are connected by a mas
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.15](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 
@@ -3796,6 +3854,7 @@ A small block B of mass $m = 0.25\ \text{kg}$, lying on a frictionless horizonta
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.16](https://drive.google.com/file/d/1ObAVInZjXvdhGqKSO_Kx4B6ka6xfOfsz/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/16Ttj0dGGAb1aSIQzyYqGeFrZlye8wu_3/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1f5g6TKlFcLJUdFrK8EsDfkLKchpPibnT/view)
 
 

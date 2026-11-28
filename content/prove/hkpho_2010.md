@@ -26,6 +26,7 @@ An opened parachute of mass $1.0\ \mathrm{kg}$ is coming straight down from the 
 - **(E)** 99 N
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -65,6 +66,7 @@ The wind speed is $100\ \mathrm{km/h}$. Estimate the force of the wind on an adu
 - **(E)** 463 N
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Order-of-Magnitude Estimation]] ; [[Fluid Mechanics]]
 **Metodi:** [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
@@ -104,6 +106,7 @@ The first extra-solar system discovered in 1995 consists of a solar type star an
 - **(E)** 3.0
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Gravitation]] ; [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -143,6 +146,7 @@ Following MC3, find the orbital speed of the star around the center of mass of t
 - **(E)** 312 m/s
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Gravitation]] ; [[Astrophysics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Conservation of Momentum (metodo)|Conservation of Momentum]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -182,6 +186,7 @@ A small wooden sphere of density $0.8\ \mathrm{g/cm^3}$ is attached to the end o
 - **(E)** 8 s
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Oscillations & Waves]] ; [[Fluid Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -224,6 +229,7 @@ A U-tube of small and uniform cross section contains water of total length $4H$.
 - **(E)** $\sqrt{gH}$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Fluid Mechanics]] ; [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Bernoulli's Equation (metodo)|Bernoulli's Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -309,6 +315,7 @@ As shown, the left end of an upright U-shaped glass tube of uniform cross sectio
 - **(E)** $80^\circ\mathrm{C}$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -391,6 +398,7 @@ Following MC7, keep the temperature at $T_1$, fill in mercury in the amount of l
 - **(E)** 7.25 cm
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -430,6 +438,7 @@ As shown, two parallel plate capacitors are placed horizontally and connected to
 - **(E)** move counterclockwise
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Electrostatics]] ; [[Circuits]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -469,6 +478,7 @@ A $30\ \mu\mathrm{F}$ capacitor charged to $2.0\ \mathrm{kV}$ and a $60\ \mu\mat
 - **(E)** 0 mC
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Circuits]] ; [[Electrostatics]]
 **Metodi:** [[Conservation Laws (metodo)|Conservation Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -511,6 +521,7 @@ Two astronauts, $A$ and $B$, both with mass of $60\ \mathrm{kg}$, are moving alo
 - **(E)** 0
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -556,6 +567,7 @@ As shown, a narrow beam of light is incident onto a semi-circular glass cylinder
 - **(E)** $\dfrac{R^2}{R^2 - d^2}$
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Geometric Optics]]
 **Metodi:** [[Snell's Law (metodo)|Snell's Law]], [[Ray Tracing (metodo)|Ray Tracing]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -601,6 +613,7 @@ As shown, the circuit is made of 8 different resistors. It is found that when $R
 - **(E)** 1.5
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Circuits]]
 **Metodi:** [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -643,6 +656,7 @@ To reach the fire at the height of 30 meters, what should be the initial speed o
 - **(E)** 24 m/s
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -682,6 +696,7 @@ Following MC14, the area of the cross session of the water hose is $10\ \mathrm{
 - **(E)** 5 N
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Fluid Mechanics]] ; [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Continuity Equation (metodo)|Continuity Equation]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -721,6 +736,7 @@ Three point charges, each with charge $Q$, are placed on the apexes of an equila
 - **(E)** 12
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Electric Potential Method (metodo)|Electric Potential Method]], [[Superposition Principle (metodo)|Superposition Principle]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -794,6 +810,7 @@ As shown, the electric current in a straight wire is increasing with time. The d
 - **(E)** $bcad$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Electromagnetic Induction]]
 **Metodi:** [[Lenz's Law (metodo)|Lenz's Law]], [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -870,6 +887,7 @@ A cubic block of mass $m$ and side length $b$ is placed on a smooth floor. A smo
 - **(E)** $0$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Conservation of Energy]] ; [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -912,6 +930,7 @@ In a traffic accident, a taxi runs into a bus initially at rest. The two vehicle
 - **(E)** 0
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1IEHcKQUKdIv-BXw8-24-qrEpFkryF07s/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/3190a5f709e1daed4f3c720ca8e0475f.pdf)
 **Topic:** [[Conservation of Momentum]] ; [[Conservation of Energy]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]

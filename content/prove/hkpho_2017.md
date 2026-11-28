@@ -26,6 +26,7 @@ The orbital period of the Moon around the Earth is 27.3 days. The orbital period
 - **(E)** 29.5 days
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Astrophysics]]
 **Metodi:** [[Kepler's Laws (metodo)|Kepler's Laws]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -69,6 +70,7 @@ A circular hole with radius $R/2$ is carved from a uniform circular disk of radi
 - **(E)** $2R/13$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -112,6 +114,7 @@ A seconds pendulum clock loses 20 seconds a day at place A but gains 20 seconds 
 - **(E)** $8647 : 8639$
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -155,6 +158,7 @@ A loop of chain of mass $M$ and length (circumference) $L$ rests on the slanted 
 - **(E)** None of the above.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -200,6 +204,7 @@ Particle 1 of mass $m_1$ takes time $t_1$ to slide down from rest on a chord sta
 - **(E)** Depends on the relative values of the masses.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -243,6 +248,7 @@ A satellite is orbiting around the Earth on a circular orbit at velocity $v$. It
 - **(E)** an oscillating orbit about a circular trajectory
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -286,6 +292,7 @@ A spacecraft moving with initial velocity $u$ approaches Jupiter (which moves wi
 - **(E)** $\sqrt{u^2 + 4U^2 + 4uU\cos\phi}$
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Gravitation]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -329,6 +336,7 @@ A large piece of granite is put on board a boat, which floats in a swimming pool
 - **(E)** Cannot be determined without the exact values of the densities of granite and water.
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -372,6 +380,7 @@ Consider a ship of mass $M$ and volume $V$ floating in water with density $\rho$
 - **(E)** $\sqrt{\rho V M} - M$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -417,6 +426,7 @@ A chain, of mass per unit length $\mu$, is hung vertically by an upward pull $P$
 - **(E)** $\ddot{l} = \dfrac{P}{2\mu l} - \dfrac{2v^2}{l} - g$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -462,6 +472,7 @@ A man with a ball of mass $m$ on his hand is sitting on the basket hung by a hot
 - **(E)** $\dfrac{M+m}{8}g^2 t^2$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -507,6 +518,7 @@ Three blocks with masses 10 kg, 5 kg and 1 kg respectively are sitting on the fr
 - **(E)** $55.5\ \text{m s}^{-1}$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -677,6 +689,7 @@ A uniform thin rod with mass $M$ and length $L$ is initially held at an angle $\
 - **(E)** $\cos^{-1}\left(\dfrac{3}{2}\sin\theta_0\right)$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Rotational Dynamics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -720,6 +733,7 @@ The Grand Coulee Dam is 1270 m long and 170 m high. The electrical power output 
 - **(E)** $1.3 \times 10^6\ \text{m}^3$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -796,6 +810,7 @@ A mass $m$ is attached to a spring and allowed to oscillate. The velocity of the
 - **(E)** $25\ \text{cm s}^{-2}$
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Experimental Data Analysis (metodo)|Experimental Data Analysis]]
@@ -839,6 +854,7 @@ An object is released from rest at time $t = 0$ at a height of $h$. Suppose its 
 - **(E)** $\infty$
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -888,6 +904,7 @@ Find the minimum value of $v_B$ so that particle B can hit particle A with certa
 - **(E)** $-v_A\dfrac{mg}{qE_0}\cos\left(\theta_A + \tan^{-1}\dfrac{d_A}{d_B}\right)$
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -937,6 +954,7 @@ With the above minimum speed and angle, what is the time at which particle B wil
 - **(E)** $-\dfrac{\sqrt{d_A^2 + d_B^2}}{\omega d_A}\cos\left(\theta_A + \tan^{-1}\dfrac{d_A}{d_B}\right)$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1lJRlivt02ec5BcHOt8SQAsZcMb0mJ71j/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/869aa411bb7e960388a02ceddfb9c927.pdf)
 
 **Topic:** [[Electromagnetism]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]

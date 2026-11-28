@@ -31,6 +31,7 @@ For the following multiple choice questions, assume the acceleration due to grav
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **b**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -71,6 +72,7 @@ Per le seguenti domande a scelta multipla, supponiamo l'accelerazione dovuta all
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **b**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -109,6 +111,7 @@ Per le seguenti domande a scelta multipla, supponiamo l'accelerazione dovuta all
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **d**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -185,6 +188,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che la sua 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **a**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -223,6 +227,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che la sua 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **b**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -271,6 +276,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che la sua 
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **B**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -319,6 +325,7 @@ Supponiamo che la tartaruga si muova solo in direzione orizzontale e che la sua 
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **c**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -363,6 +370,7 @@ Assuming $G$, $M$ and $m$ are constant, what combination of variables will give 
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1VepPZxRwi_UPzPzH3SjRu7MKHd9Cphrj/view)
+**Risposta:** **d**
 
 
 <div class="qlang-split" data-lang="it"></div>

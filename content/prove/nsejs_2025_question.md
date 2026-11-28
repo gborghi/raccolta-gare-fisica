@@ -27,6 +27,7 @@ Which National Park derives its name from the abundance of Red Silk Cotton Trees
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -66,6 +67,7 @@ Some algae live as endophytes in sea-weeds. Which of the following alga is endop
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -105,6 +107,7 @@ St. Anthony's Fire disease is caused by consumption of infected grains of rye. W
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -150,6 +153,7 @@ Code:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -195,6 +199,7 @@ Who among the following is the launching leader of the Human Genome Project?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -234,6 +239,7 @@ Which of the following is often referred to as the Old Man of the Jungle?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -278,6 +284,7 @@ In the following experimental set-up, a twig of a succulent plant (*Crassula*) w
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -331,6 +338,7 @@ Choose the option showing correct matches:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -379,6 +387,7 @@ Singly or in combination with other nucleotides, which of the following produce 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -428,6 +437,7 @@ Choose the option showing the correct matches:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -477,6 +487,7 @@ In the animal Kingdom some examples of structures (internal or external) with si
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -523,6 +534,7 @@ Choose the correct option showing their diagnostic characteristic of scales:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -569,6 +581,7 @@ Which of the following is not only the most abundant biopolymer on earth but a N
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -608,6 +621,7 @@ The mathematical relationship called 'Fibonacci Series' is commonly observed in 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -647,6 +661,7 @@ Santalin, Red Brasilin and Haematoxylin dyes are naturally found in:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -703,6 +718,7 @@ Make the correct matches of the characteristics [Q to U] with the horizons [i to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -759,6 +775,7 @@ A mixture of hydrogen and chlorine kept in a closed flask at a constant temperat
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -798,6 +815,7 @@ A research scholar requires 50 mL aqueous NaNO₂ solution containing 70.0 mg Na
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -837,6 +855,7 @@ A sample of crystalline soda (A) with a mass of 1,287 g was allowed to react wit
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -880,6 +899,7 @@ Which of the following ammonium salt, release SO₃ gas on thermal decomposition
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -923,6 +943,7 @@ Which of the following group contains solid compounds at 10°C?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -962,6 +983,7 @@ How many 1°-amine are possible for C₃H₉N?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1006,6 +1028,7 @@ For the compound given below, the correct increasing order of C–H bond strengt
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1054,6 +1077,7 @@ The increasing order of C–O bond length is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1102,6 +1126,7 @@ The correct order of the bond energy of different C–H bonds in the given compo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1153,6 +1178,7 @@ The value of $x$ is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1199,6 +1225,7 @@ If 1 mL of water contains 20 drops, the number of water molecules, in each drop 
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1238,6 +1265,7 @@ In which of the below given sets, all types of bonds (ionic, covalent and coordi
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1277,6 +1305,7 @@ Which of the following C–H bonds have lowest bond dissociation energy?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1316,6 +1345,7 @@ The total number of lone pair of electron in $\text{I}_3^-$ is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1360,6 +1390,7 @@ The correct order of abstraction of hydrogen from the below given compound when 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1404,6 +1435,7 @@ Which of the following will form foam in water containing Ca²⁺ and Mg²⁺ io
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1443,6 +1475,7 @@ A student, intending to catch a bus on the bus stand, finds that the bus starts 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1482,6 +1515,7 @@ A block of mass 2.0 kg is suspended from the ceiling by a massless string. The s
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1521,6 +1555,7 @@ Having been paddled continuously on a horizontal road, the speed of a bicycle is
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wheel (object)|Wheel]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1641,6 +1676,7 @@ The correct option is
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1761,6 +1797,7 @@ A certain water pump rated 500 W lifts water from ground level to a height $h = 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1800,6 +1837,7 @@ An electric kettle consists of two filaments $F_1$ and $F_2$ of different resist
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1844,6 +1882,7 @@ Two filament bulbs $B_1$ (100 W, 220 V) and $B_2$ (60 W, 220 V) are connected in
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1888,6 +1927,7 @@ The volume of water spilled out of a completely filled cubic container of side 4
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -1927,6 +1967,7 @@ Two athletes, A and B, run in the ground on an oval track of length $L$ at $8.0\
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2037,6 +2078,7 @@ You may conclude that
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Ball (object)|Ball]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2147,6 +2189,7 @@ A stone is thrown vertically down into a well, the splash is heard after a time 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2191,6 +2234,7 @@ A beam of light is incident parallel to principal axis on a convex lens (L) of f
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2235,6 +2279,7 @@ A 80 kg man skating with a speed of 10 m/s on a smooth horizontal surface collid
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2327,6 +2372,7 @@ Two cylindrical vessels $V_1$ and $V_2$ are placed on the same horizontal level.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2419,6 +2465,7 @@ Two vertical object pins are located on the principal axis of a thin lens at dis
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2458,6 +2505,7 @@ A steam boat goes across a lake up to a distance of 1200 m and comes back. There
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2499,6 +2547,7 @@ Fine structure of striated muscle fibres has been elucidated with the help of el
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2540,6 +2589,7 @@ The autonomic nervous system is divided into two parts- [A] Sympathetic and [B] 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2579,6 +2629,7 @@ Study the following statements regarding Haemophilia and choose the incorrect op
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2618,6 +2669,7 @@ Which of the following trees does/do not show cheiropterophily?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2657,6 +2709,7 @@ The pair(s) of elements which has/have equal number of electrons in the outer mo
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2696,6 +2749,7 @@ The correct statement(s) is/are
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2735,6 +2789,7 @@ Considering the H-spectrum series, select the correctly matched pair(s)
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2779,6 +2834,7 @@ Which of the following acids are stronger than benzoic acid?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2823,6 +2879,7 @@ A trolley of mass 240 kg is initially at rest on the frictionless horizontal str
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2867,6 +2924,7 @@ In an experiment performed using a cloud chamber (a device that can show the tra
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -2975,6 +3033,7 @@ A homogeneous column of water $\left(\dfrac{\mu_w}{\mu_a} = \dfrac{4}{3}\right)$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 
@@ -3083,6 +3142,7 @@ Several resistances of $2\,\Omega$ and $3\,\Omega$ are used to form a typical el
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1MaFrvWfQDNb87WUcYZQ1WJF6h6T2Yha7/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1QiLqMdkQqMWGrn9vwkEwqdqmGZ8oSe8B/view)
 
 

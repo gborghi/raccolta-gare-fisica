@@ -67,6 +67,7 @@ A heavy ball is hung with a string from the ceiling. Another string is attached 
 - **(E)** If the lower string is pulled by a slowly increasing force, none of the string will eventually break.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Impulse-Momentum Theorem (metodo)|Impulse-Momentum Theorem]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -108,6 +109,7 @@ Which of the following statements is true in describing two satellites orbiting 
 - **(E)** The gravitational acceleration measured inside the satellites could be different.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -147,6 +149,7 @@ A roller-coaster cart full of water is moving at a constant speed along a horizo
 - **(E)** The cart's speed does not change.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -188,6 +191,7 @@ A cylinder half-filled with water is hung from the ceiling by a long cable and s
 ![[HKPhO_2020_p5_f5.png]]
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -236,6 +240,7 @@ Consider the one-dimensional collision of two objects $A$ and $B$ with masses $m
 - **(E)** II, III and IV only
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -284,6 +289,7 @@ A right-angled plate with equal length on both sides is placed horizontally on a
 - **(E)** 0.312
 
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -327,6 +333,7 @@ A trolley with mass $m$ moves along the horizontal track at speed $v$. The track
 - **(E)** $\sqrt{2mgH}$
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -370,6 +377,7 @@ Two highways intersect at right angles as shown in the figure. At the instant sh
 - **(E)** 4 km
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -446,6 +454,7 @@ As shown in the figure, a block of mass $m_1$ is at rest on a long frictionless 
 - **(E)** $3m_1$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Conservation of Momentum]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -522,6 +531,7 @@ The trajectory of a toy cannon is shown in the figure below. Assuming that the a
 - **(E)** $75°$
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -563,6 +573,7 @@ Following the previous question, what is the initial speed of the cannon?
 - **(E)** 3.13 m/s
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **E** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -604,6 +615,7 @@ $2020$ point particles are equally spaced on a circle with radius $1~\text{m}$. 
 - **(E)** $\dfrac{1}{\sqrt{2}}$
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Vector Decomposition (metodo)|Vector Decomposition]], [[Symmetry Argument (metodo)|Symmetry Argument]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -645,6 +657,7 @@ A truck is travelling on a straight road under a constant acceleration of $4.0~\
 - **(E)** 4.6 Hz
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -684,6 +697,7 @@ Following the previous question. When the pendulum is at equilibrium, what is it
 - **(E)** 43°
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **C** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Vector Decomposition (metodo)|Vector Decomposition]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -723,6 +737,7 @@ Consider two concentric uniform thin shells. The inner shell has radius $R_1$ an
 - **(E)** $-\dfrac{GM_1 m}{r} - \dfrac{GM_2 m}{R_2}$
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
@@ -768,6 +783,7 @@ The mass of a moon is $7.35 \times 10^{22}~\text{kg}$. The mass of the parent pl
 - **(E)** 276,000 km
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Gravitation]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Kepler's Laws (metodo)|Kepler's Laws]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -815,6 +831,7 @@ An object of mass $5.00~\text{kg}$ is initially at a height of $h$ above a $10.0
 - **(E)** 66 cm
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Hooke's Law (metodo)|Hooke's Law]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -879,6 +896,7 @@ A $2.0$-m long ladder leans against a smooth wall, making an angle of $\theta$ w
 - **(E)** 79°
 
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Rigid Body Statics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -943,6 +961,7 @@ The tip of an iceberg has a volume of $1.5 \times 10^6~\text{m}^3$ above the sea
 - **(E)** $0.18 \times 10^6~\text{m}^3$
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **B** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
@@ -1068,6 +1087,7 @@ A block of mass $m$ is hung from the system of massless springs with force const
 - **(E)** $\dfrac{3}{2}\dfrac{mg}{k}$
 
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **A** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
@@ -1115,6 +1135,7 @@ Which of the following plots correspond to the power of the motor?
 - **(E)** Plot E
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
+**Risposta:** **D** · [Soluzioni (PDF)](https://www.hkage.edu.hk/uploads/file/202205/e1bccac3be250c729f704c960ff9b442.pdf)
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]

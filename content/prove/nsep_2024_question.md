@@ -27,6 +27,7 @@ In the Bohr model of hydrogen atom, the force between the nucleus and the electr
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Electron (object)|Electron]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -71,6 +72,7 @@ An infinite number of conducting rings having increasing radii $r_0, r_1, r_2, r
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -115,6 +117,7 @@ One mole of an ideal monoatomic gas, initially at temperature $T$, is heated in 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a o b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -154,6 +157,7 @@ A spring is compressed under the action of a constant force $F$. The compression
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -198,6 +202,7 @@ Two small charged balls are suspended from a common point at the ceiling by two 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -242,6 +247,7 @@ An air filled parallel plate capacitor, with plate area $A$ and plate separation
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -321,6 +327,7 @@ A small ball of mass $m$ is attached to one end of a massless un-stretchable str
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -400,6 +407,7 @@ An illuminated point object is placed on the principal axis, in front of an equi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]], [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -444,6 +452,7 @@ A ball is kicked horizontally from the top C of a hemispherical rock ACB of radi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -557,6 +566,7 @@ The ratio of lengths, radii and Young's moduli of steel to brass wires in the fi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -709,6 +719,7 @@ The fuse, in the upper branch of the circuit shown, is an ideal 4.0 A fuse. The 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Switch (object)|Switch]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -758,6 +769,7 @@ The bent wire PQR shown in the figure lies in a uniform magnetic field $\vec{B} 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -802,6 +814,7 @@ A charged spherical capacitor consists of two concentric spherical shells of rad
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -841,6 +854,7 @@ Two stars of masses $M_1 = M_S$ and $M_2 = 8 M_S$ (where $M_S$ = mass of the Sun
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -880,6 +894,7 @@ The $Q$ value of $\alpha$-decay of an ordinary Radium nucleus $^{226}$Ra (mass 1
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -919,6 +934,7 @@ A listener at rest (with respect to the air and the ground) hears a sound of fre
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -958,6 +974,7 @@ A uniform rod of length $\ell$ swings from a pivot as a physical pendulum. The p
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -997,6 +1014,7 @@ The number density of conduction electrons in pure silicon at room temperature i
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Electron (object)|Electron]], [[Atom (object)|Atom]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1036,6 +1054,7 @@ A soap bubble 10 cm in radius, with a film thickness of $\dfrac{10}{3} \times 10
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Bubble (object)|Bubble]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1150,6 +1169,7 @@ Statement 2: Maximum power that can be dissipated is 24 watt.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1264,6 +1284,7 @@ Water is filled in a vertical cylinder up to a certain height $h$. The cylinder 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1308,6 +1329,7 @@ A uniformly charged non-conducting sphere with its center at C carries positive 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1352,6 +1374,7 @@ A cylindrical tank with base area $A = 0.05$ m$^2$ is filled with water up to a 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1391,6 +1414,7 @@ OABC is a regular tetrahedron, each side of which is made of uniform wire of res
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1467,6 +1491,7 @@ A box weighing $W$ is placed on a rough horizontal floor. The coefficient of sta
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1538,6 +1563,7 @@ The external wall of a house consists of a layer of white pine of thickness $d_{
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1649,6 +1675,7 @@ Statement 2: Work done by the force to bring the box from A to B is 2352 J.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c o d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1799,6 +1826,7 @@ An amount of heat equal to 10.61 J is given to an ideal gas at constant pressure
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1893,6 +1921,7 @@ A ball is projected from point O on the ground with a certain velocity $\vec{u}$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]], [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -1997,6 +2026,7 @@ A flexible chain, of length $L$ and uniform mass per unit length $\lambda$, slid
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2041,6 +2071,7 @@ A Keplerian telescope is adjusted in its normal setting for parallel rays. Mount
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2129,6 +2160,7 @@ There are two given physical quantities $A = \dfrac{F}{\rho v^2 D}$ and $B = \df
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2168,6 +2200,7 @@ A uniform inextensible string of length $L$ and mass $M$ is suspended vertically
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2207,6 +2240,7 @@ A radioactive carbon nucleus decays according to $^{11}C \longrightarrow {}^{11}
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2246,6 +2280,7 @@ Two transverse harmonic waves are travelling on a stretched string described by 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2285,6 +2320,7 @@ A perfectly reflecting solar sail, in the shape of a thin circular disc of radiu
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Disk (object)|Disk]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2324,6 +2360,7 @@ The electrostatic potential energy $U$ is stored within the volume of a non-cond
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2363,6 +2400,7 @@ A long straight vertical wire of circular cross section of radius $R$ contains $
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2402,6 +2440,7 @@ In Young's double slit experiment, a bright fringe is observed at $y = 1.5$ cm f
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Slit (object)|Slit]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2441,6 +2480,7 @@ An illuminated point object is placed in front of an equi-convex lens of refract
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2480,6 +2520,7 @@ A paramagnetic gas at room temperature 27 °C is placed in an external uniform m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Atom (object)|Atom]], [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2519,6 +2560,7 @@ A glass capillary with inner diameter of 0.40 mm is vertically submerged in wate
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2593,6 +2635,7 @@ The container A in the figure holds an ideal gas at a pressure of $5.0 \times 10
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]], [[Gas (object)|Gas]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2703,6 +2746,7 @@ A thin plastic disc, which is a quarter of a circle of radius $R = 0.6$ m, lies 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2843,6 +2887,7 @@ The charge on a small point object at A produces an electric potential $V = 3$ v
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -2954,6 +2999,7 @@ An electric circuit consists of a battery of emf $E$, an inductance $L$ and a re
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Inductor (object)|Inductor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3000,6 +3046,7 @@ The Earth is revolving around the Sun (mass $M$) in a circular orbit of radius $
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3044,6 +3091,7 @@ An optical fibre consists of a glass core (refractive index $n_1$) surrounded by
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.11](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3088,6 +3136,7 @@ A series LCR circuit fed with AC has resonant angular frequency of $\omega = 2.0
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3127,6 +3176,7 @@ A long straight wire, having a radius greater than 4.0 mm, carries a current tha
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, b, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3171,6 +3221,7 @@ In the given combination of capacitors $C_1 = 4\ \mu$F, $C_2 = 2\ \mu$F, $C_3 = 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3215,6 +3266,7 @@ One mole of an ideal monoatomic gas, initially at temperature $T$, is compressed
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Piston (object)|Piston]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3306,6 +3358,7 @@ A solid ball of mass $M$ and radius $R$ (see figure) is lying on a horizontal ta
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3397,6 +3450,7 @@ According to Bohr theory, in the ground state of hydrogen atom, an electron revo
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, b, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3436,6 +3490,7 @@ A body of mass $m = 0.25$ kg is moving along $x$ axis under the action of a cons
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3508,6 +3563,7 @@ A uniform rod OA of length $L$ is freely pivoted at one end O. Let C be the midp
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **b, c** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 
@@ -3580,6 +3636,7 @@ A boy stands on a stationary ice boat on a frictionless horizontal flat iceberg.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.13](https://drive.google.com/file/d/139gpOf-0CPzL--V4WXPVuqppCetoyAVZ/view)
+**Risposta:** **a, c, d** · [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1BxjJTWOxVfS5Aq5pMVXoHdsahhlV8sdg/view)
 
 

@@ -236,6 +236,7 @@ find the value of the exponent n.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnet (object)|Magnet]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **4**
 
 
 <div class="qlang-split" data-lang="it"></div>

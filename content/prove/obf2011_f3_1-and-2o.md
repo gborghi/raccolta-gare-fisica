@@ -632,6 +632,7 @@ quantidade de calor deixa ou passa para a água através das paredes do tanque.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1bpoOWh73CeFIRdcVnNyhQepC0mxfWFXe/view)
+**Risposta:** **9/23 cm/h** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

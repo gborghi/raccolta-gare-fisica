@@ -187,6 +187,7 @@ gravitacional na superfície do Sol é maior que o campo gravitacional na superf
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
+**Risposta:** **32**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -611,6 +612,7 @@ depressão, uma sensação que seu peso triplicou.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1KFXU-4F4wYymHFfcfLKeO32PBZC8cwrl/view)
+**Risposta:** **40 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>

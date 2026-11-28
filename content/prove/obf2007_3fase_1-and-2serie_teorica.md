@@ -133,6 +133,7 @@ Um projétil é disparado obliquamente com uma velocidade $v_0$ tal que ele pass
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1viPNOlVvdg1DoO4zGJsHdy54csqzr2ze/view)
+**Risposta:** **(v_0^2/g)\sqrt{1-4gh/v_0^2}** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

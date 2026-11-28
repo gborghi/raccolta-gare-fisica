@@ -159,6 +159,7 @@ rendimento de cada turbina dessa central hidrelétrica.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1r20kP0mMyEHWinj96iPgffAXNePIxcsg/view)
+**Risposta:** **90%** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -298,6 +299,7 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1r20kP0mMyEHWinj96iPgffAXNePIxcsg/view)
+**Risposta:** **1,15 W** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

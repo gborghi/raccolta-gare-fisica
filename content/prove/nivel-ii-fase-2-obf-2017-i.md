@@ -153,6 +153,7 @@ deslocamento, em centímetros, sofrido pelo êmbolo do freio. Desprezar atritos.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Piston (object)|Piston]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **0,5 cm** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -268,6 +269,7 @@ a distância, em segundo-luz, entre a Terra e a Lua.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **1,3 segundo-luz** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -539,6 +541,7 @@ barco (Vb).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1G_1aeafqqAveYGinZ6X4PekF9eZOPf_u/view)
+**Risposta:** **2,5 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

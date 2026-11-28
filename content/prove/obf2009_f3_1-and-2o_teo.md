@@ -93,6 +93,7 @@ O planeta Saturno possui uma grande lua chamada Titã. Titã possui uma massa de
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Risposta:** **333/19** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -401,6 +402,7 @@ Dois satélites de massa $m$ se movem em uma mesma órbita circular de raio $r$ 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Satellite (object)|Satellite]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ZBT6wUG5iSrTRUbr6qOCF4FWkg_Cbd-0/view)
+**Risposta:** **2π\sqrt{4r^3/[G(4M+m)]}** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

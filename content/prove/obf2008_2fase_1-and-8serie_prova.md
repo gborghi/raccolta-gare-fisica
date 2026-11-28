@@ -34,6 +34,7 @@ consome. Qual é essa temperatura em graus Celsius?
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **232,8 °C** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -668,6 +669,7 @@ seu movimento logo após o salto do garoto?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **23 m/s, mesmo sentido** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1008,6 +1010,7 @@ Fig.10
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/132QifFWOaiSJYs8s2mdCpRdueexq4b20/view)
+**Risposta:** **0,5 cm/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

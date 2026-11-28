@@ -25,6 +25,7 @@ A massa de um sólido cúbico homogêneo, de aresta $1\ \text{m}$, é distribuí
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **1,25 kg** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -222,6 +223,7 @@ Em trabalhos científicos, a física utiliza unidades do Sistema Internacional b
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **4,66 J/B** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -369,6 +371,7 @@ O campo gravitacional de um corpo celeste é a região do espaço que o circunda
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1xDaG1US7R_BRbiUxQagmqyXVvjGwkzd9/view)
+**Risposta:** **60 m** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

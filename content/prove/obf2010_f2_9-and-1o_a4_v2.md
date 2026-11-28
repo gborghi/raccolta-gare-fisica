@@ -336,6 +336,7 @@ Um corpo tem um peso de 100 N na superfície da Terra. Qual é o peso equivalent
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
+**Risposta:** **25 N** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -963,6 +964,7 @@ Dois blocos são posicionados sobre uma superfície horizontal e sem atrito e co
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1kjmvESvnv2vZPDGXhNyVy0782kCpLlJZ/view)
+**Risposta:** **3,0 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

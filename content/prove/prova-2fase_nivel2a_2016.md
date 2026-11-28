@@ -153,6 +153,7 @@ cúbicas, o volume de uma piscina com capacidade máxima de 27.000 litros.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Risposta:** **125** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -387,6 +388,7 @@ PARTE II – QUESTÕES DE RESPOSTA ABERTA
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Risposta:** **5 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -499,6 +501,7 @@ tempo $t$, o comprimento do segundo veículo.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1tHpc5GtBBzyO1JnmNj--SLcUkHDefZJF/view)
+**Risposta:** **5vt/2** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -32,6 +32,7 @@ em horas, o tempo gasto entre as duas cidades.
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1qnsOnB1K9vKklFNaMjATB26asLx-Stxb/view)
+**Risposta:** **3 h** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -110,6 +111,7 @@ Densidade da água líquida $\rho = 1{,}00\ \text{g/cm}^3$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1qnsOnB1K9vKklFNaMjATB26asLx-Stxb/view)
+**Risposta:** **5** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -339,6 +341,7 @@ do segundo veículo.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1qnsOnB1K9vKklFNaMjATB26asLx-Stxb/view)
+**Risposta:** **(5/2)vt** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -389,6 +392,7 @@ Compressão
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1qnsOnB1K9vKklFNaMjATB26asLx-Stxb/view)
+**Risposta:** **300 J** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -455,6 +459,7 @@ determine, em Alnas cúbicas, o volume de uma piscina com capacidade máxima de
 **Competenze:** [[Unit Conversion (competenza)|Unit Conversion]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1qnsOnB1K9vKklFNaMjATB26asLx-Stxb/view)
+**Risposta:** **125** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -512,6 +517,7 @@ inicial do atleta (em m/s) para que ele atinja essa altura.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1qnsOnB1K9vKklFNaMjATB26asLx-Stxb/view)
+**Risposta:** **5 m/s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

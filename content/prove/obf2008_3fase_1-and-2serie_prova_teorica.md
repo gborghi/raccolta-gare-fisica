@@ -439,6 +439,7 @@ sua trajetória? Despreze o atrito e a resistência do ar.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rod (object)|Rod]], [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **(2π/5) s** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -496,6 +497,7 @@ determine $p$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **10 cm** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -554,6 +556,7 @@ tronco.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **21 m** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -617,6 +620,7 @@ capacidade térmica da garrafa.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Calorimeter (object)|Calorimeter]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1rMszrxJOhlS3L_ptbphtf5gYv1jot69K/view)
+**Risposta:** **50 °C** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

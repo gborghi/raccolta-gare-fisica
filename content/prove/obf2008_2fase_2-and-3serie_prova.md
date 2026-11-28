@@ -26,6 +26,7 @@ tags:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **1,05 ρ_água** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -155,6 +156,7 @@ Fig. 2
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **23 m/s, mesmo sentido** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -235,6 +237,7 @@ Fig. 3
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **6,4 N** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -438,6 +441,7 @@ Fig. 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **38,4 L** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -475,6 +479,7 @@ Fig. 5
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Lens (object)|Lens]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **25 cm** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -655,6 +660,7 @@ Fig.8
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1ODPI2pz0KoQlmNRBJ_9wTSTqFT9bfISa/view)
+**Risposta:** **(q^2/(4πε_0 d))(4+√2)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

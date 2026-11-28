@@ -204,6 +204,7 @@ Water has a density of 1.00 g/mL; the density of air is negligible, as are surfa
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1k4DPOOrds9haH9csM49w2HGJD7Z7hSn7/view)
+**Risposta:** **0.77 g/mL**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -864,6 +864,7 @@ $\rho1$ e $\rho2$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **(P1 ρ2 − P2 ρ1)/(P1 − P2)** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -1261,6 +1262,7 @@ dos líquidos B e C.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1XvYhi1d6obAXzTCJr2ZAizIq0EKuUifx/view)
+**Risposta:** **8 °C** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

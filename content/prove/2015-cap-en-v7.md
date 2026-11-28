@@ -1185,6 +1185,7 @@ An astronaut on a spacewalk loses her grip on a circular garter spring (pictured
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1i1Wm-afXgIe86OCVAjpYX8itQpVKf6m3/view)
+**Risposta:** **2525 N/m** · *risposta dedotta, non ufficiale*
 
 
 <div class="qlang-split" data-lang="it"></div>

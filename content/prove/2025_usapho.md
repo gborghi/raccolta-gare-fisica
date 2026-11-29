@@ -41,6 +41,7 @@ d. Shaking requires energy, which we can crudely model as the rotational energy 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) a = ARω²√(A² sen⁴(ωt) + cos²(ωt)) · b) ω² ∼ σ/(ρr²R) · c) n = −1/6 · d) l'asciugatura all'aria conviene solo per M ≳ 3 × 10¹⁸ kg (massa da asteroide): in pratica per nessun mammifero**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -103,6 +104,7 @@ g. Find the value of $n$. Assume for simplicity that the total energies of the b
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Star (object)|Star]], [[Black Hole (object)|Black Hole]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) R (ogni punto descrive una circonferenza di raggio R, traslata rispetto all'orbita) · b) g_T ≈ 2GMr/R³ · c) R = r(2M/m)^(1/3) ≈ 9 × 10¹⁰ m, R/R_s ≈ 30 · d) 0.5 · e) v_f = (2M/m)^(1/6)√(Gm/r) ≈ 5 × 10⁶ m/s · f) T_f = 2π√(a³/(GM)) = 2π√(r³/(2Gm))·√(M/m) ≈ 7 × 10⁶ s ≈ 80 giorni · g) n = 5/3**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -162,6 +164,7 @@ e. Estimate the numeric value of the maximum magnetic field that can be achieved
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) P = B²/(2µ₀) · b) B ≤ √((π/2)(t/a)σµ₀) · c) B ≈ 2.2 T · d) B² ≤ (π/2)σµ₀ ln(b/a) · e) B ≈ 23.3 T**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -214,6 +217,7 @@ c. Now there are two ants on the disk! The second ant (also of mass $m$) starts 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) v/2 · b) v′ = v/4 (con ω_d = −v/R, ω_cm = v/(2R); la soluzione ufficiale scrive R/4 per refuso) · c) solo θ = 0**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -270,6 +274,7 @@ d. If the plane travels slower without changing direction, its sonic boom could 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) un cono di semiapertura θ con sen θ = 1/M · b) per la legge di Snell sen θ(z)/c(z) = 1/v: il fronte si incurva, meno ripido vicino al suolo · c) M = [(1 − βH/T₀)(1 − α²t²T₀/h²)]^(−1/2) ≈ (1 + βH/(2T₀))(1 + α²t²T₀/(2h²)) · d) M_max = c(0)/c(H) = √(T₀/(T₀ − βH)) (con β = 6.5 K/km, H = 11 km, T₀ = 300 K: ≈ 1.146)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -344,6 +349,7 @@ e. The uncertainty principle states $\Delta x\,\Delta p \geq \dfrac{\hbar}{2}$. 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Y59OHIDkv_paFc_wJTOWOSFG_SwqBSFl/view)
+**Risposta:** **a) i) mλ/2 = L · ii) ω_m = mπc/L · iii) Δω = πc/L · b) i) E_after(t) = E₀ Σ cos((ω₀ + kΔω)t), k da −(N − 1)/2 a (N − 1)/2 · ii) f(ω₀, t) = cos(ω₀t) · c) N · d) i) I_after(t) = γE₀² cos²(ω₀t)·[sen(NΔωt/2)/sen(Δωt/2)]² · ii) I_max = γN²E₀², per t = 2πm/Δω · e) ΔtΔω ≥ 1; qui la banda è NΔω e la durata dell'impulso t ∼ 1/(NΔω), in accordo con il principio di indeterminazione**
 
 
 <div class="qlang-split" data-lang="it"></div>

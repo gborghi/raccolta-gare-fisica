@@ -67,6 +67,7 @@ atmospheric pressure.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **i) p = p₀ exp(−µ|ΔH_lg|/(RT)) · ii) la pressione di vapore cresce del 21 % circa (|ΔH_lg| ≈ 2503 kJ/kg) · iii) V_l − V_s ≈ −9.2 × 10⁻⁵ m³/kg (|ΔH_sl| ≈ 325 kJ/kg)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -239,6 +240,7 @@ system is stable?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Battery (object)|Battery]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **i) V ≈ 20 mV, I ≈ 15.3 mA · ii) t₁ = LI₁/ℰ = 4 × 10⁻⁸ s · iii) t₂ + t₃ ≈ 4.2 × 10⁻⁸ s · iv) oscillazione a dente di sega tra 1 mA e 21 mA (ampiezza 10 mA attorno a 11 mA), periodo T = 2t₁ = 8 × 10⁻⁸ s · v) quattro regimi: corrente costante 21 mA (ℰ sotto il primo picco, 50 mV); media 11 mA (tra i due picchi); 1 mA (tra il secondo picco e 500 mV); oltre 500 mV la corrente non è definita · vi) V₀ ≈ 125 mV, I₀ ≈ 11.9 mA, R_d ≈ −7.1 Ω · vii) L < |R_d| r C ≈ 0.43 nH**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -397,6 +399,7 @@ mass off the ground. You may neglect the effect of turbulence on droneʼs thrust
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **i) µ = tg α ≈ 0.659 · ii) M = 0.796 m ≈ 0.796 kg · iii) ρ(z) = ρ₀(1 − gz/(c_pT₀))^(1/(γ − 1)) · iv) z_max = (c_pT₀/g)(1 − 1.5^(−3(γ − 1))) ≈ 11.3 km**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -548,6 +551,7 @@ $p$ (Pa)
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1c9OvO2VIlKW1gL5rccu4M_yhScMQQQdQ/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) la frequenza cresce con il volume d'acqua V: da 144 Hz (V = 0) a 520 Hz (V = 930 ml) · ii) f = (1/2π)√(γRTA²/(µv(V₀ − V))), cioè f ∝ 1/√(V₀ − V) · iii) T² lineare in V: T² = 48 (ms)² − V · 48 (ms)²/l**
 
 
 <div class="qlang-split" data-lang="it"></div>

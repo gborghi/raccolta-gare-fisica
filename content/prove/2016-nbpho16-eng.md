@@ -57,6 +57,7 @@ t (s)
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **h ≈ 14 m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -131,6 +132,7 @@ is painted.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) F_a = P/c · ii) F_b = (1 + r)P/c · iii) F_c = 8Pr/(c(1 + r)²)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -214,6 +216,7 @@ modulus of steel is constant in temperature.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rope/String (object)|Rope/String]], [[Pipe/Tube (object)|Pipe/Tube]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) campane tubolari f ≈ 330.04 Hz (variazione trascurabile); organo f ≈ 341 Hz; chitarra f ≈ 325 Hz · ii) campane e chitarra invariate; l'organo sale a f ≈ 1.7 f₀ ≈ 561 Hz**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -349,6 +352,7 @@ that the resistance of the lamp is unchanged.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) U_C = U/√(1 + (2πfRC)²), sfasamento φ = −arctg(2πfRC) · ii) R_t I_t < U_b − U_d · iii) t₀ = [arcsen(U_b/U_C) − φ]/(2πf) · iv) r = 1 − 2ft₀ + sen(4πft₀)/(2π)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -465,6 +469,7 @@ and do not direct it to the eyes of others!
 **Competenze:** [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Error Propagation (competenza)|Error Propagation]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **valore della soluzione ufficiale (sperimentale): d = NλL/(Aa) ≈ 25 µm, Δd ≈ 4.5 µm**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -525,6 +530,7 @@ the ring. Given an initial $v_0$, determine the position where the particle come
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) v(φ)² = v₀² + C/√(r² + d²) − C/√(r² + d² + 2rd sen φ), con C = Qq/(2πε₀m) · ii) F_n = mv²/r + mC(r + d sen φ)/(2(r² + d² + 2rd sen φ)^(3/2)) · iii) si ferma nel punto dell'anello più lontano da Q se qQ > 0 (più vicino se qQ < 0)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -610,6 +616,7 @@ T/K
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **circa 0.21 (21 %)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -693,6 +700,7 @@ simple harmonic oscillation? Why/why not?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Spring (object)|Spring]], [[Ball (object)|Ball]], [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) l = mg/k = x = 5 cm · ii) dimostrazione (forza ∝ −distanza dal centro) · iii) i due tempi sono uguali · iv) T = 2√(2h/g) ≈ 0.6 s; non è un moto armonico**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -771,6 +779,7 @@ the steel ball can still be approximated as a parabola.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Ball (object)|Ball]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **i) Δv = ωh ≈ 7.3 mm/s · ii) Δx = ωh√(2h/g) ≈ 33 mm · iii) Δx = (2/3)ωh√(2h/g) ≈ 22 mm**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -848,6 +857,7 @@ source with the ammeter, you will blow the fuse.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1cNA1EGNA-mfv0r6eZ1pPqzhsDPNaI-RG/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) stella: diodo verso il terminale bianco, R₁ verso il nero, R₂ verso il blu · ii) R₁ = 196 ± 7 Ω, R₂ = 491 ± 22 Ω · iii) curva I-V con punti (697 mV; 1.80 mA), (732 mV; 4.33 mA), (760 mV; 5.86 mA), (1536 mV; 90.9 µA), (1541 mV; 81.2 µA), (1569 mV; 85.3 µA)**
 
 
 <div class="qlang-split" data-lang="it"></div>

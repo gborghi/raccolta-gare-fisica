@@ -43,6 +43,7 @@ where $\alpha$ is some proportionality constant. Find an expression for $\alpha$
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Fl0tJ8-6VXFEZ2X5x64dUa_J-bqCNupi/view)
+**Risposta:** **a) ω(T) = (λa²B₀/(2I)) / (1 + µ₀λ²a/(8πI)) · b) α = ε₀**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -120,6 +121,7 @@ f. How long would it take for the plane of oscillation of Foucault's pendulum to
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Fl0tJ8-6VXFEZ2X5x64dUa_J-bqCNupi/view)
+**Risposta:** **a) a_x + ω²x = 0, a_y + ω²y = 0 · b) x = A cos ωt, y = (V/ω) sin ωt (ellisse) · c) x̃ = A cos ωt cos Ωt + (V/ω) sin ωt sin Ωt, ỹ = −A cos ωt sin Ωt + (V/ω) sin ωt cos Ωt · d) ṽ = V − ΩA (ṽx = 0, ṽy = V − ΩA) · e) i) V = 0 · ii) V = ΩA · f) T = π/(Ω sin θ) ≈ 16 h a Parigi**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -194,6 +196,7 @@ d. If Carla's stopwatch measures an elapsed time $\tau$, what does Clock B measu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Fl0tJ8-6VXFEZ2X5x64dUa_J-bqCNupi/view)
+**Risposta:** **a) 2πR√(1 − v²/c²)/v · b) sfasamento 0 · c) t_A = τ/√(1 − v²/c²) · d) t_B(τ) = τ/√(1 − v²/c²) − (vR/c²) sin(vτ/(R√(1 − v²/c²)))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -306,6 +309,7 @@ Accounting for both sources of curvature, find a condition on $r_0$ and $k$ such
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Fl0tJ8-6VXFEZ2X5x64dUa_J-bqCNupi/view)
+**Risposta:** **a) y₀ = −v₀²/(2g), così v = √(−2gy) · b) r = r₀ (v₀²/(−2gy))^(1/4) · c) ½ρv₀² r₀⁴/r⁴ + ρgy = σ(1/r₀ − 1/r) · d) le perturbazioni crescono se k < 1/r₀ (instabilità di Plateau-Rayleigh)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -576,6 +580,7 @@ d. Now, suppose the hemispherical shell is removed, and we instead observe the i
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1Fl0tJ8-6VXFEZ2X5x64dUa_J-bqCNupi/view)
+**Risposta:** **a) y = λL/(8d) · b) d = y₁₀ ≈ 8 mm, Δλ ≈ 60 nm · c) y = (L/(4d))((n − 1)s − λ⌊(n − 1)s/λ − ½⌋ − λ/2); passo invariato λL/(4d) · d) N = 2·(2d/λ)(1 − 2/√5)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -793,6 +798,7 @@ f. What is the increase in the entropy of the universe as a result of the free e
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1Fl0tJ8-6VXFEZ2X5x64dUa_J-bqCNupi/view)
+**Risposta:** **a) U = −2a′N/V · b) −a′N/V · c) P = NkT/V − a′N²/V² · d) E = (3/2)NkT − a′N²/V · e) T′ = T − a′N/(3k_B V) · f) ΔS = Nk_B ln 2 − a′N²/(2VT)**
 
 
 <div class="qlang-split" data-lang="it"></div>

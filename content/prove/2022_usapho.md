@@ -36,6 +36,7 @@ More precisely, consider a horizontal rod. Imagine making a cut somewhere in the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) λgℓ²/2 · b) λ = 8M₀/(gℓ²) · c) M(x₀) = −λg(x₀²/2 + ℓ²x₀/(2d) − x₀ℓ) (segno convenzionale) · d) d = ℓ/√2**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -85,6 +86,7 @@ There is a critical value of the charge, $Q_0$, that causes the droplet to split
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) Q₀ = A√(ε₀σR³) con A = 8π√((2^(1/3) − 1)/(2 − 2^(1/3))) ≈ 14.9 (accettato anche il limite di Rayleigh A = 8π) · b) q_n = Q₀/2^((n+1)/2) · c) W ≈ 1.30 × 4πσR² ≈ 16.3 σR²**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -136,6 +138,7 @@ Consider a spherical liquid droplet of radius $r$ with index of refraction $n$ (
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Droplet (object)|Droplet]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) deviazioni θ₁ − θ₂, π − 2θ₂, θ₁ − θ₂; φ(x) = π − 4 arcsen(x/n) + 2 arcsen(x) · b) i) 2π(I₀r²)x₀|dx| · ii) dA = 2πR² sen φ |dφ| · iii) φ′(x₀) = 0 · c) φ₀ = π − 4 arcsen√((4 − n²)/(3n²)) + 2 arcsen√((4 − n²)/3) · d) 1.30° · e) √2 < n < 2 (l'acqua è fuori da questo intervallo)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -202,6 +205,7 @@ The table below gives measured values of the second virial coefficient $B$ for n
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) V_m = 8.23 × 10⁻³ m³/mol (100 K), 2.47 × 10⁻² m³/mol (300 K), 4.94 × 10⁻² m³/mol (600 K) · b) −1.9 %, −0.02 %, +0.04 % · c) B(T) = b − a/(RT) · d) a ≈ 0.18 J·m³/mol², b ≈ 6 × 10⁻⁵ m³/mol · e) T ≳ 50 K**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -264,6 +268,7 @@ A uniformly charged ring of radius $d$ with total charge $Q$ is fixed in place. 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) T = √(16π³ε₀md³/(Qq)) · b) T′ = γT = (1/√(1 − v²/c²))√(16π³ε₀md³/(Qq)) · c) F = −(Q′q′/(4πε₀d³))(1/√(1 − v²/c²))Δx · d) T′ = 2π√(m/k)·(1 − v²/c²)^(−3/4) · e) n = 0 (la carica è invariante)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -313,6 +318,7 @@ where $V$ and $b$ are constants that depend on the metal, and $\hbar$ is the red
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1Pj12NcoVQ57QFFgEH9wVu1qWfUUAP7_9/view)
+**Risposta:** **a) i) v = Vb sen(pb) · ii) m⋆ = 1/(Vb² cos(pb)) · b) i) v(t) = −Vb sen(eE₀bt), x(t) = (V/(eE₀))(cos(eE₀bt) − 1) · ii) corrente media nulla (oscillazioni di Bloch) · iii) I = ½nAe²E₀Vb²τ · iv) I ∼ nAeVb (per eE₀τb ∼ 1)**
 
 
 <div class="qlang-split" data-lang="it"></div>

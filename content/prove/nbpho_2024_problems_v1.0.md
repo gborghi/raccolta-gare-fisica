@@ -41,6 +41,7 @@ a particle?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) v_f = √(v₀² + (kq²/(Lm))·(4 + √2)/2) · ii) sen φ = 1/(1 + 4Lmv₀²/(kq²(4 + √2)))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -165,6 +166,7 @@ operation period.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) R₁ ≈ 3.16 % · ii) P ≈ 7.73 × 10⁷ W · iii) l'acqua fa da moderatore: se evapora la reazione rallenta (autoregolazione); per questo la potenza raddoppia quando raddoppia il flusso d'acqua · iv) circa 9.09 × 10¹³ kg**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -318,6 +320,7 @@ hood anywhere on Earth.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Planet (object)|Planet]], [[Satellite (object)|Satellite]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) T_ecl = r_e T_m/(πR_m) ≈ 12.5 × 10³ s ≈ 3.46 h · ii) circa 128° · iii) w_eq ≈ 180 km · iv) t_eq ≈ 276 s ≈ 4.6 min · v) circa 230 s ≈ 3.8 min · vi) circa 500 anni**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -384,6 +387,7 @@ NORDıC‐BALTıC PHYsıCs OLYMPıAD 2024
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pendulum (object)|Pendulum]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) A = (√(l₀/l₁) − 1)/(πφ/180°)²; A ≈ 0.07 (teorico 0.063; accettato 0.06-0.08) · ii) M/l = (m/l)(tg α₁ tg α₂ − 1) ≈ 0.12 g per metro (accettato 0.11-0.15 g)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -477,6 +481,7 @@ tion? Assume that the cone is infinitely long.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) 2θ ≈ 71° (1.22 rad; accettato 65°-76°) · ii) v = √(Rg cotg θ) · iii) R_f = (1 + √33)R/16 ≈ 0.42 R · iv) φ = π/(2 sen θ)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -541,6 +546,7 @@ wave packet (a train of waves).
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) α = 1, β = 3 · ii) σ = ρU⁴ sen⁴ μ/(4g) ≈ 60 g s⁻² (μ ≈ 21.5°)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -589,6 +595,7 @@ that of the other.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) u_min = ½√(v₁² + v₂² − 2v₁v₂ cos α) · ii) w_min = |v₁² − v₂²|/(2√(v₁² + v₂² − 2v₁v₂ cos α)) · iii) w_min = (√(17 − 8 cos α) − 4 sen(α/2)) v/3**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -659,6 +666,7 @@ counterclockwise?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Rope/String (object)|Rope/String]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **i) θ = √((4/3)(AM/l)² − 1) ≈ 5.5 rad (circa 315°; AM/l ≈ 4.8) · ii) antioraria**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -736,6 +744,7 @@ the plastic wrap.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1xwIRzHYUJpkZ0CYYKj3Dq7xdjPDJf42y/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) t = ρl/(Rw) ≈ 6.3 µm · ii) ε = Cd/(ε₀S) ≈ 5 (accettato 4-5.5)**
 
 
 <div class="qlang-split" data-lang="it"></div>

@@ -63,6 +63,7 @@ with which the centre of mass of the dumbbell departs from the wall.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) T = (4π/d)√(2ρrl/(3Y)) ≈ 0.64 ms · ii) τ ∼ 2r√(ρ/Y) ≈ 4 µs · iii) v_x passa di colpo da −v a +v all'urto; poi varia sinusoidalmente da +v a −v in un tempo T/2; secondo urto: torna a +v e resta costante (il manubrio si allontana con velocità v) · iv) α₀ = arctg √0.217 ≈ 25° · v) v sen² α**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -181,6 +182,7 @@ temperature $T = 110\ ^\circ\text{C}$ and $r = 3\%$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Graph Linearization (competenza)|Graph Linearization]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Piston (object)|Piston]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) p₁ = ρRT₀/µ ≈ 70 kPa (ρ ≈ 420 g/m³); F = S(p₀ − p₁) ≈ 300 N · ii) m = ρ₁SaL/(c(T₀ − T₁)) ≈ 650 g (ρ₁ ≈ 405 g/m³) · iii) ρ(T_s) = rρ(T) + κ(T − T_s)/(DL): dall'intersezione con la curva T_s ≈ 41.5 °C (accettato 36-47 °C)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -306,6 +308,7 @@ $R = 8.31\ \text{J mol}^{-1}\text{K}^{-1}$.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) v_f = √(2E_f/m) ≈ 2.2 × 10³ m/s ≪ c; T_f ≈ 193 K con E_f = (3/2)k_BT (la soluzione ufficiale segnala un refuso nel testo: 0.025 eV è la moda, che darebbe 290 K) · ii) v₀ ≈ 2.0 × 10⁷ m/s ≪ c · iii) M = m_n; con M = 135 m_n servono N = ½ ln(E_f/E₀)/ln((M − m_n)/(M + m_n)) ≈ 614 urti · iv) n_Xe ≈ 5.5 × 10⁻³ mol; n_He/n_Xe ≈ 3.3**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -394,6 +397,7 @@ reaches 1 mA).
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) un diodo D1 da solo nel verso inverso; nel verso diretto un diodo D2 a soglia bassa in serie al resistore R e, in parallelo, un diodo D3 a soglia più alta (≈ 4.3 V) (in parallelo al solo R o alla serie D2 + R: entrambe accettate) · ii) R ≈ 1008 Ω · iii) per la scatola della gara: V1 ≈ 3.00 V, V2 ≈ 1.76 V, V3 ≈ 2.71 V (configurazione reale; 4.47 V nell'altra), tolleranza ±10 %**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -457,6 +461,7 @@ The free fall acceleration is $g = 9.8\ \text{m s}^{-2}$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Projectile (object)|Projectile]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) v_min = 2√(gh) (accettata anche l'interpretazione con accelerazione (g, −g): v = √((1 + √2)gh)) · ii) v ≈ 12.3 m/s, u ≈ 10.9 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -513,6 +518,7 @@ above water?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **4 uccelli**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -568,6 +574,7 @@ possible value for $t$ and express the corresponding value of $v$ in terms of $m
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) ω = qB/m · ii) t_min = 2πm/(qB) (un periodo di ciclotrone), v = qBl/(2m)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -677,6 +684,7 @@ vi) (2 points) How long ago did the perturbation occur?
 **Competenze:** [[Graph Linearization (competenza)|Graph Linearization]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **i) a_z = −4πGρ₀z · ii) T = √(π/(Gρ₀)) · iii) Φ(z): 0.27 kpc → 180, 0.39 → 330, 0.54 → 530, 0.72 → 800, 0.97 → 1200, 1.34 → 1800 km²/s² · iv) ρ₀ = Φ(z₁)/(2πGz₁²) ≈ 6.1 × 10⁻²¹ kg/m³ ≈ 0.090 M⊙/pc³ · v) ρ_DM ≈ 7.7 × 10⁻²² kg/m³ ≈ 0.011 M⊙/pc³, circa 13 % · vi) circa 620 Myr fa (1.9 × 10¹⁶ s)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -801,6 +809,7 @@ of silicon rubber pads (neglect their heat capacitance).
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1I-AiUSsO1fW0tJ5pkmSRP5QbFpcYj91J/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) ε ≈ 0.06 ± 0.01 · ii) H ≈ 37.8 mW/K (h ≈ 23.6 W m⁻² K⁻¹) · iii) C ≈ 16.5 J/K · iv) κ ≈ 0.066 W m⁻¹ K⁻¹**
 
 
 <div class="qlang-split" data-lang="it"></div>

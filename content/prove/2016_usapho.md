@@ -41,6 +41,7 @@ The experiment happens in room temperature air, so the speed of sound is $340$ m
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1u_mORAufn0h3d-jp6x9xhRHpePbfTvyh/view)
+**Risposta:** **a) v = 10.7 m/s · b) d = 17.8 m (con f₀ = 435 Hz)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -182,6 +183,7 @@ where $G$ is positive and very large. (In your answers below, you may neglect te
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1u_mORAufn0h3d-jp6x9xhRHpePbfTvyh/view)
+**Risposta:** **a) V_out/V_in ≈ (R₁ + R₂)/R₂ (amplificatore con retroazione) · b) V_out = V₂ − V₁ (sottrattore) · c) V_out = −τ dV_in/dt (derivatore)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -328,6 +330,7 @@ Any computation that you do must be shown on a separate sheet of paper, and not 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/1u_mORAufn0h3d-jp6x9xhRHpePbfTvyh/view)
+**Risposta:** **a)–d) diagrammi spazio-tempo (vedi i grafici della soluzione ufficiale) · e) lunghezza finale dell'asta 25/3 m**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -399,6 +402,7 @@ Some important quantities for this problem:
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1u_mORAufn0h3d-jp6x9xhRHpePbfTvyh/view)
+**Risposta:** **a) ≈ 7.2·10⁻⁶ m/s = 2.6 cm/h (potenza attraverso il ghiaccio 2200 W/m², quella dall'acqua 0.456 W/m² è trascurabile) · b) h_i = 4.89 m · c) l'acqua ha densità massima a 4 °C: quella sul fondo, più calda, è più densa di quella sopra, quindi la convezione non libera energia potenziale e non avviene**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -454,6 +458,7 @@ A uniform solid spherical ball starts from rest on a loop-the-loop track. It rol
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.8](https://drive.google.com/file/d/1u_mORAufn0h3d-jp6x9xhRHpePbfTvyh/view)
+**Risposta:** **h = 37R/20 (la pallina si stacca a cos θ = 1/2)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -501,6 +506,7 @@ where $C$ is a dimensionless numerical constant (which is equal to $1/6\pi$), $\
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Electron (object)|Electron]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) - p.9](https://drive.google.com/file/d/1u_mORAufn0h3d-jp6x9xhRHpePbfTvyh/view)
+**Risposta:** **a) i) T = 2π√(4πε₀mR³/(eQ)) · ii) T = 2π√(4πε₀mr³/(eQ)) · iii) v = √(2eQ/(4πε₀mR)) · b) ξ = q²/(c³ε₀), n = 2 · c) i) Δr = −(2π/3)(e²/(4πε₀Rmc²))√(eQ/(4πε₀Rmc²))·r (negativo) · ii) Δr = −(8π/3)(e²/(4πε₀Rmc²))√(eQ/(4πε₀Rmc²))·R²/r (negativo)**
 
 
 <div class="qlang-split" data-lang="it"></div>

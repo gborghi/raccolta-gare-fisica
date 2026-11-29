@@ -63,6 +63,7 @@ variations on the resistor.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Battery (object)|Battery]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]], [[Resistor (object)|Resistor]], [[Switch (object)|Switch]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) τ_L = LI₀/ℰ · ii) corrente a dente di sega periodica (cresce linearmente fino a I₀ in τ_L, poi crolla quasi istantaneamente a zero) · iii) V_max = RI₀ · iv) P = V₀I₀L/(Rτ_L) = V₀ℰ/R · v) V_av = I₀√(LR/(2τ_L)) = √(ℰI₀R/2) · vi) U₀ = τ_L V_av/(2RC) = (I₀L/(2C))√(I₀/(2ℰR))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -163,6 +164,7 @@ than the Earth's radius?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) un'ellisse molto allungata con il perielio sulla superficie del Sole · ii) t = 2^(−5/2) T ≈ 64.6 giorni · iii) v ≈ v₀ = 29.8 km/s · iv) v_S = v₀√(2r_S/(R_E + r_S)) ≈ v₀√α ≈ 2.8 km/s nel sistema del Sole, quindi v_E = v₀ − v_S ≈ 27.0 km/s · v) u = √(v_E² + 2gR) ≈ 29.2 km/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -293,6 +295,7 @@ $a_{k+1} = a_k\alpha+\beta$ has a general term $a_n = \alpha^n + \beta\dfrac{\al
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) v₁ = (3 − f)v/(1 + f) · ii) v_n = (2(2/(1 + f))ⁿ − 1)v · iii) h_n/h₀ = (2(2/(1 + f))ⁿ − 1)² ≈ 1200**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -363,6 +366,7 @@ Estonian-Finnish Olympiad 2014
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]], [[Error Propagation (competenza)|Error Propagation]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) 940 nm infrarosso (invisibile), 620 nm rosso, 590 nm arancione, 525 nm verde, 470 nm blu, 450 nm viola · ii) dalla pendenza A della retta IR = ℰ − (hc/e)(1/λ): h = eA/c · iii) ΔA = ½(A_max − A_min), Δh = hΔA/A**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -426,6 +430,7 @@ trajectory called?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) t = v√2/(µg) ≈ 7.2 s · ii) una parabola**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -481,6 +486,7 @@ C of the spin system.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) p↑ = e^(−ε/2kT)/(e^(−ε/2kT) + e^(ε/2kT)) · ii) E_s = −(Nε/2) tgh(ε/(2kT)) · iii) E_s ≈ −Nε²/(4kT) · iv) C = Nε²/(4kT²)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -546,6 +552,7 @@ around the point source. How many interference maxima can be observed?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Mirror (object)|Mirror]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) y_n = L√((n + 0.5)/N), n = 0, 1, … ≪ N · ii) circonferenze concentriche con raggi proporzionali a √1, √3, √5, … · iii) m = 2N**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -643,6 +650,7 @@ the atmosphere surrounding the cube.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1aBmExrEbP5NtEplxvuJBPkQ2tHJOMd-s/view)
+**Risposta:** **i) Q ≈ 546 J · ii) v₁ ≈ 0.67 mm/s (con il fattore esatto 1/3: ≈ 0.22 mm/s) · iii) T = A·e^(−Bt), decadimento esponenziale · iv) v₂ ~ 180 m/s (ordine di grandezza)**
 
 
 <div class="qlang-split" data-lang="it"></div>

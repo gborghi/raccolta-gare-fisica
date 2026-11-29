@@ -47,6 +47,7 @@ horizon from which this reflection can be seen?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) circa 45.0° sotto l'orizzonte · ii) α ≈ 10.2°**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -107,6 +108,7 @@ comet’s distance to the Sun be less that $R_0$?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) R_min = R₀/2 · ii) circa 77 giorni**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -165,6 +167,7 @@ all the potentials to stabilize?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Battery (object)|Battery]], [[Switch (object)|Switch]], [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) φ_B = 8U/13, φ_C = 11U/13 · ii) φ_D = 49U/78**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -237,6 +240,7 @@ this problem.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Black Hole (object)|Black Hole]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) P_max = c⁵/(80G) ≈ 4.5 × 10⁵⁰ W · ii) u = ½Eε² · iii) E = c²f²/G · iv) z = c/(√(160π) εf)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -284,6 +288,7 @@ stopwatch, ruler, container with water.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]], [[Spring (object)|Spring]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **valore della soluzione ufficiale (sperimentale): m_v = m(T₂²/T₁² − 1) ≈ 98 g (m ≈ 720 g, T₁ ≈ 1.066 s, T₂ ≈ 1.136 s)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -357,6 +362,7 @@ the external field?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]], [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) a = A_l (dB/dt) l/(σρs²) ≈ 0.63 m/s² · ii) a) invariata · b) invariata · c) invariata · d) conta il prodotto resistività × densità: l'alluminio va bene, il litio è il migliore · e) raddoppiando le dimensioni a ≈ 1.25 m/s² (doppia)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -436,6 +442,7 @@ the current changes $\Delta I$ in the inductor.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Inductor (object)|Inductor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) ⟨I⟩ = I₀ cos(πV₂/(V₁ + V₂)) · ii) ΔI = 2πV₁V₂/(ωL(V₁ + V₂))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -514,6 +521,7 @@ is the area and $\Delta l/l$ is the relative lengthening.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Beam (object)|Beam]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) circa 0.83 del carico massimo originale · ii) ΔT ≈ 420 °C**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -586,6 +594,7 @@ such a tower?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **i) p(r) = p₀ exp(µω²r²/(2RT)) · ii) p(h) = p₀ exp(−µgh/(RT))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -637,6 +646,7 @@ black box, multimeter, stopwatch, wires, graph paper.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Resistor (object)|Resistor]], [[Capacitor (object)|Capacitor]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1Tsq8RfQvzVaZml7jiODl5R9aPRcE8fjF/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) collegamento a stella: batteria in serie con un resistore su un ramo, l'altro resistore su un secondo ramo, il condensatore sul terzo (due varianti accettate) · ii) ℰ ≈ 1.57 V, R₂ ≈ 51 kΩ, R₁ ≈ 200 kΩ, C ≈ 330 µF**
 
 
 <div class="qlang-split" data-lang="it"></div>

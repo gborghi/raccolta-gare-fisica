@@ -45,6 +45,7 @@ Earthʼs radius $r_\oplus$ and Sunʼs luminosity $L_\odot$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Satellite (object)|Satellite]], [[Star (object)|Star]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **i) v_m = √(2GM⊕/r⊕) · ii) v₁ = √(v₀² − 2gr⊕) · iii) I_avg = L⊙m/(2TJ) · iv) lancio in verso opposto al moto della Terra; I_avg = (L⊙/(4πR⊕²))·(2 − x²)^(3/2)/x con x = v₂/v⊕, v⊕ = √(GM⊙/R⊕), v₂ velocità eliocentrica del satellite**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -126,6 +127,7 @@ acceleration of the roller, respectively.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **i) T₀ = 2π√(M/k) · ii) T_r = 2π√(3M/(2k)) · iii) A⋆ = 3µMg/k · iv) ω_max = µgT/r · v) grafici nella soluzione ufficiale: ε(t) ha modulo costante 2gµ/r e cambia segno ogni mezzo periodo**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -246,6 +248,7 @@ gravitational and/or relativistic effects.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]], [[Electron (object)|Electron]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **i) |E| > mv²/(2lq), con verso tale che qE < 0 · ii) B = mv/(ql) · iii) E = 2Bv/π · iv) α₀ = arcsen √(B(R₀)/B(R_E)) = arcsen(1/(5√5))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -400,6 +403,7 @@ v) (3 points) Determine the refraction coefficient of the filmʼs material.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Prism (object)|Prism]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) sei punti ai vertici di un esagono schiacciato: α₁ = α₄, α₂ = α₃ = α₅ = α₆ · ii) β₁ ≈ 28°, β₂ ≈ 40° · iii) α₁ ≈ 50°, α₂ ≈ 58° · iv) somma dei cos² ≈ 0.97: si correggono gli angoli di circa 0.5° · v) n ≈ 1.5**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -538,6 +542,7 @@ travel time $t_\text{min}$ between A and B.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **i) t_o = √(2(H² + L²)/(gH)), t_b = (2H + L)/√(2gH); uguali per L/H = 4/3 · ii) n(y) = √(y/H) · iii) dy/dx = √(A n(y)² − 1) con A = 1/C² · iv) d = h/√(2αh + α²h²) · v) t_min = π√(H/(2g))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -647,6 +652,7 @@ cloud?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Gas (object)|Gas]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **i) dp/dr = −GM(r)ρ/r² · ii) U = −(3/2)∫V dp, cioè α = 3/2 · iii) β = 1/2 · iv) la temperatura aumenta e il raggio diminuisce · v) U = −E_G (fattore 1)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -735,6 +741,7 @@ $\omega$. Find $\omega$.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **ω = √((4g/(7l))(1 − 2/√5))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -813,6 +820,7 @@ Draw the circuit you used.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Error Propagation (competenza)|Error Propagation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Resistor (object)|Resistor]], [[Battery (object)|Battery]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1huUQclpJ3d37VlJy4QjNbd6LMH0oGqpX/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale, set della soluzione): i) r̄ ≈ 4.67 kΩ ± 57 Ω · ii) ⟨r⟩ ≈ 4.674 kΩ ± 55 Ω · iii) r_A > r_C > r_D > r_B · iv) r_A − r̄ = (4.02 ± 0.21) Ω, r_B − r̄ = (−3.78 ± 0.21) Ω, r_C − r̄ = (1.43 ± 0.21) Ω, r_D − r̄ = (−1.68 ± 0.21) Ω**
 
 
 <div class="qlang-split" data-lang="it"></div>

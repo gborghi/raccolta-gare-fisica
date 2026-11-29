@@ -74,6 +74,7 @@ bodies at point $O$ to the speed at point $P$.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) (a) T/3; (b) T/12 · ii) v₁ + v₂ + v₃ = 0 · iii) dimostrazione · iv) costruzione geometrica · v) costruzione geometrica · vi) v_O/v_P ≈ 2.8**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -163,6 +164,7 @@ $$\cos\alpha\cos\beta = \frac{1}{2}\left[\cos(\alpha+\beta)+\cos(\alpha-\beta)\r
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) f₁ = f₀(1 + v/c)² ≈ f₀(1 + 2v/c) · ii) componenti f₁ + f₀ e f₁ − f₀ · iii) v = f_low c/(2f₀) = 30 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -238,6 +240,7 @@ are indicated in the figure below.
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) vento lungo le isobare, in verso antiorario attorno al minimo di pressione: verso nord in A, verso sud-ovest in B · ii) v = |dp/dz|/(2ρΩ sen φ) ≈ 22 m/s · iii) v ≈ 14 m/s**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -331,6 +334,7 @@ $^1$Cristopher Moore, Phys. Rev. Lett. 70, 3675 (1993)
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Prism (object)|Prism]], [[Screen (object)|Screen]]
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **formule della soluzione ufficiale (i valori numerici non sono riportati): i) d = jλL/a_j · ii) α = x/(L(n − 1)) = y/(h(n − 1)) · iii) dn/dλ = z/(Hα(λ_m − λ_c))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -402,6 +406,7 @@ $m$, and $q$)?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) v₂ = v (la prima palla si ferma) · ii) archi di circonferenza di raggio R = mv/(qB), percorsi in versi opposti; dopo gli urti successivi le palle derivano in una direzione · iii) v_avg = v/(√(4 + R²/r²)(π − arctg(2r/R))), diretta a π − α in senso orario rispetto alla direzione iniziale, α = arctg(2r/R) · iv) 2R = 2mv/(qB)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -471,6 +476,7 @@ orientation of the laser can be arbitrary?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) F = 2(P/c)√(n² − 1) se n < √2, altrimenti F = 2P/c · ii) F = 2√2 (P/c)√(n² − 1) se n < √(3/2), altrimenti F = 2P/c**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -525,6 +531,7 @@ is the value of the input voltage $V_0$?
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]], [[Inductor (object)|Inductor]], [[Capacitor (object)|Capacitor]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) diagramma dei fasori: F, D ed E stanno sulla circonferenza di diametro AB · ii) V₀ = V_AB = abc/(2√(p(p − a)(p − b)(p − c))) = 25 V (p = 21 V)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -592,6 +599,7 @@ due to equalized pressures?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Gas (object)|Gas]], [[Bubble (object)|Bubble]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **i) v ≈ √(2gh) ≈ 76.7 m/s, Q = Av ≈ 0.153 m³/s ≈ 150 l/s · ii) V_f = V_i(p_i/p_f)^(5/7) ≈ 0.9 m³ · iii) K_turb ≈ 2.2 × 10⁷ J**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -639,6 +647,7 @@ Black box, multimeter, stopwatch.
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Measurement & Instrumentation (competenza)|Measurement & Instrumentation]]
 **Objects:** [[Battery (object)|Battery]], [[Capacitor (object)|Capacitor]], [[Inductor (object)|Inductor]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1ncMY4Duo6hG0kKtcBE8IPTZnwt4xB3p8/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): i) schema B della soluzione (con induttore; individuato dall'assenza di scintilla tra bianco e blu) · ii) ℰ ≈ 9.5 V · iii) R_l ≈ 100 Ω · iv) C ≈ 1 µF · v) L ≈ 100 mH (tra i limiti 33.6 mH e 130 mH)**
 
 
 <div class="qlang-split" data-lang="it"></div>

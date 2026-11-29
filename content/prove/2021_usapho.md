@@ -42,6 +42,7 @@ e. After the box stops, how long will it stay at rest before starting to move ag
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) s = µ₀mg/k · b) a = (k/m)(s + v₀t − x) − µg · c) t₀ = (2π − 2α)/ω, con α = arctg((1 − r)sω/v₀) · d) r ≥ ½(1 + (v₀/(sω))²) · e) 2(1 − r)s/v₀**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -112,6 +113,7 @@ d. Suppose Alice is carrying a radio transmitter set to frequency $f$. To what f
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) i) βc · ii) c√(1 − β²) · iii) Δt = h/(c√(1 − β²)) · b) (h/c)(1 + β cos θ)/√(1 − β²) · c) sì: cos θ = √(β⁻² − 1) − β⁻¹, θ ≈ 105.5° · d) f′ = f√(1 − β²)/(1 + β cos θ)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -184,6 +186,7 @@ In parts (a) and (b), you can also give your answers up to a dimensionless multi
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Electron (object)|Electron]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) µ = qcR/3 · b) R = (3/2)ħ/(mc) · c) U_E = q²/(8πε₀R) = αE₀/3 · d) U_B ∼ αE₀ · e) entrambe sono minori di E₀ di un fattore α ≪ 1: il modello classico non spiega l'energia a riposo**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -262,6 +265,7 @@ Through what net angle does the disk rotate?
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Disk (object)|Disk]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) rotazione netta ≈ 4mhθ/(MR) (segno convenzionale) · b) φ = 4mπr²/(MR²)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -338,6 +342,7 @@ Consider a closed, rectangular box of height $h$ filled with air initially of un
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Heat Engine (object)|Heat Engine]], [[Gas (object)|Gas]], [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) i) −dQ₂,min = dQ₁·(T₂/T₁)(T₁ − T₀)/(T₂ − T₀) ≈ 0.11 dQ₁ · ii) grafico: il guadagno è grande quando T₁ si avvicina a T₀ e piccolo quando T₂ si avvicina a T₀ · b) i) v₀ ∼ √(gh ΔT/T₀) · ii) P/A ∼ P₀√(gh)(ΔT/T₀)^(3/2)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -413,6 +418,7 @@ c. A cylinder of radius $r \ll R\theta_0$ is placed on top of the sphere. Suppos
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Spring (object)|Spring]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/13HfiR8dQdZqfRJRX7bF7PVbrIYeN2FIL/view)
+**Risposta:** **a) 0 < k < 2mg/(πR): 1 equilibrio, 0 stabili; 2mg/(πR) < k < mg/R: 3 equilibri, 2 stabili; k > mg/R: 1 equilibrio, 1 stabile · b) i) percorso C · ii) F_r = mg cos θ₀ − mv²/R (accettato anche −mv²/R) · c) α = (r/(R sen θ₀))√(1 − [mgR(1 − cos θ₀) − ½mgRθ₀ sen θ₀]/K)**
 
 
 <div class="qlang-split" data-lang="it"></div>

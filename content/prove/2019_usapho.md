@@ -36,6 +36,7 @@ Si supponga ora che il coefficiente del blocco $B$ sia invece $\mu_B = \sqrt 3/2
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]], [[Inclined Plane (object)|Inclined Plane]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1V4fBjKsYJMTjKN0dHxZucaG74k_1dE_X/view)
+**Risposta:** **a) grafico: urti a t = 0.2 s, 0.6 s, 1 s (v_A1 = 0.5 m/s, v_A2 = 1 m/s; B poi a velocità costante) · b) d_A(n) = ℓ(2n² − 2n + 1) · c) grafico: urti ogni 0.2 s (t = 0.2, 0.4, 0.6, 0.8, 1 s), velocità massima 0.5 m/s · d) 5ℓ = 25 cm**
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -73,6 +74,7 @@ Per mantenere $T_1$ e $T_2$ costanti, il calore deve essere continuamente trasfe
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Planet (object)|Planet]], [[Star (object)|Star]], [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1V4fBjKsYJMTjKN0dHxZucaG74k_1dE_X/view)
+**Risposta:** **a) P = πσT_s⁴R²R_s²/R₀² · b) minimo T₂/T₁ = 0, massimo T₂/T₁ = 1; in entrambi i casi P_w = 0 · c) P_w = x³(1 − x)/(1 + x³)·P, con x = T₂/T₁ · d) P_w,max ≈ 0.077 P (≈ 0.08 P, per x = 0.69)**
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -110,6 +112,7 @@ Due grandi armature parallele di area $A$ sono poste a $x=0$ e $x=d\ll\sqrt A$ i
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1V4fBjKsYJMTjKN0dHxZucaG74k_1dE_X/view)
+**Risposta:** **a) i) ρv = costante, cioè v dρ/dx + ρ dv/dx = 0 · ii) d²V/dx² = −ρ/ε₀ · iii) b = 3/2, I = 9ε₀µAV₀²/(8d³) · b) i) b′ = 3, I = 6µk_B T A ε₀ V₀/(qd³) · ii) V₀ = 16k_B T/(3q)**
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -154,6 +157,7 @@ Si assuma in ogni caso che lo spessore della membrana $d$ non possa diventare ne
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Membrane (object)|Membrane]], [[Spring (object)|Spring]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1V4fBjKsYJMTjKN0dHxZucaG74k_1dE_X/view)
+**Risposta:** **a) d = d₀ − Q²/(2εAk) · b) V = (Q/(εA))(d₀ − Q²/(2εAk)) · c) k > (3/2)³ V_th² εA/d₀³ · d) i) W = (5/18)kd₀² · ii) W = ½kd₀²**
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -203,6 +207,7 @@ Gli scienziati hanno recentemente rilevato una nuova stella, MAR-Kappa. La stell
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Star (object)|Star]], [[Atom (object)|Atom]], [[Planet (object)|Planet]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1V4fBjKsYJMTjKN0dHxZucaG74k_1dE_X/view)
+**Risposta:** **a) T ≈ 8030 K (accettato 8000 ± 500 K) · b) Δλ ≈ 5.3·10⁻³ nm (v_rms ≈ 4080 m/s): allargamento trascurabile · c) D ≈ 1.9·10¹⁷ m · d) R ≈ 1.3·10⁹ m (L ≈ 5.1·10²⁷ W) · e) R_p ≈ 4.1·10⁶ m · f) t ≈ 7.3 anni (r ≈ 6.75·10¹¹ m)**
 
 
 <div class="qlang-split" data-lang="en"></div>
@@ -296,6 +301,7 @@ Si assuma che l'asta e la pallina siano progettate in modo che possano attravers
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Rod (object)|Rod]], [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1V4fBjKsYJMTjKN0dHxZucaG74k_1dE_X/view)
+**Risposta:** **a) tensione T = Mg · b) tensione T = 9Mg · c) ω² = (4g/R)(1 − cos θ)/(1 + sin²θ)**
 
 
 <div class="qlang-split" data-lang="en"></div>

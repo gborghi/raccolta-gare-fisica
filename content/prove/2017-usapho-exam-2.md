@@ -68,6 +68,7 @@ Determine the range of values for $F$ so that the top wedge does not slip on the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wedge (object)|Wedge]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R1bivpklfl7aQAUWa10qh7j3-m_G9LFA/view)
+**Risposta:** **F_min ≤ F ≤ F_max, con F_min = 3mg(1 + µ²)tan θ/(1 + µ tan θ) e F_max = 3mg(2µ + (1 − µ²)tan θ)/(1 − µ tan θ); se µ > tan θ allora F_min = 0, se µ > cot θ non c'è forza massima**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -151,6 +152,7 @@ c. Find the maximum temperature $T_H$ to which the third object can be raised.
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1R1bivpklfl7aQAUWa10qh7j3-m_G9LFA/view)
+**Risposta:** **a) T_f = √(T₁T₂), W = C(T₁ + T₂ − 2√(T₁T₂)) · b) T_L = 100 K · c) T_H = 400 K**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -231,6 +233,7 @@ d. If placed directly to the right and left of the ship compass, the iron balls 
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Magnetic Dipole (object)|Magnetic Dipole]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1R1bivpklfl7aQAUWa10qh7j3-m_G9LFA/view)
+**Risposta:** **a) tan δθ = (K_s − K_b) sin θ cos θ/(1 − K_b cos²θ − K_s sin²θ) · b) θ = 45° (accettati anche 135°, 225°, 315°) · c) B_φ = B_e mK_i sin φ/d³, B_r = 2B_e mK_i cos φ/d³ · d) δθ = 0 per ogni θ (le sfere rendono K_b = K_s)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -319,6 +322,7 @@ The following relationships may be useful in solving this problem:
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Photon (object)|Photon]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.6](https://drive.google.com/file/d/1R1bivpklfl7aQAUWa10qh7j3-m_G9LFA/view)
+**Risposta:** **a) E_p ≈ (m_Δ² − m_p²)/(4E_b) (con c = 1) · b) E = hc/λ = 0.00112 eV · c) E_p = 1.4·10²⁰ eV (limite GZK)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -391,6 +395,7 @@ d. A row of toppling dominoes can be considered to have a propagation speed of t
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1R1bivpklfl7aQAUWa10qh7j3-m_G9LFA/view)
+**Risposta:** **a) i) H = h · ii) p_min = (1/√3)(m/h)√(g(√(t² + h²) − h)(h² + t²)) · b) metà dell'energia cinetica · c) l = (3/2)t · d) g dimezzata (g/2)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -474,6 +479,7 @@ h. The protons are fired at a target consisting of Fluorine atoms ($Z = 9$). Wha
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Conducting Sphere (object)|Conducting Sphere]], [[Particle Beam (object)|Particle Beam]], [[Resistor (object)|Resistor]], [[Coil (object)|Coil]], [[Nucleus (object)|Nucleus]]
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1R1bivpklfl7aQAUWa10qh7j3-m_G9LFA/view)
+**Risposta:** **a) E = V/a = 10⁶ V/m · b) τ = RC = 0.556 s · c) σ = 37.5 µC/m² · d) B = (tan(θ/2)/b)√(2mV/q) = 0.0894 T · e) L = π(D_o² − D_i²)/(4d_o) = 33 m · f) r_s = 0.079 Ω · g) Q ≈ 0.07 L/s · h) r = 2.59·10⁻¹⁴ m**
 
 
 <div class="qlang-split" data-lang="it"></div>

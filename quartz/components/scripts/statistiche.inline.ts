@@ -14,7 +14,7 @@ function bootStatistiche() {
   const slug = document.body.dataset.slug || ""
   const prefix = bp !== undefined ? bp + "/" : "../".repeat((slug.match(/\//g) || []).length)
   const s = document.createElement("script")
-  s.src = prefix + "static/statistiche.js"
+  s.src = prefix + "static/statistiche.js?v=4c122472e8"
   s.onload = () => {
     delete root.dataset.loading
   }

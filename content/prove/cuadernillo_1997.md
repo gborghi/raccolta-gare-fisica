@@ -5923,7 +5923,7 @@ b) ¿Cuál es la tensión de la cuerda?
 <div class="qlang-split" data-lang="it"></div>
 
 76. Cordoba, Cordoba. Blu.
-Un blocco di massa m1 = 44 kg, si trova in un piano senza frizione, inclinato 30° rispetto a 
+Un blocco di massa m1 = 44 kg, si trova in un piano senza attrito, inclinato 30° rispetto a 
 La linea di linea è orizzontale, e si trova unita da una corda che passa attraverso una piccola polea senza
 Raggiustamento, a un secondo blocco di massa m2 = 30 kg sospeso verticalmente come indicato dalla
 - Figura.

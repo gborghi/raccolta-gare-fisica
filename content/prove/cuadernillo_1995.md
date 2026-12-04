@@ -232,7 +232,7 @@ B- Determinare la densità del campione rispetto a quella dell'acqua, senza usar
 C- Determinare la densità del campione rispetto a quella dell'acqua, senza usare la regola o la seringa graduata.
 Presenta i risultati in un rapporto contenente: Descrizione dei metodi di misurazione utilizzati. I valori sperimentali ottenuti da misurazioni dirette, effettuate da voi. Trattamento dei valori misurati e calcolo degli errori. I risultati finali con i loro errori corrispondenti.
 Elementi forniti: Un corpo la cui densità deve essere determinata (il campione). Una siringa graduata. Una siringa senza diploma. Un recipiente con acqua. Un contenitore vuoto. Un dado di plastica perforato alla base. Un tubo simile a quello precedente, ma senza perforare. Un tappo, per uno dei due tubi precedenti, con un foro, un gancio da appendere e un fiel. Una primavera. Una regola graduata in millimetri. Un cronometro. Un marcatore di inchiostro indelebile. Papero assorbente.
-Informazioni utili: il periodo di oscillazione $T$ di una massa $m$ sospesa di una sorgente di costante elastica $k$ è espresso dal rapporto: $T^2=4\pi^2 m/k$.
+Informazioni utili: il periodo di oscillazione $T$ di una massa $m$ sospesa di una molla di costante elastica $k$ è espresso dal rapporto: $T^2=4\pi^2 m/k$.
 
 **Topic:** [[Fluid Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Error Propagation (metodo)|Error Propagation]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -570,7 +570,7 @@ b) La distancia R que alcanza.
 
 **Local 7 - Capitale federale (resorso compresso, corpo piano inclinato)**
 
-Un corpo di massa di 1 kg, si trova su una superficie orizzontale a riposo e compressa 0,1 m una sorgente di costante 1000N/m. A quel punto è a 2,1 m dalla base del piano inclinato di 37° di pendenza e 2 m di altezza. Quando il corpo viene lasciato libero, si muove sulla superficie orizzontale, sale per il piano inclinato e cade dietro di esso a una distanza R dal muro verticale.
+Un corpo di massa di 1 kg, si trova su una superficie orizzontale a riposo e compressa 0,1 m una molla di costante 1000N/m. A quel punto è a 2,1 m dalla base del piano inclinato di 37° di pendenza e 2 m di altezza. Quando il corpo viene lasciato libero, si muove sulla superficie orizzontale, sale per il piano inclinato e cade dietro di esso a una distanza R dal muro verticale.
 Se su tutte le superfici il coefficiente di ruggine è 0,1 e si disprezza la friczione con l'aria, calcolare:
 a) La velocità con cui si inizia a salire per piano.
 b) La distanza raggiunta R.

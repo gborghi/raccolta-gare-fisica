@@ -777,7 +777,7 @@ Qui $E$ denotes the elastic modulus of the steel cable, $A$ its
 area di sezione trasversale e $\ell$ la lunghezza del cavo. La massa del cavo
 è da trascurare rispetto al massa della cabina.
 Supponiamo inoltre che la ruota di guida e il cavo siano
-completamente bloccato dal freno e che la frizione può altrimenti
+completamente bloccato dal freno e che l'attrito può altrimenti
 - Non lo so.
 8. (a) Determinazione di un'espressione per la forza di ripristino
 the elevator cabin when it is displaced in the vertical direction by a small distance $x$

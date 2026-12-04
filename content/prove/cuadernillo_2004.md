@@ -4533,7 +4533,7 @@ e ) Determine la aceleración centrípeta que posee el sistema de masas cuando o
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Rampa, frizione e pendolo (MAS)**
+**Rampa, attrito e pendolo (MAS)**
 
 PT23. Mar del Plata, Buenos Aires. Blu. 
  
@@ -11055,7 +11055,7 @@ a. Il peso del blocco.
 b. La tensione che esercita la corda per sostenere il blocco sul piano inclinato. 
 c. La forza esercitata dal blocco sul piano inclinato. 
 d. Il valore in Newton che indica il dinamometro. 
-e. Calcola l'estensione della sorgente sul dinamometro. 
+e. Calcola l'estensione della molla sul dinamometro. 
 f. L'accelerazione che il blocco acquista quando si scivola lungo il piano inclinato se si taglia la corda. 
  
 Densità del granito = 2,7 g/cm3 AB = 1,0 m AO = 40 cm 
@@ -20336,7 +20336,7 @@ Y cualquier información que considere relevante
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE23: Costante elastica della sorgente (due metodi)**
+**PE23: Costante elastica della molla (due metodi)**
 
 PE23. Città di Buenos Aires. Blu. 
  

@@ -157,7 +157,7 @@ dove $K_i$ e $K_f$ sono rispettivamente le energie cinetiche traslazionali total
 
 Nella parte A, utilizzare la meccanica classica non relativistica per risolvere tutti i problemi. Tutti gli effetti dovuti alla gravità devono essere trascurati.
 
-**(a)** Come mostrato alla figura. 1, una particella elementare di massa $m$ si muove lungo l'asse $x$ con $x$-componente di impulso $p_1 > 0$. Dopo essere stato disperso da un obiettivo stazionario di massa $M$, il suo impulso diventa $\vec{p}_2$.
+**(a)** Come mostrato alla figura. 1, una particella elementare di massa $m$ si muove lungo l'asse $x$ con $x$-componente di quantità di moto $p_1 > 0$. Dopo essere stato disperso da un obiettivo stazionario di massa $M$, il suo quantità di moto diventa $\vec{p}_2$.
 
 ![[APhO_2010_theory_Q1_p1_f1.png]]
 

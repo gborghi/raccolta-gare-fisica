@@ -116,7 +116,7 @@ resistance due to rolling!
 
 3. Un solenoide lungo con un asse fisso e orizzontale ha una sezione trasversale di un cerchio con raggio $R$. All'interno della bobina c'è un
 cilindro solido di raggio $r$ in materiale isolante (non magnetico). Il cilindro isolante è carico positivo
-in una distribuzione di volume uniforme. Un'attuale corrente costante e in rapida crescita viene applicata al solenoide nel tempo secondo
+in una distribuzione di volume uniforme. Una corrente costante e in rapida crescita viene applicata al solenoide nel tempo secondo
 per la circonferenza mostrata nella figura.
 In che direzione inizia il cilindro? Come dipende la sua risposta dal rapporto $r/R$? Al quale rapporto $r/R$
 Il cilindro è a riposo? La friczione dell'adesivo è sufficientemente grande da impedire che il cilindro scivoli. Non si deve considerare

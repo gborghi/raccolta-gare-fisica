@@ -895,7 +895,7 @@ become zero. Which of the following statements is always true about the new osci
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. Due masse identiche sono attaccate alla stessa sorgente e sono collocate in un vuoto nello spazio. Sono
+19. Due masse identiche sono attaccate alla stessa molla e sono collocate in un vuoto nello spazio. Sono
 realizzato per oscillarsi a un tasso di oscillazione $\omega$. Una delle masse perde la sua massa a un ritmo lento e costante
 mentre l'altra massa aumenta la sua massa allo stesso ritmo costante (così la massa totale rimane sempre
 lo stesso). Questo processo avviene per un certo tempo $\tau < t$ dove $t$ è il tempo per una delle masse per
@@ -1020,7 +1020,7 @@ A
 <div class="qlang-split" data-lang="it"></div>
 
 21. Su una tavola orizzontale senza attrito si trova una barra uniforme di lunghezza $l = 1\ \text{m}$ e massa $m$. Un leggero, elastico
-un filo di lunghezza rilassata $l_0 = l/\sqrt{3}$ ha le sue estremità attaccate alle estremità della canna. Una piccola perla di
+un filo di lunghezza rilassata $l_0 = l/\sqrt{3}$ ha le sue estremità attaccate alle estremità dell'asta. Una piccola perla di
 la massa $M = m/2$ è incastrata nel filo e fissata al suo punto medio (la perla non è bloccata al cavo).
 Il filo viene tirato dal suo punto medio lontano dalla canna fino a che ciascuna delle sue due porzioni ha la stessa
 lunghezza come la canna, come mostrato di seguito. Trova la distanza percorsa dalla perla mentre si accelera, dopo

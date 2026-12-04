@@ -264,7 +264,7 @@ Consider the arrangement of springs shown below. All springs shown have a spring
 
 <div class="qlang-split" data-lang="it"></div>
 
-Considerate l'organizzazione delle sorgenti mostrata qui sotto. Tutte le sorgenti mostrate hanno una costante sorgente $k$. Il primo strato contiene 1 molla, le prossime 2 molle, le prossime 4 e così via, con il $n$th strato contenente $2^{n-1}$ molle. Qual è il valore della costante di molla di tutto l'assemblaggio nel limite in cui il numero di strati $n$ va all'infinito ($n \to \infty$)?
+Considerate l'organizzazione delle molle mostrata qui sotto. Tutte le molle mostrate hanno una costante elastica $k$. Il primo strato contiene 1 molla, le prossime 2 molle, le prossime 4 e così via, con il $n$th strato contenente $2^{n-1}$ molle. Qual è il valore della costante di molla di tutto l'assemblaggio nel limite in cui il numero di strati $n$ va all'infinito ($n \to \infty$)?
 
 - **A.** $k/2$
 - **B.** $k/3$

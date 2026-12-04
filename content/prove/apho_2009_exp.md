@@ -111,7 +111,7 @@ By reversing the connection at the power supply, find the equilibrium position $
 
 **Problema 1: Campo Magnetico Orizzontale Terrestre**
 
-Questo è per determinare la componente orizzontale del campo magnetico terrestre $B_H$ utilizzando l'oscillazione a piccola amplitudine di un magnete a barre cilindriche. Il magnete oscilla nei campi statici combinati della Terra e questo a causa di una bobina quadrata.
+Questo è per determinare la componente orizzontale del campo magnetico terrestre $B_H$ utilizzando l'oscillazione a piccola ampiezza di un magnete a barre cilindriche. Il magnete oscilla nei campi statici combinati della Terra e questo a causa di una bobina quadrata.
 
 ![[APhO_2009_exp_p1_f1.png]]
 *Figura 1*
@@ -156,7 +156,7 @@ Usare questa espressione per mostrare che l'espressione per la grandezza della d
 
 $$B_{px} = \left(\frac{\mu_0 a^2 i N}{2\pi}\right) \left[ \frac{1}{\left(x^2 + \left(\dfrac{a}{2}\right)^2\right)\sqrt{x^2 + 2\left(\dfrac{a}{2}\right)^2}} \right] \qquad\text{……(ii)}$$
 
-Si dice anche che il periodo di una oscillazione di piccola amplitudine del magnete nel campo magnetico netto $B$ è
+Si dice anche che il periodo di una oscillazione di piccola ampiezza del magnete nel campo magnetico netto $B$ è
 
 $$T = 2\pi \sqrt{\frac{I}{mB}} \qquad\text{……(iii)}$$
 
@@ -298,7 +298,7 @@ Lo studente è tenuto a eseguire misure non distruttive per determinare lo spess
 ![[APhO_2009_exp_p5_f1.png]]
 *Figura 1 (sinistra) e 2 (destra) *
 
-La figura 2 mostra la cosiddetta sospensione bifilare di massa $M$. Le due stringhe sono di uguale lunghezza $\ell$. Il periodo $T$ di un'oscillazione a piccola amplitudine di $M$ è
+La figura 2 mostra la cosiddetta sospensione bifilare di massa $M$. Le due stringhe sono di uguale lunghezza $\ell$. Il periodo $T$ di un'oscillazione a piccola ampiezza di $M$ è
 
 $$T = 2\pi \sqrt{\frac{\ell}{g}\cdot\frac{I}{Ma^2}} \qquad\text{……(i)}$$
 
@@ -336,7 +336,7 @@ Poi eseguire le misurazioni di $R, h, L$. Substituendo i valori, **espressioni d
 **Signore:**
 
 ![[APhO_2009_exp_p7_f1.png]]
-*Figura 3  Sottile canna di lunghezza $L$: $\displaystyle I = m\frac{L^2}{12}$. cilindro sottile di raggio interno $R_1$ e raggio esterno $R_2$: $\displaystyle I_y = \frac{1}{2}m\left(R_2^2 + R_1^2\right),\quad I_x = \frac{1}{4}m\left(R_2^2 + R_1^2\right)$.*
+*Figura 3  Sottile asta di lunghezza $L$: $\displaystyle I = m\frac{L^2}{12}$. cilindro sottile di raggio interno $R_1$ e raggio esterno $R_2$: $\displaystyle I_y = \frac{1}{2}m\left(R_2^2 + R_1^2\right),\quad I_x = \frac{1}{4}m\left(R_2^2 + R_1^2\right)$.*
 
 ### Sezione II
 
@@ -345,7 +345,7 @@ Poi eseguire le misurazioni di $R, h, L$. Substituendo i valori, **espressioni d
 
 **a) Oscillazione angolare intorno all'asse di simmetria** *[4,0 punti]*
 
-Per un valore fisso di $\ell$, eseguire misure precise del periodo $T_y$ per un'oscillazione a piccola amplitudine come riportato nella figura 4. Calcolare quindi il valore dello spessore $(t)$ della parete cilindrica. Valutare l'errore sperimentale $\Delta t$ per lo spessore. Calcolare anche i valori di $m_1, m_2, m_3$ e $M$ utilizzando questo valore di $t$.
+Per un valore fisso di $\ell$, eseguire misure precise del periodo $T_y$ per un'oscillazione a piccola ampiezza come riportato nella figura 4. Calcolare quindi il valore dello spessore $(t)$ della parete cilindrica. Valutare l'errore sperimentale $\Delta t$ per lo spessore. Calcolare anche i valori di $m_1, m_2, m_3$ e $M$ utilizzando questo valore di $t$.
 
 **b) Oscillazione angolare intorno all'asse centrale perpendicolare alla lunghezza** *[2,8 punti]*
 

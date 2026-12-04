@@ -380,7 +380,7 @@ line of best fit to the data that also passes through the origin.
 <div class="qlang-split" data-lang="it"></div>
 
 Domanda 6
-Ali e Beatrice stanno facendo un esperimento per misurare la costante di primavera, k, di una primavera. La primavera
+Ali e Beatrice stanno facendo un esperimento per misurare la costante elastica, k, di una molla. La molla
 costante è una misura di quanto rigido o allungato sia una sorgente. Ali sta per usare un metodo statico, usando il
 equazione k = applicata
 s

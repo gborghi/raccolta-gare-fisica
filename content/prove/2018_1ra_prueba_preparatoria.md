@@ -191,7 +191,7 @@ Problema 2
 Due sorgenti identiche, sia di costante $k = 200\ \text{N/m}$ che di lunghezza naturale $l_0$, sono fissate in
 le estremità opposte di una pista piana come mostrato nella figura.
 
-Un blocco di $5\ \text{kg}$ viene spinto contro la sorgente sinistra compresso $0{,}15\ \text{m}$. El
+Un blocco di $5\ \text{kg}$ viene spinto contro la molla sinistra compresso $0{,}15\ \text{m}$. El
 blocco, inizialmente a riposo, si rilascia.
 
 La pista non ha attrito, tranne che nel tratto AB. Se il coefficiente di attrito dinamico è

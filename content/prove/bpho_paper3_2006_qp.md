@@ -398,7 +398,7 @@ Momento di inerzia I
 4.0 mr
 
 Impulso lineare mv
-Impulso angolare $I\omega$
+Quantità di moto angolare $I\omega$
 
 v è la velocità lineare
 $\omega$ è la velocità angolare

@@ -77,7 +77,7 @@ A mass $m$ hangs from a massless spring connected to the roof of a box of mass $
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una massa $m$ è appesa a una sorgente senza massa collegata al tetto di una scatola di massa $M$. Quando la scatola è tenuta ferma, il sistema di molla di massa oscilla verticalmente con frequenza angolare $\omega$. Se la scatola viene abbassata e cade liberamente sotto la gravità, come cambierà la frequenza angolare?
+Una massa $m$ è appesa a una molla senza massa collegata al tetto di una scatola di massa $M$. Quando la scatola è tenuta ferma, il sistema di molla di massa oscilla verticalmente con frequenza angolare $\omega$. Se la scatola viene abbassata e cade liberamente sotto la gravità, come cambierà la frequenza angolare?
 
 - **A.** $\omega$ resterà invariato
 - **B.** $\omega$ aumenterà

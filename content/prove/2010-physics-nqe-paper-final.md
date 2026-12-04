@@ -659,7 +659,7 @@ Tempo di lavoro: 25 minuti
 Una particella di massa m si sta inizialmente spostando a velocità costante nella direzione x
 Impulso $p_1$. Questa particella colpisce una seconda particella inizialmente stazionaria di massa M. Dopo il
 collisione entrambe le particelle si muovono nel piano xy e hanno una velocità costante. Il primo
-la particella ha un impulso $p_2$ con componenti $p_{2x}$ e $p_{2y}$ rispettivamente nelle direzioni x e y.
+la particella ha una quantità di moto $p_2$ con componenti $p_{2x}$ e $p_{2y}$ rispettivamente nelle direzioni x e y.
 (a) In termini di m, M, $p_1$, $p_{2x}$ e $p_{2y}$, trovi $K_2$, l'energia cinetica finale della prima particella
 (massa m) e $K_M$, l'energia cinetica finale della seconda particella (massa M). $p_1$ è il
 grandezza del vettore $\vec{p}_1$.

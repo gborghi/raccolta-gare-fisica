@@ -585,7 +585,7 @@ Supponiamo che si applichi la condizione $u < v_{cr}$ e che gli effetti delle ra
 
 ### 2. Movimento intorno al dipolo fisso
 
-In questa parte, analizzare una situazione in cui non si conserva un impulso angolare. Il sistema è lo stesso della parte precedente, con l'unica differenza che il dipolo è fisso e il piccolo oggetto carico con una massa $2m$ si sta muovendo intorno al dipolo. Il campo elettrostatico del dipolo è più facile da descrivere nel sistema polare di coordinate, che è definito con la distanza $r$ dal centro del dipolo e l'angolo $\theta$ contato in senso contro orologio, come mostrato nella figura 3.
+In questa parte, analizzare una situazione in cui non si conserva una quantità di moto angolare. Il sistema è lo stesso della parte precedente, con l'unica differenza che il dipolo è fisso e il piccolo oggetto carico con una massa $2m$ si sta muovendo intorno al dipolo. Il campo elettrostatico del dipolo è più facile da descrivere nel sistema polare di coordinate, che è definito con la distanza $r$ dal centro del dipolo e l'angolo $\theta$ contato in senso contro orologio, come mostrato nella figura 3.
 
 ![[WoPhO_2013_Q5_p2_f3.png]]
 **Figura 3:** Il sistema analizzato nella parte 2. (La direzione del vettore $E_n$ e $E_t$ potrebbe essere sbagliata)

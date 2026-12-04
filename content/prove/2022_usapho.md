@@ -47,11 +47,11 @@ Quando si tiene una matita orizzontale dalla punta, si devono esercitare due tip
 
 Prendiamo più precisamente una canna orizzontale. Immaginate di fare un taglio da qualche parte nel mezzo della canna, e pensate al momento di piegatura a quel punto come la coppia che la metà sinistra della canna esercita sulla metà destra (o equivalentemente, la coppia che la metà destra esercita sulla metà sinistra), misurata intorno al punto di taglio.
 
-**(a)** Si consideri una canna di lunghezza $\ell$ e massa uniforme per unità di lunghezza $\lambda$, tenuta orizzontale. Qual è la grandezza del momento di piega $M$ che si deve esercitare alla fine della canna per tenerla orizzontale (cioè il momento di piega alla fine sostenuta)?
+**(a)** Si consideri un'asta di lunghezza $\ell$ e massa uniforme per unità di lunghezza $\lambda$, tenuta orizzontale. Qual è la grandezza del momento di piega $M$ che si deve esercitare alla fine dell'asta per tenerla orizzontale (cioè il momento di piega alla fine sostenuta)?
 
-**(b)** Ora supponiamo che la stessa canna sia sostenuta alle entrambe le estremità, formando un ponte. I supporti sono semplici (eserciziano solo forze verso l'alto, nessun momento di piegatura). La canna ha una massa uniforme per unità di lunghezza $\lambda$, lunghezza $\ell$ e può sostenere un momento di piegatura massimo di magnitudo $M_0$ in qualsiasi punto prima di rompersi. Trova il valore massimo di $\lambda$ per il quale il ponte non crolla.
+**(b)** Ora supponiamo che la stessa asta sia sostenuta alle entrambe le estremità, formando un ponte. I supporti sono semplici (eserciziano solo forze verso l'alto, nessun momento di piegatura). L'asta ha una massa uniforme per unità di lunghezza $\lambda$, lunghezza $\ell$ e può sostenere un momento di piegatura massimo di magnitudo $M_0$ in qualsiasi punto prima di rompersi. Trova il valore massimo di $\lambda$ per il quale il ponte non crolla.
 
-**(c)** Supponiamo che un supporto sia all'estremità sinistra ($x = 0$) e l'altro sia situato a una distanza $d$ dall'estremità destra (cioè, in posizione $x = \ell - d$), quindi l'estremità destra si sovrasta di una distanza $d$. La canna ha ancora una volta una massa uniforme per lunghezza unità $\lambda$ e un momento di piegatura massimo tollerato $M_0$. Trova il valore di $d$ (in termini di $\ell$) che massimizza il carico $\lambda$ che il ponte può trasportare senza crollare, e trova il corrispondente massimo $\lambda$.
+**(c)** Supponiamo che un supporto sia all'estremità sinistra ($x = 0$) e l'altro sia situato a una distanza $d$ dall'estremità destra (cioè, in posizione $x = \ell - d$), quindi l'estremità destra si sovrasta di una distanza $d$. L'asta ha ancora una volta una massa uniforme per lunghezza unità $\lambda$ e un momento di piegatura massimo tollerato $M_0$. Trova il valore di $d$ (in termini di $\ell$) che massimizza il carico $\lambda$ che il ponte può trasportare senza crollare, e trova il corrispondente massimo $\lambda$.
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -325,7 +325,7 @@ where $V$ and $b$ are constants that depend on the metal, and $\hbar$ is the red
 
 ## Problema B3  Cristallo del Tempo
 
-Per una particella libera, il momento $p$ e l'energia $E$ sono correlati da $E = p^2/(2m)$. Tuttavia, quando un elettrone si muove all'interno di un metallo, le sue interazioni con la rete cristallina portano a una relazione di dispersione diversa. In un modello unidimensionato semplificato, la relazione energiamomento diventa:
+Per una particella libera, la quantità di moto $p$ e l'energia $E$ sono correlati da $E = p^2/(2m)$. Tuttavia, quando un elettrone si muove all'interno di un metallo, le sue interazioni con la rete cristallina portano a una relazione di dispersione diversa. In un modello unidimensionato semplificato, la relazione energiamomento diventa:
 
 $$E(p) = V\left(1 - \cos\!\left(\frac{pb}{\hbar}\right)\right)$$
 
@@ -335,7 +335,7 @@ dove $V$ e $b$ sono costanti che dipendono dal metallo, e $\hbar$ è la costante
 
 **(b)** Definire la massa effettiva **** $m^*$ dell'elettrone da $F = m^* a$, dove $F$ è una forza applicata e $a$ è l'accelerazione risultante (entrambi lungo la direzione unidimensionale del movimento). Trova $m^*$ come funzione di $p$.
 
-**(c)** Un campo elettrico uniforme $E_0$ viene applicato lungo la canna (così la forza sull'elettrone è $F = eE_0$). L'elettrone subisce collisioni con la reticola di cristallo ogni intervallo di tempo $\tau$, che ripristina istantaneamente la sua dinamica a $p = 0$. Supponendo che l'elettrone si riposi dopo ogni collisione e $eE_0 b\tau/\hbar \ll 1$, si trova la densità media di corrente (corente per unità di area trasversale per elettrone) $\langle J \rangle$ nel limite delle collisioni frequenti.
+**(c)** Un campo elettrico uniforme $E_0$ viene applicato lungo l'asta (così la forza sull'elettrone è $F = eE_0$). L'elettrone subisce collisioni con la reticola di cristallo ogni intervallo di tempo $\tau$, che ripristina istantaneamente la sua dinamica a $p = 0$. Supponendo che l'elettrone si riposi dopo ogni collisione e $eE_0 b\tau/\hbar \ll 1$, si trova la densità media di corrente (corente per unità di area trasversale per elettrone) $\langle J \rangle$ nel limite delle collisioni frequenti.
 
 Se $\tau$ può essere regolato liberamente, trovare il valore di $\tau$ (in termini di costanti dati) che massimizzi la corrente media $\langle J \rangle$ e trovare la corrente massima corrispondente.
 

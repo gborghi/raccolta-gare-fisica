@@ -365,7 +365,7 @@ Le forze di marea che lo riscaldano quando vengono convertite in lavoro fratturo
 Consider a celestial body of radius $r$ orbiting a planet of mass $M_P$ on an orbit
 con semi-major axis $a$ e eccentricità $e$. Per le orbite chiuse, l'eccentricità
 è un valore con $0 \leq e < 1$, indicando quanto l'orbita deviasse da un'orbita circolare.
-Il potere di riscaldamento sperimentato dal corpo può essere espresso come
+La potenza di riscaldamento sperimentato dal corpo può essere espresso come
 $$P \approx \frac{21}{100}\, r^5\, e^2\, \frac{G^\alpha M_P^\beta}{a^\gamma}.$$
 Quali sono i valori degli esponenti $\alpha$, $\beta$ e $\gamma$?
 A
@@ -823,7 +823,7 @@ può supporre che il movimento delle molecole d'aria nell'atmosfera sia insignif
 Le collisioni della punta del razzo con le molecole d'aria, trattate per semplicità come elastica, il razzo sperimenta una forza di attrito.
 9.a) Derivo di un'espressione per la forza di frizione che agisce sul razzo
 come a function of the parameters $d$, $\alpha$, $v$, and $\rho_\text{atm}$. Determinazione
-la magnitudo della forza di frizione per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$,
+la magnitudo della forza di attrito per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$,
 $v = 2{,}0\ \text{km/s}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg/m}^3$. (4,0 p.)
 R
 O

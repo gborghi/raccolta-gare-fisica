@@ -187,7 +187,7 @@ b. What is the length $L$ in this case? Express your answer in terms of $P_0$, $
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una pistola a patate spara una patata orizzontalmente in un cilindro a metà aperto di superficie trasversale $A$. Quando il fucile viene sparato, la proiettile di patata è in riposo, il volume tra la parte finale del cilindro e la patata è $V_0$ e la pressione del gas in questo volume è $P_0$. La pressione atmosferica è $P_{atm}$, dove $P_0 > P_{atm}$. Il gas presente nel cilindro è diatomico, il che significa che $C_v = 5R/2$ e $C_p = 7R/2$. La patata si sposta lungo il cilindro abbastanza velocemente da non trasferire calore al gas. La frizione tra la patata e il barile è insignificante e non si scorre gas intorno alla patata.
+Una pistola a patate spara una patata orizzontalmente in un cilindro a metà aperto di superficie trasversale $A$. Quando il fucile viene sparato, la proiettile di patata è in riposo, il volume tra la parte finale del cilindro e la patata è $V_0$ e la pressione del gas in questo volume è $P_0$. La pressione atmosferica è $P_{atm}$, dove $P_0 > P_{atm}$. Il gas presente nel cilindro è diatomico, il che significa che $C_v = 5R/2$ e $C_p = 7R/2$. La patata si sposta lungo il cilindro abbastanza velocemente da non trasferire calore al gas. L'attrito tra la patata e il barile è insignificante e non si scorre gas intorno alla patata.
 
 <!--fig:start-->
 ![[_attachments/2009_USAPhO_SF/2009_USAPhO_SF_p4_f1.png]]

@@ -71,7 +71,7 @@ with which the centre of mass of the dumbbell departs from the wall.
 1. FLOYING DUMBBELL (10 punti)  Jaan Kalda.
 In questo problema, studieremo la dinamica di un manubrio costituito da due acciai
 sfere, ciascuna con raggio $r = 1$ cm, collegate
-con una canna di acciaio di diametro $d = 1$ mm e
+con un'asta di acciaio di diametro $d = 1$ mm e
 lunghezza $l = 10$ cm, in assenza di gravità.
 Salvo indicazioni diverse, supponiamo che l'acciaio sia
 Perfettamente elastica. È possibile semplificare i calcoli supponendo $l \gg r$.
@@ -589,7 +589,7 @@ per la forza Lorentz. Una fine della canna è
 Verniciato in rosso, e l'altro blu.
 (i) (2 punti) Considerare il caso in cui la canna
 ruota attorno al suo centro di massa. Che cosa ?
-deve essere la velocità angolare $\omega$ per la forza di tensione meccanica al centro della canna
+deve essere la velocità angolare $\omega$ per la forza di tensione meccanica al centro dell'asta
 - Per essere zero?
 (ii) (4 punti) Considerate ora un caso in cui l'estremità blu della canna è inizialmente all'origine
 ($x = y = 0$), e la parte rossa alla $x = l$. Il
@@ -722,7 +722,7 @@ regione di sovra-densità a forma di barra. Quando si muove all'interno di tale 
 Il valore di energia totale per
 La massa delle stelle è aumentata in modo monotono. - Sono finita .
 Con il tempo, questa regione di sovra-densità ha iniziato a "svolgere", a causa dei periodi di oscillazione delle stelle.
-in piano verticale a seconda della loro amplitudine di oscillazione $z_m$, e si è evoluta in una spirale
+in piano verticale a seconda della loro ampiezza di oscillazione $z_m$, e si è evoluta in una spirale
 La foto che segue (Antoja et al. 2018, Natura
 561, 360). Un'osservazione che devi fare
 L'esplorazione di seguito è che l'ordine delle stelle

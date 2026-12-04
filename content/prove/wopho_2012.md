@@ -862,7 +862,7 @@ La rottura sismica del fondo oceanico sposta improvvisamente un grande corpo d'a
 
 ### Parte 2. Velocità dello tsunami
 
-L'onda tsunami, nell'oceano aperto, ha una piccola amplitudine ($a \sim 5\ \text{m}$), lunghezza d'onda estremamente lunga ($\lambda \sim 100\ \text{km}$) e viaggia su un oceano molto profondo ($d \sim 5\ \text{km}$). Pertanto, sorprendentemente, i tsunami possono essere considerati "onde di acqua poco profonda" dove $a \ll d \ll \lambda$. Qui la velocità dello tsunami (o velocità di fase) è data come:
+L'onda tsunami, nell'oceano aperto, ha una piccola ampiezza ($a \sim 5\ \text{m}$), lunghezza d'onda estremamente lunga ($\lambda \sim 100\ \text{km}$) e viaggia su un oceano molto profondo ($d \sim 5\ \text{km}$). Pertanto, sorprendentemente, i tsunami possono essere considerati "onde di acqua poco profonda" dove $a \ll d \ll \lambda$. Qui la velocità dello tsunami (o velocità di fase) è data come:
 $$
 v = \sqrt{gd} \tag{1}
 $$

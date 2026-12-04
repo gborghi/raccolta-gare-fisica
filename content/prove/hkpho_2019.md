@@ -393,7 +393,7 @@ Two discs $A$ and $B$ of the same density and height with radii $3r$ and $2r$ re
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due dischi $A$ e $B$ della stessa densità e altezza con radii $3r$ e $2r$ sono posti rispettivamente su una tavola orizzontale liscia. Il disco $A$ si muove con la velocità $v_A = 20\ \mathrm{m/s}$ nella direzione indicata nella figura verso il disco $B$ che è in riposo. Se la frizione tra i due dischi è trascurabile e la collisione è perfettamente elastica, la velocità del disco $B$ dopo la collisione è:
+Due dischi $A$ e $B$ della stessa densità e altezza con radii $3r$ e $2r$ sono posti rispettivamente su una tavola orizzontale liscia. Il disco $A$ si muove con la velocità $v_A = 20\ \mathrm{m/s}$ nella direzione indicata nella figura verso il disco $B$ che è in riposo. Se l'attrito tra i due dischi è trascurabile e la collisione è perfettamente elastica, la velocità del disco $B$ dopo la collisione è:
 
 ![[HKPhO_2019_p7_f9.png]]
 
@@ -1188,7 +1188,7 @@ Three identical steel balls A, B, and C are connected by two light, hard rods AB
 
 <div class="qlang-split" data-lang="it"></div>
 
-Tre palle di acciaio identiche A, B e C sono collegate da due bastone leggere e dure AB e BC, di lunghezza $l$. A e C si trovano su una superficie orizzontale lungo l'asse $x$ e B è sostenuto dalle barre per stare in direzione verticale parallela all'asse $y$. Come mostrato alla figura I, c'è una parete verticale a distanza $a = \dfrac{1}{\sqrt{2}} l$ dalla canna. A causa di un piccolo disturbo, le due barre scivolano a due lati e la palla B cade (Figura II). In questo problema, tutte le frizioni sono trascurabili e il diametro di ogni palla è molto inferiore a $l$.
+Tre palle di acciaio identiche A, B e C sono collegate da due bastone leggere e dure AB e BC, di lunghezza $l$. A e C si trovano su una superficie orizzontale lungo l'asse $x$ e B è sostenuto dalle barre per stare in direzione verticale parallela all'asse $y$. Come mostrato alla figura I, c'è una parete verticale a distanza $a = \dfrac{1}{\sqrt{2}} l$ dall'asta. A causa di un piccolo disturbo, le due barre scivolano a due lati e la palla B cade (Figura II). In questo problema, tutte le frizioni sono trascurabili e il diametro di ogni palla è molto inferiore a $l$.
 
 ![[HKPhO_2019_p13_f23.png]]
 

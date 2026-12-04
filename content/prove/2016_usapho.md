@@ -339,7 +339,7 @@ Any computation that you do must be shown on a separate sheet of paper, and not 
 
 In tutto questo problema il sistema di riposo inerziale della canna sarà chiamato sistema di riposo della canna, mentre il sistema di riposo inerziale del cilindro sarà chiamato sistema di riposo del cilindro.
 
-Una canna si muove a velocità costante di $v = \frac{4}{5}c$ verso destra rispetto a un cilindro vuoto. La canna passa attraverso il cilindro, e poi fuori dall'altro lato. L'estremità sinistra del bastone si allinea con l'estremità sinistra del cilindro nel tempo $t = 0$ e $x = 0$ nel quadro del cilindro e nel tempo $t' = 0$ e $x' = 0$ nel quadro del bastone.
+Un'asta si muove a velocità costante di $v = \frac{4}{5}c$ verso destra rispetto a un cilindro vuoto. L'asta passa attraverso il cilindro, e poi fuori dall'altro lato. L'estremità sinistra dell'asta si allinea con l'estremità sinistra del cilindro nel tempo $t = 0$ e $x = 0$ nel quadro del cilindro e nel tempo $t' = 0$ e $x' = 0$ nel quadro dell'asta.
 
 L'estremità sinistra del bastone si allinea con l'estremità sinistra del cilindro allo stesso tempo che l'estremità destra del bastone si allinea con l'estremità destra del cilindro nel quadro del cilindro; in questo quadro di riferimento la lunghezza del cilindro è $15$ m.
 

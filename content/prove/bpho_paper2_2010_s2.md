@@ -166,7 +166,7 @@ Un peso di massa $M$ è appeso all'estremità di una leggera molla verticale che
 
 (iv) La massa colpisce elasticamente con un corpo stazionario di massa $M/2$ a $x = 0$. Determinare la nuova velocità, $v_2$, dopo la collisione e l'ampiezza, $A_2$, del movimento della massa $M$. [5]
 
-(v) Se nelle lettere (iv) le masse si fondono, determinare la nuova posizione di equilibrio, $x_2$, e la nuova amplitudine, $A_2$, in termini di $A_1$. [8]
+(v) Se nelle lettere (iv) le masse si fondono, determinare la nuova posizione di equilibrio, $x_2$, e la nuova ampiezza, $A_2$, in termini di $A_1$. [8]
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Conservation of Energy (metodo)|Conservation of Energy]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -242,7 +242,7 @@ If the a.c. supply is replaced by a square wave supply of the same frequency and
 
 - disegnare le forme d'onda di tensione su $R$
 
-Se l' aria condizionata la fornitura è sostituita da una fornitura a onde quadrate della stessa frequenza e amplitudine, determinare la maggiore variazione frazionaria della tensione attraverso $R$ per il circuito con resistore $10\ \text{k}\Omega$. [7]
+Se l' aria condizionata la fornitura è sostituita da una fornitura a onde quadrate della stessa frequenza e ampiezza, determinare la maggiore variazione frazionaria della tensione attraverso $R$ per il circuito con resistore $10\ \text{k}\Omega$. [7]
 
 <!--fig:start-->
 ![[_attachments/BPhO_Paper2_2010_S2/BPhO_Paper2_2010_S2_p5_f3.png]]

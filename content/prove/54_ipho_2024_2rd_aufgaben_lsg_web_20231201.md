@@ -1127,7 +1127,7 @@ L'acqua è riscaldata in una bombola. Durante il riscaldamento, un cubo di ghiac
 t / s
 $\vartheta$ / $^\circ$C
 Fig. 3. Temperatura $\vartheta$ in caldaia a funzione del tempo di riscaldamento t.
-Il potere di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
+La potenza di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
 il valore $c = 4{,}2\ \text{kJ kg}^{-1}\,\text{K}^{-1}$ può essere utilizzato, e per il specific heat of fusion (o
 enthalpy of fusion) of ice $h = 335\ \text{kJ kg}^{-1}$.
 Qual era la massa del cubo di ghiaccio quando è stato gettato in acqua?
@@ -2363,7 +2363,7 @@ La forza deve essere applicata durante il sollevamento, poiché il cilindro non 
 Questo può essere riconosciuto nella curva di forza come un approximate linearly
 segmento crescente nella gamma da circa 4 cm a 12 cm.
 Quando il primo cilindro è stato sollevato dall'acqua, la curva della forza corre circa orizzontalmente.
-Il lieve aumento è dovuto alla portata finita della canna di connessione che poi emerge dall'acqua.
+Il lieve aumento è dovuto alla portata finita dell'asta di connessione che poi emerge dall'acqua.
 A circa 28 cm la curva torna a transition into a region approximately linearly rising, which is
 a causa del sollevamento di un secondo cilindro fuori dall'acqua. Entrambi
 La lunghezza e la differenza totale di forza che si verificano in questa regione corrispondono a

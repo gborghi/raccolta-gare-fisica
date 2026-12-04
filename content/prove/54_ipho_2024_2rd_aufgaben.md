@@ -449,7 +449,7 @@ Le volte sono state presunte per essere le stesse in tutto il cottone.
 $t$ / s
 $\vartheta$ / $^\circ$C
 Fig. 3. Temperatura $\vartheta$ in caldaia a funzione del tempo di riscaldamento $t$.
-Il potere di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
+La potenza di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
 il valore $c = 4{,}2\ \text{kJ kg}^{-1}\,\text{K}^{-1}$ può essere utilizzato, e per il specific heat of fusion (o
 enthalpy of fusion) of ice $h = 335\ \text{kJ kg}^{-1}$.
 Che massa aveva il cubo di ghiaccio quando fu gettato in acqua?

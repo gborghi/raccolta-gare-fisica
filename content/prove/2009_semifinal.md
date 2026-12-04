@@ -221,7 +221,7 @@ The parameters $P_0$, $P_{\text{atm}}$, $V_0$, and $A$ are fixed, but the overal
 
 **Question A4**
 
-Una pistola a patate spara una patata orizzontalmente in un cilindro mezzo aperto di superficie trasversale $A$. Quando il fucile viene sparato, la proiettile di patate è in riposo, il volume tra la fine del cilindro e la patata è $V_0$ e la pressione del gas in questo volume è $P_0$. La pressione atmosferica è $P_{\text{atm}}$, dove $P_0 > P_{\text{atm}}$. Il gas presente nel cilindro è diatomico, il che significa che $C_v = 5R/2$ e $C_p = 7R/2$. La patata si sposta lungo il cilindro abbastanza velocemente da non trasferire calore al gas. La frizione tra la patata e il barile è insignificante e non si scorre gas intorno alla patata.
+Una pistola a patate spara una patata orizzontalmente in un cilindro mezzo aperto di superficie trasversale $A$. Quando il fucile viene sparato, la proiettile di patate è in riposo, il volume tra la fine del cilindro e la patata è $V_0$ e la pressione del gas in questo volume è $P_0$. La pressione atmosferica è $P_{\text{atm}}$, dove $P_0 > P_{\text{atm}}$. Il gas presente nel cilindro è diatomico, il che significa che $C_v = 5R/2$ e $C_p = 7R/2$. La patata si sposta lungo il cilindro abbastanza velocemente da non trasferire calore al gas. L'attrito tra la patata e il barile è insignificante e non si scorre gas intorno alla patata.
 
 I parametri $P_0$, $P_{\text{atm}}$, $V_0$ e $A$ sono fissi, ma la lunghezza complessiva $L$ del barile può essere variabile.
 

@@ -96,7 +96,7 @@ In una nave che orbita intorno alla Terra non si può usare una bilancia per pes
 
 **Modello teorico.**
 
-Se si colloca una massa $M$ su una sorgente ideale (senza massa) di costante elastica $k$ e si dà un piccolo impulso verticale, $M$ oscilla armonicamente con un periodo di tempo
+Se si colloca una massa $M$ su una molla ideale (senza massa) di costante elastica $k$ e si dà un piccolo impulso verticale, $M$ oscilla armonicamente con un periodo di tempo
 
 $$T = 2\pi\sqrt{\frac{M}{k}}, \quad (1)$$
 

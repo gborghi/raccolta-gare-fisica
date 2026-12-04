@@ -725,7 +725,7 @@ controllare le valvole fa sì che il pistone abbia dentro
 di cilindro, in prima avvicinamento, un movimento
 oscillatore di tipo Movimento armonico semplice
 (MHS)
-Considerando A come amplitude, $\omega$ la frequenza
+Considerando A come ampiezza, $\omega$ la frequenza
 a livello angolare e $\theta$ la fase iniziale, la velocità di questo pistone
 all'interno del cilindro si esprime con la formula:
 

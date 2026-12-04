@@ -1144,7 +1144,7 @@ $$x = \left(\frac{\sqrt{1 + 8\left(1 + 1/A\right)} - 1}{2B}\right)^{1/3}.$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Secondo la meccanica quantistica, una particella di impulso $p$ può essere considerata un'onda di materia piana con lunghezza d'onda $\lambda = h/p$, dove $h$ è la costante di Planck. Come mostrato nella figura, $ABCD$ è un quadrato piatto di lunghezza laterale $L$ in un angolo inclinato $\theta$ verso il piano orizzontale. Un fascio di neutroni di energia cinetica iniziale $E_0$ è diviso in due fasci al punto-$A$. Un fascio si muove lungo il percorso $ACD$ e l'altro il percorso $ABD$. Quando i due raggi si incontrano al punto D interferiscono. La massa di un neutrone è $m$. Quante volte si possono ottenere le letture massime del numero di neutroni al punto-D quando $\theta$ passa da $0^\circ$ a $90^\circ$?
+Secondo la meccanica quantistica, una particella di quantità di moto $p$ può essere considerata un'onda di materia piana con lunghezza d'onda $\lambda = h/p$, dove $h$ è la costante di Planck. Come mostrato nella figura, $ABCD$ è un quadrato piatto di lunghezza laterale $L$ in un angolo inclinato $\theta$ verso il piano orizzontale. Un fascio di neutroni di energia cinetica iniziale $E_0$ è diviso in due fasci al punto-$A$. Un fascio si muove lungo il percorso $ACD$ e l'altro il percorso $ABD$. Quando i due raggi si incontrano al punto D interferiscono. La massa di un neutrone è $m$. Quante volte si possono ottenere le letture massime del numero di neutroni al punto-D quando $\theta$ passa da $0^\circ$ a $90^\circ$?
 
 <!--fig:start-->
 ![[HKPhO_2009_p25_f1.png]]

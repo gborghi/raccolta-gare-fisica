@@ -158,7 +158,7 @@ Il valore minimo di angolo $\theta$ è ottenuto quando il cavo passa su due barr
 
 Per aumentare l'angolo $\theta$ il cavo deve essere girato attorno al polo verticale centrale. Per osservare se il cavo che sospende il carico scivola sopra il tubo, viene fornita una piastra acrilica trasparente. Puoi usare la lente di ingrandimento con torcia per vedere se il cavo si scivola sopra il tubo. Idealmente si deve notare lo sforzo $M_\mathrm{p}$ quando il carico $M_\mathrm{w}$ è sull'orlo di scendere (superando lo attrito statico). Ma non è possibile. Tuttavia, è possibile determinare l'intervallo $[M_{p1}, M_{p2}]$ entro il quale si trova questo valore. Poiché questo intervallo è una misura dell'incertezza nella magnitudine di $M_\mathrm{p}$, deve essere ridotto il più possibile.
 
-Per $\theta = \pi$, effettuare osservazioni su un intervallo più ampio possibile con i pesi forniti. Estimare le incertezze delle osservazioni. Tracciare i grafici necessari e combinare i risultati dei grafici per ottenere l'equazione desiderata. Sulla base dell'analisi dei dati, annotare la relazione quantitativa che dà valore di $P$ in termini di $W$ e $\theta$. Il valore di $P$ dipende anche dalla frizione tra il cavo e il tubo. Identificare il termine nella sua equazione che contiene l'attrito e equipararlo al coefficiente di attrito $\mu$ per il sistema dato. Estimare l'incertezza di valore.
+Per $\theta = \pi$, effettuare osservazioni su un intervallo più ampio possibile con i pesi forniti. Estimare le incertezze delle osservazioni. Tracciare i grafici necessari e combinare i risultati dei grafici per ottenere l'equazione desiderata. Sulla base dell'analisi dei dati, annotare la relazione quantitativa che dà valore di $P$ in termini di $W$ e $\theta$. Il valore di $P$ dipende anche dalla attrito tra il cavo e il tubo. Identificare il termine nella sua equazione che contiene l'attrito e equipararlo al coefficiente di attrito $\mu$ per il sistema dato. Estimare l'incertezza di valore.
 
 Parte 2:
 
@@ -529,7 +529,7 @@ La produzione di ac del generatore può avere una certa asimmetria. In tal caso,
 
 **b)** Collegare l'altra bobina ( bobina 2 con terminali verdi), effettuare le misure necessarie e determinare $R_2$ e $L_2$. Valutare le incertezze dei valori ottenuti. (0.9)
 
-**c)** Ora inserire il pezzo di canna di alluminio nel nucleo delle bobine e ripetere la procedura per ottenere i valori delle induttanze $L_1\!*$ e della resistenza $R_1\!*$ e le incertezze presenti per la bobina1. (0.8)
+**c)** Ora inserire il pezzo di asta di alluminio nel nucleo delle bobine e ripetere la procedura per ottenere i valori delle induttanze $L_1\!*$ e della resistenza $R_1\!*$ e le incertezze presenti per la bobina1. (0.8)
 
 **d)** Fare le misure necessarie e determinare l'induttanza $L_2\!*$ della bobina 2 e la resistenza $R_2\!*$ della bobina 2 quando ha un nucleo di alluminio. Estimare le incertezze dei valori. (0.8)
 

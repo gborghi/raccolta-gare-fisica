@@ -6229,7 +6229,7 @@ inizialmente si trovano a riposo.
 
   
 Quando la lasciano libera colpisce elasticamente un corpo B di massa 400 grs. che 
-può scivolare su una superficie orizzontale senza rottura fino a colpire una primavera 
+può scivolare su una superficie orizzontale senza rottura fino a colpire una molla 
 producendo una compressione di 10 cm. 
  
  
@@ -6323,7 +6323,7 @@ c) Declino di tensione a ogni resistenza.
 d) Potenza dissipata a ogni resistenza. 
 2- Se L=25 mH e C=50 Micro Faradio ω =400 rad/seg 
 a) Impedanza del circuito. 
-b) Corrente in ogni resistenza, bobina e capacitore.
+b) Corrente in ogni resistenza, bobina e condensatore.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -7150,7 +7150,7 @@ Calcolare:
 6. Spazio e cd 
 7. Lavorato di rasatura nel tratto DE 
 8. Costante elastica della molla K 
-Per l'elasticità della primavera, il corpo viene spinto indietro, per questo scopo.
+Per l'elasticità della molla, il corpo viene spinto indietro, per questo scopo.
 Calcolare: 
 9. e cd La velocità con cui il corpo passa di nuovo attraverso il punto D. 
 Se, tornando, passando per D, il corpo percorre una distanza (lizza) di 0,3 m, fino a F,
@@ -13395,7 +13395,7 @@ del plano si se da la misma tensión a la cuerda que la empuja hacia arriba?
 PT91. Città di San Luis. Blu. 
 Una massa di 4 kg si trova in un piano inclinato che
 fa un angolo di 30 gradi con l'orizzontale. Il coefficiente 
-di frizione statica (quando è fermo) tra la massa e 
+di attrito statica (quando è fermo) tra la massa e 
 Il piano è di 0,64, e il coefficiente di attrito cinetico.
 (quando è in movimento) tra massa e piano è 
 de 0,28. Vedi la figura. 
@@ -17482,7 +17482,7 @@ che si trova in un recinto metallico di massa
 e di orientamento verso il sud. 
 Le quattro estremità inferiori sono situate in piccole sorgenti che
 La struttura è stata costruita in modo da permettere al recipiente di essere utilizzato come supporto per il recinto, servendo di legame tra il recipiente e la superficie dove
-Questo è alloggiato. L'altezza della primavera è 
+Questo è alloggiato. L'altezza della molla è 
 . 
 Applicando una differenza di potenziale 
 Le pareti opposte (vedi figura) si
@@ -22652,7 +22652,7 @@ Capacitore la tensione è ritardata rispetto al corrente per un quarto di ciclo.
 In base a quanto precede possiamo scrivere le impedanze di:
 elementi: 
 • Resistenza: Z = R e φR = 0° 
-• Capacitore: Z = 1ωC e φC = −90° (Reazione capacitiva e denominata come Xc) 
+• Condensatore: Z = 1ωC e φC = −90° (Reazione capacitiva e denominata come Xc) 
  
 Altre volte abbiamo un'interconnessione (serie o 
 parallelo) di due in un circuito e si desidera calcolare il 
@@ -23214,7 +23214,7 @@ Questo pone un ruolo di carbonio nell'area in cui si prevede che si produrrà l'
 Sulla base dei dati ottenuti, compila la tabella seguente. 
  
  
-Posizione della sorgente 
+Posizione della molla 
  
 Posizione 1 
 Posizione 2 
@@ -25405,7 +25405,7 @@ tubo. Se si considera una forza di attrito proporzionale alla velocità dell'acq
 - Si ' , si ' .
 x = A0 e −γ t.cosωt (3) 
 dove γ è il cosiddetto coefficiente di ammortizzazione. Il risultato (3) rappresenta un 
-oscillazione armonica con frequenza angolare ω = 2π /T e amplitudine A esponenzialmente 
+oscillazione armonica con frequenza angolare ω = 2π /T e ampiezza A esponenzialmente 
 (Figura 4)
  
  
@@ -25460,7 +25460,7 @@ sarà la posizione iniziale del livello dell'acqua, A0, in tutte le misure succe
 Per misurare, devi imparare a fare il punto di questo marchio.
 Soffiando dall'altra parte fino a raggiungere un livello un po' più alto, coprendo il tubo.
 con il dito e lasciando entrare un po' di aria fino a quando il livello raggiunge il marchio. 
-2.a) Misura le amplitudini A1, A2 e A3 dopo una, due e tre oscillazioni complete, 
+2.a) Misura le ampiezze A1, A2 e A3 dopo una, due e tre oscillazioni complete, 
 rispettivamente, cioè in 
 t1 = T, t2 = 2T e t3 = 3T (il periodo T per questo volume d'acqua è stato già misurato 
 precedentemente). 
@@ -25833,7 +25833,7 @@ Da questa legge si può chiarire la costante K per il suo calcolo e la sua const
 Parte I del test, tenendo come dati la massa m e il periodo T misurati con 
 Sbalzo e cronometro rispettivamente. 
 Punto uno. Armarsi il dispositivo di pendolo Elastico con una massa m1. 
-Separare la massa dalla posizione verticale e misurare 2 amplitudini e poi togliere il periodo T 
+Separare la massa dalla posizione verticale e misurare 2 ampiezze e poi togliere il periodo T 
 media per calcolare con la formula il valore di K. Ripetiamo il procedimento con 
 altre masse m2 e m3. 
 Arrangere la tabella seguente 
@@ -28807,11 +28807,11 @@ Materiali: - supporto
 - cronometro 
 Sviluppo. 1  La legge dell'isocronismo. Costruimmo un pendolo lungo un metro. 
 Abbiamo allontanato il pendolo circa 10 cm dalla sua posizione di equilibrio. L'ampiezza raggiunta
-Chiamiamo amplitudine I. 
+Chiamiamo ampiezza I. 
 Lasciamo andare il pendolo lasciandolo oscillare. Prendiamo il tempo impiegato per raggiungere i 10
 oscillazioni doppie. Prendiamo questo tempo e calcoliamo il periodo.
 corrispondente. 
-Ripetiamo le letture di tempo per le amplitudini corrispondenti alle separazioni.
+Ripetiamo le letture di tempo per le ampiezze corrispondenti alle separazioni.
 di 6 cm e 3 cm, rivolgendo i risultati nel quadro. 
  
 Tempo 10 

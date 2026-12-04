@@ -99,7 +99,7 @@ Le unità di lunghezza, velocità e forza in un determinato sistema di unità so
 
 i) L'unità di massa è invariata.
 ii) L'unità di tempo è invariata.
-iii) Unità di impulso lineare raddoppiata.
+iii) Unità di quantità di moto lineare raddoppiata.
 iv) L'unità di energia è raddoppiata.
 
 Tra le dichiarazioni precedenti
@@ -1923,7 +1923,7 @@ d) L'RNA è instabile all'interno della succhia cellulare
 
 <div class="qlang-split" data-lang="it"></div>
 
-(a) Una piccola palla viene abbassata su un piano liscio, come mostra la figura. Cade a 1,8 metri prima di colpire l'aereo. Il coefficiente di restituzione dell'impatto è di 0,5. Calcola il tempo impiegato dalla palla prima del secondo impatto. - Non si tratta di resistenza all'aria. (Il coefficiente di restituzione per collisione di due corpi è definito come il rapporto numerico tra velocità relativa di ritiro e velocità relativa di avvicinamento). **[3 Marchi]**
+(a) Una piccola palla viene abbassata su un piano liscio, come mostra la figura. Cade a 1,8 metri prima di colpire il piano. Il coefficiente di restituzione dell'impatto è di 0,5. Calcola il tempo impiegato dalla palla prima del secondo impatto. - Non si tratta di resistenza all'aria. (Il coefficiente di restituzione per collisione di due corpi è definito come il rapporto numerico tra velocità relativa di ritiro e velocità relativa di avvicinamento). **[3 Marchi]**
 
 <!--fig:start-->
 **Quesito 41**

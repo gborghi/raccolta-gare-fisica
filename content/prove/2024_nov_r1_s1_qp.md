@@ -379,7 +379,7 @@ A circuit with an ideal diode in series with a resistor $R$ is shown in Fig. 2. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il quadro mostra un circuito con una diodo ideale in serie con una resistenza $R$. 2. Sono inoltre mostrate due tensioni di alimentazione, ciascuna con amplitudine $V_0$ e frequenza $f = \dfrac{1}{T}$: a) come onda quadrata e b) una variazione sinusoidale nel tempo. Ottenere espressioni per la potenza media dissipata nella resistenza $R$ per
+Il quadro mostra un circuito con una diodo ideale in serie con una resistenza $R$. 2. Sono inoltre mostrate due tensioni di alimentazione, ciascuna con ampiezza $V_0$ e frequenza $f = \dfrac{1}{T}$: a) come onda quadrata e b) una variazione sinusoidale nel tempo. Ottenere espressioni per la potenza media dissipata nella resistenza $R$ per
 
 - il segnale di onda quadrata indicato alla lettera a), e
 

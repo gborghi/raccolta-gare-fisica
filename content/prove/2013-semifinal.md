@@ -356,7 +356,7 @@ $$\vec{S} = \frac{1}{\mu_0} \vec{E} \times \vec{B}$$
 
 In ogni parte di questo problema, l'ultima sottoparte ti chiede di verificare che il tasso di trasferimento di energia sia conforme alla formula per il vettore di Poynting. Pertanto, non è opportuno utilizzare la formula per il vettore di Poynting prima dell'ultima sottoparte!
 
-a. Una lunga canna cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. La canna si muove nella direzione del suo asse a velocità $v$.
+a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. L'asta si muove nella direzione del suo asse a velocità $v$.
 
    i. Qual è la potenza per unità di lunghezza $P$ fornita alla canna?
    ii. Qual è il campo magnetico $B$ sulla superficie della canna? Disegna la direzione su un diagramma.

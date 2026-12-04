@@ -214,9 +214,9 @@ se $n_1$ e $n_2$ sono gli indici di rifrazione delle parti inferiori e superiori
 
 Quando l'angolo di incidenza, $\theta_i$, è lentamente aumentato a $45^\circ$, il raggio $b$ non esce più dal fondo della semisfera. Quando $\theta_i$ viene ulteriormente aumentato a $50^\circ$, lo stesso accade per il raggio $a$. Qual è la differenza tra l'indice di rifrazione del raggio $a$ e $b$ nella semisfera? *(1.0pt)*
 
-**Parte B: Propagazione della luce attraverso una canna cilindrica (3,5 punti)**
+**Parte B: Propagazione della luce attraverso un'asta cilindrica (3,5 punti)**
 
-Una canna cilindrica ha un indice di rifrazione $n_1 = 1.50$. La canna è collocata in aria, con un'estremità rivestita di un polimero con indice di rifrazione $n_2 = 1.40$, come mostrato nella figura **. 3** di seguito. La luce si incide dal polimero nella canna ad un angolo $\theta$. Quando $\theta$ viene modificato, si verifica un caso in cui la luce si riflette completamente sul polimero.
+Un'asta cilindrica ha un indice di rifrazione $n_1 = 1.50$. L'asta è collocata in aria, con un'estremità rivestita di un polimero con indice di rifrazione $n_2 = 1.40$, come mostrato nella figura **. 3** di seguito. La luce si incide dal polimero nell'asta ad un angolo $\theta$. Quando $\theta$ viene modificato, si verifica un caso in cui la luce si riflette completamente sul polimero.
 
 <!--fig:start-->
 ![[_attachments/APhO_2024_theory/APhO_2024_theory_Q2_p3_f1.png]]
@@ -227,7 +227,7 @@ Una canna cilindrica ha un indice di rifrazione $n_1 = 1.50$. La canna è colloc
 
 **B.2** Come cambia la condizione di **B.1**,
 
-&nbsp;&nbsp;&nbsp;&nbsp;**(i)** se l'altra estremità aperta della canna è ora rivestita di uno spessore strato di olio con un indice di rifrazione di 1,60? *(0.6pt)*
+&nbsp;&nbsp;&nbsp;&nbsp;**(i)** se l'altra estremità aperta dell'asta è ora rivestita di uno spessore strato di olio con un indice di rifrazione di 1,60? *(0.6pt)*
 
 &nbsp;&nbsp;&nbsp;&nbsp;**(ii)** se l'impianto è messo in acqua con un indice di rifrazione di 1,33? *(0.9pt)*
 

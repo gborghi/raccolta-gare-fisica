@@ -165,7 +165,7 @@ b) Un flusso di particelle, ciascuna di massa $m$ ed energia cinetica $E$, è co
 
 [6]
 
-c) Un fotone di lunghezza d'onda $\lambda$ ha un impulso $p$ ed un'energia $E_\lambda$.
+c) Un fotone di lunghezza d'onda $\lambda$ ha una quantità di moto $p$ ed un'energia $E_\lambda$.
 
 - Determinare il rapporto tra $p$ e $E_\lambda$.
 

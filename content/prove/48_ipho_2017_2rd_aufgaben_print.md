@@ -551,7 +551,7 @@ per esempio con un altro bastone, come illustrato in Fig. 6, lightly from
 Il lato. Il strike dovrebbe essere perpendicolare all'asse principale del bastone.
 3.e) Osservare il movimento del bastone immediatamente dopo lo sciopero. Per determinare sperimentalmente la distanza d tra il punto di attacco e l'estremità più spessa del bastone, a cui il più sottile dell'estremità del bastone
 non si muove immediatamente dopo lo sciopero. Date il rapporto del valore trovato di d alla lunghezza totale del bastone. (3 punti)
-3.f) Calcolare quanto grande sia questo rapporto teoricamente per una canna molto sottile. (3 punti)
+3.f) Calcolare quanto grande sia questo rapporto teoricamente per un'asta molto sottile. (3 punti)
 Cucina
 d
 Figura 6: Striking

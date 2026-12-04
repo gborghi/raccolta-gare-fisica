@@ -4078,7 +4078,7 @@ que éste lo detiene.
 
 PT25. Città di Santiago del Estero. Blu. 
 Un blocco di 2 kg viene lasciato libero su un piano inclinato verso il basso senza
-a distanza di 4 m da una sorgente di costante k = 100N/m. El 
+a distanza di 4 m da una molla di costante k = 100N/m. El 
 La molla è fissata lungo il piano inclinato, il quale forma un angolo di 30º con
 la linea orizzontale. 
 1. Trovare la compressione massima della sorgente, ammettere che manca di
@@ -5394,7 +5394,7 @@ Deformazione dei corpi durante l'impatto e la borsa rimane a riposo,
 b) A che velocità viene licenziato il cane? 
  
 La domanda seguente riguarda il momento in cui la borsa è in punta (con
-amplitudine di 20°) e poi nell'istante precedente l'impatto con il cane (posizione 
+ampiezza di 20°) e poi nell'istante precedente l'impatto con il cane (posizione 
 Verticale della corda). 
 c) Qual è la tensione della corda in entrambi i casi? 
  
@@ -16190,7 +16190,7 @@ frecuencia?
 PT123. Città di Formosa. Blu. 
 - Che razza di sorpresa. 
 Un giocattolo consiste in un clown di 0,5 kg di massa che si trova in una
-cassa chiusa. Quando lo apri, il clown che è attaccato a una sorgente di k = 600 N/m,
+cassa chiusa. Quando lo apri, il clown che è attaccato a una molla di k = 600 N/m,
 Salta e si muove con movimento oscillatorio armonico. 
 a) Determinare il periodo e la frequenza del movimento. 
 b) Il fabbricante osserva che i bambini piccoli si sentono dizzarri quando osservano il 
@@ -22444,7 +22444,7 @@ Materiali:
 - Cronometro .
 Procedura: 
 a) Prendi il pendolo di lunghezza L1 = 40 cm. 
-Misura il tempo di cinque oscillazioni complete. Ricorda che le amplitudini 
+Misura il tempo di cinque oscillazioni complete. Ricorda che le ampiezze 
 Devono essere piccole. Completa il quadro con i dati ottenuti. 
  
 b) Trova il periodo (esperimentare) di questo pendolo. Scrivi questo valore in 
@@ -22848,7 +22848,7 @@ Comparazione del periodo T con quello calcolato con formula
 Scommettere la friczione con l'aria, deve essere determinato T(seg) con cronometro 
 Fare le ripetizioni che ritiene conveniente.
  
-amplitudini 
+ampiezze 
 Periodo T 
 Periodo T 
 Periodo T 
@@ -28903,7 +28903,7 @@ a) Scalda le etichette dei misteriosi capacitori, confronta i
 I valori con i risultati. 
 b) Analizzare tutti i risultati ottenuti. Sono ragionevoli? 
 c) si può trovare una spiegazione del motivo per cui il tempo caratteristico è il
-Il tempo che ci vuole per un capacitore per scaricare il 63,2%? ¿De 
+Il tempo che ci vuole per un condensatore per scaricare il 63,2%? ¿De 
 Dove viene questo numero? 
 d) Si può pensare a qualche miglioramento dell'esperimento che non è stato possibile 
 (per mancanza di 

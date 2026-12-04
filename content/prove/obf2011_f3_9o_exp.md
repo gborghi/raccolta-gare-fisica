@@ -55,7 +55,7 @@ Faça três medidas de diâmetro em posições diferentes. Use dois algarismos s
 
 **PARTICO I  Proprietà e dimensioni della busta**
 
-Il kit di prova è composto da: 1  Compass; 2  Magnet in un supporto in plastica; 3  Regola di 15 cm; 4  Trasferitore 180°.
+Il kit di prova è composto da: 1  Compass; 2  Magnet in un supporto in plastica; 3  Righello di 15 cm; 4  Trasferitore 180°.
 
 a) **Relazione tra l'angolo della ago della compassa e la scala stampata sulla compassa.**
 

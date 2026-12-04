@@ -275,7 +275,7 @@ Un calice di elio (vedere parte A) è riempito di reticola triangolare ($u \ll R
 
 **B.5** *(0.25pt) * Lavorare la forma della superficie di elio libero "allentata" (omissione della struttura della griglia) $z(\vec{r})$.
 
-#### Parte C. Impulso e energia (1,75 punti)
+#### Parte C. Quantità di moto e energia (1,75 punti)
 
 Il campo di velocità a lungo raggio è il contributo principale all'energia di un sistema di vortici, è insensibile alla struttura esatta del filamento. Il filamento stesso non può essere descritto correttamente dalla teoria macroscopica e le apparenti singolarità (infinità) sono insignificanti. Le quantità fisiche reali, come l'energia, della regione all'interno di un tubo sottile di raggio $a$ intorno al filamento devono essere trascurate. Al di fuori di questo tubo la densità di energia cinetica superfluo $\rho v^2/2$ (dove $\rho = \text{const}$) è analoga alla densità di energia del campo magnetico $B^2/(2\mu_0)$  entrambi sono quadratici nelle rispettive variabili. Questa analogia, insieme alla corrispondenza tra campo magnetico e velocità superfluida generata da vortici (torenti), facilita il calcolo dell'energia di flusso per un dato sistema. Ad esempio, data l'induzione di un ciclo di filo circolare $L \approx \mu_0 R \log(R/a)$, dove $R$ è il raggio del ciclo e $a$ è il raggio del filo, otteniamo l'energia del ciclo di vortice superfluido[^3]
 
@@ -283,7 +283,7 @@ $$
 U \approx 2R\rho\pi^2\kappa^2 \log(R/a) \tag{3}
 $$
 
-Il momento totale del fluido è determinato anche dalla distribuzione della velocità a lungo raggio. Si ottiene integrando la densità di impulso $\rho\vec{v}$. Ancora una volta, consideriamo un flusso generato da un ciclo di vortice circolare posizionato in piano $xy$. Dalle considerazioni di simmetria è evidente che la dinamica totale ha solo $z$:
+Il momento totale del fluido è determinato anche dalla distribuzione della velocità a lungo raggio. Si ottiene integrando la densità di quantità di moto $\rho\vec{v}$. Ancora una volta, consideriamo un flusso generato da un ciclo di vortice circolare posizionato in piano $xy$. Dalle considerazioni di simmetria è evidente che la dinamica totale ha solo $z$:
 
 $$
 P = \int \rho v_z \, dV = \rho \int\!\!\int \underbrace{\left( \int v_z \, dz \right)}_{q(x,y)} dx\, dy \tag{4}
@@ -295,7 +295,7 @@ $$
 q(x, y) = \int_{L(x,y)} \vec{v} \cdot d\vec{l} \tag{5}
 $$
 
-è costante a pezzi. In particolare, è zero per i percorsi che passano al di fuori dell'anello e $2\pi\kappa$ per i percorsi all'interno. L'impulso totale è quindi
+è costante a pezzi. In particolare, è zero per i percorsi che passano al di fuori dell'anello e $2\pi\kappa$ per i percorsi all'interno. La quantità di moto totale è quindi
 
 $$
 P = \rho \cdot \pi R^2 \cdot 2\pi\kappa = 2\pi^2\rho R^2\kappa \tag{6}
@@ -309,7 +309,7 @@ $$
 ![[APhO_2017_theory_Q1_p5_f7.png]]
 *Fig. 7: Un ciclo di vortice quasi rettangolare, $b \ll d$.*
 
-**C.1** *(0.3pt) * Considera un ciclo di vortice quasi rettangolare $b \times d$, $b \ll d$, Figura. 7. Indicare la direzione della sua dinamica $\vec{P}$. Scopri la grandezza dell'impulso.
+**C.1** *(0.3pt) * Considera un ciclo di vortice quasi rettangolare $b \times d$, $b \ll d$, Figura. 7. Indicare la direzione della sua dinamica $\vec{P}$. Scopri la grandezza della quantità di moto.
 
 **C.2** *(0,7pt) * Calcolare la sua energia $U$.
 
@@ -855,14 +855,14 @@ Un altro fattore importante nella dinamica di rotazione di uno stadio di razzo d
 
 ##### Torque dovuto a Eddy Currents
 
-Mettiamo una conchiglia sferica non magnetica a pareti sottili con spessore $D$ e raggio $R$ in un campo magnetico uniforme $\vec{B}$, che cambia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un angolo di formazione vettoriale costante $\alpha$ con la direzione $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale della conchiglia è $\rho$.
+Mettiamo un guscio sferico non magnetica a pareti sottili con spessore $D$ e raggio $R$ in un campo magnetico uniforme $\vec{B}$, che cambia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un angolo di formazione vettoriale costante $\alpha$ con la direzione $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale del guscio è $\rho$.
 
 ![[APhO_2017_theory_Q3_p4_f4.png]]
 *Fig. 4: conchiglia sferica in campo magnetico*
 
-**C.1** *(1.0pt) * Trova il momento magnetico indotto $\vec{\mu}$ della conchiglia, trascurando la sua auto-induzione. Fornire la risposta per $\vec{\mu}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
+**C.1** *(1.0pt) * Trova il momento magnetico indotto $\vec{\mu}$ del guscio, trascurando la sua auto-induzione. Fornire la risposta per $\vec{\mu}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
 
-**C.2** *(0.3pt) * Trova la coppia $\vec{M}$ che agisce sulla conchiglia sferica. Fornire la risposta per $\vec{M}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
+**C.2** *(0.3pt) * Trova la coppia $\vec{M}$ che agisce sul guscio sferico. Fornire la risposta per $\vec{M}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
 
 ###### Mozione di atteggiamento Evoluzione nel campo magnetico terrestre
 

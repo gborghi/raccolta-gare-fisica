@@ -5586,7 +5586,7 @@ R = 0,5 m e centro O disposti in piano verticale
 OXY, che può essere considerata senza attrito. 
 All'istante iniziale la sfera si trova nella
 Posizione P(0), lanciato con un trigger che 
-è costituito da una sorgente di lunghezza naturale l0 = 25 cm 
+è costituito da una molla di lunghezza naturale l0 = 25 cm 
 e costante recuperatore k = 500 N/m, che viene precedentemente compresso un 
 Distanza d = 20 cm. 
 a) Calcolare l' accelerazione massima che agisce sulla massa al momento 
@@ -22470,7 +22470,7 @@ La sua traccia, che tende a riportarlo alla sua posizione di
 equilibrio e che è proporzionale al spostamento con 
 segno negativo; quindi il movimento del pendolo si 
 assomiglia al semplice movimento armonico. 
-Per piccole amplitudini la lunghezza dell'arco sopra la
+Per piccole ampiezze la lunghezza dell'arco sopra la
 La traccia del pendolo si assomiglia alla distanza d e il
 periodo può essere calcolato a partire dall'espressione: 
  
@@ -24332,7 +24332,7 @@ piccole
 oscillazioni. È anche indipendente dalla massa; invece, il periodo 
 dipende dalla lunghezza del filo. 
 Il periodo di oscillazione di un semplice pendolo per oscillazioni di piccole dimensioni 
-amplitudine può essere avvicinata da: 
+ampiezza può essere avvicinata da: 
       
   
 Figura 5 

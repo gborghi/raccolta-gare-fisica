@@ -846,7 +846,7 @@ Write two equations for conservation of momentum, accounting for the scattering 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Scrivere due equazioni per la conservazione del momento, tenendo conto degli angoli di dispersione $\phi$ e $\theta$. (4 punti)
+Scrivere due equazioni per la conservazione della quantità di moto, tenendo conto degli angoli di dispersione $\phi$ e $\theta$. (4 punti)
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -976,7 +976,7 @@ If two particles are now electrically charged, they will experience a repulsive 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Se due particelle sono ora cariche elettricamente, sperimenteranno una forza repulsiva durante tutto il processo. La conservazione dell'impulso è ancora valida in questo caso? Spiegate perché. 2 punti)
+Se due particelle sono ora cariche elettricamente, sperimenteranno una forza repulsiva durante tutto il processo. La conservazione della quantità di moto è ancora valida in questo caso? Spiegate perché. 2 punti)
 
 **Topic:** [[Conservation of Momentum]], [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]

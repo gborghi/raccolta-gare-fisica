@@ -183,7 +183,7 @@ Se la velocità verticale della testa del serpente è $v = 0.15\,\text{m/s}$, ca
 
 Lo studente A vuole ora convalidare il suo modello. Tuttavia, hanno paura dei serpenti e invece usano una corda della stessa lunghezza e massa per imitare il serpente. Tenendo la punta della corda, sollevano la corda in modo tale che il movimento della corda corrisponda esattamente al movimento del serpente. Spiegate perché la lettura della scala elettronica non corrisponde alla risposta della parte 2. (4 punti)
 
-**Studente B** modella il serpente come due blocchi di massa $m = 0.5\,\text{kg}$ collegati da una canna che può cambiare la sua lunghezza da una lunghezza iniziale $L = 1.3\,\text{m}$. Il serpente modello è inizialmente fermo.
+**Studente B** modella il serpente come due blocchi di massa $m = 0.5\,\text{kg}$ collegati da un'asta che può cambiare la sua lunghezza da una lunghezza iniziale $L = 1.3\,\text{m}$. Il serpente modello è inizialmente fermo.
 
 Durante la fase di chiusura, una forza costante $F_c = 1.4\,\text{N}$ viene esercitata su entrambe le masse fino a quando la distanza tra le due masse è di 0. Durante la fase di apertura, una forza costante $F_o = 1.4\,\text{N}$ viene esercitata su entrambe le masse fino a quando la distanza tra le due masse è $L$. Una fase di chiusura immediatamente seguita da una fase di apertura si denominerà "ciclo di chiusura-apertura". Per le parti 4 e 5, supponiamo che non ci sia attrito tra il serpente modello e il terreno.
 

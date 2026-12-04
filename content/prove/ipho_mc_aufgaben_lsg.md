@@ -1250,7 +1250,7 @@ What is the oscillation frequency $f_{12}$ (natural frequency) of the following 
 
 **Problema 27  Circuiti oscillanti**
 
-Un circuito costituito da un induttore ideale e da un capacitore ideale è chiamato circuito oscillatore (LC). I due circuiti oscillanti elettrici superiori con la stessa induttanza $L$ ma con capacità diverse $C_i$ oscillavano senza resistenza alle frequenze indicate:
+Un circuito costituito da un induttore ideale e da un condensatore ideale è chiamato circuito oscillatore (LC). I due circuiti oscillanti elettrici superiori con la stessa induttanza $L$ ma con capacità diverse $C_i$ oscillavano senza resistenza alle frequenze indicate:
 
 $$f_1 = f, \quad f_2 = \frac{4}{3}f$$
 
@@ -1302,7 +1302,7 @@ Which of the following circuit diagrams correctly represents the circuit used?
 
 Un resistore con valore di resistenza $R$, un condensatore di capacità $C$ e un induttore di induttanza $L$ sono collegati a una fonte di voltage AC. L'ampiezza della tensione AC è $U$ e i componenti possono essere presunti come ideali.
 
-Il grafico seguente mostra l'amplitudine $I$ del corrente nel circuito come funzione della frequenza $f$ del sinusoidale voltage AC.
+Il grafico seguente mostra l'ampiezza $I$ del corrente nel circuito come funzione della frequenza $f$ del sinusoidale voltage AC.
 
 Quale dei seguenti diagrammi di circuito rappresenta correttamente il circuito utilizzato?
 
@@ -2576,7 +2576,7 @@ What are the values of the exponents $\alpha$, $\beta$, and $\gamma$?
 
 Sebbene un'épace strata di ghiaccio rifletta una grande parte dell'incidente di luce solare sulla luna di Saturno Enceladus, la sonda spaziale Cassini è stata in grado di fotografare fonti d'acqua diverse centinaia di chilometri di altezza sulla sua superficie. La luna ottiene l'energia necessaria per questo dalle forze del marea.
 
-Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$. Il potere di riscaldamento sperimentato dal corpo può essere espresso come:
+Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$. La potenza di riscaldamento sperimentato dal corpo può essere espresso come:
 
 $$P \approx \frac{21}{100}\, r^5\, e^2\, G^\alpha\, M_P^\beta\, a^\gamma$$
 

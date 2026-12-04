@@ -164,7 +164,7 @@ We consider now the above case to the case of a perfectly flexible polymer that 
 
 Il DNA è un polimero piuttosto rigido. Le sue proprietà meccaniche possono essere ben approssimate dal modello di catena simile a vermi, che descrive il DNA come una barra elastica con lunghezza di contorno fissa e un'energia di piegatura locale (per lunghezza) che viene data da $(A/2)\cdot(1/R^2)$. Qui $A$ indica il modulo di piegatura della canna e $R$ il raggio di curvatura locale.
 
-Le forme di tali bastone in varie condizioni di confine sono state elaborate da Leonhard Euler nel 1744, vedi Figura 1. Queste forme, le cosiddette Euler elasticas, sono descritte da funzioni ellitte difficili da gestire. Un approssimazione utile che in genere si devia solo del 10% dal risultato esatto è l'approssimazione circolo-linea. Uno sostituisce la forma esatta con un insieme di linee rette e sezioni di cerchi che sono collegati senza problemi. Per esempio, consideriamo la metà della figura 8 che Euler chiama Fig. 8 (vedi figura 1). Si ottiene questa forma quando si piega un fascio in modo tale che le sue due estremità si toccino, un problema di minimizzazione rilevante che chiede come distribuire la curvatura lungo la canna in una figura senza tensione (vedi Figura 1).
+Le forme di tali asta in varie condizioni di confine sono state elaborate da Leonhard Euler nel 1744, vedi Figura 1. Queste forme, le cosiddette Euler elasticas, sono descritte da funzioni ellitte difficili da gestire. Un approssimazione utile che in genere si devia solo del 10% dal risultato esatto è l'approssimazione circolo-linea. Uno sostituisce la forma esatta con un insieme di linee rette e sezioni di cerchi che sono collegati senza problemi. Per esempio, consideriamo la metà della figura 8 che Euler chiama Fig. 8 (vedi figura 1). Si ottiene questa forma quando si piega un fascio in modo tale che le sue due estremità si toccino, un problema di minimizzazione rilevante che chiede come distribuire la curvatura lungo l'asta in una figura senza tensione (vedi Figura 1).
 
 > ![[PLANCKS_2015_p2_f1.png]]
 > *Figura 1: disegni di Euler 1744 delle elastica.*
@@ -231,7 +231,7 @@ Consider a slinky (i.e. a flexible open spring) suspended from its top and at re
 
 **Falling Slinky** (Martin van Exter  Leiden University)
 
-Considerate un slinky (cioè: una sorgente aperta flessibile) sospesa dalla sua parte superiore e in riposo. Quando si libera la parte superiore, l'evoluzione temporale della griglia è affascinante, come mostrato nella serie di immagini qui sotto. Per descrivere questo fenomeno, consideriamo un idealista slinky uniforme di massa $m$, e lunghezza di riposo trascurabile, per il quale ogni segmento obbedisce alla legge di Hooke (forza $\propto$ estensione): $F = kL$. Considereremo sia la sua forma statica che la sua evoluzione dinamica nella caduta libera.
+Considerate un slinky (cioè: una molla aperta flessibile) sospesa dalla sua parte superiore e in riposo. Quando si libera la parte superiore, l'evoluzione temporale della griglia è affascinante, come mostrato nella serie di immagini qui sotto. Per descrivere questo fenomeno, consideriamo un idealista slinky uniforme di massa $m$, e lunghezza di riposo trascurabile, per il quale ogni segmento obbedisce alla legge di Hooke (forza $\propto$ estensione): $F = kL$. Considereremo sia la sua forma statica che la sua evoluzione dinamica nella caduta libera.
 
 > ![[PLANCKS_2015_p3_f1.png]]
 > *Figura 1.*

@@ -128,7 +128,7 @@ In questo problema, esamineremo il modello di una parte superiore che ha una pun
 esegue un movimento di precisione attorno ad un asse fisso. Alla fine, indaghiamo su un
 modello grezzo nel caso in cui si consideri l'attrito.
 
-1.1 Rollo senza frizione
+1.1 Rollo senza attrito
 
 Considerate la figura in alto. È composto da una sfera di raggio r in
 la sua base, con un disco di raggio R e spessore d e una barra molto sottile di lunghezza L e

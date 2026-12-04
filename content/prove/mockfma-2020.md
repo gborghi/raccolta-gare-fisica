@@ -131,7 +131,7 @@ in this measurement if the robot finds the classroom to be about 14.54 m wide?
 <div class="qlang-split" data-lang="it"></div>
 
 3. Siamo nel 2050, e un robot sta cercando di misurare la lunghezza totale di una classe. Per farlo, si riprende
-un bastone di misura e inizia a misurare dalla prima estremità. A causa della lunghezza del bastone di misura, deve
+un metro e inizia a misurare dalla prima estremità. A causa della lunghezza del metro, deve
 fare un segno dopo aver misurato circa un metro, e poi spostare l'estremità del metro attaccare a che
 il segno per effettuare la prossima misura. Supponiamo che la misura del robot sia esattamente perfetta e
 che il bastone del mittente sia poco calibrato a un ordine che sospetta del 5%. Qual è l'incertezza
@@ -218,7 +218,7 @@ about the rod is
 <div class="qlang-split" data-lang="it"></div>
 
 5. Un top elettrico per giocattoli è composto da due parti: un disco di plastica di massa $m_1$ e di raggio $r$ e un metallo sottile
-una canna di massa $m_2$ e lunghezza $\ell$ fissata al lato inferiore del disco perpendicolare al suo centro. A
+un'asta di massa $m_2$ e lunghezza $\ell$ fissata al lato inferiore del disco perpendicolare al suo centro. A
 un piccolo generatore incollato all'interno della parte superiore consente di ruotare con una potenza media $P$ circa la canna da
 tempo $t = 0$ a $t = t_0$. La parte superiore non si precece. Al tempo $t = t_0$, la velocità angolare della parte superiore
 circa la canna è
@@ -607,7 +607,7 @@ incline until it stops momentarily? Assume the rope remains taut throughout the 
 
 <div class="qlang-split" data-lang="it"></div>
 
-14. Una corda di densità uniforme $\lambda$ si muove sotto il proprio impulso a una velocità costante $v$. Si avvicina .
+14. Una corda di densità uniforme $\lambda$ si muove sotto il proprio quantità di moto a una velocità costante $v$. Si avvicina .
 un'inclinazione ad angolo $\theta$ e si muove fino a quando la metà della sua lunghezza è inclinata. Se il totale
 La lunghezza della corda è $L$, quindi quanto tempo scade dal momento in cui la corda inizia a salire la
 inclinarsi fino a che non si ferma per un momento? Supponiamo che la corda rimanga stretta durante tutto il processo.
@@ -1091,7 +1091,7 @@ reach its lowest point? Ignore effects from splashing and drag.
 <div class="qlang-split" data-lang="it"></div>
 
 25. Si tiene una barra cilindrica di lunghezza $\ell = 0.5$ m in modo che il fondo sia a una distanza $h$ dalla superficie
-dell'acqua. La densità della canna è un quinto di quella dell'acqua. Al $t = 0$, la canna viene abbassata dal riposo
+dell'acqua. La densità dell'asta è un quinto di quella dell'acqua. Al $t = 0$, l'asta viene abbassata dal riposo
 e e' quasi in grado di essere completamente sommerso prima di sorgere. Quanto tempo ci vuole per il bastone
 raggiungendo il suo punto più basso? Ignorare gli effetti delle spargimenti e del trascinamento.
 - **A.** $\sqrt{\dfrac{2\ell}{g}} + \pi\sqrt{\dfrac{\ell}{5g}}$

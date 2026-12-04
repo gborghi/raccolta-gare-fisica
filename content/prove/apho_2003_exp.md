@@ -296,7 +296,7 @@ $$I_X = \frac{1}{12}ma^2 + \frac{1}{4}mb^2$$
 2. stop watch
 3. Sosteni
 4. filo
-5. Regola/fusta di centimetro
+5. Righello centimetrato
 6. carta di grafica lineare
 
 **Esperimento**

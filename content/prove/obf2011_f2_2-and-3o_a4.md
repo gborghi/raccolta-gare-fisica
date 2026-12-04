@@ -73,7 +73,7 @@ tags:
 
 ---
 
-*Context for Questions 3 and 4: * Il grafico seguente descrive il movimento armonico (amplitude $x$ in funzione del tempo $t$) effettuato da un gruppo di massa mola. Il grafico mostra $x$ che varia da $-10\,\text{cm}$ a $+10\,\text{cm}$; l'asse del tempo va da $0$ a $20\,\text{s}$ e il periodo di oscillazione è $T = 8\,\text{s}$.
+*Context for Questions 3 and 4: * Il grafico seguente descrive il movimento armonico (ampiezza $x$ in funzione del tempo $t$) effettuato da un gruppo di massa mola. Il grafico mostra $x$ che varia da $-10\,\text{cm}$ a $+10\,\text{cm}$; l'asse del tempo va da $0$ a $20\,\text{s}$ e il periodo di oscillazione è $T = 8\,\text{s}$.
 
 **Topic:** [[Thermodynamics]], [[Oscillations & Waves]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Ideal Gas Law (metodo)|Ideal Gas Law]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]]

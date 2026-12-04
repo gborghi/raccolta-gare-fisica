@@ -1430,7 +1430,7 @@ Statement S$_2$: Ratio of magnitude of linear momentum of A to that of B is 1 : 
 Due blocchi A e B di massa rispettivamente di 1 kg e 4 kg si muovono con uguali energie cinetiche. Leggi le seguenti affermazioni S$_1$ e S$_2$:
 
 Dichiarazione S$_1$: rapporto velocità del blocco A a quello di B è 1 : 2
-Dichiarazione S$_2$: rapporto di magnitudine del momento lineare di A a quello di B è 1 : 2
+Dichiarazione S$_2$: rapporto di magnitudine della quantità di moto lineare di A a quello di B è 1 : 2
 
 <!--fig:start-->
 **Quesito 33**

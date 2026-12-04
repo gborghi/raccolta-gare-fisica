@@ -60,7 +60,7 @@ Si fa cadere un corpo di 2 kg di massa. dal punto A che colpisce plasticamente u
 di massa di 1 kg. che è in riposo (vedi schema). Si eleva trovando nel tratto BC un 
 arco di circolo di 10 m. - La radio. Poi continua la sua marcia, dove dal punto D, il pavimento possiede
 un coefficiente di rottura statico di 0,8 e un coefficiente di cinetica di 0,6, che dopo 1 m 
-ha una sorgente con un'estremità fissa sul muro (K= 50 N/m). Calcolo: 
+ha una molla con un'estremità fissa sul muro (K= 50 N/m). Calcolo: 
 a) La velocità del primo corpo prima dello scontro 
 b) La velocità dopo l'urto 
 c) Dopo l'impatto, l'insieme di entrambi i corpi si alza o non dal pavimento? 
@@ -472,7 +472,7 @@ rispetto alla verticale quando si lascia cadere e raggiunge il punto più basso 
  
 - 4 -
 con un blocco (considerare la velocità della sfera zero dopo l'impatto) che si sposta su 
-un piano orizzontale a distanza di 2 metri colpendo con una sorgente di costante k=40 N/m e 
+un piano orizzontale a distanza di 2 metri colpendo con una molla di costante k=40 N/m e 
 compresso 0,20 m. Calcolare il lavoro e la forza di attrito generata tra il blocco e la
 superficie del piano orizzontale.
 
@@ -967,14 +967,14 @@ TOMAR g = 9,8 m/s2
  
  
 Un blocco di massa di 2 kg che si sposta su un piano inclinato 30° verso il basso, 
-colpisce con una sorgente di costante elastica 15 N/m. 
+colpisce con una molla di costante elastica 15 N/m. 
  
 La molla subisce una contrazione massima di 2 m. Se il coefficiente di attrito dinamico tra 
 il blocco e piano è 0,2, calcolare: 
 a) Qual è il modulo di velocità del blocco all'istante dello scontro? 
 b) Dopo aver colpito la sorgente, il blocco si sposta sul piano. Che distanza percorre?
 lo stesso fino a quando si ferma? 
-c) Supponendo che il piano abbia una lunghezza di soli 2,10 m misurata dal bordo della sorgente 
+c) Supponendo che il piano abbia una lunghezza di soli 2,10 m misurata dal bordo della molla 
 se il blocco si ferma sul piano o se cade, e in questo caso a che punto
 La distanza cade dal bordo del piano. 
  

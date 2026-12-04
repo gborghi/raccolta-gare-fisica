@@ -451,7 +451,7 @@ $$
 P_R = \frac{1}{4}\,\rho_A\,A_0\,(v_0 + v_2)\,(v_0^2 - v_2^2) \tag{2}
 $$
 
-Il vento a valle rallenta di un fattore $\lambda$, dove $\lambda = v_2/v_0$. Per ottenere la potenza massima della turbina, $\lambda$ non può essere troppo bassa (perché il flusso di vento si fermerà) o troppo alta (il che significa che la turbina cattura molto poco potere dal vento). Trova il valore ottimale di $\lambda$ che permetterà di ottenere la potenza massima per la turbina eolica.
+Il vento a valle rallenta di un fattore $\lambda$, dove $\lambda = v_2/v_0$. Per ottenere la potenza massima della turbina, $\lambda$ non può essere troppo bassa (perché il flusso di vento si fermerà) o troppo alta (il che significa che la turbina cattura molto poca potenza dal vento). Trova il valore ottimale di $\lambda$ che permetterà di ottenere la potenza massima per la turbina eolica.
 [0.4 pt]
 
 **[A.3]** Definisce l'efficienza del rotore (o il coefficiente di potenza) $C_P$ come la potenza che può essere estratti dal rotore della turbina eolica $P_R$ rispetto alla potenza eolica disponibile $P_W$:
@@ -514,7 +514,7 @@ se $C_D$ è il coefficiente di resistenza dell'oggetto, $\rho_A$ è la densità 
 
 **Instruzioni e avvertimenti:**
 
-- **A.** Inserire il filo del pendolo nella fessura con la regola stampata come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il regolare stampato aiuta a calcolare l'angolo di deviazione $\theta$.
+- **A.** Inserire il filo del pendolo nella fessura con il righello stampata come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il regolare stampato aiuta a calcolare l'angolo di deviazione $\theta$.
 - **B.** **AVVERTORE:** La giunta tra il filo e la palla di ping pong è fragile. Per favore, sii gentile.
 - **C.** **AVVERTORE:** Assicuratevi che il pendolo del ping pong si muova liberamente.
 - **D.** **AVVERTORE:** Se non è necessario leggere la frequenza del motore, si prega di disconnettere la batteria da 9 V per evitare di esaurire la sua potenza.

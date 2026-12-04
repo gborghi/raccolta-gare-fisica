@@ -2827,7 +2827,7 @@ Raggiunta di 0,15
 c) La distanza in piano orizzontale percorsa dal corpo fino a quando si ferma, 
 se il coefficiente di rottura è pari a 0,1. 
 d) Se quando il corpo si ferma, cade dal bordo della tavola (caccia libera), h= 4 m e
-impatto su una sorgente che ha un K= 10 N/m. Calcolare quanto si comprime il 
+impatto su una molla che ha un K= 10 N/m. Calcolare quanto si comprime il 
 Primavera.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
@@ -4670,7 +4670,7 @@ PT43. Scuola superiore industriale
 Città di Santa Fe. 
  
 La figura mostra il percorso di un corpo che si libera dalla posizione A in 
-il contatto con una sorgente compressa 10 [cm] della sua lunghezza di riposo. 
+il contatto con una molla compressa 10 [cm] della sua lunghezza di riposo. 
 Quando questo corpo passa attraverso il punto D, viene rilasciato un altro corpo dal punto E in
 direzione contraria a quella del primo, partendo dal riposo con un'accelerazione di 
 13 [m/s2 ]. 
@@ -5443,7 +5443,7 @@ PT52. Scuola di istruzione tecnica N° 1 Colonnello Manuel Álvarez Prado
 San Pietro, Jujuy. 
   
 Una massa di 200 g è 
-collegata ad una sorgente leggera 
+collegata ad una molla leggera 
 la cui costante di elasticità è 
 5,00 
 N/m 
@@ -7526,7 +7526,7 @@ flexionara) causando la compressione della primavera
 
  
 62 - OAF 2019 
-12 cm. Considera che la costante elastica della sorgente è di 2000 N/m. 
+12 cm. Considera che la costante elastica della molla è di 2000 N/m. 
 i. 
 Determina l'energia cinetica trasformata in energia elastica. 
 a) Determina la lunghezza della barra se dopo aver colpito con la spronta la massa è
@@ -9312,7 +9312,7 @@ PT81. Renault Technical Institute
 Città di Córdoba. 
  
 Si lascia cadere liberamente un corpo di 1 Kg, per un pistone, che ha una parte di
-la pista con frizione, con un coefficiente di rottura di 0,8 e un raggio di radio di 3 m, come 
+la pista con attrito, con un coefficiente di rottura di 0,8 e un raggio di radio di 3 m, come 
 mostra la figura. 
  
 Calcolare 
@@ -12129,7 +12129,7 @@ Aristobulo della Valle, Missioni.
  
 Un blocco di 10 kg viene rilasciato dal punto A della figura. La pista non ha frizioni
 eccetto per la porzione tra i punti B e C, che ha una lunghezza di 6 m. Il blocco
-viaggia sulla pista, colpisce una sorgente con 2250 N/m di costante forza e compresse il 
+viaggia sulla pista, colpisce una molla con 2250 N/m di costante forza e compresse il 
 Prima di raggiungere il riposo, si risorgono 30 cm dalla posizione di equilibrio.
 - In un momento. 
  
@@ -12941,7 +12941,7 @@ Al di là di questo, ci sono due carri: il carrello A.
 ha una massa di 4 kg e si trova 
 Inizialmente, sono rimasto in piedi su una rampa.
 2,45 metri di altezza, mentre il
-Carro B, di 3 kg, sta a riposo contro una sorgente di 2028 N/m, compressa 
+Carro B, di 3 kg, sta a riposo contro una molla di 2028 N/m, compressa 
 50 cm dal suo stato di equilibrio. A un certo punto si liberano entrambi i carri e
 si muovono lungo la pista fino a colpire in modo plastico nella parte orizzontale. 
 
@@ -27477,7 +27477,7 @@ Il periodo T di oscillazione di un semplice pendolo è dato da: T= 2π√
 𝑔 
 Armati il pendolo attaccando una massa alla sua estremità e appoggialo su un supporto che lo colloca
 semicircolo in modo che possa leggere l'angolo da cui si oscilla il pendolo. 
-a) Con la lunghezza del filo, assumere amplitudini di 10, 30 e 60 gradi e, per 
+a) Con la lunghezza del filo, assumere ampiezze di 10, 30 e 60 gradi e, per 
 ogni angolo, misurare il tempo di 10 oscillazioni (orbita e ritorno) e determinare il 
 periodo per ogni amplitude. 
  
@@ -31456,7 +31456,7 @@ La rete di collegamento è stata effettuata in base alla figura 2.
 Come dieletrico usa una foglia di carta e misura le diverse capacità (10 dieci) 
 2) Sviluppare un tabella C vs A tenendo conto degli errori di misura 
  
-Nota: per l'errore dell'impianto è concesso un capacitore di 100μF (secondo il 
+Nota: per l'errore dell'impianto è concesso un condensatore di 100μF (secondo il 
 Il multimetro è un dispositivo che può essere misurato con il multimetro. 
  
 3) Rappresenta graficamente C in funzione di A, calcola la pendenza con il suo errore 

@@ -1546,8 +1546,8 @@ A conducting thick spherical shell of radii a and b ($b > a$) has been charged w
 Un'oscurità con una spessa conca sferica di radii a e b ($b > a$) è stata caricata con una densità di carica superficiale uniforme $+\sigma\ \text{C/m}^2$ sulla superficie interna e $-\sigma\ \text{C/m}^2$ sulle superfici esterne. Allora...
 
 - (a) la carica netta sul guscio sferico è zero.
-- b) il campo elettrico radial al di fuori della conchiglia è $E = \dfrac{\sigma b^2}{\varepsilon_0 r^2}$
-- c) al di fuori della conchiglia esiste un campo elettrico radial $E = \dfrac{\sigma(b^2 - a^2)}{\varepsilon_0 r^2}$.
+- b) il campo elettrico radial al di fuori del guscio è $E = \dfrac{\sigma b^2}{\varepsilon_0 r^2}$
+- c) al di fuori del guscio esiste un campo elettrico radial $E = \dfrac{\sigma(b^2 - a^2)}{\varepsilon_0 r^2}$.
 - c) c'è una carica elettrica netta nella cavità (cioè in regione $r < a$) = $4\pi\sigma(b^2 - a^2)$
 
 **Topic:** [[Electrostatics]]
@@ -2976,7 +2976,7 @@ A metal rod of mass m and length $\ell$ slides on frictionless parallel metal ra
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una barra di metallo di massa m e lunghezza $\ell$ scivola su rotaie metalliche parallele senza attrito di resistenza trascurabile. Una resistenza R è collegata tra le rotaie alle loro estremità come mostrato nella figura. Un campo magnetico uniforme B è diretto verso il piano di carta perpendicolare al piano dei binari in tutto lo spazio. La barra è data una velocità iniziale $v_0$ (a destra). Nessuna altra forza agisce sulla canna. Allora...
+Una barra di metallo di massa m e lunghezza $\ell$ scivola su rotaie metalliche parallele senza attrito di resistenza trascurabile. Una resistenza R è collegata tra le rotaie alle loro estremità come mostrato nella figura. Un campo magnetico uniforme B è diretto verso il piano di carta perpendicolare al piano dei binari in tutto lo spazio. La barra è data una velocità iniziale $v_0$ (a destra). Nessuna altra forza agisce sull'asta. Allora...
 
 <!--fig:start-->
 **Quesito 55**
@@ -3027,7 +3027,7 @@ Una barra di metallo di massa m e lunghezza $\ell$ scivola su rotaie metalliche 
 <!--fig:end-->
 
 - (a) $v(t) = v_0 e^{\frac{-B\ell t}{mR}}$
-- b) la canna si ferma dopo aver percorso una distanza $x = \dfrac{m v_0 R}{B^2 \ell^2}$
+- b) l'asta si ferma dopo aver percorso una distanza $x = \dfrac{m v_0 R}{B^2 \ell^2}$
 - (c) l'energia totale dissipata in resistenza è $\dfrac{1}{4}mv_0^2$, cioè metà dell'energia cinetica iniziale
 - (d) la carica totale che scorre nel circuito è $q = \dfrac{m v_0}{B\ell}$
 

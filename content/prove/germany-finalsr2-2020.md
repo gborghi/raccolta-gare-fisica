@@ -285,9 +285,9 @@ German Physics Olympiad 2021 11th Final Round 2
 
 Problema 7. Le estremità di tre barre di metallo rotondo fatte di materiale identico sono ciascuna tenuta a temperatura costante.
 I seguenti dati sono noti per i membri:
-- **A.** Rod I - diametro: 2,0 cm, lunghezza: 20 cm, temperature delle estremità della canna: $50\ ^\circ\text{C}$ e $20\ ^\circ\text{C}$
-- **B.** Rod II - diametro: 3,0 cm, lunghezza: 50 cm, temperature delle estremità della canna: $60\ ^\circ\text{C}$ e $30\ ^\circ\text{C}$
-- **C.** Rod III - diametro: 4.0 cm, lunghezza: 80 cm, temperature delle estremità della canna: $70\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$
+- **A.** Rod I - diametro: 2,0 cm, lunghezza: 20 cm, temperature delle estremità dell'asta: $50\ ^\circ\text{C}$ e $20\ ^\circ\text{C}$
+- **B.** Rod II - diametro: 3,0 cm, lunghezza: 50 cm, temperature delle estremità dell'asta: $60\ ^\circ\text{C}$ e $30\ ^\circ\text{C}$
+- **C.** Rod III - diametro: 4.0 cm, lunghezza: 80 cm, temperature delle estremità dell'asta: $70\ ^\circ\text{C}$ e $40\ ^\circ\text{C}$
 How do the thermal powers transferred through the rods due to thermal conduction behave $P_\text{I}$,
 $P_\text{II}$ e $P_\text{III}$ a vicenda (i servizi possono essere tutti accettati come positivi)?
 

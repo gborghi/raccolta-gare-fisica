@@ -166,7 +166,7 @@ Nella Olimpiada Internazionale di Fisica del 2004 in Corea, una dimostrazione ha
 
 **b)** Si consideri una scatola cubica laterale $l$ e di volume $V$, contenente $n$ molecole di massa $m$ che si muovono tutte in direzioni casuali a velocità costante $v$. Tutte le collisioni devono essere presunte perfettamente elastiche e il volume totale delle molecole è molto inferiore a $V$.
 
-(i) Qual è il cambiamento di impulso quando una molecola, muovendosi in direzione arbitraria, colpisce una faccia della scatola con velocità $u$ normale alla faccia?
+(i) Qual è il cambiamento di quantità di moto quando una molecola, muovendosi in direzione arbitraria, colpisce una faccia della scatola con velocità $u$ normale alla faccia?
 (ii) Calcolare il tempo medio impiegato per attraversare la scatola.
 (iii) In tal modo o in altro modo, dimostrare che la pressione $p$ nella casella è correlata a $v$, $m$, $n$ e $V$ da
 
@@ -300,7 +300,7 @@ $$\frac{dI_x}{dx} = -\alpha I_x + k.$$
 (i) Utilizzare questa equazione per trovare una relazione esplicita tra $x$ e $I_x$. (Le unità di intensità sono $\text{W m}^{-2}$.)
 (ii) Trovare un'espressione per l'intensità $I_m$ quando $x$ è molto grande, e un'espressione per $x$ in termini di $I_{0.5}$, dove $I_{0.5} = 0.5\, I_m$.
 
-**b)** La figura 4.2 mostra un osservatore che guarda una nuvola luminosa attorno a una stella centrale, sotto forma di una conchiglia sferica tra i raggi $R_b$ e $R_g$. La sua distanza dalla stella è molto maggiore del raggio della nuvola. Lo spessore della nuvola è molto inferiore al raggio della nuvola. Nella posizione mostrata, lo spessore della nuvola nella linea di visione è la somma delle lunghezze di due segmenti di accordi attraverso la conchiglia. La stella forma l'origine di un sistema di coordinate cartesiane con l'asse $x$ parallelo alla linea di vista e l'asse $y$ perpendicolare ad essa.
+**b)** La figura 4.2 mostra un osservatore che guarda una nuvola luminosa attorno a una stella centrale, sotto forma di un guscio sferico tra i raggi $R_b$ e $R_g$. La sua distanza dalla stella è molto maggiore del raggio della nuvola. Lo spessore della nuvola è molto inferiore al raggio della nuvola. Nella posizione mostrata, lo spessore della nuvola nella linea di visione è la somma delle lunghezze di due segmenti di accordi attraverso il guscio. La stella forma l'origine di un sistema di coordinate cartesiane con l'asse $x$ parallelo alla linea di vista e l'asse $y$ perpendicolare ad essa.
 
 (i) Trovare espressioni (s) che danno la lunghezza totale del percorso attraverso il nuvo in termini di $y$ e degli altri parametri pertinenti.
 (ii) Trovare quindi un'espressione che fornisca la variazione dell'intensità $I_x$ con $y$.

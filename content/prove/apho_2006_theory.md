@@ -238,7 +238,7 @@ Fig. - Cosa? 1. Traettoria di fase di una particella libera.
 - a) **[0,5 punti]** Fare un disegno della traiettoria di fase e dei suoi parametri.
 - b) **[0,5 punti]** Trova l'equazione della traiettoria di fase dell'oscillato armonico.
 
-**A3. [1.5 punti]** Si consideri un punto materiale di massa $m$ sulla estremità di una barra solida senza peso di lunghezza $L$, la cui altra estremità è fissa (forza del campo gravitazionale è $g$). È conveniente utilizzare l'angolo $\alpha$ tra la canna e la linea verticale come coordinata del sistema. Il piano di fase è il piano con le coordinate $(\alpha, d\alpha/dt)$. Studiare e disegnare il ritratto di fase di questo pendolo ad angolo arbitrario $\alpha$. Quanti tipi qualitativamente diversi di traiettorie di fase $K$ ha questo sistema? Descrivere almeno una traiettoria tipica di ciascun tipo. Trova le condizioni che determinano questi diversi tipi di traiettorie di fase. (Non prendere i punti di equilibrio come traiettorie di fase). - Non si tratta di resistenza all'aria.
+**A3. [1.5 punti]** Si consideri un punto materiale di massa $m$ sulla estremità di una barra solida senza peso di lunghezza $L$, la cui altra estremità è fissa (forza del campo gravitazionale è $g$). È conveniente utilizzare l'angolo $\alpha$ tra l'asta e la linea verticale come coordinata del sistema. Il piano di fase è il piano con le coordinate $(\alpha, d\alpha/dt)$. Studiare e disegnare il ritratto di fase di questo pendolo ad angolo arbitrario $\alpha$. Quanti tipi qualitativamente diversi di traiettorie di fase $K$ ha questo sistema? Descrivere almeno una traiettoria tipica di ciascun tipo. Trova le condizioni che determinano questi diversi tipi di traiettorie di fase. (Non prendere i punti di equilibrio come traiettorie di fase). - Non si tratta di resistenza all'aria.
 
 ##### B. L'oscillatore ammortizzato da attrito scorrevole (7.0)
 
@@ -246,7 +246,7 @@ Quando si considera la resistenza a un movimento, di solito si tratta di due tip
 
 Come esempio specifico del secondo tipo, si può considerare un corpo solido su una superficie orizzontale alla fine di una molla, la cui altra estremità è fissata. La massa del corpo è $m$, il coefficiente di elasticità della molla è $k$, il coefficiente di attrito tra il corpo e la superficie è $\mu$. Supponiamo che il corpo si muova lungo una linea retta con la coordinata $x$ ($x = 0$ corrisponde alla sorgente che non è estesa). Supponiamo che i coefficienti di attrito statico e dinamico siano gli stessi. Al momento iniziale il corpo ha una posizione $x = A_0$ ($A_0 > 0$) e velocità zero.
 
-**B1. [0,8 punti]** Scrivere l'equazione di movimento dell'oscillato armonico attenuato dalla frizione scorrevole.
+**B1. [0,8 punti]** Scrivere l'equazione di movimento dell'oscillato armonico attenuato dalla attrito scorrevole.
 
 **B2. [2.0 punti]** Fare un tracciato della traiettoria di fase di questo oscillatore e trovare i punti di equilibrio.
 

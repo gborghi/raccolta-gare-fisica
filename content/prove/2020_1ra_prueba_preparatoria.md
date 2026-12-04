@@ -978,7 +978,7 @@ No se puede calcular
 <div class="qlang-split" data-lang="it"></div>
 
 Il problema 2: una persona di 1,80 m di altezza e 100 kg di massa si lascia cadere nel canale di un fiume da
-una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di una sorgente di 35 m di
+una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di una molla di 35 m di
 lunghezza naturale e costante elastica $k = 500$ N/m. L'altra estremità della molla è saldamente legata a la
 piattaforma. Scommettere che il riscaldo con l'aria e supponendo $g = 10\ \text{m/s}^2$
 

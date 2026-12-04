@@ -202,7 +202,7 @@ Figura 1.1
 La figura 1.1 mostra un prisma di vetro equilaterale illuminato da un laser da 100 W
 raggio di lunghezza d'onda $\lambda$ = 600 nm. Indice di rifrazione del vetro del prisma
 is 1.50 at $\lambda$ = 600 nm. Il percorso della luce nel prisma è parallelo alla base di
-il prisma. L'impulso di un fotone è h/ $\lambda$. Calcolare la variazione di peso
+il prisma. La quantità di moto di un fotone è h/ $\lambda$. Calcolare la variazione di peso
 di prisma quando il fascio è acceso.
 
 [4]
@@ -873,7 +873,7 @@ i vettori aggiunti e i loro effetti.
 
 (c)
 Supponiamo che la grandezza della velocità dell'acqua nel passaggio tra le lame
-Non cambiare. Scrivere un'espressione per il cambiamento di impulso dell'acqua nel
+Non cambiare. Scrivere un'espressione per il cambiamento di quantità di moto dell'acqua nel
 direzione X in termini di vout , vin , $\alpha$, $\beta$ e di flusso di massa al secondo $\mu$. Mostrare che questo porta a
 l'espressione:
 ,

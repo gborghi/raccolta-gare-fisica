@@ -52,7 +52,7 @@ Assume at time $t = 0$, the sphere is kept at rest, the line $CD$ makes an angle
 
 Considerate una sfera piena di liquido che rotola avanti e indietro al fondo di una ciotola sferica. Cioè, la sfera sta cambiando periodicamente la sua direzione traslazionale e rotazionale. A causa della viscosità del liquido all'interno, il movimento della sfera sarebbe molto complicato e difficile da gestire. Tuttavia, un modello semplificato presentato qui sarebbe utile per risolvere tale problema.
 
-Supponiamo che una rigida e sottile conchiglia sferica di raggio $r$ e massa $m$ sia completamente riempita di una sostanza liquida di massa $M$, denominata $W$. $W$ ha una proprietà unica tale da comportarsi di solito come un liquido ideale (cioè La temperatura di un'acqua di calore di 10 °C è inferiore a 10 °C, mentre la temperatura di calore di 1 °C è inferiore a 10 °C. Inoltre, questa influenza non dà luogo a alcuna forza o coppia che esercitino sulla sfera. Questo guscio sferico riempito di liquido (di seguito "la sfera") dovrebbe rotolare avanti e indietro in fondo a una ciotola sferica di raggio $R$ ($R > r$) senza alcun scivolamento relativo, come mostrato nella figura. Supponendo che la sfera si muova solo nel piano verticale (cioè nel piano della figura), si prega di studiare il movimento della sfera per i seguenti tre casi:
+Supponiamo che una rigida e sottile guscio sferico di raggio $r$ e massa $m$ sia completamente riempita di una sostanza liquida di massa $M$, denominata $W$. $W$ ha una proprietà unica tale da comportarsi di solito come un liquido ideale (cioè La temperatura di un'acqua di calore di 10 °C è inferiore a 10 °C, mentre la temperatura di calore di 1 °C è inferiore a 10 °C. Inoltre, questa influenza non dà luogo a alcuna forza o coppia che esercitino sulla sfera. Questo guscio sferico riempito di liquido (di seguito "la sfera") dovrebbe rotolare avanti e indietro in fondo a una ciotola sferica di raggio $R$ ($R > r$) senza alcun scivolamento relativo, come mostrato nella figura. Supponendo che la sfera si muova solo nel piano verticale (cioè nel piano della figura), si prega di studiare il movimento della sfera per i seguenti tre casi:
 
 <!--fig:start-->
 ![[_attachments/APhO_2007_theory/APhO_2007_theory_q01_f1.png]]
@@ -62,9 +62,9 @@ Supponiamo che una rigida e sottile conchiglia sferica di raggio $r$ e massa $m$
 
 **(1)** Calcolare l'inerzia di rotazione $I$ della sfera rispetto all'asse che attraversa il suo centro $C$. (Si chiede di indicare i passaggi dettagliati.) (1.0 punti)
 
-**(2)** Calcolare il periodo $T_1$ della sfera che va avanti e indietro con una piccola amplitudine senza scivolare in fondo alla tazza sferica. (2,5 punti)
+**(2)** Calcolare il periodo $T_1$ della sfera che va avanti e indietro con una piccola ampiezza senza scivolare in fondo alla tazza sferica. (2,5 punti)
 
-**2.** $W$ si comporta come un liquido ideale senza attrito tra $W$ e la conchiglia sferica. Calcolare il periodo $T_2$ della sfera che va avanti e indietro con una piccola amplitudine senza scivolare in fondo alla ciotola sferica. (2,5 punti)
+**2.** $W$ si comporta come un liquido ideale senza attrito tra $W$ e il guscio sferico. Calcolare il periodo $T_2$ della sfera che va avanti e indietro con una piccola ampiezza senza scivolare in fondo alla ciotola sferica. (2,5 punti)
 
 **3.** $W$ transiti tra stato solido ideale e stato liquido ideale.
 

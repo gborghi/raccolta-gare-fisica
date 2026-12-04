@@ -1354,7 +1354,7 @@ Introduzione.
 Un pendolo a torsione consiste in un corpo sospeso da un filo o da una molla. 
 Quando si gira il corpo, intorno all'asse del filo, si sperimenterà un torque.
 che tende a riportarlo alla posizione di equilibrio. Se si lascia libero il corpo questo
-inizierà a oscillare attorno alla posizione di equilibrio. Per piccole amplitudini il
+inizierà a oscillare attorno alla posizione di equilibrio. Per piccole ampiezze il
 periodo del pendolo di torsione è: 
  
 )1(
@@ -3018,7 +3018,7 @@ Introduzione.
 Un pendolo a torsione consiste in un corpo sospeso da un filo o da una molla. 
 Quando si gira il corpo, intorno all'asse del filo, si sperimenterà un torque.
 che tende a riportarlo alla posizione di equilibrio. Se si lascia libero il corpo questo
-inizierà a oscillare attorno alla posizione di equilibrio. Per piccole amplitudini il
+inizierà a oscillare attorno alla posizione di equilibrio. Per piccole ampiezze il
 periodo del pendolo di torsione è: 
  
 )1(
@@ -3510,9 +3510,9 @@ Nota: Considerar que la aceleración de la gravedad es 10 m/s2.
 Problema teorico 3 
  
 In un certo istante di tempo un blocco di m = 0.2 kg passa proprio sulla cima di una
-Luma di altezza h1 = 1,20 m, con velocità di 4 m/s in direzione di una sorgente R1 
+Luma di altezza h1 = 1,20 m, con velocità di 4 m/s in direzione di una molla R1 
 di costante elastica k1 = 125 N/m, come mostrato nella figura. 
-La sorgente R1 è su una superficie piana ad un'altezza h2 = 0,75 m. L'intera
+La molla R1 è su una superficie piana ad un'altezza h2 = 0,75 m. L'intera
 superficie, dal muro dove è collegato il resortimento R1 al punto B, è 
 - Completamente liscia. Tra i punti B e C c'è una superficie orizzontale rugosa dove il
 il coefficiente di rottura dinamica è d = 0,13 tra il blocco e il pavimento. Distanza L 
@@ -6981,7 +6981,7 @@ Stramo B-C che ha un
 lunghezza di 6 metri. El 
 Blocco colpisce la primavera in 
 l'estremità opposta con 
-2250 N/m di costante forza e compressa la sorgente 0,3 m dalla sua posizione di
+2250 N/m di costante forza e compressa la molla 0,3 m dalla sua posizione di
 equilibrio prima di arrivare al riposo. 
 
  
@@ -7240,7 +7240,7 @@ per una pista discendente con neve, di 35° di pendenza e di 40 m di lunghezza i
 0,1 (supponendo che nel percorso di questa pista i corpi non "volano"). Alla fine di questo
 piatto inclinato, incollati con un'altra superficie orizzontale, la cui lunghezza è tale da consentire 
 che per il rossaggio, una velocità alla fine è il 90% di quella che avevo al piano.
-inclinato, e ha un μ = 0,25. I corpi finalmente colpiscono una sorgente
+inclinato, e ha un μ = 0,25. I corpi finalmente colpiscono una molla
 compressione di 0,5 m, per questo tramo μ = 0,3. Calcolare: 
 1) Qual è l'accelerazione che il bambino impone al sciatto? 
 2) A che velocità inizia la discesa? 
@@ -7608,7 +7608,7 @@ la velocità minima, senza cadere dal binario. (Radio = 1 m)
 b) Dopo aver superato E può quella velocità, si trova con il blocco B che 
 Era a riposo e si accolgono a che velocità si muoveranno dopo 
 - Si accoppiano? 
-c) Si dirigono insieme, i blocchi, verso la sorgente di costante elastica di K = 1800 
+c) Si dirigono insieme, i blocchi, verso la molla di costante elastica di K = 1800 
 N/m che lunghezza è compresa la molla.
 
 
@@ -7925,7 +7925,7 @@ PT31. La scuola di agricoltura
 Generale Alvear, Mendoza. 
  
 Un corpo di massa M, che si trova inizialmente a riposo ad un'altezza H, lo stesso 
-si trova in contatto con una sorgente (constante k1) compressa 0,2 m dalla sua posizione 
+si trova in contatto con una molla (constante k1) compressa 0,2 m dalla sua posizione 
 di equilibrio, poi sale un'altezza H e scende di nuovo. Poi scende per la
 superficie curva mostrata nella figura. Tutti i movimenti sono fatti in piano.
 Verticale. Considera che la pista è libera da macchia, eccetto nella zona segnata da 
@@ -10158,7 +10158,7 @@ Per questo, inizia a fare esercizi e decide di installare una barra per poterlo 
 esercitare le braccia. Guarda diversi modelli commerciali, e decide di costruirne uno.
 simile. La maggior parte di questi sono costituiti da due cilindri concentrici, con una resorte che
 La forza che si separa (come si vede in Figura 1) è limitata dai muri. Compra 
-Una sorgente di 1,5 m di lunghezza naturale per disporre di una distanza di 80 cm tra le
+Una molla di 1,5 m di lunghezza naturale per disporre di una distanza di 80 cm tra le
 - Le pareti. 
 Quando riesce a costruirla si rende conto che non è così fuori stato, perché riesce.
 alzare il corpo 10 volte, a un'altezza di 30 cm, in un minuto. 
@@ -26734,7 +26734,7 @@ una cucchiaio (C) come mostrato nella Figura.
 Schema del pendolo da utilizzare per misurare la
 l'accelerazione della gravità locale. Quanti
 sono definite nel testo. Al limite di piccole
-amplitudini di oscillazione ( θ0< 5o) il periodo T di 
+ampiezze di oscillazione ( θ0< 5o) il periodo T di 
 Oscillazione di un pendolo fisico si può avvicinare 
 in questo modo: 
  
@@ -28116,7 +28116,7 @@ Si chiede:
 1. Misurare la posizione di equilibrio della sorgente per le diverse masse, qual è la 
 costante elastica della primavera? 
 2. Eseguire una misurazione dinamica della molla utilizzando il sensore di movimento. 
-Scrivere su una tabella i valori di amplitudine massima dell'oscillazione e del tempo 
+Scrivere su una tabella i valori di ampiezza massima dell'oscillazione e del tempo 
 corrispondente. 
 3. Realizzare un grafico in foglio di larghezza millimetrica in base al tempo. 
 Linealizzare e ottenere il valore della viscosità dinamica. 
@@ -29592,7 +29592,7 @@ meno cinque masse diverse.
 4. Per una massa che ritieni adeguata, determina il cambiamento di larghezza di 
 oscillazione a seconda del tempo. Mostra il tuo comportamento graficamente e
 Propone una formula analitica di regolazione. Trova per alcune delle diverse 
-Le amplitudini misurano il valore di K e li confrontano con quelli che ha trovato al punto 
+Le ampiezze misurano il valore di K e li confrontano con quelli che ha trovato al punto 
 precedente.
 
 **Topic:** [[Oscillations & Waves]], [[Elasticity & Materials]]

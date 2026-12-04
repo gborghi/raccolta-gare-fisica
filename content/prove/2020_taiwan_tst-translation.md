@@ -349,7 +349,7 @@ $\theta$ .
 $\Delta$ 0
 
 del pendolo?
-(C) Usando i risultati di cui sopra, trovare l'amplitudine quando la lunghezza della stringa è una metà di
+(C) Usando i risultati di cui sopra, trovare l'ampiezza quando la lunghezza della stringa è una metà di
 
 la lunghezza originale.
 
@@ -1360,7 +1360,7 @@ massa puntaria di massa
 
   $\mu$
 
-costante di primavera
+costante elastica
 , lunghezza naturale
 . Indicare la posizione delle particelle
 ,
@@ -4139,7 +4139,7 @@ $\to$
 $\tau$
 
 particelle,
-indica il momento medio della particella e
+indica la quantità di moto medio della particella e
 è la forza esterna.
 p
 $\to$
@@ -4507,7 +4507,7 @@ su una piattaforma liscia e quadrata di lunghezza laterale
 a
 2
 
-la massa è limitata da quattro sorgenti di costante di primavera
+la massa è limitata da quattro sorgenti di costante elastica
 a punti
 , il
 $\omega$

@@ -519,7 +519,7 @@ $$
 \int_0^\infty \operatorname{Re}\sigma(\omega)\,d\omega = \frac{\pi e^2}{2V\hbar^2}\operatorname{Re}\big\langle \big[\hat{x}, [\hat{H}, \hat{x}]\big] \big\rangle \tag{3}
 $$
 
-**II, Sottocfronto:** L'operatore di impulso $\hat{p}$ e l'operatore di posizione soddisfano la relazione di incertezza di Heisenberg
+**II, Sottocfronto:** L'operatore di quantità di moto $\hat{p}$ e l'operatore di posizione soddisfano la relazione di incertezza di Heisenberg
 $$
 [\hat{x}, \hat{p}] = i\hbar \tag{4}
 $$
@@ -531,13 +531,13 @@ $$
 $$
 \hat{H} = \varepsilon_c(\hat{p}) \tag{6}
 $$
-che in un ambiente solido è di solito una complessa funzione non lineare dell'operatore di impulso $\hat{p}$. In vuoto si riduce a $\varepsilon(\hat{p}) = \hat{p}^2/2m$, ma in un ambiente solido la dipendenza $\hat{p}$ è diversa e varia fortemente da un materiale all'altro. La conducibilità ottica ha due tipi di contributi:
+che in un ambiente solido è di solito una complessa funzione non lineare dell'operatore di quantità di moto $\hat{p}$. In vuoto si riduce a $\varepsilon(\hat{p}) = \hat{p}^2/2m$, ma in un ambiente solido la dipendenza $\hat{p}$ è diversa e varia fortemente da un materiale all'altro. La conducibilità ottica ha due tipi di contributi:
 $$
 \sigma(\omega) = \sigma_c(\omega) + \sigma_b(\omega) \tag{7}
 $$
 La corrente trasportata dagli elettroni nella banda di conduzione descritta da Eq. (6) dà luogo al contributo $\sigma_c(\omega)$, che corrisponde a una modalità a frequenza zero con larghezza finita a causa della dispersione. Il contributo di frequenza finita ("carica vincolata") definito come $\sigma_b(\omega)$, deriva da transizioni ottiche tra le bande (interamente e parzialmente) occupate e (interamente e parzialmente) vuote.
 
-**Questione II:** Supponiamo che la sostanza contenga un singolo elettrone e che occupi un stato di impulso proprio $|q\rangle$ nella banda di conduzione. Lascia tutte le altre band fuori considerazione e mostra con l'aiuto di Eqs. 3, 4 e 6 che $\sigma_c(\omega)$ soddisfa
+**Questione II:** Supponiamo che la sostanza contenga un singolo elettrone e che occupi un stato di quantità di moto proprio $|q\rangle$ nella banda di conduzione. Lascia tutte le altre band fuori considerazione e mostra con l'aiuto di Eqs. 3, 4 e 6 che $\sigma_c(\omega)$ soddisfa
 $$
 \int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi e^2}{2V}\,\frac{\partial^2\varepsilon_c(q)}{\partial q^2} \tag{8}
 $$
@@ -546,7 +546,7 @@ $$
 $$
 \int_0^\infty \operatorname{Re}\sigma_c(\omega)\,d\omega = \frac{\pi e^2}{2V}\sum_k n_c(k)\,\frac{\partial^2\varepsilon_c(k)}{\partial k^2} \tag{9}
 $$
-in cui $n_c(k) \in \{0;1\}$ è il numero medio di elettroni di conduttività con impulso $k$. Nel limite di temperatura molto elevata, $n_c(k)$ tende verso una costante indipendente da $k$: $\lim_{T\to\infty} n_c(k) = n_c$.
+in cui $n_c(k) \in \{0;1\}$ è il numero medio di elettroni di conduttività con quantità di moto $k$. Nel limite di temperatura molto elevata, $n_c(k)$ tende verso una costante indipendente da $k$: $\lim_{T\to\infty} n_c(k) = n_c$.
 
 **Questione III:** Mostra che
 $$

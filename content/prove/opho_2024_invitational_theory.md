@@ -193,7 +193,7 @@ Ora, supponiamo che l'interfaccia tra il gas e il liquido abbia una conduzione t
 
 Se la bolla inizia a raggio $R_0$, trova il tempo approssimativo $\tau$ fino a quando non si riduce a raggio $(R_0 + R_f)/2$. Esprimere la risposta al numero più basso nella quantità $\alpha = R_0/R_f - 1$.
 
-**(d)** Successivamente, la bolla inizia a oscillarsi intorno a $R_0$ con amplitudine $R_0\delta_0$, dove $\delta_0 \ll 1$; supponiamo che le oscillazioni siano molto più veloci della contrazione. Trova il raggio finale medio temporale $R'_f$ della bolla, fino all'ordine più basso in $\delta_0$. Esprimi qualitativamente la ragione di qualsiasi differenza tra $R'_f$ e $R_f$.
+**(d)** Successivamente, la bolla inizia a oscillarsi intorno a $R_0$ con ampiezza $R_0\delta_0$, dove $\delta_0 \ll 1$; supponiamo che le oscillazioni siano molto più veloci della contrazione. Trova il raggio finale medio temporale $R'_f$ della bolla, fino all'ordine più basso in $\delta_0$. Esprimi qualitativamente la ragione di qualsiasi differenza tra $R'_f$ e $R_f$.
 
 **(e)** Considerata la situazione di cui alla parte (d), trovare il tempo approssimativo $\tau'$ fino a quando il raggio medio temporale della bolla si riduca a $(R_0 + R'_f)/2$, fino ai livelli più bassi di $\alpha' = R_0/R'_f - 1$ e $\delta_0$.
 

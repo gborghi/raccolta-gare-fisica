@@ -1911,7 +1911,7 @@ Calcoli e spiegazioni
 Only a fraction $1 - R$ of the photons reaches the rear cell wall. Dal momento che la transizione si svolge ora
 il medium con index refractive $n_2$ into the medium with index refractive $n_1$,
 Le due indici sono interscambiate in (9.6). Il coefficiente di riflessione rimane identico,
-così che il trasferimento di impulso $\Delta p_2$ al rear cell wall è dato da
+così che il trasferimento di quantità di moto $\Delta p_2$ al rear cell wall è data da
 $$\Delta p_2 = \frac{E}{c} \left\{ (n_2 - n_1) + R (n_2 + n_1) \right\} = 2 \frac{n_2 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
 (9.8)
 Le forze sulle pareti cellulari risultano come trasferimento di momentum per unità di tempo come
@@ -1952,7 +1952,7 @@ Usando $\lambda f = c/n$ (9.1)
 Deriving the result (9.4)
 1.0
 9.b)
-Determinare il momento dei fotoni riflessi in (9.5)
+Determinare tà dia quantità di moto dei fotoni riflessi in (9.5)
 1.0
 Determinare il momento dei fotoni trasmessi in (9.5)
 1.0

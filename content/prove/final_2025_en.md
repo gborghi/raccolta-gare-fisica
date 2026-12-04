@@ -521,7 +521,7 @@ Calcolare questa larghezza di banda $\Delta f_2$. Supponiamo che il
 Il pulso originale è costituito solo da fotoni con frequenze nell'intervallo $f_1^-$ a $f_1^+$.
 v. (1 pt) Indicare la durata del nuovo impulso.
 Commenta il risultato.
-Parte C. Conservazione del momento (7,5 punti)
+Parte C. Conservazione della quantità di moto (7,5 punti)
 Finora è stata presa in considerazione solo la conservazione dell'energia. Tuttavia, occorre anche conservare l'impulso.
 Per questo, occorre tenere conto dell'indice di rifrazione. In generale, l'indice di rifrazione è lunghezza d'onda
 La relazione si chiama dispersione. Supponiamo che l'indice di rifrazione del cristallo del

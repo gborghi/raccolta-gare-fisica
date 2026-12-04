@@ -788,7 +788,7 @@ suitable choice of the frequency $f_{Ph}$, the atom can absorb a photon of the l
 E poi lo emettono spontaneamente. L'emissione allora si verifica con uguale probabilità in
 Oppure contro la direzione del movimento dell'atomo.
 In the following, supponiamo che la velocità $v$ è molto inferiore alla velocità di luce $c$
-e che l'impulso dell'atomo è molto più grande dell'impulso di un singolo fotone.
+e che la quantità di moto dell'atomo è molto più grande della quantità di moto di un singolo fotone.
 11. (a) Determina il cambiamento medio nell'energia cinetica dell'atomo nel laboratorio quando
 Assorbe un fotone e lo emette di nuovo. Quindi calcola il medio
 cambiamento della velocità dell'atomo in un processo simile.

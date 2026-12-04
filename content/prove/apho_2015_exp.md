@@ -423,7 +423,7 @@ In questo esperimento delle APhO 2015 esploriamo le proprietà del PZT e le sue 
 - Il "Pannello di visualizzazione" mostra la frequenza dell'onda e il tipo di onda (sinusoidale, quadra o triangolare). Raccomandiamo la sinusoidale per l'esperimento.
 - Usare la manopola "Amplitude" per regolare l'ampiezza del segnale. Usare la manopola "Adjust" per cambiare la frequenza del segnale. Usare il pulsante "◄" o "►" per spostare il cursore.
 - Fare attenzione nella regolazione della manopola "DC offset". Questa manopola cambia l'offset in continua del segnale. Un grande offset in continua può causare il clipping del segnale (vedi Figura 4(a)). Si raccomanda di calibrare l'offset in continua prima di usare il generatore di segnali: mentre si usa il DMM per monitorare la tensione continua dell'uscita, regolare la manopola "DC Offset" finché la tensione continua raggiunge lo zero.
-- Si raccomanda inoltre di non portare la manopola "Amplitude" al massimo, per evitare il clipping del segnale (vedi Figura 4(b)). Si può regolare l'ampiezza di uscita a $3.0\ \mathrm{V}$ (rms) per l'esperimento: mentre si usa il DMM per monitorare la tensione alternata dell'uscita a una frequenza di, ad esempio, $1\ \mathrm{kHz}$, regolare la manopola "Amplitude" finché la tensione alternata raggiunge circa $3.0\ \mathrm{V}$ (rms).
+- Si raccomanda inoltre di non portare la manopola "Ampiezza" al massimo, per evitare il clipping del segnale (vedi Figura 4(b)). Si può regolare l'ampiezza di uscita a $3.0\ \mathrm{V}$ (rms) per l'esperimento: mentre si usa il DMM per monitorare la tensione alternata dell'uscita a una frequenza di, ad esempio, $1\ \mathrm{kHz}$, regolare la manopola "Ampiezza" finché la tensione alternata raggiunge circa $3.0\ \mathrm{V}$ (rms).
 - Se si preme un pulsante per errore e non si sa come tornare alla configurazione originale, riavviare lo strumento per ripristinare la configurazione predefinita.
 
 <!--fig:start-->
@@ -539,7 +539,7 @@ Misurare la corrente alternata $I$ attraverso la piastrina di PZT in funzione de
 
 Istruzioni:
 1. Collegare il generatore di segnali, il DMM e la piastrina di PZT secondo la Figura 9. Si noti che la piastrina di PZT deve essere bloccata nel punto medio lungo la direzione della lunghezza usando la pinza Kelvin, poiché il punto medio è il nodo nella condizione di bordo libero.
-2. L'ampiezza del segnale di uscita cambia poco con la frequenza se la manopola "Amplitude" del generatore di segnali resta intatta. Tuttavia, il DMM potrebbe non rispondere a segnali con frequenza superiore a $40\ \mathrm{kHz}$. I dati oltre $40\ \mathrm{kHz}$ non sono richiesti.
+2. L'ampiezza del segnale di uscita cambia poco con la frequenza se la manopola "Ampiezza" del generatore di segnali resta intatta. Tuttavia, il DMM potrebbe non rispondere a segnali con frequenza superiore a $40\ \mathrm{kHz}$. I dati oltre $40\ \mathrm{kHz}$ non sono richiesti.
 3. **Attenzione:** mantenere intatta la piastrina di PZT bloccata durante l'esperimento. Un lieve movimento può causare una deriva della lettura della corrente.
 4. **Attenzione:** come menzionato in A.1, si deve eseguire la misura a temperatura ambiente. Evitare il riscaldamento diretto della piastrina con la mano.
 5. **Attenzione:** se non si sente alcun suono acuto dalla piastrina in prova dopo aver spazzato la frequenza e si è fiduciosi del proprio setup di misura, si dovrebbe contattare l'organizzatore poiché gli strumenti potrebbero essere difettosi.

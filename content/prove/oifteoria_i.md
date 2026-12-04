@@ -262,7 +262,7 @@ Domanda 4 (30 punti)
 In un decadimento radiativo, il nucleo atomico emette radiazioni chiamate alfa, beta e gamma. A
 Le radiazioni gamma sono fotoni ad alta energia che, quando interagiscono con il materiale che compone il rilevatore,
 può subire tre tipi di interazione, denominati effetto fotoelettrico, produzione di par di elettrone
-Positrone, e diffusione Compton. Nel 1923 è stato dimostrato che i fotoni portano impulso e
+Positrone, e diffusione Compton. Nel 1923 è stato dimostrato che i fotoni portano quantità di moto e
 energia quantificata. Usando il rapporto massa-energia di Einstein $E = mc^2$ e la quantificazione della
 la energia fotonica $E = h\nu$, e sapendo che la fonte di radiazione $^{137}$Cs che ha una media vita $30{,}17$ anni
 e emette $\gamma = 661{,}6\ \text{keV}$ di radiazioni gamma, determinare:

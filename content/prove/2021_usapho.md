@@ -49,7 +49,7 @@ e. After the box stops, how long will it stay at rest before starting to move ag
 
 **Domanda A1  Pudding per il toffee**
 
-Una scatola di massa $m$ è in riposo su un pavimento orizzontale. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono rispettivamente $\mu_0$ e $\mu$ (meno di $\mu_0$). Una estremità di una molla con costante molla $k$ è fissata sul lato destro della scatola e la molla è inizialmente tenuta nella sua lunghezza rilassata. L'altra estremità della molla viene tirata orizzontalmente a destra con velocità costante $v_0$. Di conseguenza, la scatola si muoverà in attacchi e inizia. Supponiamo che la scatola non si inclinasse.
+Una scatola di massa $m$ è in riposo su un pavimento orizzontale. I coefficienti di attrito statico e cinetico tra la scatola e il pavimento sono rispettivamente $\mu_0$ e $\mu$ (meno di $\mu_0$). Una estremità di una molla con costante molla $k$ è fissata sul lato destro della scatola e la molla è inizialmente tenuta nella sua lunghezza a riposo. L'altra estremità della molla viene tirata orizzontalmente a destra con velocità costante $v_0$. Di conseguenza, la scatola si muoverà in attacchi e inizia. Supponiamo che la scatola non si inclinasse.
 
 a. Calcolare la distanza $s$ che la molla si estende oltre la sua lunghezza di riposo quando la scatola sta per iniziare a muoversi.
 
@@ -195,7 +195,7 @@ In parts (a) and (b), you can also give your answers up to a dimensionless multi
 
 Un elettrone è una particella con carica $-q$, massa $m$ e momento magnetico $\mu$. In questo problema esploreremo se un modello classico coerente con queste proprietà può anche spiegare l'energia di riposo $E_0 = mc^2$ dell'elettrone.
 
-Descriviamo l'elettrone come una sottile conchiglia sferica con carica e raggio uniformemente distribuiti $R$. Ricordiamo che il momento magnetico di un circuito chiuso di corrente piano è sempre uguale al prodotto della corrente e all'area del circuito. Per l'elettrone, un momento magnetico può essere creato facendo ruotare la sfera attorno ad un asse che attraversa il suo centro.
+Descriviamo l'elettrone come una sottile guscio sferico con carica e raggio uniformemente distribuiti $R$. Ricordiamo che il momento magnetico di un circuito chiuso di corrente piano è sempre uguale al prodotto della corrente e all'area del circuito. Per l'elettrone, un momento magnetico può essere creato facendo ruotare la sfera attorno ad un asse che attraversa il suo centro.
 
 a. Se nessun punto sulla superficie della sfera può viaggiare più velocemente della velocità della luce (nel quadro del centro di massa della sfera), qual è il momento magnetico massimo che la sfera può avere? Potete usare l' integrale:
 $$\int_0^\pi \sin^3\theta\, d\theta = \frac{4}{3}.$$

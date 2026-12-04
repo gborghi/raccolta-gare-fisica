@@ -484,7 +484,7 @@ Esistono alcuni sistemi stellari tripli nell'universo. Sono più lontane dalle a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q1\* (10 punti).** L'elicottero ha una massa $m$ e mantiene la sua altezza conferendo un impulso verso il basso ad una colonna d'aria definita dal confine del flusso di scalo come mostrato nella figura. 6. Le lame dell'elica possono proiettare una velocità di aria verso il basso $v$, dove la pressione nel flusso sotto le lame è atmosferica e il raggio della sezione incrociata circolare del flusso scivolante è $r$. Negliodare qualsiasi energia di rotazione dell'aria, l'aumento della temperatura dovuto alla frizione dell'aria e qualsiasi variazione della densità dell'aria $\rho$.
+**Q1\* (10 punti).** L'elicottero ha una massa $m$ e mantiene la sua altezza conferendo un impulso verso il basso ad una colonna d'aria definita dal confine del flusso di scalo come mostrato nella figura. 6. Le lame dell'elica possono proiettare una velocità di aria verso il basso $v$, dove la pressione nel flusso sotto le lame è atmosferica e il raggio della sezione incrociata circolare del flusso scivolante è $r$. Negliodare qualsiasi energia di rotazione dell'aria, l'aumento della temperatura dovuto all'attrito dell'aria e qualsiasi variazione della densità dell'aria $\rho$.
 
 a) Determinare la potenza $P$ richiesta del motore.
 

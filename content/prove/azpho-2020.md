@@ -380,7 +380,7 @@ Figure 4: Problem 5
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 5. C'è un anello con raggio R e una carica uniforme q. Inoltre, c'è una barra semi infinita
-con densità di carica lineare $\lambda$ e lunghezza l. Il punto di inizio della canna è al centro dell'anello.
+con densità di carica lineare $\lambda$ e lunghezza l. Il punto di inizio dell'asta è al centro dell'anello.
 Trova la forza di interazione reciproca tra i corpi.
 1
 Olimpiada di fisica dell'Azerbaigian 2020

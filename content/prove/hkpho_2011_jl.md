@@ -718,7 +718,7 @@ A compound pendulum is made of a light and rigid rod of length $L$ with one end 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un pendolo composto è costituito da una barra leggera e rigida di lunghezza $L$ con un'estremità attaccata a una cerniera sul soffitto. Un'altra estremità della canna è collegata a una piccola palla di massa $m$ e un'altra piccola palla di $2m$ è collegata al centro della canna. Trova la frequenza della semplice oscillazione armonica del pendolo.
+Un pendolo composto è costituito da una barra leggera e rigida di lunghezza $L$ con un'estremità attaccata a una cerniera sul soffitto. Un'altra estremità dell'asta è collegata a una piccola palla di massa $m$ e un'altra piccola palla di $2m$ è collegata al centro dell'asta. Trova la frequenza della semplice oscillazione armonica del pendolo.
 
 ![[HKPhO_2011_JL_p7_f3.png]]
 
@@ -916,7 +916,7 @@ A uniform rod is hung at one end and is partially submerged in water. If the den
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una canna uniforme è appesa ad una estremità e è parzialmente immersa in acqua. Se la densità della canna è $5/9$ di quella dell'acqua, si trova la frazione della lunghezza della canna sopra l'acqua.
+Un'asta uniforme è appesa ad una estremità e è parzialmente immersa in acqua. Se la densità dell'asta è $5/9$ di quella dell'acqua, si trova la frazione della lunghezza dell'asta sopra l'acqua.
 
 
 
@@ -1394,7 +1394,7 @@ As shown in the figure, a particle $A$ of mass $2m$ and carrying charge $q$ is c
 
 *(Problema aperto  10 punti.) *
 
-Come mostrato nella figura, una particella $A$ di massa $2m$ e carica portante $q$ è collegata da una leggera canna rigida di lunghezza $L$ ad un'altra particella $B$ di massa $m$ e carica portante $-q$. Il sistema è collocato in un campo elettrico $\vec{E}$. La forza elettrica su una carica $q$ in un campo elettrico $\vec{E}$ è $\vec{F} = q\vec{E}$. Dopo che il sistema si è stabilito in equilibrio, una particella riceve una piccola spinta nella direzione trasversale in modo che la canna faccia un angolo piccolo $\theta_0$ con il campo elettrico.
+Come mostrato nella figura, una particella $A$ di massa $2m$ e carica portante $q$ è collegata da una leggera asta rigida di lunghezza $L$ ad un'altra particella $B$ di massa $m$ e carica portante $-q$. Il sistema è collocato in un campo elettrico $\vec{E}$. La forza elettrica su una carica $q$ in un campo elettrico $\vec{E}$ è $\vec{F} = q\vec{E}$. Dopo che il sistema si è stabilito in equilibrio, una particella riceve una piccola spinta nella direzione trasversale in modo che l'asta faccia un angolo piccolo $\theta_0$ con il campo elettrico.
 
 ![[HKPhO_2011_JL_p12_f1.png]]
 

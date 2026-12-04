@@ -493,8 +493,8 @@ la corrente nella canna e nell'anello è trascurabile.
 b. Quando la canna è all'interno di un campo magnetico verticale uniforme $B$, trova la coppia che essa sperimenta in
 i termini $I$, $B$ e $r$.
 
-c. Se la canna ruota con velocità angolare $\omega$, gli elettroni all'interno hanno una velocità tangenziale. Trova
-la forza elettromotrice attraverso la canna in termini di $\omega$, $B$ e $r$.
+c. Se l'asta ruota con velocità angolare $\omega$, gli elettroni all'interno hanno una velocità tangenziale. Trova
+la forza elettromotrice attraverso l'asta in termini di $\omega$, $B$ e $r$.
 
 Ora consideriamo le dinamiche di questo sistema in alcune semplici situazioni. Per tutte le parti di seguito,
 trascurare le perdite energetiche dovute a attrito, resistenza e radiazioni.
@@ -506,7 +506,7 @@ velocità angolare, la sua velocità angolare oscillerà nel tempo. Trova il per
 e. Quindi, supponiamo che non ci sia un campo magnetico esterno, $B_0 = 0$, e al tempo $t = 0$, il sistema porta
 corrente $I_0$ e la canna ha velocità angolare zero.
 
-  i. La velocità angolare della canna $\omega(t)$ si avvicina a un valore $\omega_0$ dopo un lungo periodo di tempo. Che cos'è $\omega_0$?
+  i. La velocità angolare dell'asta $\omega(t)$ si avvicina a un valore $\omega_0$ dopo un lungo periodo di tempo. Che cos'è $\omega_0$?
 
   ii. Trova $\omega(t)/\omega_0$ in termini di $\omega_0$, $t$, $n$ e $\ell$. È possibile utilizzare gli integrali presenti nella scheda di riferimento.
 
@@ -547,10 +547,10 @@ Potenziare i laser, a Joules?
 I seguenti risultati della relatività possono essere utili:
 
 - Il fattore Lorentz è definito come $\gamma = 1/\sqrt{1 - v^2/c^2}$.
-- Un oggetto di massa $m$ e velocità $v$ ha impulso $p = \gamma m v$ ed energia $E = \gamma m c^2$. Il
+- Un oggetto di massa $m$ e velocità $v$ ha quantità di moto $p = \gamma m v$ ed energia $E = \gamma m c^2$. Il
 la forza è definita da $F = dp/dt$.
-- L'impulso e l'energia della luce sono correlati da $E = pc$.
-- In un telaio $S'$ con velocità $v\hat{x}$ rispetto a un telaio $S$, l'energia e l'impulso sono
+- La quantità di moto e l'energia della luce sono correlati da $E = pc$.
+- In un telaio $S'$ con velocità $v\hat{x}$ rispetto a un telaio $S$, l'energia e la quantità di moto sono
 $$E' = \gamma(E - v p_x), \qquad p'_x = \gamma(p_x - vE/c^2).$$
 
 La domanda B3  Messaggeri stellari

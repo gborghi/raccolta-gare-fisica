@@ -3238,7 +3238,7 @@ $E = 4.5 V$
 
 a) Indicare la lettura di ogni amperiometro collegato.
 b) Determina l'energia fornita dalla fonte per 10 secondi.
-c) Se aggiungiamo ora un capacitore C, di 10 uF, in parallelo alla resistenza R3, determina il suo carico (dopo un tempo sufficientemente grande).
+c) Se aggiungiamo ora un condensatore C, di 10 uF, in parallelo alla resistenza R3, determina il suo carico (dopo un tempo sufficientemente grande).
 
 
 <!--fig:start-->

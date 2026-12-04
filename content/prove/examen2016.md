@@ -270,7 +270,7 @@ Questioni
 è raddoppiata:
 - **A.** la frequenza.
 - **B.** massima accelerazione.
-2. Un corpo, situato su una superficie orizzontale liscia e unito all'estremità di una sorgente, effettua un
+2. Un corpo, situato su una superficie orizzontale liscia e unito all'estremità di una molla, effettua un
 movimento armonico semplice e i valori massimi di velocità e accelerazione sono $0{,}6$ m/s e $7{,}2\ \text{m/s}^2$
 rispettivamente. Determina ragionevolmente il periodo e l'ampiezza del movimento.
 

@@ -311,7 +311,7 @@ A uniform rod of length 1 m is supported at two points each by a pivot. The left
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una barra uniforme di lunghezza di 1 m è sostenuta a due punti ciascuno da un pivot. Il pivot sinistro è fisso e quello destro è mobile, e i coefficienti di attrito tra i pivot e la canna sono gli stessi. Le posizioni iniziali dei due pivot sono rispettivamente $x = 0.2\ \text{m}$ e $y = 0.7\ \text{m}$ dall'estremità sinistra. Ora una forza esterna verso sinistra viene applicata orizzontalmente al pivot destro. Questa forza esterna è gradualmente aumentata da $0$ fino a quando si verifica un movimento di scorrere. Qual è una trajectoria possibile di $x$ e $y$ tra le seguenti cifre?
+Una barra uniforme di lunghezza di 1 m è sostenuta a due punti ciascuno da un pivot. Il pivot sinistro è fisso e quello destro è mobile, e i coefficienti di attrito tra i pivot e l'asta sono gli stessi. Le posizioni iniziali dei due pivot sono rispettivamente $x = 0.2\ \text{m}$ e $y = 0.7\ \text{m}$ dall'estremità sinistra. Ora una forza esterna verso sinistra viene applicata orizzontalmente al pivot destro. Questa forza esterna è gradualmente aumentata da $0$ fino a quando si verifica un movimento di scorrere. Qual è una trajectoria possibile di $x$ e $y$ tra le seguenti cifre?
 
 <!--fig:start-->
 

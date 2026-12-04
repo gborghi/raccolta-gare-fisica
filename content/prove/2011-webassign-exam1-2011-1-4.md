@@ -375,8 +375,8 @@ one end of the spring with a force of 3.0 newtons. Bob is pulling on the opposit
 <div class="qlang-split" data-lang="it"></div>
 
 9. Una molla ha una lunghezza di equilibrio di 2,0 metri e una costante di molla di 10 newtons/metro. Alice sta continuando .
-una estremità della primavera con una forza di 3,0 newtons. Bob sta tirando sull'estremità opposta della primavera con una forza di
-3,0 newtons, nella direzione opposta. Qual è la lunghezza della primavera?
+una estremità della molla con una forza di 3,0 newtons. Bob sta tirando sull'estremità opposta della molla con una forza di
+3,0 newtons, nella direzione opposta. Qual è la lunghezza della molla?
 - **A.** 1.7 m
 - **B.** 2.0 m
 - **C.** 2.3 m

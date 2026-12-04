@@ -1060,7 +1060,7 @@ A pendulum consists of a heavy but very small bob of mass $M$ suspended at the e
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un pendolo è costituito da un pesante ma molto piccolo bob di massa $M$ sospeso alla fine di una canna rigida di massa $m$ e lunghezza $L$. Il periodo di tempo delle piccole oscillazioni nel piano verticale, circa un asse orizzontale attraverso l'estremità superiore della canna è
+Un pendolo è costituito da un pesante ma molto piccolo bob di massa $M$ sospeso alla fine di un'asta rigida di massa $m$ e lunghezza $L$. Il periodo di tempo delle piccole oscillazioni nel piano verticale, circa un asse orizzontale attraverso l'estremità superiore dell'asta è
 
 <!--fig:start-->
 **Quesito 17**
@@ -3164,7 +3164,7 @@ Statement (2): In equilibrium the energy stored in the spring is 0.039 J.
 
 Una sottile canna uniforme, di lunghezza $\ell = 0.200\ \text{m}$ e di massa trascurabile, è attaccata al pavimento con una cerniera senza attrito in un punto fisso P. Una sorgente orizzontale collega l'altra estremità della canna a un muro verticale. La canna è in un campo magnetico uniforme $B = 0.500\ \text{T}$ diretto verso il piano di carta. C'è una corrente $i = 10.0\ \text{A}$ nella canna nella direzione indicata. Costante della forza della molla è $5.00\ \text{N/m}$. La canna è in equilibrio a $\theta = \tan^{-1}\dfrac{4}{3}$.
 
-Dichiarazione (1): la coppia della canna a causa della forza magnetica è di 0,1 Nm nel senso orario.
+Dichiarazione (1): la coppia dell'asta a causa della forza magnetica è di 0,1 Nm nel senso orario.
 
 Affermazione (2): In equilibrio, l'energia immagazzinata nella molla è 0,039 J.
 
@@ -3395,12 +3395,12 @@ A thin uniform metallic rod, of length $\ell = 1.0\ \text{m}$ and area of cross 
 
 **Parte A-2 (una o più opzioni possono essere corrette)**
 
-Una sottile e uniforme canna metallica, di lunghezza $\ell = 1.0\ \text{m}$ e superficie di sezione trasversale $A = 2\ \text{mm}^2$, è realizzata per ruotare con velocità angolare $\omega = 400\ \text{rad/s}$ in un piano orizzontale intorno ad un asse verticale attraverso una delle sue estremità. La densità e il modulo del Young del materiale della canna sono $\rho = 10^4\ \text{kg\,m}^{-3}$ e $Y = 2.0\times10^{11}\ \text{N\,m}^{-2}$. Prendendo $r$ come distanza di un punto della canna dall'asse di rotazione, il
+Una sottile e uniforme asta metallica, di lunghezza $\ell = 1.0\ \text{m}$ e superficie di sezione trasversale $A = 2\ \text{mm}^2$, è realizzata per ruotare con velocità angolare $\omega = 400\ \text{rad/s}$ in un piano orizzontale intorno ad un asse verticale attraverso una delle sue estremità. La densità e il modulo del Young del materiale dell'asta sono $\rho = 10^4\ \text{kg\,m}^{-3}$ e $Y = 2.0\times10^{11}\ \text{N\,m}^{-2}$. Prendendo $r$ come distanza di un punto dell'asta dall'asse di rotazione, il
 
-- a) la tensione al punto medio della canna è $T = 1200\ \text{N}$.
-- (b) la tensione della canna varia con la distanza $r$ dall'asse di rotazione come $T = 1600\, r^2\ \text{N}$.
-- (c) la tensione della canna a $r = 0.5\ \text{m}$ è $3.0\times10^8\ \text{N\,m}^{-2}$.
-- d) allungamento della canna è $\dfrac{8}{3}\ \text{mm}$.
+- a) la tensione al punto medio dell'asta è $T = 1200\ \text{N}$.
+- (b) la tensione dell'asta varia con la distanza $r$ dall'asse di rotazione come $T = 1600\, r^2\ \text{N}$.
+- (c) la tensione dell'asta a $r = 0.5\ \text{m}$ è $3.0\times10^8\ \text{N\,m}^{-2}$.
+- d) allungamento dell'asta è $\dfrac{8}{3}\ \text{mm}$.
 
 **Topic:** [[Elasticity & Materials]], [[Rotational Dynamics]]
 **Metodi:** [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]

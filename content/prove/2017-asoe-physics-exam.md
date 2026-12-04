@@ -848,11 +848,11 @@ D
 P
 S
 S
-Quando una sorgente è allungata eserciterà una forza di ripristino. Questa forza è proporzionale all'estensione $\Delta x$ di
+Quando una molla è allungata eserciterà una forza di ripristino. Questa forza è proporzionale all'estensione $\Delta x$ di
 la molla, che è la lunghezza extra della molla estesa, quindi $F_\text{spring} = -k\Delta x$.
 Il lavoro svolto da una forza costante F che muove un oggetto a
 Distanza $\Delta s$ è $W = F\Delta s$. Come mostrato nel diagramma a destra,
-il lavoro svolto per estendere una sorgente a breve distanza $\Delta s$ è la superficie
+il lavoro svolto per estendere una molla a breve distanza $\Delta s$ è la superficie
 del rettangolo grigio. Il lavoro svolto per estendere una sorgente a
 un'estensione di $\Delta x$ è l'area del triangolo riempita di diagonali
 linee, $W_\text{spring} = \tfrac{1}{2}k(\Delta x)^2$.

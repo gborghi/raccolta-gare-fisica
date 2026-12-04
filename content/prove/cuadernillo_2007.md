@@ -13569,7 +13569,7 @@ e) Se nella tostatrice entrano a tempo indeterminato tre porzioni che vengono to
 alla fine della cottura è di 65°C e ha una massa di 40g? 
 f) La resistenza dipende da una serie di fattori, uno dei quali è il
 temperatura del metallo. Mentre la temperatura aumenta, i suoi atomi vibranti ogni giorno.
-Più amplitudine hanno, quindi gli elettroni hanno più difficoltà a passare.
+Più ampiezza hanno, quindi gli elettroni hanno più difficoltà a passare.
 tra questi atomi. L'aumento della dispersione degli elettroni aumentando la
 La temperatura si traduce in una maggiore resistenza. Nel caso dei metalli, la
 resistenza e temperatura dipendono secondo la seguente espressione: 
@@ -16130,7 +16130,7 @@ f  = P – F      ( 3 )
 Inoltre, ricordiamoci che il pendolo è qualsiasi oggetto sospeso che possa oscillare.
 - Libero. Il più semplice di questi è quello che assomiglia all'ideale matematico: il corpo puntuale.
 (per questo si utilizza un corpo sfero massiccio di alta densità); un filo di massa sconsiderato 
-con elasticità quasi zero. In queste condizioni il periodo, per piccole amplitudini, può essere
+con elasticità quasi zero. In queste condizioni il periodo, per piccole ampiezze, può essere
 Considerare indipendente dalla larghezza e dalla massa, dipendendo solo dalla lunghezza. Il periodo 
 si determina con l'espressione 
 T =  2π . l ½ . g-½ 
@@ -20564,7 +20564,7 @@ spiegazione del suo motivo.
  
 Parte 1: Dependenza del tempo caratteristico (τ) dalla resistenza. 
 Si chiama tempo caratteristico di un circuito RC il tempo che il capacitore impiega in
-- Si scarica il 63,2%. Per esempio, il tempo che prende la tensione sul capacitore di passare da 
+- Si scarica il 63,2%. Per esempio, il tempo che prende la tensione sul condensatore di passare da 
 8V a 2,94V (o de 6V a 2,21V). 
 Ciò che viene chiesto in questa parte è vedere che il tempo caratteristico è τ = R.C (dove τ viene misurato in 
 secondo, R in Ω e C in Faradios). 
@@ -20599,7 +20599,7 @@ g) Dal grafico successivo, si ottiene un valore per τ = R.C. e si stima l'error
 Parte 3: Conclusioni 
 a) Analizzare tutti i risultati ottenuti. Sono ragionevoli? 
 b) Nella parte 2, si può trovare un' spiegazione del perché τ è il tempo che ci vuole per un 
-- Il capacitore è stato scaricato al 63,2%? Da dove viene questo numero? 
+- Il condensatore è stato scaricato al 63,2%? Da dove viene questo numero? 
 c) Si è verificato un miglioramento dell'esperimento che non è stato possibile effettuare (per mancanza di
 (Stocco: equipaggiamento, tempo, abilità, ecc.)? 
 

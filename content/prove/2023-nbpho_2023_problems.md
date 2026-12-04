@@ -327,7 +327,7 @@ ii) (3 points) Find $\omega_2$, the angular frequency of anti-phase oscillations
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due piccole masse $m$ sono collegate e appese tra le pareti con stringhe senza peso come illustrato di seguito. L'accelerazione dovuta alla gravità è $g$. Si presume che tutti i movimenti oscillatori abbiano una piccola amplitudine e che il sistema sia sempre in una delle sue modalità normali (cioè le oscillazioni sono sinusoidi).
+Due piccole masse $m$ sono collegate e appese tra le pareti con stringhe senza peso come illustrato di seguito. L'accelerazione dovuta alla gravità è $g$. Si presume che tutti i movimenti oscillatori abbiano una piccola ampiezza e che il sistema sia sempre in una delle sue modalità normali (cioè le oscillazioni sono sinusoidi).
 
 <!--fig:start-->
 ![[_attachments/2023 NBPhO_2023_problems/2023 NBPhO_2023_problems_q06_f1.png]]

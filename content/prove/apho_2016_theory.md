@@ -238,7 +238,7 @@ Consideriamo ora come la gravità di Newton influisce sul fattore di scala $a(t)
 
 Come illustrato nella figura precedente, supponiamo che C sia il centro del nostro universo (questa ipotesi può essere rimossa nella relatività generale di Einstein, che è al di là del campo di applicazione di questa domanda). Tagliamo la materia in conchiglie intorno a C. Concentriamoci su una scia sottile (la sfera nella figura precedente) la cui distanza di commutazione dal centro è $r$ (ricordate che questa distanza di commutazione è una costante nel tempo).
 
-**F** Utilizzare il movimento della conchiglia per trovare una relazione tra $\mathrm{d}a(t)/\mathrm{d}t$, $a(t)$ e la densità di energia di massa $\rho(t)$. (Nella relazione finale, se si incontra una costante a seconda della condizione iniziale, può essere mantenuta come è.) *(5 punti) *
+**F** Utilizzare il movimento del guscio per trovare una relazione tra $\mathrm{d}a(t)/\mathrm{d}t$, $a(t)$ e la densità di energia di massa $\rho(t)$. (Nella relazione finale, se si incontra una costante a seconda della condizione iniziale, può essere mantenuta come è.) *(5 punti) *
 
 **G** Based on the model described in Part (F), is the expansion of the universe (a) accelerating or (b) decelerating? Scegli tra le lettere a) o b). *(1 punto) *
 
@@ -386,7 +386,7 @@ Supponiamo che la direzione normale dell'anello sia $\vec{n}$ e che esso faccia 
 
 **A3** Per l'anello descritto nella parte (A1), qual è l'energia potenziale $U$ di questo anello se l'anello è posizionato in un campo magnetico uniforme $B_z$ che punta nella direzione $z$? Dovresti assumere che l'energia potenziale sia zero quando $\theta = \pi/2$. *(2 punti) *
 
-Un elettrone porta un impulso angolare intrinseco, che si chiama spin. Sappiamo che la magnitudine di spin in una particolare direzione è $\dfrac{\hbar}{2}$, dove $\hbar = h/2\pi$ e $h$ è la costante di Planck.
+Un elettrone porta una quantità di moto angolare intrinseco, che si chiama spin. Sappiamo che la magnitudine di spin in una particolare direzione è $\dfrac{\hbar}{2}$, dove $\hbar = h/2\pi$ e $h$ è la costante di Planck.
 
 **A4** Quali sono i valori dell'energia potenziale $U_\mathrm{up}$ e $U_\mathrm{down}$ per gli elettroni con rotazioni parallele e antiparallelle rispettivamente al campo magnetico applicato? Si prega di esprimere i risultati in termini di magnetone di Bohr $\mu_B = \dfrac{e\hbar}{2m_e} = 5.788\times10^{-5}\ \mathrm{eV\cdot T^{-1}}$ e di forza del campo magnetico $B$. *(1 punto) *
 
@@ -431,11 +431,11 @@ Qui $a$ è una costante.
 
 #### D. Ising dei superconduttori
 
-Nei materiali con accoppiamento spin-orbita (gli accoppiamenti spin-spin possono essere ignorati), un elettrone con impulso $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$. D'altra parte, un elettrone con impulso $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. Questi campi magnetici interni agiscono solo sulle spin degli elettroni come mostrato nella Figura 4. I superconduttori con questo tipo di campi magnetici interni sono chiamati superconduttori Ising.
+Nei materiali con accoppiamento spin-orbita (gli accoppiamenti spin-spin possono essere ignorati), un elettrone con quantità di moto $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$. D'altra parte, un elettrone con quantità di moto $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. Questi campi magnetici interni agiscono solo sulle spin degli elettroni come mostrato nella Figura 4. I superconduttori con questo tipo di campi magnetici interni sono chiamati superconduttori Ising.
 
 ![[APhO_2016_theory_Q3_p5_f1.png]]
 
-Figura 4: due elettroni formano una coppia di Cooper. L'elettrone 1 con impulso $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$ ma l'elettrone 2 con impulso $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. I campi magnetici interni sono indicati da frecce a punti.*
+Figura 4: due elettroni formano una coppia di Cooper. L'elettrone 1 con quantità di moto $\vec{p}$ sperimenta un campo magnetico interno $\vec{B}_{1\perp} = (0, 0, -B_z)$ ma l'elettrone 2 con quantità di moto $-\vec{p}$ sperimenta un campo magnetico opposto $\vec{B}_{2\perp} = (0, 0, B_z)$. I campi magnetici interni sono indicati da frecce a punti.*
 
 Quindi qual è l'energia $E_I$ per una coppia di Cooper in un superconduttore Ising? *(1 punto) *
 

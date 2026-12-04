@@ -95,7 +95,7 @@ dove $\rho$ è la distanza dal centro del fascio e $W_0$ è nota come la cintura
 ![[OPhO_2021_Invitational_p4_f2.png]]
 *Figura 2: Grafica della distribuzione dell'intensità in fascio di Gaussian.*
 
-L'OT cattura le particelle tramite tre forze diverse: **forze di dispersione** create dal cambiamento di impulso della luce dispersa o assorbita da una particella; **forze gradienti** dovute alla polarizzazione della particella creata dai forti campi elettrici del raggio laser; e, **forze di radiazione** prodotte da una carica accelerante. La potenza totale irradiata da un dipolo elettrico oscillante con momento di dipolo $p_0$ alla frequenza $\omega$ sarà $P_R = \dfrac{\mu_0 p_0^2 \omega^4}{12\pi c}$, dove $c$ è la velocità della luce.
+L'OT cattura le particelle tramite tre forze diverse: **forze di dispersione** create dal cambiamento di quantità di moto della luce dispersa o assorbita da una particella; **forze gradienti** dovute alla polarizzazione della particella creata dai forti campi elettrici del raggio laser; e, **forze di radiazione** prodotte da una carica accelerante. La potenza totale irradiata da un dipolo elettrico oscillante con momento di dipolo $p_0$ alla frequenza $\omega$ sarà $P_R = \dfrac{\mu_0 p_0^2 \omega^4}{12\pi c}$, dove $c$ è la velocità della luce.
 
 **1. (6 pts.)** nello spettro di Rayleigh, la dimensione della nanosfera è tale che $\lambda \gg R$. Trova la frequenza di oscillazione $\Omega$ e la posizione di equilibrio della nanosfera quando si spostano leggermente una distanza $d \ll W_0$ nella direzione $x$. Lascia perdere le forze di dispersione in questa parte.
 

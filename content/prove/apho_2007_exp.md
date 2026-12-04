@@ -346,7 +346,7 @@ Nota: essenzialmente nel presente esperimento, per ottenere con precisione la co
 ### 4. Strumenti e materiali
 
 1. Sensore di conduttività liquida. Il sensore dispone di quattro porte di terminali di connessione: due porte terminali sono collegate all'altro 11' e due porte terminali sono collegate all'altro 22'.
-2. Contenitore pieno di liquido e di canna da stirare ancora non determinato.
+2. Contenitore pieno di liquido e di asta da stirare ancora non determinato.
 3. Strumento di misurazione della conducibilità del liquido. Sul pannello degli strumenti ci sono:
 - Generatore di segnali: due porte di terminali di connessione collegati al generatore di segnali, quella rossa per l'uscita del segnale e quella nera per la messa a terra. L'ampiezza del segnale di uscita può essere regolata girando il pulsante.
 - Voltmetro digitale ac.

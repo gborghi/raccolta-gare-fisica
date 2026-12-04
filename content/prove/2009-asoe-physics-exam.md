@@ -685,7 +685,7 @@ Elizabeth vuole trovare la forza del campo gravitazionale nella sua camera da le
 L'equazione che userà presuppone che il pendolo sia costituito da una corda senza massa attaccata a una
 finisce ad un punto fisso e all'altro ad una massa puntaria, cioè una massa che non ha volume. Anche
 presuppone che l'angolo tra la corda e la verticale sia sempre piccolo.
-Prende una nastro di capelli, lunga circa 20 cm, lo misura con una regola e poi le lega una estremità
+Prende una nastro di capelli, lunga circa 20 cm, lo misura con un righello e poi le lega una estremità
 spazzola per capelli. Si rende conto che non ha abbastanza mani per fare l'esperimento da sola,
 Quindi chiede a sua sorella Claire di tenere l'altra estremità del nastro. Elizabeth chiede a Claire di riposarsi
 il braccio su una custodia per assicurarsi che tenga il nastro molto ferma. Questo forma Elizabeths

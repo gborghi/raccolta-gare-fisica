@@ -157,7 +157,7 @@ Per questo, un modello semplificato
 può essere considerato, in cui il roll di massa m è, come disegnato nel
 Figure, treated as a solid cylinder of radius R
 che è fissato al muro da un bastone di lunghezza L. Il rollo può ruotare liberamente intorno al suo asse cilindrico.
-Il coefficiente massimo di frizione statica tra il carta
+Il coefficiente massimo di attrito statica tra il carta
 e il muro è denotato da $\mu$.
 Determina la forza minima con cui uno deve tirare il carta dritto in ogni delle due arrangiamenti di sospensione
 Così la carta si allontana. Stato quale
@@ -172,7 +172,7 @@ I sensori di accelerazione sono usati per attivare l'airbag. Un semplice
 Il sensore consiste, come mostrato nel
 Figure, di tre
 piattaforme parallele di area
-A, che sono collegate insieme per formare un sistema di capacitore.
+A, che sono collegate insieme per formare un sistema di condensatore.
 La middle plate di
 Mass m can move between
 I due fissati esterni

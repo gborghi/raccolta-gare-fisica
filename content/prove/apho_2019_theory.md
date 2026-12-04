@@ -228,7 +228,7 @@ Una linea di trasmissione ipotetica alternativa è mostrata nel diagramma di seg
 
 ### Parte C: Basi della rifletometria RF (1,2 punti)
 
-Un'onda elettromagnetica può propagarsi in una linea di trasmissione in due direzioni opposte. Per ogni direzione di propagazione, l'impedenza caratteristica $Z_0$ può essere utilizzata per correlare le amplitudini di tensione $V_0$ e corrente $I_0$ come nella legge di Ohm, $Z_0 = V_0/I_0$.
+Un'onda elettromagnetica può propagarsi in una linea di trasmissione in due direzioni opposte. Per ogni direzione di propagazione, l'impedenza caratteristica $Z_0$ può essere utilizzata per correlare le ampiezze di tensione $V_0$ e corrente $I_0$ come nella legge di Ohm, $Z_0 = V_0/I_0$.
 
 Si consideri un'interfaccia tra due linee di trasmissione, con impedanze caratteristiche $Z_0$ e $Z_1$. Un diagramma schematico del circuito è mostrato di seguito.
 
@@ -532,7 +532,7 @@ dove $F_E(s)$ è il flusso di energia attraverso la sezione trasversale del gett
 
 **A.6** Trovare valori numerici per i flussi di massa $\dot{M}_1$, nel getto di Centaurus A a $s_1$, e anche $\dot{M}_2$, fuori dal getto di Centaurus A a $s_2$. *(0.4pt)*
 
-**A.7** Trova un'espressione per il flusso di impulso totale, $\Pi$, nel getto Centaurus A. Valutare numericamente anche questa espressione. *(0.5pt)*
+**A.7** Trova un'espressione per il flusso di quantità di moto totale, $\Pi$, nel getto Centaurus A. Valutare numericamente anche questa espressione. *(0.5pt)*
 
 **A.8** Trova un valore numerico per la forza totale dovuta alla pressione esterna, $F_{\text{Pr}}$, sul getto Centaurus A. *(0.5pt)*
 
@@ -544,7 +544,7 @@ Considera un gas di elettroni ultra relativistici ($\gamma \gg 1$), con una dist
 
 **B.1** Scrivere un'espressione integrale per l'energia totale per volume del gas elettronico. *(0.2pt)*
 
-**B.2** Trovare un'espressione per il tasso totale di variazione del momento $\Delta p_z/\Delta t$ del gas, nella direzione z normale per la parete, a causa di collisioni con la parete. *(0.8pt)*
+**B.2** Trovare un'espressione per il tasso totale di variazione della quantità di moto $\Delta p_z/\Delta t$ del gas, nella direzione z normale per la parete, a causa di collisioni con la parete. *(0.8pt)*
 
 **B.3** Derivare un'equazione di stato per un gas elettronica ultra relativista, che relaziona la pressione, il volume e l'energia interna totale. *(0.6pt)*
 
@@ -563,7 +563,7 @@ Quando l'elettrone viene accelerato a causa del campo magnetico emette radiazion
 *Figure 3: The diagram on the left shows the distribution of power in radiation from an electron accelerating up the page in the frame at which the electron in momentarily at rest. Il diagramma a destra mostra la distribuzione della potenza di radiazione per lo stesso elettrone nel quadro dell'osservatore, dove la maggior parte delle radiazioni viene emessa nel cono anteriore. Nel quadro degli osservatori, la direzione dell'accelerazione dell'elettrone è indicata da un vettore etichettato a e la direzione della sua velocità è indicata da un vettore etichettato v.*
 <!--fig:end-->
 
-**C.2** Trova la durata di un impulso, $\Delta t$, di radiazione sincrotronico osservato da un elettrone con fattore lorentz $\gamma$, viaggiando ad un angolo $\phi$ verso il campo magnetico. *(0.5pt)*
+**C.2** Trova la durata di una quantità di moto, $\Delta t$, di radiazione sincrotronico osservato da un elettrone con fattore lorentz $\gamma$, viaggiando ad un angolo $\phi$ verso il campo magnetico. *(0.5pt)*
 
 **C.3** Quindi, stima la frequenza caratteristica, $\nu_{\text{chr}}$, della radiazione sincrotronico. *(0.3pt)*
 
@@ -769,7 +769,7 @@ Il movimento che un top di Tippe subisce è complesso, coinvolgendo l'evoluzione
 
 In questa domanda, si eseguirà la prima parte di questo processo, indagando la fisica della tippe top per impostare il sistema di equazioni.
 
-La frizione tra la punta di punta e la superficie su cui si muove guida il movimento della punta di punta. Supponiamo che la parte superiore rimanga in contatto con il pavimento al punto $A$, fino a quando il tronco non entra in contatto con il pavimento. Si muove al punto $A$ con velocità $\mathbf{v}_A$ rispetto al pavimento. Il coefficiente di attrito $\mu_k$ tra la parte superiore e il pavimento è cinetico, con $|\mathbf{F}_f| = \mu_k N$, dove $\mathbf{F}_f = F_{f,x}\hat{x} + F_{f,y}\hat{y}$ è la forza di attrito e $N$ è la magnitudine della forza normale. Supponiamo che la parte superiore sia inizialmente impostata solo a rotazione, cioè Non c'è nessun impulso traslazionale dato alla cima.
+L'attrito tra la punta di punta e la superficie su cui si muove guida il movimento della punta di punta. Supponiamo che la parte superiore rimanga in contatto con il pavimento al punto $A$, fino a quando il tronco non entra in contatto con il pavimento. Si muove al punto $A$ con velocità $\mathbf{v}_A$ rispetto al pavimento. Il coefficiente di attrito $\mu_k$ tra la parte superiore e il pavimento è cinetico, con $|\mathbf{F}_f| = \mu_k N$, dove $\mathbf{F}_f = F_{f,x}\hat{x} + F_{f,y}\hat{y}$ è la forza di attrito e $N$ è la magnitudine della forza normale. Supponiamo che la parte superiore sia inizialmente impostata solo a rotazione, cioè Non c'è nessun impulso traslazionale dato alla cima.
 
 La massa della punta superiore deve essere $m$. I suoi momenti di inerzia sono: $I_3$ circa l'asse di simmetria, e $I_1 = I_2$ circa gli assi principali reciprocamente perpendicolari. Il $\mathbf{s}$ deve essere il vettore di posizione del centro di massa e $\mathbf{a} = \overrightarrow{CA}$ deve essere il vettore dal centro di massa al punto di contatto.
 

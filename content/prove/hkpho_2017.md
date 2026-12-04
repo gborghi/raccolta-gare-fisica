@@ -699,7 +699,7 @@ A uniform thin rod with mass $M$ and length $L$ is initially held at an angle $\
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una canna sottile uniforme di massa $M$ e lunghezza $L$ è inizialmente tenuta in un angolo $\theta_0$ con il terreno. Una piccola tazza è fissata all'estremità superiore del bastone con la bocca rivolta verso l'esterno e una piccola palla viene messa all'interno della tazza, come mostrato nella figura. La massa della tazza e della palla sono entrambi trascurabili. La canna viene poi rilasciata dal riposo per colpire il terreno. Si presume che la frizione del terreno sia sufficientemente grande da mantenere lo stesso punto di contatto tra la canna e il terreno quando la canna cade. Si dà conto che l'energia cinetica di rotazione della canna che ruota intorno alla sua estremità con velocità angolare $\omega$ è $\frac{1}{6}ML^2\omega^2$. A quale angolo la palla inizierà a uscire dalla tazza, se l'attrito tra la tazza e la palla è trascurabile?
+Una canna sottile uniforme di massa $M$ e lunghezza $L$ è inizialmente tenuta in un angolo $\theta_0$ con il terreno. Una piccola tazza è fissata all'estremità superiore del bastone con la bocca rivolta verso l'esterno e una piccola palla viene messa all'interno della tazza, come mostrato nella figura. La massa della tazza e della palla sono entrambi trascurabili. La canna viene poi rilasciata dal riposo per colpire il terreno. Si presume che l'attrito del terreno sia sufficientemente grande da mantenere lo stesso punto di contatto tra la canna e il terreno quando la canna cade. Si dà conto che l'energia cinetica di rotazione della canna che ruota intorno alla sua estremità con velocità angolare $\omega$ è $\frac{1}{6}ML^2\omega^2$. A quale angolo la palla inizierà a uscire dalla tazza, se l'attrito tra la tazza e la palla è trascurabile?
 
 ![[HKPhO_2017_p14_f1.png]]
 
@@ -780,7 +780,7 @@ A mass is hung from the ceiling of a lift by a spring and is initially at rest. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una massa viene appesa al soffitto di un ascensore da una sorgente e inizialmente è in riposo. Il periodo di oscillazione della massa appesa alla molla è $T$. Al tempo $t = 0$ l'ascensore parte dal riposo per muoversi verso l'alto e raggiunge una velocità costante in breve tempo. Dopo aver spostato un intervallo di tempo pari a $3T/2$, l'ascensore si ferma in breve tempo. Quale delle seguenti figure rappresenta la dipendenza temporale dell'altezza della massa, misurata dal pavimento dell'ascensore?
+Una massa viene appesa al soffitto di un ascensore da una molla e inizialmente è in riposo. Il periodo di oscillazione della massa appesa alla molla è $T$. Al tempo $t = 0$ l'ascensore parte dal riposo per muoversi verso l'alto e raggiunge una velocità costante in breve tempo. Dopo aver spostato un intervallo di tempo pari a $3T/2$, l'ascensore si ferma in breve tempo. Quale delle seguenti figure rappresenta la dipendenza temporale dell'altezza della massa, misurata dal pavimento dell'ascensore?
 
 ![[HKPhO_2017_p16_f1.png]]
 

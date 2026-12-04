@@ -384,7 +384,7 @@ A more reactive metal displaces a less reactive metal from its salt solution. Ob
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un metallo più reattivo sposta un metallo meno reattivo dalla sua soluzione di sale. Si osservano le seguenti cifre in cui una canna metallica è sospesa in una soluzione di sale di 1 M. A temperatura ambiente, la reazione di spostamento si verifica in modo significativo in
+Un metallo più reattivo sposta un metallo meno reattivo dalla sua soluzione di sale. Si osservano le seguenti cifre in cui un'asta metallica è sospesa in una soluzione di sale di 1 M. A temperatura ambiente, la reazione di spostamento si verifica in modo significativo in
 
 - (A) Fe in $\text{Zn(NO}_3)_2$
 - (B) Al in $\text{KNO}_3$

@@ -243,7 +243,7 @@ Supponiamo che inizialmente il centro di massa del dipolo sia a riposo all'origi
 
 - a) Se la magnitudine di $\omega_0$ è inferiore a un valore critico $\omega_c$, il dipolo non farà una rotazione completa rispetto al suo centro di massa. Trova $\omega_c$.
 - (b) Per un $\omega_0 > 0$ generale, qual è la distanza massima $d_m$ nella direzione $x$ che il centro di massa può raggiungere?
-- (c) Qual è la tensione sulla canna? Esprimere come funzione della velocità angolare $\omega$.
+- (c) Qual è la tensione sull'asta? Esprimere come funzione della velocità angolare $\omega$.
 
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -326,7 +326,7 @@ $$I = I_0 \exp\!\left\{-\left\langle \left[(\vec{k}-\vec{k}_0)\cdot \vec{u}(t)\r
 
 In Eq.(1), $I$ e $I_0$ sono rispettivamente le intensità a temperatura $T$ e zero assoluto. $\vec{k}_0$ e $\vec{k}$ sono vettori d'onda di elettroni incidenti e di elettroni diffratti, rispettivamente. Le cornette angolari $\langle\ \rangle$ sono utilizzate per indicare la media nel tempo. Si noti che la relazione tra il vettore d'onda $\vec{k}$ e il momento $\vec{p}$ di una particella è $\vec{k} = 2\pi \vec{p}/h$, dove $h$ è la costante di Planck.
 
-Per misurare le amplitudini di vibrazione degli atomi superficiali di un cristallo metallico, un fascio di elettroni collimato con energia cinetica di 64,0 eV incide su una superficie del cristallo ad un angolo di incidenza di $15.0^\circ$. Il rilevatore è configurato per misurare gli elettroni riflessi specolarmente. Solo elettroni dispersi in modo elastico vengono rilevati. La figura mostra un grafico di $\ln(I/I_0)$ rispetto alla temperatura $T$. 3b.
+Per misurare le ampiezze di vibrazione degli atomi superficiali di un cristallo metallico, un fascio di elettroni collimato con energia cinetica di 64,0 eV incide su una superficie del cristallo ad un angolo di incidenza di $15.0^\circ$. Il rilevatore è configurato per misurare gli elettroni riflessi specolarmente. Solo elettroni dispersi in modo elastico vengono rilevati. La figura mostra un grafico di $\ln(I/I_0)$ rispetto alla temperatura $T$. 3b.
 
 Supponiamo che l'energia totale di un atomo che vibra nella direzione della superficie normale sia data da $k_B T$, dove $k_B$ è la costante di Boltzmann.
 

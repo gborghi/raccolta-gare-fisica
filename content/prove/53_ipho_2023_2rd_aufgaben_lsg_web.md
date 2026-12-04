@@ -348,7 +348,7 @@ C 10 $\Omega$ e 45 $\Omega$
 D 20 $\Omega$ e 80 $\Omega$
 Soluzione
 Calcoli e spiegazioni
-Il potere elettrico $P_\text{el}$ dissipatato in una resistore con resistenza $R$ segue
+La potenza elettrica $P_\text{el}$ dissipatato in una resistore con resistenza $R$ segue
 dal voltage $U$ che cade attraverso la resistore e dal corrente $I$ che scorre attraverso la resistore
 as
 $$P_\text{el} = U I = \frac{U^2}{R} .$$
@@ -1609,7 +1609,7 @@ collisioni del filo di razzo con le molecole d'aria, trattate come elastic per s
 Il razzo sperimenta una forza di attrito.
 9.a) Derivo di un'espressione per la forza di frizione che agisce sul razzo
 come a function of the parameters $d$, $\alpha$, $v$ and $\rho_\text{atm}$. Determinazione
-la magnitudine della forza di frizione per i valori $d = 3{,}7$ m, $\alpha = 90^\circ$,
+la magnitudine della forza di attrito per i valori $d = 3{,}7$ m, $\alpha = 90^\circ$,
 $v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$. (4,0 p.)
 R
 O
@@ -1686,7 +1686,7 @@ Calcoli e spiegazioni
 Nel quadro del razzo, le molecole d'aria colpiscono la punta del razzo a velocità $v$. In collisione con la punta del razzo, presunto essere elastico,
 they are deflected by an angle $\alpha$ relative to their original
 direzione di movimento, come disegnato insieme, ma mantenere la loro velocità
-in grandezza. Il momento $\Delta p_\text{Molekül}$ trasferito in questo processo da un'aria molecola di massa $m_\text{Molekül}$
+in grandezza. La quantità di moto $\Delta p_\text{Molekül}$ trasferito in questo processo da un'aria molecola di massa $m_\text{Molekül}$
 al razzo nella direzione della direzione originale del movimento della molecola
 is
 $\alpha$
@@ -1698,7 +1698,7 @@ $$\Delta p_\text{Molekül} = m_\text{Molekül} v (1 - \cos \alpha) .$$
 Durante un piccolo intervallo di tempo $\Delta t$,
 $$\Delta n = A v \Delta t \frac{\rho_\text{atm}}{m_\text{Molekül}} = \frac{\pi d^2 v \rho_\text{atm}}{4 m_\text{Molekül}} \Delta t$$
 (9.2)
-Molcole di aria colpiscono il razzo. Qui $A = \pi d^2/4$ indica l'area cross-sectional del razzo. Così il momento totale trasferito per unità di tempo dalle molecole d'aria al razzo
+Molcole di aria colpiscono il razzo. Qui $A = \pi d^2/4$ indica l'area cross-sectional del razzo. Così la quantità di moto totale trasferito per unità di tempo dalle molecole d'aria al razzo
 is
 $$F = \frac{\Delta p}{\Delta t} = \frac{\Delta n\, \Delta p_\text{Molekül}}{\Delta t} = \frac{\pi}{4} d^2 v^2 \rho_\text{atm} (1 - \cos \alpha) .$$
 (9.3)

@@ -1311,7 +1311,7 @@ Which of the following circuit diagrams (A–D) correctly represents the circuit
 
 **Alternating current circuit**
 
-Un resistore con valore di resistenza $R$, un condensatore di capacità $C$ e una bobina di induttanza $L$ sono collegati a una fonte di voltaggio alternato con amplitudine $U$. Il grafico seguente mostra l'amplitudine $I$ del corrente nel circuito come funzione della frequenza $f$ del sinusoidal alternating voltage.
+Un resistore con valore di resistenza $R$, un condensatore di capacità $C$ e una bobina di induttanza $L$ sono collegati a una fonte di voltaggio alternato con ampiezza $U$. Il grafico seguente mostra l'ampiezza $I$ del corrente nel circuito come funzione della frequenza $f$ del sinusoidal alternating voltage.
 
 Quale dei seguenti diagrammi di circuito (AD) rappresenta correttamente il circuito utilizzato?
 
@@ -2577,7 +2577,7 @@ D $\alpha = -3/2$, $\beta = 5/2$, $\gamma = 15/2$
 
 Sebbene un'épace strata di ghiaccio rifletta la maggior parte della luce solare che raggiunge la luna di Saturno, Enceladus, la sonda spaziale Cassini è stata in grado di fotografare fonti d'acqua a diverse centinaia di chilometri di altezza sulla sua superficie. La luna ottiene l'energia necessaria per questo dalle forze di marea, che lo riscaldano quando vengono convertite in lavoro di attrito.
 
-Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$ ($0 \le e < 1$). Il potere di riscaldamento può essere espresso come:
+Considerare un corpo celeste di radius $r$ orbitando un pianeta di massa $M_P$ in un'orbita con semi-asse maggiore $a$ e eccentricità $e$ ($0 \le e < 1$). La potenza di riscaldamento può essere espresso come:
 
 $$P \approx \frac{21}{100}\,r^5\,e^2\,G^\alpha\,M_P^\beta\,a^\gamma$$
 

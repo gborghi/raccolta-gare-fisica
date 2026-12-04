@@ -144,7 +144,7 @@ d. Qual è la velocità del bobino del pendolo osservata da Ella a $t = 0$?
 
 e. Trova le condizioni iniziali per $A$, $V$, tali da misurare nel quadro di Ella:
    i. il pendolo passa precisamente attraverso la sua posizione di riposo.
-   ii. ha un "spike" nei punti di amplitudine massima (vedi figura seguente) invece di una traiettoria "arrotondata".
+   ii. ha un "spike" nei punti di ampiezza massima (vedi figura seguente) invece di una traiettoria "arrotondata".
 
 In un quadro rotante, una forza fittizia nota come la forza di Coriolis agisce sulle particelle. Per il pendolo di Foucault, la forza di Coriolis agisce principalmente nel piano orizzontale, in una direzione perpendicolare alla velocità della massa nel quadro terrestre con grandezza:
 $$F = 2m\Omega v \cdot \sin\theta, \quad (A2-1)$$
@@ -593,7 +593,7 @@ Considera una stanza quadrata con lunghezza laterale $L$. La parete inferiore de
 
 a. Sul muro destro emerge un modello di interferenza. Qual è la distanza $y$ tra l'angolo inferiore e il bordo luminoso più vicino sopra di esso? *Signore: è possibile assumere anche $\lambda \ll y \ll L$.*
 
-b. Si prevede di eseguire un esperimento per determinare $\lambda$ in una stanza con $L = 40$ m, e si sa che $\lambda$ è tra 550 e 750 nm. Misurare $d$ e $y_{10}$ (la distanza della decima periferia dall'angolo) con la stessa regola (con marcature di 1 mm). A quale punto $d$ si deve posizionare la fonte di punto per ridurre al minimo l'errore nella misura $\lambda$? In pratica, qual è l'errore minimo?
+b. Si prevede di eseguire un esperimento per determinare $\lambda$ in una stanza con $L = 40$ m, e si sa che $\lambda$ è tra 550 e 750 nm. Misurare $d$ e $y_{10}$ (la distanza della decima periferia dall'angolo) con la stessa righello (con marcature di 1 mm). A quale punto $d$ si deve posizionare la fonte di punto per ridurre al minimo l'errore nella misura $\lambda$? In pratica, qual è l'errore minimo?
 
 c. Ora supponiamo di mettere una conchiglia emisferica trasparente di spessore $s$ e indice di rifrazione $n$ sopra la fonte in modo che tutta la luce dalla fonte che colpisce direttamente la parete destra passa attraverso la conchiglia, e tutta la luce dalla fonte che colpisce lo specchio prima non passa attraverso la conchiglia.
 

@@ -618,7 +618,7 @@ c⃝Australian Science Innovations 2011 ABN 81731558309
 Domanda 11
 Un'estremità di una molla con costante molla k è fissata in cima a un piano a ruota inclinata ad un angolo $\theta$ a
 l'orizzontale. L'altra estremità è collegata a un blocco di massa m e al coefficiente di attrito cinetico
-tra il blocco e la pendenza è $\mu_k$. Il coefficiente di attrito è piccolo e la frizione è debole.
+tra il blocco e la pendenza è $\mu_k$. Il coefficiente di attrito è piccolo e l'attrito è debole.
 - l'effetto, ma deve essere trattato esattamente.
 a) Trova l'estensione della molla dalla sua lunghezza non allungata nella posizione in cui il sistema si trova in
 - l'equilibrio. Potresti trascurare l'influenza della friczione solo in questa parte.

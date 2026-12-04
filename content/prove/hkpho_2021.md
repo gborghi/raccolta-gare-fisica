@@ -36,7 +36,7 @@ A mass $m$ hangs from a massless spring connected to the roof of a lift. When th
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una massa $m$ è appesa a una sorgente senza massa collegata al tetto di un ascensore. Quando l'ascensore è stazionario, il sistema di massspring oscilla verticalmente con frequenza angolare $\omega$. Se l'ascensore si muove verso il basso a una velocità costante, come cambierà la frequenza angolare?
+Una massa $m$ è appesa a una molla senza massa collegata al tetto di un ascensore. Quando l'ascensore è stazionario, il sistema di massspring oscilla verticalmente con frequenza angolare $\omega$. Se l'ascensore si muove verso il basso a una velocità costante, come cambierà la frequenza angolare?
 
 - **(A)** $\omega$ resterà invariato.
 - **(B)** $\omega$ aumenterà.
@@ -408,14 +408,14 @@ A 1.0-kg block and a 2.0-kg block are pressed together on a horizontal frictionl
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco di 1,0 kg e un blocco di 2,0 kg sono premuti insieme su una superficie orizzontale senza attrito con una sorgente compressa molto leggera tra di loro. Non sono attaccate alla sorgente. Dopo che saranno stati rilasciati e si sono entrambi allontanati dalla sorgente
+Un blocco di 1,0 kg e un blocco di 2,0 kg sono premuti insieme su una superficie orizzontale senza attrito con una molla compressa molto leggera tra di loro. Non sono attaccate alla molla. Dopo che saranno stati rilasciati e si sono entrambi allontanati dalla molla
 
 ![[_attachments/HKPhO_2021/HKPhO_2021_p7_f1.png]]
 
 - **(A)** entrambi i blocchi avranno la stessa quantità di energia cinetica.
 - **(B)** entrambi i blocchi avranno velocità uguali.
 - **(C)** il blocco più leggero avrà più energia cinetica del blocco più pesante.
-- **(D)** la grandezza del momento del blocco più pesante sarà maggiore della grandezza del momento del blocco più leggero.
+- **(D)** la grandezza della quantità di moto del blocco più pesante sarà maggiore della grandezza della quantità di moto del blocco più leggero.
 - **(E)** il blocco più pesante avrà più energia cinetica del blocco più leggero.
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1rlf1jlUSgNXaAhg3T-vOpjARn4Bib997/view)
@@ -589,7 +589,7 @@ A ball of radius $R$ and mass $m$ is put inside a cylindrical shell of the same 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sfera di raggio $R$ e massa $m$ viene inserita all'interno di una conchiglia cilindrica della stessa massa e raggio $2R$. Il sistema è a riposo su una superficie orizzontale senza attrito inizialmente. Quando la palla viene rilasciata all'interno del guscio, si muove lungo il guscio e alla fine si ferma in fondo al guscio. Qual è il spostamento finale $a$ se la conchiglia si muove dal suo punto di contatto iniziale con la superficie?
+Una sfera di raggio $R$ e massa $m$ viene inserita all'interno di un guscio cilindrico della stessa massa e raggio $2R$. Il sistema è a riposo su una superficie orizzontale senza attrito inizialmente. Quando la palla viene rilasciata all'interno del guscio, si muove lungo il guscio e alla fine si ferma in fondo al guscio. Qual è il spostamento finale $a$ se il guscio si muove dal suo punto di contatto iniziale con la superficie?
 
 ![[_attachments/HKPhO_2021/HKPhO_2021_p9_f2.png]]
 
@@ -820,7 +820,7 @@ Two small balls, $A$ and $B$, are attached to the two ends of a rigid rod with l
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due piccole palle, $A$ e $B$, sono attaccate alle due estremità di una canna rigida di lunghezza $2$. In un certo momento si osserva che la palla $A$ si trova a $(x_A, y_A)$ e si muove con velocità $(v_{Ax}, v_{Ay})$ mentre la palla $B$ si trova a $(x_B, y_B)$ e si muove con velocità $(v_{Bx}, v_{By})$. Qual è/sono impossibile?
+Due piccole palle, $A$ e $B$, sono attaccate alle due estremità di un'asta rigida di lunghezza $2$. In un certo momento si osserva che la palla $A$ si trova a $(x_A, y_A)$ e si muove con velocità $(v_{Ax}, v_{Ay})$ mentre la palla $B$ si trova a $(x_B, y_B)$ e si muove con velocità $(v_{Bx}, v_{By})$. Qual è/sono impossibile?
 
 - **I.** $(x_A, y_A) = (0,1),\ (x_B, y_B) = (0,-1),\ (v_{Ax}, v_{Ay}) = (1,0),\ (v_{Bx}, v_{By}) = (2,0)$
 - **II.** $(x_A, y_A) = (0,1),\ (x_B, y_B) = (0,-1),\ (v_{Ax}, v_{Ay}) = (1,1),\ (v_{Bx}, v_{By}) = (1,2)$

@@ -420,7 +420,7 @@ iii) (0,5 punti) l'accelerazione tangente del CM: $a_t(\theta) = \dots$
 
 iv) (0,5 punti) la reazione della restrizione, prodotta dalla superficie: $F_{\text{constr}}(\theta) = \dots$
 
-v) (0,5 punti) la frizione statica, prodotta dalla superficie: $F_{\text{frict}}(\theta) = \dots$
+v) (0,5 punti) l'attrito statica, prodotta dalla superficie: $F_{\text{frict}}(\theta) = \dots$
 
 Tenendo presente la simmetria sferica dell'oggetto rotolare:
 

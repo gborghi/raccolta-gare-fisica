@@ -307,7 +307,7 @@ In una sonda spaziale che orbita intorno alla Terra, un astronauta ha una sensaz
 - **(B)** il campo gravitazionale all'interno della sonda diventa zero.
 - **(C)** la forza netta che agisce sull'astronauta diventa zero.
 - L'astronauta sta cadendo liberamente.
-- **(E)** non c'è cambiamento nell'impulso dell'astronauta.
+- **(E)** non c'è cambiamento nell'quantità di moto dell'astronauta.
 
 **Fonte:** [Testo (PDF) — p.4](https://drive.google.com/file/d/1J1GAPCoA7eyYPj09jjKGH5L3B7rF1JoW/view)
 **Topic:** [[Gravitation]]
@@ -343,7 +343,7 @@ In the figure, a mass $m$ is hung by a light spring and a light string at the ce
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nella figura, una massa $m$ è appesa da una sorgente leggera e da una corda leggera al soffitto. Sia la molla che la corda fanno un angolo $\theta$ con l'orizzontale in equilibrio. Se la corda viene tagliata improvvisamente, qual è l'accelerazione istantanea della massa $m$?
+Nella figura, una massa $m$ è appesa da una molla leggera e da una corda leggera al soffitto. Sia la molla che la corda fanno un angolo $\theta$ con l'orizzontale in equilibrio. Se la corda viene tagliata improvvisamente, qual è l'accelerazione istantanea della massa $m$?
 
 ![[HKPhO_2013_p4_f7.png]]
 
@@ -846,7 +846,7 @@ A uniform rod floats in water. A ball with weight $W$ is attached to one end of 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una canna uniforme galleggia nell'acqua. Una palla di peso $W$ è attaccata ad una estremità della canna e il volume della palla è trascurabile. Questa struttura fa galleggiare la canna in posizione inclinata, con l'altra estremità che rimane sopra la superficie dell'acqua, come mostrato nella figura. Se la parte della canna sopra la superficie dell'acqua è $1/n$ della lunghezza totale, calcolare il peso della canna.
+Un'asta uniforme galleggia nell'acqua. Una palla di peso $W$ è attaccata ad una estremità dell'asta e il volume della palla è trascurabile. Questa struttura fa galleggiare l'asta in posizione inclinata, con l'altra estremità che rimane sopra la superficie dell'acqua, come mostrato nella figura. Se la parte dell'asta sopra la superficie dell'acqua è $1/n$ della lunghezza totale, calcolare il peso dell'asta.
 
 ![[HKPhO_2013_p7_f17.png]]
 

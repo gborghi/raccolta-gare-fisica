@@ -265,7 +265,7 @@ $H = 5\ \text{m}$
 $c = 0{.}1$ (coefficiente di rasatura dinamica)
 $d = 30\ \text{m}$
 $g = 9{.}8\ \text{m/s}^2$ (accelerazione da gravità)
-$k = 784\ \text{N/m}$ (constante elastica della sorgente)
+$k = 784\ \text{N/m}$ (constante elastica della molla)
 
 Figura 1
 Pagina di risposta

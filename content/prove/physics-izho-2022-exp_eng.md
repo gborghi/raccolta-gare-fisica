@@ -262,7 +262,7 @@ $$F_R = \frac{\delta}{R} N,$$
 
 se $N$ è la forza di reazione normale, $R$ rappresenta il raggio del corpo di rotolamento e $\delta$ si riferisce al coefficiente di attrito di rotolamento. In questa parte del problema è necessario determinare il valore senza dimensioni $\mu_r = \delta/R$, che per brevità è chiamato il coefficiente di attrito di rotolamento. In genere, il coefficiente di attrito di rotolamento è molto inferiore in magnitudo rispetto al coefficiente di attrito di scorrere studiato sopra.
 
-Durante l'esperimento, il cilindro viene posizionato nella sua posizione iniziale in modo tale che la canna sia diretta verticalmente verso l'alto, dopo di che il cilindro viene rilasciato senza spinta significativa. Il cilindro inizia a rotolare sulle lastre, eseguendo oscillazioni umedezzate a causa dell'azione della forza di attrito di rotolamento. In questo caso, le coordinate delle posizioni estreme successive del cilindro (punti di arresto) sono scritte: $x_0$  posizione iniziale, $x_1, x_2, x_3, \ldots$  coordinate dei punti di arresto successivi. L'origine delle coordinate $x = 0$ corrisponde al punto in cui la canna è diretta verticalmente verso il basso. La tabella 2 mostra i valori sperimentali delle coordinate dei punti di arresto, il cui errore di misura è riscontrato come $\Delta x = 0.2$ cm.
+Durante l'esperimento, il cilindro viene posizionato nella sua posizione iniziale in modo tale che l'asta sia diretta verticalmente verso l'alto, dopo di che il cilindro viene rilasciato senza spinta significativa. Il cilindro inizia a rotolare sulle lastre, eseguendo oscillazioni umedezzate a causa dell'azione della forza di attrito di rotolamento. In questo caso, le coordinate delle posizioni estreme successive del cilindro (punti di arresto) sono scritte: $x_0$  posizione iniziale, $x_1, x_2, x_3, \ldots$  coordinate dei punti di arresto successivi. L'origine delle coordinate $x = 0$ corrisponde al punto in cui l'asta è diretta verticalmente verso il basso. La tabella 2 mostra i valori sperimentali delle coordinate dei punti di arresto, il cui errore di misura è riscontrato come $\Delta x = 0.2$ cm.
 
 **Tabella 2. Coordinate dei punti di fermo.**
 
@@ -280,7 +280,7 @@ Durante l'esperimento, il cilindro viene posizionato nella sua posizione inizial
 | 9 | −3.9 |
 | 10 | 2.8 |
 
-Per determinare i parametri di impostazione, si misura il periodo di piccole oscillazioni del cilindro vicino alla posizione di equilibrio (punto $x = 0$). Per questo, i tempi di cinque oscillazioni del cilindro con la canna vengono misurati diverse volte. I risultati di queste misurazioni sono riportati nella tabella 3. L'errore strumentale della misurazione del tempo è $\Delta t = 0.02$ s.
+Per determinare i parametri di impostazione, si misura il periodo di piccole oscillazioni del cilindro vicino alla posizione di equilibrio (punto $x = 0$). Per questo, i tempi di cinque oscillazioni del cilindro con l'asta vengono misurati diverse volte. I risultati di queste misurazioni sono riportati nella tabella 3. L'errore strumentale della misurazione del tempo è $\Delta t = 0.02$ s.
 
 **Tabella 3. I tempi di cinque oscillazioni.**
 

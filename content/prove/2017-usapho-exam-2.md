@@ -347,7 +347,7 @@ Le seguenti relazioni possono essere utili per risolvere questo problema:
 
 - parametro di velocità $\beta = v/c$
 - fattore di Lorentz $\gamma = 1/\sqrt{1-\beta^2}$
-- impulso relativistico $p = \gamma\beta mc$
+- quantità di moto relativistico $p = \gamma\beta mc$
 - energia relativistica $E = \gamma mc^2$
 - spostamento Doppler relativistico $f/f_0 = \sqrt{(1-\beta)/(1+\beta)}$
 

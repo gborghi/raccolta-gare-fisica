@@ -681,11 +681,11 @@ One implication of this is that the period of the motion, $T$, is given as $T = 
 *Figura 5: Domino a) stato ad alta energia e b) stato a bassa energia. In a) il domino si estende a $x \in [-2d, 0]$, $y \in [0, 2l]$ con centro di massa a $(-d, l)$; in b) si estende a $x \in [0, 2l]$, $y \in [0, 2d]$ con centro di massa a $(l, d)$.*
 <!--fig:end-->
 
-**(b)** (4 punti) La figura 6 mostra un semplice pendolo, in cui un bobino di massa $m$ è sospeso da una canna leggera, inestensibile e stretta. Il bob è spostato da un angolo $\theta$ e si muove sotto l'influenza della gravità con l'accelerazione dovuta alla gravità $g$.
+**(b)** (4 punti) La figura 6 mostra un semplice pendolo, in cui un bobino di massa $m$ è sospeso da un'asta leggera, inestensibile e stretta. Il bob è spostato da un angolo $\theta$ e si muove sotto l'influenza della gravità con l'accelerazione dovuta alla gravità $g$.
 
 <!--fig:start-->
 ![[PLANCKS_2020_p8_f2.png]]
-*Figura 6: Il semplice pendolo. Una bobina di massa $m$ su una canna di lunghezza $l$ spostata da un angolo $\theta$ verso il basso, con peso $mg$ che agisce verso il basso.*
+*Figura 6: Il semplice pendolo. Una bobina di massa $m$ su un'asta di lunghezza $l$ spostata da un angolo $\theta$ verso il basso, con peso $mg$ che agisce verso il basso.*
 <!--fig:end-->
 
 L'equazione di movimento quando il bob è spostato dall'angolo $\theta$ è facilmente derivata e si scopre che è:

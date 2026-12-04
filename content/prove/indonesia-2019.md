@@ -342,7 +342,7 @@ directed to the bottom. Determine:
 <div class="qlang-split" data-lang="it"></div>
 
 8. 13 punti)
-Una gomma omogenea ha una massa m e può essere considerata come una sorgente che ha una sorgente
+Una gomma omogenea ha una massa m e può essere considerata come una molla che ha una molla
 costante k. Quando la gomma è in stato non allungato, la forma della gomma sembra
 come un anello con raggio r (ignorare la dimensione della sezione trasversale della gomma), e poi
 la gomma è collocata orizzontalmente sulla superficie liscia di un cono tagliato con la parte superiore

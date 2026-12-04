@@ -601,7 +601,7 @@ A buoy, of height 2 m, is floating in the sea. A wave of amplitude 0.5 m and wav
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una boia, alta 2 metri, galleggia nel mare. Una onda di amplitudine di 0,5 m e lunghezza d'onda $\lambda \gg$ della base della boia, passa la boia. L'inclinazione massima della boia (da verticale) sarà praticamente
+Una boia, alta 2 metri, galleggia nel mare. Una onda di ampiezza di 0,5 m e lunghezza d'onda $\lambda \gg$ della base della boia, passa la boia. L'inclinazione massima della boia (da verticale) sarà praticamente
 
 - (a) Dipende solo dall'ampiezza.
 - (b) Dipende solo dalla frequenza.

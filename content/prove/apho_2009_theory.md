@@ -61,13 +61,13 @@ Un cilindro a pareti sottili di massa $M$ e superficie interna ruvida di raggio 
 
 **1.3)** Derivare un'equazione per l'accelerazione angolare del centro di massa di $m$, $\dfrac{d^2}{dt^2}\theta$, in termini di $m$, $g$, $R$, $r$, $\dfrac{d^2}{dt^2}\varphi$, e del momento di inerzia $I_{CM}$ di $m$ attorno al suo asse centrale. *(1,8 punti) *
 
-**1.4)** Qual è il periodo di piccola oscillazione di amplitudine di $m$ quando $M$ è costretto a girare a velocità angolare costante? Rispondi solo in termini di $R$, $r$ e $g$. *(1,3 punto) *
+**1.4)** Qual è il periodo di piccola oscillazione di ampiezza di $m$ quando $M$ è costretto a girare a velocità angolare costante? Rispondi solo in termini di $R$, $r$ e $g$. *(1,3 punto) *
 
 **1.5)** Qual è il valore di $\theta$ per la posizione di equilibrio di $m$ nella domanda 1.4? *(0,2 punti) *
 
 **1.6)** Qual è la posizione di equilibrio di $m$ quando $M$ ruota con un'accelerazione angolare costante $\alpha$? Rispondi in termini di $R$, $g$ e $\alpha$. *(0,7 punti) *
 
-**1.7)** Ora $M$ può girare (oscillare) liberamente, senza vincoli, intorno al suo asse centrale OZ mentre $m$ esegue un'oscillazione di piccola amplitudine per semplice rotolamento sulla superficie interna di $M$. Trova il periodo di questa oscillazione. *(2,5 punti) *
+**1.7)** Ora $M$ può girare (oscillare) liberamente, senza vincoli, intorno al suo asse centrale OZ mentre $m$ esegue un'oscillazione di piccola ampiezza per semplice rotolamento sulla superficie interna di $M$. Trova il periodo di questa oscillazione. *(2,5 punti) *
 
 **1.8)** Considerare la situazione in cui $M$ ruota costantemente a velocità angolare $\Omega$ e $m$ ruota (rollando) intorno al suo centro di massa stazionario, nella posizione di equilibrio trovata nella domanda 1.5. Il $M$ viene quindi interromputo improvvisamente. Qual è il valore più basso di $\Omega$ tale che $m$ si arrotoli e raggiunga il punto più alto della superficie cilindrica di $M$? Si presume che il coefficiente di attrito tra $m$ e $M$ sia sufficientemente elevato da consentire alla $m$ di iniziare a rotolare senza scivolare poco dopo un breve scivolamento subito dopo l'arresto di $M$. *(2,5 punti) *
 

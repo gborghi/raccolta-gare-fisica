@@ -79,7 +79,7 @@ f) La tensione che ciascuna spina sopporta.
 
 g) La tensione sostenuta dalle afferenti A e B situate sul tetto.
 
-In precedenza (pullea di massa $M = 2\ \text{kg}$), sostituire la corda che sostiene la pullea appesa di A con una sorgente di costante elastica $k = 50 \times 10^3\ \text{N m}^{-1}$ e lunghezza naturale $l_0 = 30\ \text{cm}$.
+In precedenza (pullea di massa $M = 2\ \text{kg}$), sostituire la corda che sostiene la pullea appesa di A con una molla di costante elastica $k = 50 \times 10^3\ \text{N m}^{-1}$ e lunghezza naturale $l_0 = 30\ \text{cm}$.
 
 h) Calcolare il tratto della molla quando il sistema è in equilibrio.
 

@@ -263,7 +263,7 @@ e) 75 cm
 
 <div class="qlang-split" data-lang="it"></div>
 
-Tieni le braccia estese e ti schieri davanti. Si posa un bastone di misura sulle mani, con il segno di 0 cm sulla mano sinistra e il segno di 75 cm sulla mano destra. Lentamente e tenendo le mani in piattaforma, riunite le mani. Quando le mani si toccano, saranno al punto di:
+Tieni le braccia estese e ti schieri davanti. Si posa un metro sulle mani, con il segno di 0 cm sulla mano sinistra e il segno di 75 cm sulla mano destra. Lentamente e tenendo le mani in piattaforma, riunite le mani. Quando le mani si toccano, saranno al punto di:
 
 a) 0 cm
 
@@ -529,7 +529,7 @@ e) $210^\circ\text{C}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-L'espansione di una canna quando viene riscaldata è descritta con l'equazione $L(T) = L_0(1 + \alpha\,\Delta T)$, dove $L_0$ è la lunghezza della canna a una temperatura iniziale e $\Delta T$ è il cambiamento di temperatura, e $\alpha$ è un coefficiente che dipende dal tipo di materiale utilizzato. Supponiamo che abbiamo un anello con $\alpha = 10^{-5}/^\circ\text{C}$ e una sfera con $\alpha = 0.5 \times 10^{-5}/^\circ\text{C}$. La sfera ha un raggio $10.005\ \text{cm}$, l'anello ha un raggio interno $10.000\ \text{cm}$, entrambi misurati a $20^\circ\text{C}$. A che temperatura la sfera si inserisce nell'anello?
+L'espansione di un'asta quando viene riscaldata è descritta con l'equazione $L(T) = L_0(1 + \alpha\,\Delta T)$, dove $L_0$ è la lunghezza dell'asta a una temperatura iniziale e $\Delta T$ è il cambiamento di temperatura, e $\alpha$ è un coefficiente che dipende dal tipo di materiale utilizzato. Supponiamo che abbiamo un anello con $\alpha = 10^{-5}/^\circ\text{C}$ e una sfera con $\alpha = 0.5 \times 10^{-5}/^\circ\text{C}$. La sfera ha un raggio $10.005\ \text{cm}$, l'anello ha un raggio interno $10.000\ \text{cm}$, entrambi misurati a $20^\circ\text{C}$. A che temperatura la sfera si inserisce nell'anello?
 
 a) $100^\circ\text{C}$
 
@@ -707,7 +707,7 @@ The circuit shown below is connected and left untouched until the current in the
 
 <div class="qlang-split" data-lang="it"></div>
 
-Il circuito mostrato di seguito è collegato e lasciato intatto fino a quando la corrente nel circuito non diventa costante. Inserisci poi una canna di ferro nell'induttore mostrato qui sotto e la togli dall'altra estremità. Quale grafico rappresenta meglio la corrente durante questo processo? [selezionare dai grafici ad]
+Il circuito mostrato di seguito è collegato e lasciato intatto fino a quando la corrente nel circuito non diventa costante. Inserisci poi un'asta di ferro nell'induttore mostrato qui sotto e la togli dall'altra estremità. Quale grafico rappresenta meglio la corrente durante questo processo? [selezionare dai grafici ad]
 
 **Topic:** [[Electromagnetic Induction]], [[Circuits]]
 **Metodi:** [[Faraday's Law of Induction (metodo)|Faraday's Law of Induction]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]

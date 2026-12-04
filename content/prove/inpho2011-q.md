@@ -459,7 +459,7 @@ Condition on $\gamma$:
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due blocchi, per esempio $B$ e $C$, ognuno di massa $m$ sono collegati da una sorgente di luce di forza costante $k$ e da una lunghezza naturale $L$. L'intero sistema si basa su una tavola senza attrito in modo tale che $x_B = 0$ e $x_C = L$, dove $x_B$ e $x_C$ sono rispettivamente le coordinate dei blocchi $B$ e $C$. Un altro blocco (chiamato $A$) di massa $M$, che viaggia a velocità $V_0$, si schianta di fronte al blocco $B$ in un istante $t = 0$ (vedi figura 1. (3)).
+Due blocchi, per esempio $B$ e $C$, ognuno di massa $m$ sono collegati da una molla leggera di forza costante $k$ e da una lunghezza naturale $L$. L'intero sistema si basa su una tavola senza attrito in modo tale che $x_B = 0$ e $x_C = L$, dove $x_B$ e $x_C$ sono rispettivamente le coordinate dei blocchi $B$ e $C$. Un altro blocco (chiamato $A$) di massa $M$, che viaggia a velocità $V_0$, si schianta di fronte al blocco $B$ in un istante $t = 0$ (vedi figura 1. (3)).
 
 [ **3 + 2 + 2 + 3 = 10** ]
 

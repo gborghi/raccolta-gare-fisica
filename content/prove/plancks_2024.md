@@ -356,7 +356,7 @@ Useful data:
 
 **Anello galleggiante**
 
-Un sottile anello superconduttore è tenuto sopra una barra magnetica verticale e cilindrica. L'asse di simmetria dell'anello è lo stesso di quello della canna. Il campo magnetico cilindricamente simmetrico intorno all'anello può essere descritto approssimativamente in termini di componenti verticali e radiali del vettore del campo magnetico come $B_z = B_0 (1 - \alpha z)$ e $B_r = B_0 \beta r$, dove $B_0$, $\alpha$ e $\beta$ sono costanti e $z$ e $r$ sono rispettivamente le coordinate di posizione verticale e radiale. Un bozzetto di questo può essere visto nella Figura 4.
+Un sottile anello superconduttore è tenuto sopra una barra magnetica verticale e cilindrica. L'asse di simmetria dell'anello è lo stesso di quello dell'asta. Il campo magnetico cilindricamente simmetrico intorno all'anello può essere descritto approssimativamente in termini di componenti verticali e radiali del vettore del campo magnetico come $B_z = B_0 (1 - \alpha z)$ e $B_r = B_0 \beta r$, dove $B_0$, $\alpha$ e $\beta$ sono costanti e $z$ e $r$ sono rispettivamente le coordinate di posizione verticale e radiale. Un bozzetto di questo può essere visto nella Figura 4.
 
 ![[PLANCKS_2024_p5_f1.png]]
 *Figura 4: Un sottile anello superconduttore sopra una barra metallica cilindrica.*

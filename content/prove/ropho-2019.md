@@ -578,7 +578,7 @@ $v = \dfrac{d\xi}{dt}$ e altre quantità specificate nel corpo di problema.
 il disco metallico, rispetto alla frequenza angolare dell'oscillazione libera.
 (1.0 p)
 ©Proposto da conf. - Univ. dr. Cristina MIRON e conf. - Univ. dr. Adrian DAFINEI
-Problema 5. A. Un interferometro con due onde (di stessa amplitudine) è illuminato con il rosso
+Problema 5. A. Un interferometro con due onde (di stessa ampiezza) è illuminato con il rosso
 radiazioni di cadmio, con lunghezza d'onda $\lambda_0 = 6438.8\ \text{Å}$ e larghezza di linea spettrale $\Delta\lambda = 1.2 \cdot 10^{-3}\ \text{Å}$. On
 la scala di frequenza, la distribuzione dell'intensità spettrale della radiazione ha un profilo rettangolare,
 come illustrato nella figura.

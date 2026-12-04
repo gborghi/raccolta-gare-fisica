@@ -506,7 +506,7 @@ Per gli esperimenti utilizzare solo i seguenti materiali:
 • materiali di fissaggio per fissare il laser pointer e lo specchio
 • a kitchen scale
 • una coppa di misura
-• un rotolo pieghevole (o, più precisamente, una regola di misurazione congiunta)
+• un rotolo pieghevole (o, più precisamente, una metro pieghevole)
 a) Usando una configurazione sperimentale appropriata, indagare sperimentalmente con la massima accuratezza possibile la dipendenza dell'indice di refrazione di una soluzione di acqua di tappi sul livello di sale
 e rappresentano questa dipendenza in modo grafico. 20 punti
 b) Esprimere questa dipendenza, usando i risultati, attraverso il più semplice possibile

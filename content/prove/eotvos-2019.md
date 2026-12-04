@@ -120,15 +120,15 @@ the rope at all?
 3. Una corda orizzontale è stretta con una forza F0 molto maggiore del suo peso. La corda è situata nel lato positivo
 L'asse x e una estremità è all'origine.
 (a) Se la fine della corda all'origine è spostata verso la direzione positiva y perpendicolare all'asse x con
-un'oscillazione armonica di amplitudine A e frequenza f, onde trasversali sono generate nella corda che
+un'oscillazione armonica di ampiezza A e frequenza f, onde trasversali sono generate nella corda che
 Propogare a velocità c (a seconda della massa per unità di lunghezza e tensione della corda). L'ampiezza di
 le onde sono piccole, cioè A $\ll c/f$. Indicare la deviazione y(x, t) del punto della corda con la coordinata x a
 È ora di andare!
 - **B.** Qual è la potenza media necessaria per spostare l'estremità della corda?
 - **C.** Ora la fine della corda all'origine può muoversi liberamente nella direzione y. Il suo movimento è inibito dalla forza
-$-\gamma v(t$) proporzionale alla velocità v(t) della fine della corda. Sulla corda, un'onda sinusa di amplitudine
+$-\gamma v(t$) proporzionale alla velocità v(t) della fine della corda. Sulla corda, un'onda sinusa di ampiezza
 A raggiunge l'origine. Scopriamo che l'onda è parzialmente o forse completamente riflessa, il che ha causato un
-Si forma anche un'onda sinusa di amplitudine B che si allontana dall'origine.
+Si forma anche un'onda sinusa di ampiezza B che si allontana dall'origine.
 Qual è l'ampiezza dell'onda riflessa? Inserisci il rapporto B/A! Considerate i casi $\gamma \to\infty and \gamma \to0$ (molto
 - una forte e molto debole attenuazione). Esiste un fattore di ammortizzazione $\gamma$ al quale non si riflette un'onda dall'inizio del ciclo di
 - La corda?

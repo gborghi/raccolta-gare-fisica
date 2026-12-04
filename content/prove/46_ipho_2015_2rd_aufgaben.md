@@ -316,7 +316,7 @@ il cui punto di fine e $\eta$ la viscosità di aria, che a $20\ ^\circ\text{C}$ 
 Si può assumere un'incertezza dell'1% per il valore della viscosità. La viscosità aumenta con
 temperatura di circa 0,27% per $^\circ\text{C}$.
 4. (a) Sosteni che il tempo per rilasciare completamente l'aria da una bolla di sapone è proporzionale al
-Quarto potere del suo raggio iniziale. In questo modo, determinare sperimentalmente
+Quarta potenza del suo raggio iniziale. In questo modo, determinare sperimentalmente
 la tensione superficiale della soluzione di bolla di sapone. (11 pag.)
 Catenario
 Se le estremità di una catena sono tenute fisse, un catenario forma come un

@@ -1360,7 +1360,7 @@ come viene mostrato nella Figura 1. 1.
 Figura 1. Schema del pendolo da usare per misurare l'accelerazione della gravità locale. Le quantità sono
 definite nel testo. 
  
-Al limite di piccole amplitudine di oscillazione (0 < 5o) il periodo T di 
+Al limite di piccole ampiezza di oscillazione (0 < 5o) il periodo T di 
 L'oscillazione di un pendolo fisico può essere avvicinata come segue:
  
 gd
@@ -15605,7 +15605,7 @@ Una piccola sfera di massa di 0,2 g è appesa a un filo inestensibile e collocat
 tra le schede di un capacitore le cui due schede verticali parallele sono
 separati di 5 cm. 
 La sfera ha un carico di 6,10-9 C. Che voltazione deve avere la fonte che 
-carica il capacitore se voglio che il filo del pendolo formino un angolo di 30° con la
+carica il condensatore se voglio che il filo del pendolo formino un angolo di 30° con la
 Verticale?
 
 
@@ -22392,7 +22392,7 @@ Il risultato è una forza F tangente al percorso, che tende a restituirlo alla s
 posizione di equilibrio e che è proporzionale al spostamento con segno 
 negativo; quindi il movimento del pendolo assomiglia al movimento 
 - Un'armonia semplice. 
-Per le piccole amplitudini la lunghezza dell'arco s sul percorso del pendolo 
+Per le piccole ampiezze la lunghezza dell'arco s sul percorso del pendolo 
 si somiglia alla distanza d e il periodo può essere calcolato a partire da 
 espressione: 
 g
@@ -23627,7 +23627,7 @@ La forza agisce sempre orientata verso quella posizione di equilibrio, il corpo.
 produce un movimento ripetitivo verso l'alto e verso il basso (in questa esperienza). Questo .
 tipo di movimento è conosciuto come periodico. 
 Nel caso della risorsa fornita, se si appende un peso, esso acquista una posizione 
-di equilibrio. E' come se la tirassimo fuori da quella posizione, dandoci una certa amplitudine.
+di equilibrio. E' come se la tirassimo fuori da quella posizione, dandoci una certa ampiezza.
 La sua temperatura è moderata e si rilascia produce un movimento periodico. Se si considera che la
 amplitude si mantiene in un intervallo di tempo, siamo in presenza di un 
 Movimento armonico semplice (M.A.S.). 
@@ -24470,7 +24470,7 @@ Circuito RC: Determinazione del tempo caratteristico con il minor errore possibi
 OAF 2011 - 120
 Elementi: 
 - Fonte di corrente continua
-- Capacitore .
+- Condensatore .
 - Resistenza .
 - Multimetro .
 - Cronometro .
@@ -29800,7 +29800,7 @@ Chiameremo in questo caso T, periodo di trasferimento di energia, tempo
 che passa da quando mettiamo a oscillare il pendolo 1, questo si ferma.
 avendo messo a pendolo il pendolo 2 che ha iniziato a riposo, e questo 
 Il pendolo 2 si è fermato quando il primo ha riversato un'ampiezza simile a 
-l'iniziale. Questo processo si ripeterà fino a quando le amplitudini delle oscillazioni non saranno raggiunti.
+l'iniziale. Questo processo si ripeterà fino a quando le ampiezze delle oscillazioni non saranno raggiunti.
 sono molto piccole. 
 a) Ud. ha diverse masse di valori diversi in un intervallo da 10 a 
 500 grammi. Ha anche la plastilina e una bilancia in caso di

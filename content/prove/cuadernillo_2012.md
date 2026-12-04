@@ -421,7 +421,7 @@ H = 5 m
 c = 0,1 (coefficiente di rasatura dinamica) 
 d = 30 m 
 g = 9,8 m/s2 (accelerazione gravitatoria) 
-k = 784 N/m (constante elastica della sorgente) 
+k = 784 N/m (constante elastica della molla) 
  
  
  
@@ -5485,7 +5485,7 @@ más holgada posible? ¿Cuál es esta holgura?
 PT1. Istituto Eduardo L. Holmberg 
 Quilmes, Buenos Aires. 
  
-a . Un oggetto di 2 g di massa sta comprimendo una sorgente come il
+a . Un oggetto di 2 g di massa sta comprimendo una molla come il
 indica la figura (grafico 1). Calcolare il valore della sua costante se quando
 se si lascia evolvere il sistema, l'oggetto attraversa la superficie senza
 un'acciaio che si collega alla rampa di 50 cm di lunghezza, per 
@@ -6297,7 +6297,7 @@ lunghezza x0 e il cannone dall'estremità fino alla fine (bocca di uscita
 di pallottola) hanno una lunghezza di 0,60m (o una pallottola da quando è 
 - E ' un'altra volta. - E ' un'altra volta.
 0,60 m di altezza. Un proiettile di massa di 0,020 kg usce a velocità di
-vs = 40 m/s; per conseguire questo è necessario comprimere la sorgente 0,10 m. Se disprezza la
+vs = 40 m/s; per conseguire questo è necessario comprimere la molla 0,10 m. Se disprezza la
 la frizione che potrebbe esistere tra la sprint e la pallottola con l'interno del cannone; più 
 che il retrocesso della pistola (al momento del fuoco) è anche sconsiderato: 
  
@@ -14491,7 +14491,7 @@ frequenza dell'onda associata.
 Quando i fotoni raggiungono i fotodiodiodi che formano i pixel del CCD,
 trasferiscono energia e si genera in pixel una differenza di potenziale come 
 conseguenza della liberazione di elettroni nel materiale il cui comportamento 
-è quello di un capacitore. Il valore del DDP dipende dall'energia del fotone e dalla
+è quello di un condensatore. Il valore del DDP dipende dall'energia del fotone e dalla
 Frequenza degli impatti. Ma non tutti i fotoni che incidono su un pixel
 che si traduce nel rilascio di un elettrone. Alcuni fotoni sono riflessi e altri fotoni sono riflessi.
 semplicemente attraversano il pixel. Per quantificare questo effetto si definisce la
@@ -27545,7 +27545,7 @@ Il primo a osservare che il periodo è
  
 OAF 2012 - 152
 indipendentemente dalla larghezza, almeno per angoli piccoli. Si può dire
-che per amplitudini di movimento inferiori a 10° il movimento è armonico 
+che per ampiezze di movimento inferiori a 10° il movimento è armonico 
 - semplice. 
 Usando il metodo del semplice pendolo si può ottenere g , a partire dal periodo 
 T, 

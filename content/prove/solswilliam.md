@@ -314,7 +314,7 @@ $$\theta \approx 53^\circ \implies \boxed{B}$$
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 8
-Supponiamo che la canna abbia un angolo $\phi$ con l'orizzontale. In un tempo $t$, la perla percorrerà una distanza
+Supponiamo che l'asta abbia un angolo $\phi$ con l'orizzontale. In un tempo $t$, la perla percorrerà una distanza
 $$d = \frac{1}{2}at^2 = \frac{1}{2}gt^2 \sin \phi$$
 lungo la canna. Ora consideriamo l'insieme di punti che possono essere raggiunti da P in un tempo $t$. Quella serie di
 I punti hanno una distanza radial $r \propto \sin \phi$, che si può riconoscere come la forma polare di un cerchio! In
@@ -358,7 +358,7 @@ $$F = \frac{dp}{dt} = \frac{dm}{dt} v = \rho A v^2 = 2\rho g h A = 12\ \text{N} 
 Problema 9
 Supponiamo che il piccolo buco abbia una superficie $A$. Poco prima di rompersi, la nastro sente una forza
 $$6\ \text{N} = PA = (\rho g h)A$$
-Dopo la rottura, l'acqua esce a una velocità di $\sqrt{2gh}$. Per la conservazione dell'impulso, la forza che la
+Dopo la rottura, l'acqua esce a una velocità di $\sqrt{2gh}$. Per la conservazione della quantità di moto, la forza che la
 esorsione dell'acqua sull'acqua rimanente è
 $$F = \frac{dp}{dt} = \frac{dm}{dt} v = \rho A v^2 = 2\rho g h A = 12\ \text{N} \implies \boxed{D}$$
 
@@ -602,7 +602,7 @@ $$\frac{d\omega}{dt} = -\frac{dI}{dt}\frac{\omega}{I} = -\frac{1}{2}(0.2 \cdot \
 <div class="qlang-split" data-lang="it"></div>
 
 Il problema 15
-L'impulso angolare è conservato durante tutto questo processo, quindi
+La quantità di moto angolare è conservata durante tutto questo processo, quindi
 $$\frac{d}{dt}L = \frac{d}{dt}(I\omega) = \frac{dI}{dt}\omega + I\frac{d\omega}{dt} = 0$$
 $$\frac{d\omega}{dt} = -\frac{dI}{dt}\frac{\omega}{I} = -\frac{1}{2}(0.2 \cdot \pi 1^2)1^2 \cdot \frac{10}{(1/2)^2 \cdot 1^2} = -\pi \implies \boxed{D}$$
 
@@ -780,7 +780,7 @@ Therefore $\omega = \omega_0 \implies \boxed{C}$.
 Problema 19
 Si noti che, poiché il centro di massa della tabella è stazionario, tutte le oscillazioni descritte in questo
 Il problema eccita solo una modalità normale. Quando il punto A viene spinto verso il basso, il movimento è equivalente a
-di una canna, con due sorgenti di costante $2k$ ad ogni estremità, e la parte opposta della tavola si alternano
+di un'asta, con due sorgenti di costante $2k$ ad ogni estremità, e la parte opposta della tavola si alternano
 - Su e giù. Per una piccola inclinazione dall'angolo orizzontale $\theta$, l'equazione della coppia circa la
 centro di massa diventa
 $$\frac{1}{12}ma^2 \ddot{\theta} = -4k a \frac{\theta}{2} \cdot \frac{a}{2}$$
@@ -899,7 +899,7 @@ Il problema 21
 Poiché la nuvola è uniforme, la quantità di polvere raccolta è proporzionale alla distanza percorsa $x$.
 Supponiamo che la lunghezza che può essere percorsa nel tempo $T_0$ senza polvere sia $L_0$. In questo caso, $m(x)$ è
 $$m(x) = m + \delta m \frac{x}{L_0}$$
-Per la conservazione del momento $mv$ è costante. Pertanto:
+Per la conservazione della quantità di moto $mv$ è costante. Pertanto:
 $$v(x) = v_0\frac{m}{m(x)}$$
 Il tempo necessario per attraversare la lunghezza $L_0$ è
 $$\int \frac{dx}{v} = \int_0^{L_0} \frac{dx}{v_0}\left(1 + \frac{\delta m}{m}\frac{x}{L_0}\right) = \frac{L_0}{v_0} + \frac{\delta m}{mv_0 L_0}\frac{L_0^2}{2} = T_0\left(1 + \frac{\delta m}{2m}\right) = 1.01T_0 \implies \boxed{B}$$

@@ -133,7 +133,7 @@ In kN, what is the force experienced by the rod $CD$? Express a positive number 
 
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p5_f4.png]]
 
-In kN, qual è la forza sperimentata dalla canna $CD$? Esprimere un numero positivo se il membro è in tensione e un numero negativo se è in compressione.
+In kN, qual è la forza sperimentata dall'asta $CD$? Esprimere un numero positivo se il membro è in tensione e un numero negativo se è in compressione.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
 **Topic:** [[Rigid Body Statics]]
@@ -581,7 +581,7 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Rota sospesa - 1.** Un'artigliatura uniforme di lunghezza $l$ e massa $m$ è collegata a un filo molto lungo di massa trascurabile sospeso da un soffitto. Si ruota in modo che sia verticalmente al contrario e poi rilasciato. Inizialmente, la canna è in equilibrio instabile. Quando cade, la tensione minima che agisce sul filo su tutto il movimento della canna è data da $\alpha mg$. Determina $\alpha$.
+**Rota sospesa - 1.** Un'artigliatura uniforme di lunghezza $l$ e massa $m$ è collegata a un filo molto lungo di massa trascurabile sospeso da un soffitto. Si ruota in modo che sia verticalmente al contrario e poi rilasciato. Inizialmente, l'asta è in equilibrio instabile. Quando cade, la tensione minima che agisce sul filo su tutto il movimento dell'asta è data da $\alpha mg$. Determina $\alpha$.
 
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p18_f18.png]]
 
@@ -612,7 +612,7 @@ La lunghezza della carta appesa è $\ell = 30\,\text{cm}$ e il raggio interno de
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Suspended Rod - 2.** Un'artigliatura uniforme di lunghezza $l$ e massa $m$ è collegata a un filo di lunghezza $2l$ di massa trascurabile e è sospesa dal soffitto in equilibrio. La canna viene poi leggermente spinta in un punto del corpo. La frequenza stabile più elevata di oscillazioni del sistema è data da $\beta\sqrt{\dfrac{g}{l}}$. Determina $\beta$.
+**Suspended Rod - 2.** Un'artigliatura uniforme di lunghezza $l$ e massa $m$ è collegata a un filo di lunghezza $2l$ di massa trascurabile e è sospesa dal soffitto in equilibrio. L'asta viene poi leggermente spinta in un punto del corpo. La frequenza stabile più elevata di oscillazioni del sistema è data da $\beta\sqrt{\dfrac{g}{l}}$. Determina $\beta$.
 
 ![[_attachments/OPhO_2021_Open/OPhO_2021_Open_p19_f19.png]]
 
@@ -668,7 +668,7 @@ Una scala retta $AB$ di massa $m = 1\,\text{kg}$ è posizionata quasi verticalme
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizionate simmetricamente su un terreno liscio, appoggiate l'una sull'altra, in modo che si toccino con le loro estremità $B$ e $C$, le estremità $A$ e $D$ toccano il pavimento. La frizione su due superfici è trascurabile. Inizialmente entrambe le scale sono quasi parallele e verticali. Trova la distanza $AD$ quando i punti $B$ e $C$ perdono contatto.
+Due scale dritte $AB$ e $CD$, ciascuna di lunghezza $1\,\text{m}$, sono posizionate simmetricamente su un terreno liscio, appoggiate l'una sull'altra, in modo che si toccino con le loro estremità $B$ e $C$, le estremità $A$ e $D$ toccano il pavimento. L'attrito su due superfici è trascurabile. Inizialmente entrambe le scale sono quasi parallele e verticali. Trova la distanza $AD$ quando i punti $B$ e $C$ perdono contatto.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1mxpnrOsp79YrqyfBw9SxAv4byETqvNPn/view)
 **Topic:** [[Rotational Dynamics]], [[Conservation of Energy]]
@@ -1089,7 +1089,7 @@ Hint: The surface of the ball will oscillate by "bending" instead of "stretching
 
 <div class="qlang-split" data-lang="it"></div>
 
-> **Le seguenti informazioni si applicano ai problemi 34 e 35.** Supponiamo che una palla di ping pong di raggio $R$, spessore $t$, fatta di un materiale con densità $\rho_b$ e modulo di Young $Y$, sia colpita in modo che risonasse in mezzo all'aria con piccole oscillazioni di amplitudine. Supponiamo che $t \ll R$. La densità dell'aria intorno (e all'interno) della palla è $\rho_a$, e la pressione dell'aria è $p$, dove $\rho_a \ll \rho_b\,\tfrac{t}{R}$ e $p \ll Y\,\tfrac{t^3}{R^3}$.
+> **Le seguenti informazioni si applicano ai problemi 34 e 35.** Supponiamo che una palla di ping pong di raggio $R$, spessore $t$, fatta di un materiale con densità $\rho_b$ e modulo di Young $Y$, sia colpita in modo che risonasse in mezzo all'aria con piccole oscillazioni di ampiezza. Supponiamo che $t \ll R$. La densità dell'aria intorno (e all'interno) della palla è $\rho_a$, e la pressione dell'aria è $p$, dove $\rho_a \ll \rho_b\,\tfrac{t}{R}$ e $p \ll Y\,\tfrac{t^3}{R^3}$.
 
 **Ping Pong - 1.** Una stima della frequenza di risonanza è $\omega \sim R^a t^b \rho_b^c Y^d$. Trova il valore di $4a^2 + 3b^2 + 2c^2 + d^2$.
 

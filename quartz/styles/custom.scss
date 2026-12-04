@@ -213,7 +213,20 @@ blockquote { border-left: 3px solid var(--accent-teal); }
 [saved-theme="dark"] .navbar-cta { background: var(--accent-cyan); color: var(--ink) !important; }
 [saved-theme="dark"] .navbar-cta:hover { background: #3af2f6; }
 .navbar-dark-ic { font-size: 1.1rem; }
-@media all and (max-width: 1180px) { .navbar-links { display: none; } }
+.navbar-stat { display: none; }
+@media all and (max-width: 1180px) {
+  .navbar-links { display: none; }
+  .navbar-stat {
+    display: inline-flex;
+    align-items: center;
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--darkgray);
+    text-decoration: none;
+    white-space: nowrap;
+    padding: 0.35rem 0.45rem;
+  }
+}
 @media all and (max-width: 700px) {
   .navbar { padding: 0 0.8rem; }
   .navbar-brand-name { display: none; }

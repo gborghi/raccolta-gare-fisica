@@ -16,6 +16,7 @@ const LINKS: [string, string][] = [
   ["Oggetti", "objects"],
   ["Prove", "prove"],
   ["Soluzioni", "soluzioni"],
+  ["Statistiche", "statistiche"],
 ]
 
 // "host/sub/dir" -> "/sub/dir"  ;  "host" -> ""
@@ -171,7 +172,7 @@ const Navbar: QuartzComponent = ({ cfg, displayClass, fileData }: QuartzComponen
           </a>
           <div class="navbar-links">
             {LINKS.map(([label, slug]) => (
-              <a href={`${bp}/${slug}${slug === "cerca" ? "" : "/"}`}>{label}</a>
+              <a href={`${bp}/${slug}${slug === "cerca" || slug === "statistiche" ? "" : "/"}`}>{label}</a>
             ))}
           </div>
           <div class="navbar-actions">
@@ -181,6 +182,7 @@ const Navbar: QuartzComponent = ({ cfg, displayClass, fileData }: QuartzComponen
               <span class="navbar-search-kbd" aria-hidden="true">Ctrl K</span>
             </button>
             <a class="navbar-cta" href={`${bp}/cerca`}>Ricerca per tag</a>
+            <a class="navbar-stat" href={`${bp}/statistiche`}>Statistiche</a>
             <button id="nav-dark" class="navbar-iconbtn navbar-dark" type="button" aria-label="Cambia tema chiaro/scuro" title="Tema">
               <span class="navbar-dark-ic" aria-hidden="true">◐</span>
             </button>

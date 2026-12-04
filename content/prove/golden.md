@@ -278,7 +278,7 @@ la gomma, e supponiamo che la massa possa passare liberamente sul punto in cui l
 in caso speciale in cui $g/R = k/m$, determinare la frequenza delle oscillazioni. (Fonte: Morin)
 Risposta: $\omega_1 = \sqrt{\frac{k}{m\phi}}$ e $\omega_2 = \sqrt{\frac{k}{m}\frac{1}{\phi}}$
 Soluzione: $\theta$ sia l'angolo in cui la ruota è rotata, rispetto alla posizione in cui il punto di contatto della molla è sul
-- A terra. Let $\alpha$ be the clockwise angle subtended by the spring. Poi la posizione e velocità della massa alla fine di
+- A terra. Sia $\alpha$ l'angolo in senso orario sotteso dalla molla. Poi la posizione e la velocità della massa alla fine di
 le sorgenti sono:
 $$(x, y) = (R\theta - R\sin(\theta + \alpha),\ R - R\cos(\theta + \alpha))$$
 $$(\dot{x}, \dot{y}) = (R\dot{\theta} - R(\dot{\theta} + \dot{\alpha})\cos(\theta + \alpha),\ R(\dot{\theta} + \dot{\alpha})\sin(\theta + \alpha))$$

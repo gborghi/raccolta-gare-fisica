@@ -152,7 +152,7 @@ Le opinioni differiscono. Alcuni
 appendere in modo che il fine loose
 appeso giù davanti, ma molti anche fare
 Il contrario. La questione si pone
-As to which arrangement richiede meno forza per sfilare la carta.
+Quanto a quale disposizione richiede meno forza per estrarre la carta.
 Per questo, un modello semplificato
 può essere considerato, in cui il roll di massa m è, come disegnato nel
 Figure, treated as a solid cylinder of radius R
@@ -162,7 +162,7 @@ e il muro è denotato da $\mu$.
 Determina la forza minima con cui uno deve tirare il carta dritto in ogni delle due arrangiamenti di sospensione
 Così la carta si allontana. Stato quale
 Il sistema di imposizione è quindi più favorevole.
-Show that situations can occur in which even
+Mostra che possono verificarsi situazioni in cui persino
 Il carta igienica più forte deve strapparsi quando si tenta di sfiorare. Stato
 Le condizioni in cui questo caso sfavorevole si verifica e brevemente spiegare perché questo non accade così spesso in
 - Pratica.
@@ -179,7 +179,7 @@ I due fissati esterni
 - Non è così. È rotto da due identici, isolati
 molle di costante elastica k. Le molle sono
 Non sono stressati quando il disco è nel mezzo.
-a) State the maximum distance x by which the middle plate
+a) Indicare la distanza massima x di cui la piastra centrale
 è deflected quando il veicolo in movimento
 è improvvisamente frenato con una costante accelerazione a.
 b) Determine quanto grande deve essere la capacità aggiuntiva C,
@@ -484,13 +484,13 @@ viaggio in Europa. She fits a series resistor between
 il punto di accesso e il secchiatore, così che a casa il secchiatore di capelli prende solo
 metà della sua potenza. Non prima che arrivasse in Europa
 ...
-State how the story with the hairdryer is likely to continue
+Indica come è probabile che prosegua la storia dell'asciugacapelli.
 e giustificare questo fisicamente.
 Problema minore (10 punti)
 Rondo 1
 Quando? Registration is open from
 Aprile 2013. I termini di presentazione sono:
-in the summer and can be found on the IPhO
+in estate e si possono trovare all'IPhO
 sito web.
 - Chi? Studianti interessati che, nel
 2013/2014 anno scolastico, frequentare una educazione generale
@@ -511,7 +511,7 @@ derivati. Solo
 Il lavoro individuale è permesso. Qualsiasi persona che, nel
 2013/14 anno scolastico, non è ancora raggiunto
 il livello di grado second-to-last
-Can earn a bonus of points through the additional
+È possibile ottenere un bonus di punti tramite l'ulteriore
 - Il problema junior.
 Cosa puoi vincere?
 I partecipanti ricevono un certificato di partecipazione o un diploma.

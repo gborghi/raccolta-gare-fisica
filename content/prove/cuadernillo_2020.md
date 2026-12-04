@@ -14752,7 +14752,7 @@ Figura 1.
  
 a) Scrivere le espressioni del vettore di forza magnetica in AB, BC e CD in funzione di 
 angolo θ 
-b) Momentum o torque generato dalla forza Peso sul conducente in funzione del 
+b) Quantità di moto o coppia generata dalla forza peso agente sul conducente in funzione del
 angolo θ 
 c) Espressione del momento o della torsione generata dalla forza magnetica sul
 conduttore quando esso forma un angolo θ con la verticale 

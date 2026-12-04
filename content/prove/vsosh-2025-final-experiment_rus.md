@@ -50,7 +50,7 @@ tags:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**9 класс — Задача No1. Долгий ящик** (Grade 9, Problem 1: "The Long Box")
+**9ª classe — Problema n. 1. La scatola lunga** (9ª classe, Problema 1: "La scatola lunga")
 
 **Внимание!** Перед выполнением работы ознакомьтесь с условием эксперимента и запишите номер установки! In questo caso, è necessario valutare gli errori!
 

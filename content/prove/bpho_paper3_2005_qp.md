@@ -80,7 +80,7 @@ In questa domanda vi viene chiesto di fare stime e ipotesi motivate. Queste devo
 
 **(iv)** Una massa stazionaria di $0.5\ \text{kg}$ viene colpita da un martello $2\ \text{kg}$ in movimento a una velocità $1.3\ \text{m s}^{-1}$. Se la collisione è perfettamente elastica, calcola la velocità successiva della massa. Poiché la durezza del martello non entra nel calcolo, si potrebbe usare un martello di gomma per guidare un chiodo. Commento.
 
-**b)** Table 1 shows the timetable of a passenger boat on the river Rhine.
+**b)** La Tabella 1 mostra l'orario di un traghetto passeggeri sul Reno.
 
 ♬ Time Town ♬ Time Town posizione lungo il fiume / km ♬
 |------|------|------|------|---------------------------|
@@ -93,7 +93,7 @@ Ottenere una stima numerica della velocità del flusso del Reno e della velocit�
 
 **d)** La distanza dal centro della Terra ai poli è $21\ \text{km}$ inferiore al raggio dell'equatore. Un pendolo di un secondo viene portato dall'equatore (al livello del mare) al Polo Nord. Fai una stima approssimativa del suo cambiamento di periodo. Per i suoi calcoli, potete presumere che la Terra abbia una densità costante.
 
-**e)** When a perfect monatomic gas expands adiabatically (no heat interchange with its surroundings), the pressure and volume of the gas are related by:
+**e)** Quando un gas monoatomico perfetto si espande adiabaticamente (senza scambio di calore con l'ambiente circostante), la pressione e il volume del gas sono legati dalla relazione:
 
 $$P_1 V_1^\gamma = P_2 V_2^\gamma,$$
 
@@ -104,7 +104,7 @@ Un pallone di elio a pressione atmosferica può salire rapidamente ad una altezz
 - Calcolare il rapporto tra il volume iniziale e il volume finale del palloncino.
 - se la temperatura iniziale del gas è stata $300\ \text{K}$, quale sarà la sua nuova temperatura?
 
-**f)** During the 1998 International Olympiad in Iceland, competitors and leaders were surprised to see a cone of snow in the sea on the North West horizon. Questa era la montagna di Snaefell, che è alta circa $2000\ \text{m}$. However, only the top $800\ \text{m}$ of the mountain could be seen. La montagna è a circa $120\ \text{km}$ da Reykjavik. Usa questi valori per stimare il raggio della Terra.
+**f)** Durante l'Olimpiade Internazionale del 1998 in Islanda, i concorrenti e i capi squadra rimasero sorpresi nel vedere un cono di neve nel mare all'orizzonte nord-occidentale. Questa era la montagna di Snaefell, che è alta circa $2000\ \text{m}$. Tuttavia, si poteva vedere solo la cima $800\ \text{m}$ della montagna. La montagna dista circa $120\ \text{km}$ da Reykjavik. Usa questi valori per stimare il raggio della Terra.
 
 **g)**
 

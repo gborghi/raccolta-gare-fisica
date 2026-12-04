@@ -83,7 +83,7 @@ Come già detto, per passare in orbita elliptica si attiva il motore della razza
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2012 primera_prueba_2012/2012 primera_prueba_2012_p2_f2.png]]
-*Rocket firing impulse diagramma Fig 2*
+*Diagramma dell'impulso di lancio del razzo Fig. 2*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]], [[Conservation of Momentum]]

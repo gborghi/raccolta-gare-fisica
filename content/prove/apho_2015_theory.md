@@ -276,7 +276,7 @@ The magnetic field around this position is also assumed to be uniform. Be aware 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**How are aurora ignited by the solar wind?**
+**Come vengono accese le aurore dal vento solare?**
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p1_f1.png]]
 
@@ -292,7 +292,7 @@ Le seguenti domande sono progettate per aiutarti a trovare la risposta passo dop
 
 *Figura 2*
 
-La superficie curva in cui il vento solare viene deviato per la prima volta si chiama scossa dell'arco **. The corresponding region behind the bow shock andfront of the Earth's magnetic field is called the *magnetosheath*. The region surroundedby the solar wind is called the *magnetosphere*.The Earth's magnetic field largely prevents the solar wind from enteringthe magnetosphere. La regione di contatto tra il vento solare e il campo magnetico terrestre è chiamata *magnetopause*. La posizione della magnetopausa è determinata principalmente dall'intensità e dalla direzione del campo magnetico del vento solare. Quando il campo magnetico del vento solare è antiparallelle al campo magnetico terrestre, la riconnessione magnetica come mostrato nella figura 4 si verifica alla magnetopausa di giorno, che consente alle particelle cariche di entrare nella magnetosfera. Il "punto A" segnato nella magnetopausa, che significa particelle cariche del vento solare che entrano nella magnetosfera, è la regione "A" per spostarsi nella regione "P". Le particelle energetiche del vento solare potrebbero causare un trasferimento di grandezza dell'energia cinetica. (Questa quantità sarebbe anche la penalità di energia aggiuntiva se mettiamo due elettroni nello stesso turbolino, invece di due turbolini separati a causa del principio di esclusione di Pauli?)**
+La superficie curva in cui il vento solare viene deviato per la prima volta si chiama scossa dell'arco **. La regione corrispondente, situata dietro la scossa dell'arco e davanti al campo magnetico terrestre, è chiamata *magnetosheath*. La regione circondata dal vento solare è chiamata *magnetosfera*. Il campo magnetico terrestre impedisce in larga misura al vento solare di entrare nella magnetosfera. La regione di contatto tra il vento solare e il campo magnetico terrestre è chiamata *magnetopausa*. La posizione della magnetopausa è determinata principalmente dall'intensità e dalla direzione del campo magnetico del vento solare. Quando il campo magnetico del vento solare è antiparallelo al campo magnetico terrestre, la riconnessione magnetica, come mostrato nella figura 4, si verifica alla magnetopausa di giorno, il che consente alle particelle cariche di entrare nella magnetosfera. Il "punto A" segnato sulla magnetopausa, che indica le particelle cariche del vento solare che entrano nella magnetosfera, è la regione "A" da cui spostarsi verso la regione "P". Le particelle energetiche del vento solare potrebbero causare un trasferimento di entità dell'energia cinetica. (Questa quantità sarebbe anche la penalità energetica aggiuntiva se mettessimo due elettroni nello stesso turbolino, invece di due turbolini separati, a causa del principio di esclusione di Pauli?)**
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p2_f3.png]]
 
@@ -300,7 +300,7 @@ La superficie curva in cui il vento solare viene deviato per la prima volta si c
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p2_f4.png]]
 
-In primo luogo, consideriamo il movimento di un elettrone in un campo magnetico uniforme $\vec{B}$. When the initial electron velocity $\vec{v}$ is perpendicular to the uniform magnetic field as shown in Figure 6, please calculate the electron trajectory.The electron is initially located at $(x,y,z)=(0,0,0)$.
+In primo luogo, consideriamo il moto di un elettrone in un campo magnetico uniforme $\vec{B}$. Quando la velocità iniziale dell'elettrone $\vec{v}$ è perpendicolare al campo magnetico uniforme, come mostrato nella Figura 6, si calcoli la traiettoria dell'elettrone. Inizialmente, l'elettrone si trova in $(x,y,z)=(0,0,0)$.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p3_f5.png]]
 
@@ -340,7 +340,7 @@ dove $r = \sqrt{x^2 + y^2 + z^2}$, $B_0 = 3.1 \times 10^{-5}$ T e $\hat{x}, \hat
 
 **(a)** **(3 punti)**
 
-  (i) **(1 Point)** Before we study the motion of a charged particle in the Earth's dipole magnetic field, we first considerthe motion of an electron in a uniform magnetic field $\vec{B}$. When the initial electron velocity $\vec{v}$ is perpendicular to the uniform magnetic field as shown in Figure 6, please calculate the electron trajectory.The electron is initially located at $(x,y,z)=(0,0,0)$.
+(i) **(1 punto)** Prima di studiare il moto di una particella carica nel campo magnetico dipolare terrestre, consideriamo anzitutto il moto di un elettrone in un campo magnetico uniforme $\vec{B}$. Quando la velocità iniziale dell'elettrone $\vec{v}$ è perpendicolare al campo magnetico uniforme, come mostrato nella Figura 6, si calcoli la traiettoria dell'elettrone. Inizialmente l'elettrone si trova in $(x,y,z)=(0,0,0)$.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p4_f6.png]]
 
@@ -370,7 +370,7 @@ $$p(z) = p_0 e^{-z/z\sigma^2},\quad \text{where } p_0 = 3 \times 10^{-10}\ \text
 
 Si presume anche che il campo magnetico attorno a questa posizione sia uniforme. Si noti la differenza nel sistema di coordinate nelle domande (b) e (c). (Signore: il campo diamagnetico è dato da $B_{dia} = \mu_0 M$.)
 
-**(d)** **(4 Points)** From Figures 2, 3, and 5, it can be clearly seen that the Earth's magnetic fieldstrength along a magnetic field line is the largest at the poles and the smallest in the equatorial plane.Since the Earth's dipole magnetic field is axially symmetric and slowly varying along a magnetic field line, it can for simplicitybe treated as a magnetic-mirror field as shown in Figure 7.The magnetic field strength along a magnetic field line is the smallest ($B_0$) at the point "$P_2$" and the largest ($B_m$) at the points "$P_1$" and "$P_3$". Un elettrone con una velocità iniziale $\vec{v}$ si trova al punto "$P_2$" e deriva verso il punto "$P_1$". L'angolo tra la velocità iniziale $\vec{v}$ e il campo magnetico al punto "$P_2$" è $0° < \theta < 90°$. Per il campo di specchio magnetico $\vec{B} = B_r\hat{r} + B_z\hat{z}$ (con $B_r << B_z$), possiamo assumere $\dfrac{dB}{dz} \approx \dfrac{dB}{ds}$, dove $\dfrac{dB}{ds}$ è la derivata spaziale di $B$ lungo una linea di campo magnetico. Poiché non ci sono prove dell'esistenza di monopoli magnetici, abbiamo $\langle B_r \rangle = -\dfrac{1}{2}\dfrac{dB}{dz}r_c << B_z$, dove $\langle B_r \rangle$ è la girometria di $B_r$ e $r_c$ è il giroradio elettronico.
+**(d)** **(4 punti)** Dalle figure 2, 3 e 5 si può chiaramente osservare che l'intensità del campo magnetico terrestre lungo una linea di campo magnetico è massima ai poli e minima nel piano equatoriale. Poiché il campo magnetico dipolare terrestre è assialmente simmetrico e varia lentamente lungo una linea di campo magnetico, per semplicità può essere trattato come un campo a specchio magnetico, come mostrato nella figura 7. L'intensità del campo magnetico lungo una linea di campo magnetico è minima ($B_0$) nel punto "$P_2$" e massima ($B_m$) nei punti "$P_1$" e "$P_3$". Un elettrone con una velocità iniziale $\vec{v}$ si trova nel punto "$P_2$" e deriva verso il punto "$P_1$". L'angolo tra la velocità iniziale $\vec{v}$ e il campo magnetico nel punto "$P_2$" è $0° < \theta < 90°$. Per il campo a specchio magnetico $\vec{B} = B_r\hat{r} + B_z\hat{z}$ (con $B_r << B_z$), possiamo assumere $\dfrac{dB}{dz} \approx \dfrac{dB}{ds}$, dove $\dfrac{dB}{ds}$ è la derivata spaziale di $B$ lungo una linea di campo magnetico. Poiché non vi sono prove dell'esistenza di monopoli magnetici, abbiamo $\langle B_r \rangle = -\dfrac{1}{2}\dfrac{dB}{dz}r_c << B_z$, dove $\langle B_r \rangle$ è la girometria di $B_r$ e $r_c$ è il giroraggio elettronico.
 
 ![[APhO_2015_theory/APhO_2015_theory_Q2_p6_f7.png]]
 
@@ -394,7 +394,7 @@ Si presume anche che il campo magnetico attorno a questa posizione sia uniforme.
 
 (ii) **(2 punti)** Si prega di indicare i colori delle aurore alle altitudini H=160km e H=220km. (Signore: la frequenza di collisione della frequenza di collisione delle molecole atmosferiche alla densità atmosferica è indipendente dall'altitudine e l'aria è un gas ideale. $\nu_c = v_{re}\rho_a/p_a$, dove $v_0 \approx 10^9$ /s è la frequenza di collisione delle molecole atmosferiche al livello del mare. L'atomo di ossigeno eccitato perderà una parte della sua energia quando colpisce con altre molecole neutre.)
 
-**(g)** **(2 points)** As mentioned above, a powerful solar wind can push the dayside magnetopause tovery close to the Earth, which could cause a high-orbit satelliteto be fully exposed to the solar wind. Le particelle energetiche del vento solare potrebbero danneggiare componenti elettronici high-tech in un satellite. Per semplicità, si presume che il campo magnetico dipole terrestre rimanga invariato quando il vento solare lo compresse e che la densità plasmatica sia ignorabile nella magnetosfera. Indicare la velocità minima del vento solare per causare danni a un satellite geosincrono se la forza del campo magnetico e la densità plasmatica del vento solare sono $B_s = 5 \times 10^{-9}$ T e $\rho_s = 50\ \text{proton}/\text{cm}^3$, rispettivamente. (Signore: la forza per unità di area associata al campo magnetico è $f = B^2/2\mu_0$. Si considera solo la variazione in $x$ per tutte le quantità fisiche, cioè le quantità fisiche sono indipendenti da $y$ e $z$.)
+**(g)** **(2 punti)** Come menzionato sopra, un potente vento solare può spingere la magnetopausa del lato diurno molto vicino alla Terra, il che potrebbe far sì che un satellite in orbita alta sia completamente esposto al vento solare. Le particelle energetiche del vento solare potrebbero danneggiare componenti elettronici high-tech all'interno di un satellite. Per semplicità, si presume che il campo magnetico dipolare terrestre rimanga invariato quando il vento solare lo comprime e che la densità plasmatica sia trascurabile nella magnetosfera. Indicare la velocità minima del vento solare necessaria per causare danni a un satellite geosincrono se l'intensità del campo magnetico e la densità plasmatica del vento solare sono $B_s = 5 \times 10^{-9}$ T e $\rho_s = 50\ \text{proton}/\text{cm}^3$, rispettivamente. (Signore: la forza per unità di area associata al campo magnetico è $f = B^2/2\mu_0$. Si considera solo la variazione in $x$ per tutte le grandezze fisiche, cioè le grandezze fisiche sono indipendenti da $y$ e $z$.)
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1TCMPKRmQfOcGyY-A_2AlPEzIE3vQNEwp/view)
 

@@ -249,7 +249,7 @@ D circa $16\ P$
 </figure>
 
 
-*Ruler, can and table with arrow*
+*Regolo, canna e tavolo con freccia*
 <!--fig:end-->
 
 
@@ -330,7 +330,7 @@ Iscriviti ora a
 www.ipho.info
 per il
 La concorrenza!
-Ruler
+Regolo
 Can
 Tavola
 M
@@ -414,7 +414,7 @@ $c_\text{Luft} = 1{,}0\ \text{kJ kg}^{-1}\ \text{K}^{-1}$
 
 Problema 3 (10 punti)
 Su e via
-Un pallone a caldo con un volume di $3700\ \text{m}^3$ è riempito a terra con aria calda a una temperatura di $100\ ^\circ\text{C}$. Il balloon envelope together with the basket  containing the
+Un pallone a caldo con un volume di $3700\ \text{m}^3$ viene riempito a terra con aria calda a una temperatura di $100\ ^\circ\text{C}$. L'involucro del pallone, insieme al cesto contenente il
 b) il volume di combustione di gas, di gas cilindri e di baloni audaci è di $900\ \text{kg}$. La temperatura ambiente è
 $20\ ^\circ\text{C}$, e la pressione dell'aria è circa $1{,}01 \cdot 10^5\ \text{Pa}$.
 a) Calcolare la forza con cui il pallone deve essere tenuto giù a terra e indicare se si sarebbe in grado di tenere il pallone giù o se si dovrebbe

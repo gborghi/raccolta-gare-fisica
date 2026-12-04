@@ -610,7 +610,7 @@ che può essere considerata trascurabile. Tuttavia, l'auto è soggetta a una for
 $v$ è la velocità della vettura e $\kappa = 0.030\ \text{kg}\ \text{m}^{-1}$. La massa del veicolo è $m = 2.5\ \text{kg}$ e la sezione trasversale
 area $A = 0.06\ \text{m}^2$. Prendete l'accelerazione dovuta alla gravità come $g = 9.8\ \text{m}\ \text{s}^{-2}$.
 Ben pone l'auto in cima ad una rampa di lunghezza $s = 1.2\ \text{m}$ inclinata ad un angolo $\theta = 30^\circ$ verso il
-- L'orizzontale. He pushes it for time $t = 0.25\ \text{s}$ with a force such that the nett force acting on the
+- L'orizzontale. La spinge per un tempo $t = 0.25\ \text{s}$ con una forza tale che la forza risultante che agisce sul
 auto è $F_p = 20.0\ \text{N}$. Poi lascia che l'auto scenda la rampa e percorra una pista piatta.
 (a) Considerare l'auto al tempo $t$, quando Ben smette di spingere e trova
 (i) $v_t$, la velocità della vettura e

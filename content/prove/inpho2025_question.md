@@ -48,7 +48,7 @@ Calculate the value of $I$ for $n = 16$, and $h = 139\ \text{cm}$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**1. The Flywheel Chronicles**
+**1. Le Cronache del Volano**
 
 Nel seguente esperimento siamo interessati a determinare il momento di inerzia di un volante. Le estremità libere dell'asse di un montato di volante sono collocate all'interno di solvi alle entrambe le estremità, per supporti rigidi forniti sul muro (vedere diagramma di seguito). Il diametro dell'asse è $d = 2.72\ \text{cm}$. Il lavoro totale svolto dall'asse per superare l'attrito nelle due sollie per rotazione è $W$. Una corda senza massa, attaccata a una massa puntaria $m$, è strettamente rotata in $n$ (senza sovrapposizione) sull'asse. La corda si allontana dall'asse senza scivolare mentre la massa scende da un'altezza iniziale $h$. La lunghezza della corda è regolata in modo tale che quando la massa tocca il pavimento, la corda si stacca dall'asse.
 

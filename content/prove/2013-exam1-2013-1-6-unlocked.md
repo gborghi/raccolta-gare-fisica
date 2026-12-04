@@ -119,7 +119,7 @@ are at the same height. Which of the following statements is incorrect?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Tom lancia una palla a Wes, che è a una distanza $l$. Tom can control the time of flight $t$ of the ball by choosing
+3. Tom lancia una palla a Wes, che si trova a una distanza $l$. Tom può controllare il tempo di volo $t$ della palla scegliendo
 qualsiasi velocità fino a $v_\text{max}$ e qualsiasi angolo di lancio tra $0^\circ$ e $90^\circ$. Ignorare la resistenza dell'aria e assumere Tom e Wes
 sono alla stessa altezza. Quale delle seguenti affermazioni è errata?
 - **A.** Se $v_\text{max} < \sqrt{gl}$, la palla non può raggiungere Wes.

@@ -1491,7 +1491,7 @@ If the collision is completely inelastic, under what condition will the fraction
 
 Una particella di massa $m$ in movimento a velocità $v_0$ si schianta con una particella di massa $M$ che è originariamente in riposo. Il trasferimento frazionario di impulso $f$ è il valore assoluto del impulso finale di $M$ diviso per il impulso iniziale di $m$.
 
-Se la collisione è completamente inelastica, in che condizione il trasferimento di momentum frazionario tra i due oggetti sarà massimo?
+Se l'urto è completamente anelastico, in quale condizione il trasferimento frazionario di quantità di moto tra i due oggetti sarà massimo?
 
 - **A.** $m/M \ll 1$
 - **B.** $0.5 < m/M < 1$
@@ -1535,7 +1535,7 @@ If the collision is perfectly elastic, what is the maximum possible fractional m
 
 Una particella di massa $m$ in movimento a velocità $v_0$ si schianta con una particella di massa $M$ che è originariamente in riposo. Il trasferimento frazionario di impulso $f$ è il valore assoluto del impulso finale di $M$ diviso per il impulso iniziale di $m$.
 
-Se la collisione è perfettamente elastica, qual è il massimo trasferimento di momentum frazionario possibile, $f_{\max}$?
+Se la collisione è perfettamente elastica, qual è il massimo trasferimento di quantità di moto frazionario possibile, $f_{\max}$?
 
 - **A.** $0 < f_{\max} < \dfrac{1}{2}$
 - **B.** $f_{\max} = \dfrac{1}{2}$

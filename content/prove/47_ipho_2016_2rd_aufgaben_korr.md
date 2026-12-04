@@ -316,8 +316,8 @@ Problema 3 Problema sperimentale - Sperimenti di interferenza
 (cfr.
 In questo problema tutto gira attorno all'interferenza delle onde luminose. Tu sei il primo a determinare la lunghezza d'onda
 della luce emessa da un laser pointer e successivamente lo spessore dei capelli.
-Oltre al ruler IPhO inviato con questi problemi, è possibile utilizzare i seguenti materiali per
-sperimentazione: un laser pointer, ruler(s), un tape measure and other typical household
+Oltre al righello IPhO inviato con questi problemi, è possibile utilizzare i seguenti materiali per
+sperimentazione: un puntatore laser, riga/e, un metro a nastro e altri oggetti tipici di casa
 - Istituzioni. Se non possiedi un laser pointer, puoi sicuramente prenderne uno a scuola.
 Attenzione! In nessun caso, guardate il fascio laser.
 E non puntarlo nemmeno su altre persone!
@@ -326,7 +326,7 @@ Lascia che la luce del laser pointer cadano a un angolo poco profondo sulla scal
 - Non è vero. Se impostate l'arrangimento abile, potete osservare su un muro su cui la luce
 si verifica un pattern di interferenza con regioni alternate luminose e scure.
 3. (a) Spiegare come questo pattern di interferenza viene prodotto e derivare un'espressione che
-Relates the wavelength $\lambda$ of the light emitted by the laser to the diffraction orders observable in the interference pattern
+Riporta in relazione la lunghezza d'onda $\lambda$ della luce emessa dal laser con gli ordini di diffrazione osservabili nel pattern di interferenza.
 come pure ad altre quantità misurabili o note. (7 punti)
 3.b) Usando il ruler e la relazione derivata, determinare sperimentalmente il
 lunghezza d'onda della luce laser utilizzata. Compare the determined wavelength either

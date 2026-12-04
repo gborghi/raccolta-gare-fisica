@@ -167,7 +167,7 @@ Dalle informazioni su $\vec{p}_2$ si può determinare se la particella di destin
 
 **(i)** Trova un'espressione per $Q$ in termini di $m$, $M$, $p_1$, $p_{2x}$ e $p_{2y}$. *[0,2 punto]*
 
-**(ii)** If the target particle is elementary, the momenta $p_1$, $p_{2x}$, and $p_{2y}$ are related in a particular way by a condition.
+**(ii)** Se la particella bersaglio è elementare, i momenti $p_1$, $p_{2x}$ e $p_{2y}$ sono correlati in modo particolare da una condizione.
 
 Per un dato $p_1$, tracciare la condizione come curva nel piano $p_{2x}$-$p_{2y}$. Indicare il valore di $p_{2x}$ per ogni intersezione della curva con l'asse $p_{2x}$. Nella stessa superficie, individuare le regioni di punti $\vec{p}_2$ corrispondenti a $Q < 0$, $Q = 0$, $Q > 0$ e etichettarne ciascuno come tale. *[0,7 punto]*
 
@@ -181,7 +181,7 @@ La particella elementare incidente di massa $m$ si muove nella direzione $x$ sia
 
 *Fig. 2*
 
-**(i)** If the maximum length of the spring after scattering is $d_m$, find an equation which relates the ratio $x = (d_m - d_0)/d_0$ to the quantities $Q$, $\theta$, $d_0$, $m$, $k$, $M$, $p_1$ and $p_2$. *[0,7 punto]*
+**(i)** Se la lunghezza massima della molla dopo la dispersione è $d_m$, trova un'equazione che metta in relazione il rapporto $x = (d_m - d_0)/d_0$ con le grandezze $Q$, $\theta$, $d_0$, $m$, $k$, $M$, $p_1$ e $p_2$. *[0,7 punti]*
 
 **(ii)** Lasciate $\alpha \equiv \sin^2 \theta$. Quando l'angolo di orientamento $\theta$ dell'obiettivo è consentito di variare, la sezione trasversale di dispersione $\sigma$ dà l'area di destinazione effettiva, in un piano normale alla direzione di incidenza, che consente di ottenere determinati risultati a seguito della dispersione. È noto che per tutti i risultati che portano allo stesso valore di $p_2$, il valore di $\alpha$ deve coprire un intervallo $(\alpha_{\min}, \alpha_{\max})$ e possiamo scegliere l'unità di sezione incrociata in modo che $\sigma$ sia semplicemente data dall'intervallo numerico $(\alpha_{\max} - \alpha_{\min})$ dell'intervallo. Si noti che $\alpha_{\min}$, $\alpha_{\max}$ e, di conseguenza, $\sigma$ dipendono da $p_2$. Il valore $p_c$ deve essere il valore soglia di $p_2$ al quale $\sigma$ inizia a diventare indipendente da $p_2$.
 
@@ -233,9 +233,9 @@ $$\lambda(t) \propto a(t).$$
 
 Supponiamo che i fotoni che compongono una linea di emissioni Lyman-alpha siano stati emessi a $t_e$ da una stella che era stazionaria nel suo quadro locale e che noi come osservatori siamo stazionari nel nostro quadro locale. Quando questi fotoni sono stati emessi, la loro lunghezza d'onda è stata $\lambda(t_e) = 121.5 \ \mathrm{nm}$. Ma quando ci raggiungono ora a $t_0$, la loro lunghezza d'onda è spostata in rosso a $145.8 \ \mathrm{nm}$.
 
-**(e)** As these photons traveled, the universe kept expanding so that the star kept receding from us. Given that the speed of light in vacuum $c$ has never changed, what was the distance $L(t_e)$ of the star from us when these photons were emitted at $t_e$? Esprimere la risposta in unità di Mpc. *[2,2 punti]*
+**(e)** Mentre questi fotoni viaggiavano, l'universo continuava a espandersi, cosicché la stella continuava ad allontanarsi da noi. Dato che la velocità della luce nel vuoto $c$ non è mai cambiata, qual era la distanza $L(t_e)$ della stella da noi quando questi fotoni furono emessi in $t_e$? Esprimere la risposta in unità di Mpc. *[2,2 punti]*
 
-**(f)** What is the receding velocity $v(t_0)$ of the star with respect to us now at $t_0$? Esprimere la risposta in unità della velocità della luce nel vuoto $c$. *[0,8 punto]*
+**(f)** Qual è la velocità di allontanamento $v(t_0)$ della stella rispetto a noi ora, a $t_0$? Esprimere la risposta in unità della velocità della luce nel vuoto $c$. *[0,8 punti]*
 
 #### Appendice
 
@@ -422,7 +422,7 @@ Trova la forza normale esterna per lunghezza unitaria $\Delta F_n/\Delta s$. *[1
 
 Trova la tensione $F_t$ che agisce lungo il filo. *[0,6 punto]*
 
-**(d)** Trascurare l'accelerazione della bobina durante l'espansione. Supponiamo che la curva si rompa quando l'allungamento unitario del filo (cioè tensione di trazione o variazione frazionaria della lunghezza) è del 60% e tensione di trazione (cioè tensione per unità di superficie trasversale del filo non tenso) è $\sigma_b = 455 \ \mathrm{MPa}$. Let $I_b$ be the current at which the turn will break and $B_b$ the corresponding magnetic field at the center $O$.
+**(d)** Trascurare l'accelerazione della bobina durante l'espansione. Supponiamo che la curva si rompa quando l'allungamento unitario del filo (cioè tensione di trazione o variazione frazionaria della lunghezza) è del 60% e tensione di trazione (cioè tensione per unità di superficie trasversale del filo non tenso) è $\sigma_b = 455 \ \mathrm{MPa}$. Sia $I_b$ la corrente alla quale la spira si romperà e $B_b$ il campo magnetico corrispondente al centro $O$.
 
 Trova un'espressione per $I_b$ e quindi calcola il suo valore. *[0,8 punto]*
 

@@ -519,7 +519,7 @@ It is therefore possible to state, with regard to its translation movements in r
 
 <!--fig:start-->
 ![[_attachments/OBF2008_1Fase_3serie_prova/OBF2008_1Fase_3serie_prova_p3_f4.png]]
-*Cart on spring SHM orizzontale *
+*Carrello su molla SHM orizzontale *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]

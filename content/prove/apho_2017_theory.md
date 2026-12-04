@@ -828,12 +828,12 @@ Le domande di cui alla sezione A riportate in appresso presentano la rotazione l
 
 **A.3** *(1.2pt) * Indichiamo con $x_0$ l'orientamento iniziale dell'asse di simmetria della fase $Cx$ rispetto al quadro di riferimento inerziale. Usando le leggi di conservazione, si trova l'angolo massimo $\psi$, che l'asse di simmetria $Cx$ dello stadio fa con $x_0$ durante la rotazione libera dello stadio.
 
-*Nota: poiché non ci sono coppie esterne che agiscono sul palco, il vettore di momentum angolare rimane costante.*
+*Nota: poiché non ci sono coppie esterne che agiscono sul palco, il vettore della quantità di moto angolare rimane costante.*
 
 ![[APhO_2017_theory_Q3_p2_f3.png]]
 *Fig. 3: Precessione*
 
-Introducendo ora il quadro di riferimento $Cx_1y_1z_1$ con $y_1$ lungo il vettore di momentum angolare costante $\vec{L}$ (Fig. 3). Questo quadro di riferimento ruota intorno a $y_1$ in modo tale che l'asse di simmetria della scena appartiene sempre al piano $Cx_1y_1$.
+Si introduce ora il sistema di riferimento $Cx_1y_1z_1$ con $y_1$ lungo il vettore di momento angolare costante $\vec{L}$ (Fig. 3). Questo sistema di riferimento ruota attorno a $y_1$ in modo tale che l'asse di simmetria della scena appartenga sempre al piano $Cx_1y_1$.
 
 **A.4** *(2.0pt) * Dati $L$, $\theta(0) = \theta_0$ e momenti di inerzia $J_x$, $J_y$, si trova la velocità angolare $\Omega(t)$ del quadro di riferimento $Cx_1y_1$ circa $y_1$ e la direzione e il valore assoluto della velocità angolare dello stadio $\vec{\omega}_s(t)$ rispetto al quadro di riferimento $Cx_1y_1$ come funzioni del tempo. Fornisce la risposta per la direzione $\vec{\omega}_s(t)$ in termini di angolo $\gamma_s(t)$ che essa fa con l'asse di simmetria $Cx$.
 
@@ -871,7 +871,7 @@ Scopriamo come cambia la rotazione di una fase di razzo, che si muove in un'orbi
 ![[APhO_2017_theory_Q3_p5_f5.png]]
 *Fig. 5: L'orbita*
 
-**C.3** *(0.4pt)* The Earth's magnetic field $\vec{B}_E$ can be modeled as the magnetic field of a point dipole in the Earth's center. Il suo momento di dipole $\vec{\mu}_E$ è orientato opposto all'asse $Y$. Il valore assoluto del campo magnetico terrestre $B$ al punto in cui l'orbita attraversa il piano equatoriale $XZ$ è $B_0 = 20 \, \mu T$. Trova $\vec{B}_E(u)$ in una posizione corrente dello stadio nell'orbita definita dall'angolo $u$ come mostrato nella figura. 5. La direzione positiva di $u$ è corrispondente al movimento orbitale. Fornire la risposta sotto forma di proiezioni di $\vec{B}_E(u)$ su $XYZ$.
+**C.3** *(0,4 pt)* Il campo magnetico terrestre $\vec{B}_E$ può essere modellato come il campo magnetico di un dipolo puntiforme situato nel centro della Terra. Il suo momento di dipolo $\vec{\mu}_E$ è orientato in verso opposto all'asse $Y$. Il valore assoluto del campo magnetico terrestre $B$ nel punto in cui l'orbita attraversa il piano equatoriale $XZ$ è $B_0 = 20 \, \mu T$. Determina $\vec{B}_E(u)$ in una posizione attuale dello stadio nell'orbita definita dall'angolo $u$ come mostrato nella figura. 5. La direzione positiva di $u$ corrisponde al moto orbitale. Fornisci la risposta sotto forma di proiezioni di $\vec{B}_E(u)$ su $XYZ$.
 
 *Nota: può facilitare i successivi calcoli se le proiezioni di $\vec{B}_E(u)$ sono fornite come funzioni di $2u$ invece di $u$.*
 

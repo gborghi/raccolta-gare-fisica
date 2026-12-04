@@ -404,7 +404,7 @@ $$\sigma = Y\varepsilon + \eta\,\frac{d\varepsilon}{dt} \quad (2)$$
 
 <!--fig:start-->
 ![[_attachments/P2_Calentamiento_mare_io/P2_Calentamiento_mare_io_p2_f6.png]]
-*Kelvin viscoelastic model spring dashpot*
+*Ammortizzatore a molla del modello viscoelastico di Kelvin*
 <!--fig:end-->
 
 **Topic:** [[Elasticity & Materials]], [[Thermodynamics]]

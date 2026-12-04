@@ -225,7 +225,7 @@ Senza filtri nel tubo ($n = 0$) annotate il valore indicato dal voltometro, $V_0
 </figure>
 
 
-*Fig. 1: light beam through gelatin filter*
+*Fig. 1: fascio di luce attraverso un filtro di gelatina*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/Pexp_completo/Pexp_completo_p1_f2.png]]

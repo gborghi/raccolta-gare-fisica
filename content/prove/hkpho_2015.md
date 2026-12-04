@@ -1145,7 +1145,7 @@ Una sfera solida (radio $R$, massa $m$ e densità uniforme) ruota senza scivolar
 
 (a) Trova l'energia potenziale della sfera in termini di $m$, $g$, $R$ e $\theta$, dove $g$ è l'accelerazione dovuta alla gravità.
 
-b) Trova l'energia totale dell'oscillatore di sfera. Esprimere la risposta sotto forma di trasformazione energetica in un semplice sistema armonico di mass-spring, cioè, Energia totale
+b) Trova l'energia totale dell'oscillatore di sfera. Esprimere la risposta sotto forma di trasformazione energetica in un semplice sistema armonico massa-molla, cioè, Energia totale
 
 $$E = \frac{1}{2}mv_x^2 + \frac{1}{2}kx^2,$$
 

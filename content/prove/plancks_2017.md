@@ -923,7 +923,7 @@ and the expectation value is evaluated with respect to the ground state of $H + 
 
 *Signore: Questo problema non deve essere affrontato con la forza brutale. È molto utile tenere conto dell'invarianza di rotazione dello spin.*
 
-In particolare, quando si combinano due sistemi descritti dai momenti angolari $\vec{J}_1$ e $\vec{J}_2$, si può scegliere una base di vetori propri di $\vec{J}^2$ e $J_z$, dove $\vec{J} = \vec{J}_1 + \vec{J}_2$ è l'operatore di momentum angolare totale. Pensate anche a come $\vec{J}^2$ sia correlato al prodotto scalare $\vec{J}_1 \cdot \vec{J}_2$.
+In particolare, quando si combinano due sistemi descritti dai momenti angolari $\vec{J}_1$ e $\vec{J}_2$, si può scegliere una base di vettori propri di $\vec{J}^2$ e $J_z$, dove $\vec{J} = \vec{J}_1 + \vec{J}_2$ è l'operatore di momento angolare totale. Pensate anche a come $\vec{J}^2$ sia correlato al prodotto scalare $\vec{J}_1 \cdot \vec{J}_2$.
 
 ![[PLANCKS_2017_p9_f1.png]]
 *Figura 1: Impostazione costituita da quattro particelle spin-$\tfrac{1}{2}$.*

@@ -23564,7 +23564,7 @@ determina la constante del resorte.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring constant by Hooke's law and SHM**
+**Costante elastica secondo la legge di Hooke e il moto armonico semplice**
 
 PE17. Scuola Nicola Avellaneda 
  

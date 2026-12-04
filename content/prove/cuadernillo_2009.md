@@ -1891,7 +1891,7 @@ durante el descenso?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Box Sliding Down Inclined Plane Friction**
+**Frizione della scatola che scivola lungo un piano inclinato**
 
 PT6. Due maggio, missioni. Blu. 
 Miguel, un bambino di circa sei anni, ha scoperto che la gravità gli permette di scivolare.
@@ -2470,7 +2470,7 @@ d) La energía en el punto más alto del plano y la energía al volver a su posi
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Block on Inclined Plane Friction Energy**
+**Energia dell'attrito del blocco su piano inclinato**
 
 PT11. San Fernando della Valle di Catamarca. Blu. 
 Simon Stevin (1548 - 1620), fu un matematico di origine 
@@ -3173,7 +3173,7 @@ Masa del pistón = 14,5 Kg.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Piston Pulled by Dog Friction and Work**
+**Pistone tirato dall'attrito e dal lavoro del cane**
 
 PT19. Città di Buenos Aires. Verde. 
 Un cane da lavoro. 
@@ -3319,7 +3319,7 @@ AD = 1m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Laser Refraction Through Quarter Cylinder Mirror**
+**Rifrazione laser attraverso uno specchio a cilindro di quarto**
 
 PT20. Città di Buenos Aires. Verde. 
 Più veloce di un fulmine? 
@@ -5293,7 +5293,7 @@ sobre una de las placas o si va a salir entre las mismas. [2]
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Electron deflection between parallel plates**
+**Deviazione degli elettroni tra piastre parallele**
 
 PT31. Quilmes, Buenos Aires. Blu. 
 Due piastre di metallo parallele di lunghezza di 12,0 cm sono separate.
@@ -6220,7 +6220,7 @@ f- Velocidad de A y B luego del choque.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pendulum rod hits block and spring**
+**L'asta del pendolo colpisce il blocco e la molla**
 
 PT41. Calluffo, La Pampa. Blu. 
 Una barra di peso dispregiata può girare intorno a O . La lunghezza di questo è di 
@@ -7128,7 +7128,7 @@ R= 0,5 m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Block on incline into spring loop**
+**Blocco in salita verso un anello a molla**
 
 PT48. Aguilar, Tucumán. Blu. 
 Un corpo solido, di grande densità, è fermo al punto A. 
@@ -8934,7 +8934,7 @@ el valor del coeficiente de roce cinético? Justifica tu respuesta.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Measuring Static and Kinetic Friction**
+**Misurazione dell'attrito statico e cinetico**
 
 PT68. Città di Santiago del Estero. Blu. 
 Uno studente vuole determinare il coefficiente di attrito statico e cinetico tra una
@@ -9130,7 +9130,7 @@ Datos: M= 1.5 kg; m=0.05 kg; L=1.2m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ballistic Pendulum Momentum and Forces**
+**Momento e forze nel pendolo balistico**
 
 PT70. Città di Buenos Aires. Verde. 
 Un pendolo balistico è costituito da un duro bastone di massa disprezzabile e
@@ -11591,7 +11591,7 @@ trineo-hombre, y calcule la velocidad y energía cinética final del mismo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sled Down Hill Friction Energy Ice**
+**Slittino giù per la collina energia di attrito ghiaccio**
 
 PT82. - Buona erba, Tucumán. Blu. 
 Perdi in montagna. 
@@ -13390,7 +13390,7 @@ del plano si se da la misma tensión a la cuerda que la empuja hacia arriba?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Mass on Inclined Plane Friction Rope**
+**Massa su piano inclinato con fune a attrito**
 
 PT91. Città di San Luis. Blu. 
 Una massa di 4 kg si trova in un piano inclinato che
@@ -14004,7 +14004,7 @@ e) Determinar la distancia recorrida por la cuña una vez que el bloque llego al
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Block on Sliding Wedge Friction Force**
+**Forza di attrito del cuneo scorrevole sul blocco**
 
 PT98. Città di Buenos Aires. Blu. 
 Si ha un blocco di 0,5 kg su una superficie inclinata di un cuoio di 1 kg di
@@ -16715,7 +16715,7 @@ Calcular:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring-Launched Body Multi-Friction Looping**
+**Loop a Multi-Frizione con Corpo Azionato a Molla**
 
 PT109. Monteros, Tucumán. Blu. 
 Il corpo di massa m = 10 kg, compresse un'uscita di 1 metro, e rilasciandolo, segue il
@@ -17470,7 +17470,7 @@ Ancho  c= 30 cm
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Electrolyte Magnetic Force Spring Compression**
+**Compressione a molla della forza magnetica degli elettroliti**
 
 PT113. Città di Salta. Blu. 
 Gli olimpici visitano un laboratorio di magnetismo. 
@@ -18413,7 +18413,7 @@ Problemas Experimentales
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Bouncing Ball Impulse and Momentum**
+**Impulso e quantità di moto della palla che rimbalza**
 
 PT123. Navarro, Buenos Aires. Blu. 
 Una palla di massa di 50 g che cade da un'altezza h1 = 1,5 m, rimbalza sul pavimento e
@@ -19521,7 +19521,7 @@ realización de  la experiencia.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring Calibration Hooke Law Experiment**
+**Esperimento sulla legge di Hooke per la calibrazione delle molle**
 
 PE5. San Fernando della Valle di Catamarca. Blu e verde. 
 Calibrazione di una sorgente 
@@ -21187,7 +21187,7 @@ transforma en calor, calcule el cambio de temperatura del globo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Falling Balloon Air Friction Energy Loss**
+**Perdita di energia per attrito con l'aria del pallone in caduta**
 
 PE13. Città di Santa Fe. Verde. 
 1. Obiettivo: Determinazione pratica dell'energia persa da rottura durante il periodo di
@@ -24120,7 +24120,7 @@ la determinación del coeficiente de roce estático.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Static Friction Coefficient Measurement**
+**Misurazione del coefficiente di attrito statico**
 
 PE27. Città di Santiago del Estero. Blu. 
 Tema: Coefficiente di rottura statica. 
@@ -25725,7 +25725,7 @@ de cada caso, cual le resulta más preciso?.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring Constant Measurement Hooke**
+**Misurazione della costante elastica di Hooke**
 
 PE33. Eduardo Castex, La Pampa. Blu. 
 Parte I
@@ -26070,7 +26070,7 @@ Redactar un informe escrito con letra clara que contenga:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring Oscillation Period and Constant**
+**Periodo e costante dell'oscillazione elastica**
 
 PE34. Città di San Luis. Blu. 
 Obiettivi 

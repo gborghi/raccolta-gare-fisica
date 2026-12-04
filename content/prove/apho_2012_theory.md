@@ -232,7 +232,7 @@ Quantità, simbolo e valore.
 
 **II.1** Considerate una stella sferica di densità uniforme, raggio $R$ e massa $M$. Derivare un'espressione per la sua energia potenziale gravitazionale ($E_G$) dovuta al suo campo gravitazionale (energia gravitazionale di sé). **[1,0 punto]**
 
-**II.2** We assume that the star is made up of only hydrogen and that all the hydrogen is in ionized form. Consideramo la situazione in cui la produzione di energia della stella a causa della fusione nucleare è stata interrotta. Gli elettroni obbediscono al principio di esclusione di Pauli e la loro energia totale può essere calcolata utilizzando statistiche quantistiche. Si può prendere questa energia elettronica totale (ignorando l' energia protonica) per essere
+**II.2** Si assume che la stella sia composta esclusivamente da idrogeno e che tutto l'idrogeno si trovi in forma ionizzata. Si considera la situazione in cui la produzione di energia della stella dovuta alla fusione nucleare è stata interrotta. Gli elettroni obbediscono al principio di esclusione di Pauli e la loro energia totale può essere calcolata utilizzando statistiche quantistiche. Si può considerare questa energia elettronica totale (ignorando l'energia protonica) come
 
 $$E_e = \frac{\hbar^2 \pi^3}{10\, m_e\, 4^{2/3}}\left(\frac{3}{\pi}\right)^{7/3}\frac{N_e^{5/3}}{R^2}$$
 
@@ -250,7 +250,7 @@ $$E_e^{rel} = \frac{\pi^2}{4^{4/3}}\left(\frac{3}{\pi}\right)^{5/3}\frac{\hbar c
 
 Ottenere l'espressione per la massa per la quale, la stella può essere in equilibrio in termini di costanti forniti all'inizio della domanda. Questo è chiamato massa critica ($M_c$). **[1,5 punti]**
 
-**II.7** If the mass $M$ of the star is greater than the critical mass $M_c$ obtained in part (II.6), state whether the star will expand or contract. - Metti la casella appropriata. **[0,5 punto]**
+**II.7** Se la massa $M$ della stella è maggiore della massa critica $M_c$ ottenuta nella parte (II.6), indica se la stella si espanderà o si contrarrà. - Segna la casella appropriata. **[0,5 punti]**
 
 **II.8** Calcolare una stima numerica di questa massa critica in unità di massa solare ($M_S$). (Nota: la tua risposta può differire dal famoso risultato di Chandrasekhar a causa delle approssimazioni fatte in questa analisi) **[1,5 punti]**
 

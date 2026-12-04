@@ -237,7 +237,7 @@ A partire da un certo istante, il treno si muove con velocità costante.
 
 f) Calcola in questo caso il periodo dell'oscillazione intorno alla posizione di equilibrio.
 
-1 Claire Tham et al. "Using a Simple Pendulum to Calculate the Distance Between Two Train Stations", The Physics Teacher 60, 748-751 (2022) https://doi.org/10.1119/5.0043205
+1 Claire Tham et al., "Using a Simple Pendulum to Calculate the Distance Between Two Train Stations", The Physics Teacher 60, 748-751 (2022) https://doi.org/10.1119/5.0043205
 
 P1. Soluzione
 

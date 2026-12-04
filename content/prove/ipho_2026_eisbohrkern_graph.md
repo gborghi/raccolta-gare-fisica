@@ -103,5 +103,5 @@ L'esame dei campioni consente di trarre conclusioni sui cambiamenti climatici. U
 
 <!--fig:start-->
 ![[_attachments/IPhO_2026_eisbohrkern_graph/IPhO_2026_eisbohrkern_graph_p1_f1.png]]
-*Density vs. depth in the NEEM ice core*
+*Densità vs. profondità nel carota di ghiaccio NEEM*
 <!--fig:end-->

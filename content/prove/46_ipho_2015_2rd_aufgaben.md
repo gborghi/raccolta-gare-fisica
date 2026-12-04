@@ -209,7 +209,7 @@ il cui interno è mantenuto a una temperatura costante di $-18{,}0\ ^\circ\text{
 la cabina è "riscalda" a una temperatura di $6{,}5\ ^\circ\text{C}$. Supponiamo che il freezer del petto funziona come
 - Una pompa di calore ideale.
 Quando il congelatore viene preso fuori e spento, il suo contenuto si riscalda lentamente. A
-quarter of an hour after switching off, the temperature of the contents is still $-12{,}4\ ^\circ\text{C}$, half an
+Un quarto d'ora dopo lo spegnimento, la temperatura del contenuto è ancora $-12{,}4\ ^\circ\text{C}$, mezzo un
 ora dopo aver spento $-8{,}1\ ^\circ\text{C}$. Supponiamo per semplicità che la temperatura del
 contenuto è lo stesso ovunque e che la capacità di calore del freezer completo è circa $80\ \text{kJ K}^{-1}$.
 3. (a) Determine what temperature would approximately be established in the cabin after a longer time

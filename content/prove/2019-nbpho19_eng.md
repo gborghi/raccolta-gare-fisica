@@ -298,7 +298,7 @@ Il campo magnetico terrestre sul suo asse magnetico
 può essere espressa come $B(z) = B_E(R_E/z)^3$, dove
 $B_E = 3.12\times10^{-5}$ T è la resistenza del campo al
 La superficie della Terra sul polo magnetico, $R_E =
-6370$ km is the radius of the Earth and $z$ is
+6370$ km is the radius of the Earth and $z$ è
 misurata dal centro della Terra.
 Un elettrone di carica $-e = -1.60\times10^{-19}$ C
 e la massa $m_e = 9.11\times10^{-31}$ kg si avvicina

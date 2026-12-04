@@ -43,7 +43,7 @@ Due blocchi sono posizionati su una superficie orizzontale e senza attrito e col
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p2_f1.png]]
-*Two blocks connected by compressed spring*
+*Due blocchi collegati da una molla compressa*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -318,7 +318,7 @@ Il grafico seguente rappresenta l'ampiezza di oscillazione a funzione del tempo 
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p3_f5.png]]
-*Amplitude vs time for mass-spring oscillator*
+*Ampiezza in funzione del tempo per un oscillatore massa-molla*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -434,7 +434,7 @@ Una palla di massa $m = 1{,}0\ \text{kg}$ scivola senza attrito in un piano oriz
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_2&3o_A4/OBF2010_F2_2&3o_A4_p4_f7.png]]
-*Elastic collision between two identical balls on plane*
+*Collisione elastica tra due sfere identiche su un piano*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Momentum]], [[Conservation of Energy]]

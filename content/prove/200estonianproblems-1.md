@@ -1781,7 +1781,7 @@ In una scatola c'è un peso fissato a una molla. Sia la scatola sia il peso hann
 
 a) Qual è la più piccola altezza di caduta $h_m$ per il salto di nuovo della scatola?
 
-b) La scatola è stata scartata da un'altezza $h \approx h_m$ riportata nella sezione a). For what time $t$ will the box be on the ground before starting to rise up?
+b) La scatola è stata lasciata cadere da un'altezza $h \approx h_m$ indicata nella sezione a). Per quanto tempo $t$ la scatola resterà a terra prima di iniziare a sollevarsi?
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]

@@ -190,13 +190,13 @@ Atomi sono disposti lungo
 in un asse, come nella figura adiacente. Gli atomi hanno massa m e sono posizionati in posizioni
 $x_i$ with $i \in \mathbb{Z}$. La posizione restante dell'atomo ith è at
 $i \cdot a$, dove a è la costante lattice del cristallo.
-Fig. 2: Sketch of the atoms of the one-dimensional
+Fig. 2: Schizzo degli atomi della unidimensionale
 Crystal at their respective rest positions.
 L'interazione degli atomi tra loro può, in una semplice approssimazione, essere modellata come la forza di una primavera di
 Prossima costante D tra atomi vicini. Il primo atomo così esercita
 sul $(i-1)$-th atomo a force of magnitude
 $$F_{i\to i-1} = D\,(x_i - x_{i-1} - a)\,.$$
-a) Setting up the equation of motion for the position of the ith atom in the crystal lattice e
+a) Impostazione dell'equazione del moto per la posizione dell'i-esimo atomo nella struttura reticolare cristallina e
 mostrare che le equazioni di movimento degli atomi sono risolte da onde in piedi del
 forma
 $$x_i(t) = \hat{x}\,\sin(i\,a\,k)\,\sin(\omega\,t) + i\,a\,.$$
@@ -221,7 +221,7 @@ c) Sosteni che la standing wave considerata in parte a) può essere rappresentat
 $$x'_i = \hat{x}'\,\sin\!\left(\omega'\,t - i\,a\,k' - \phi'\right)$$
 I numeri d'onda $k'$ e le fasi $\phi'$ possono prendere qualsiasi valore reale, mentre le frequenze angolari $\omega'$ possono essere solo positive. - 2 punti
 
-In the following, onde sonore in un cristallo di diamante cuboidal
+Di seguito, onde sonore in un cristallo di diamante cuboidale
 sono ora considerati come un esempio concreto. Il diamante è da essere orientato in modo che i suoi bordi corrano paralleli a un sistema di coordinate cartesiane. Gli effetti della struttura tridimensionale del cristallo sono da essere
 Negliziati, in modo che i risultati precedenti possano essere utilizzati. Tu puoi
 utilizzare i seguenti valori per il cristallo di diamante:
@@ -241,7 +241,7 @@ Il cristallo è ora irradiato ulteriormente lungo l'asse x con un raggio laser d
 Passando attraverso il cristallo, il fascio laser è sparso più fortemente nei luoghi dove il stand
 Sound wave is compressed than at other locations. Questi luoghi formano quindi
 una griglia ottica per il raggio laser.
-e) Determine l'angolo all'indiffracted beam at which the first principal maximum of the
+e) Determinare l'angolo rispetto al fascio non diffratto al quale si verifica il primo massimo principale di
 si può vedere il modello di diffrazione dietro il cristallo. - 4 punti
 Le onde sonore considerate possono anche essere interpretate quantum mechanically. Proprio come un raggio laser è composto da singoli quantitativi di luce, i fotoni, si immagina che l'onda sonora sia composta da un
 Numero di vibrazione quantica. Il quantum delle onde sonore è chiamato un "phonon". Per la situazione attuale, supponiamo che un fonone abbia le stesse proprietà che
@@ -252,7 +252,7 @@ dove h indica la costante di Planck. I fotoni del fascio laser possono, con un
 della macchine quantistiche. Determine, quindi per questo punto di vista, l'angolo
 a un fascio non frazionato, al quale il primo massimo principale del modello di diffrazione è stato
 Crystal può essere visto.
-State what condition the wavelengths $\lambda$ and $\lambda_L$ must satisfy so that the classically determined diffraction angle agrees well with that from the quantum mechanical consideration.
+Specificare quale condizione devono soddisfare le lunghezze d'onda $\lambda$ e $\lambda_L$ affinché l'angolo di diffrazione determinato classicamente concordi bene con quello derivante dalla considerazione della meccanica quantistica.
 (6 punti)
 
 **Topic:** [[Oscillations & Waves]], [[Wave Optics]], [[Modern-Quantum Physics]]

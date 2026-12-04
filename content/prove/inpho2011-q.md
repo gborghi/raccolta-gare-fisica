@@ -475,7 +475,7 @@ Due blocchi, per esempio $B$ e $C$, ognuno di massa $m$ sono collegati da una mo
 \node at (1.1,1.85) {$V_0$};
 % block B
 \draw (3.5,0) rectangle (4.6,1.0) node[midway] {$B$};
-% spring (zig-zag)
+% molla (a zig-zag)
 \draw (4.6,0.5) -- (4.8,0.5) -- (4.95,0.75) -- (5.25,0.25) -- (5.55,0.75) -- (5.85,0.25) -- (6.0,0.5) -- (6.2,0.5);
 % block C
 \draw (6.2,0) rectangle (7.3,1.0) node[midway] {$C$};

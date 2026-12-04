@@ -31039,12 +31039,12 @@ Procedura
 l'esperimento. 
 7. Prendere i valori medi di tempo per ogni foro. 
 8. Realizzare un grafico di tempo vs. Altezza della colonna vertebrale. 
-9. Establish the relationship that is from the previous graph, together with your 
+9. Stabilisci la relazione che proviene dal grafico precedente, insieme al tuo
 - l'incertitudine. 
 10. Ripetere le misure precedenti in una bottiglia con sezione trasversale diversa. 
 (realizzare una sola misura per altezza) 
 11. Grafica dei dati ottenuti nel grafico di punto 7. 
-12. Establishing how is the filling time dependency with the section 
+12. Determinazione di come varia la dipendenza dal tempo di riempimento in funzione della sezione
 transversale della bottiglia, insieme alla sua incertezza. Giustificare
 13. stabilire le portate e i limiti dell'esperimento. Si può estrapolare.
 i dati ottenuti? Che cosa ha preso in considerazione nel fare le misure? 

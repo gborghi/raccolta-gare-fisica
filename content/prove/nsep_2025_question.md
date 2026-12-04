@@ -3530,7 +3530,7 @@ In Young's double slit experiment, a fine beam of coherent monochromatic light o
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nell'esperimento di Young su due fessure, un fascio di luce monocromatica coerente di lunghezza d'onda $\lambda = 600\ \text{nm}$ si incide su fessure identiche $S_1$ e $S_2$ alla separazione $d$. L'intensità al massimo centrale formato a O è $I_\text{max}$ e la larghezza angolare della margine è $\beta = 0.1°$. Quando viene posto un sottile film trasparente davanti alla fessura $S_2$, l'intensità a O cambia. Si constata che il più piccolo spessore del film, per il quale l'intensità a O diventa la metà dell'intensità massima $\left(\text{i.e.}\ \dfrac{I_\text{max}}{2}\right)$, è di 250 nm. Neglecting the absorption of light by the film, the zero order fringe earlier at O now forms at O$'$ where $OO' = 0.5\ \text{mm}$. Scegliere l'opzione corretta
+Nell'esperimento di Young a due fenditure, un fascio di luce monocromatica coerente di lunghezza d'onda $\lambda = 600\ \text{nm}$ incide su fenditure identiche $S_1$ e $S_2$ con separazione $d$. L'intensità nel massimo centrale formatosi in O è $I_\text{max}$ e la larghezza angolare del margine è $\beta = 0.1°$. Quando viene posto un sottile film trasparente davanti alla fenditura $S_2$, l'intensità in O cambia. Si constata che il più piccolo spessore del film, per il quale l'intensità in O diventa la metà dell'intensità massima $\left(\text{i.e.}\ \dfrac{I_\text{max}}{2}\right)$, è di 250 nm. Trascurando l'assorbimento della luce da parte del film, la frangia di ordine zero, che prima si formava in O, ora si forma in O$'$, dove $OO' = 0.5\ \text{mm}$. Scegliere l'opzione corretta
 
 <!--fig:start-->
 **Quesito 52**

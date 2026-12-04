@@ -167,7 +167,7 @@ Assume that all collisions of the rod with the walls are elastic.
 Il problema 4. Una barra di metallo di massa m può scivolare lungo due binari di conduttori orizzontali paralleli senza
 - Friccio. La distanza tra queste binarie è di l. Il movimento della canna è limitato a causa della presenza
 di due pareti rigide non conduttive $W_1$ e $W_2$ situate a distanza D tra loro. Un condensatore
-charged to voltage $U_0$ and a resistor R are connected in series to the rails thorugh the key K. Un'uniforme .
+Un elemento caricato a tensione $U_0$ e un resistore R sono collegati in serie ai binari tramite l'interruttore K. Un uniforme.
 campo magnetico verticale B, in modo che $m > B^2 l^2 C$ e $DBl \gg RCU_0$ siano attivati. - In questo momento .
 Quando la chiave era chiusa, la canna era in riposo nel punto medio dei binari tra le pareti.
 1. Determina con quale muro colpisce per primo la canna.

@@ -75,7 +75,7 @@ Fai tre misure di diametro in posizioni diverse. Utilizzare due numeri significa
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p2_f1.png]]
-*Kit components: compass, magnet N/S views, ruler, protractor*
+*Componenti del kit: bussola, viste N/S del magnete, riga, goniometro*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Order-of-Magnitude Estimation]]

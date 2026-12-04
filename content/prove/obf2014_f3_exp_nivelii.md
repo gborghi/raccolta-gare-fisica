@@ -81,11 +81,11 @@ b) montare il suo kit di prova in base al schema. Per ogni mola (una a volta) mo
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_Exp_NivelII/OBF2014_F3_Exp_NivelII_p2_f1.png]]
-*Oscillatore a mass-spring in vertical equilibrium*
+*Oscillatore massa-molla in equilibrio verticale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_Exp_NivelII/OBF2014_F3_Exp_NivelII_p2_f2.png]]
-*Force vs. per la prima volta di un'operazione di pre-tensioned spring*
+*Forza vs. per la prima volta di un'operazione di molla precaricata*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]

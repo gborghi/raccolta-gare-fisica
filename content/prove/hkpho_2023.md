@@ -745,7 +745,7 @@ Una forza costante $F = 800\ \text{N}$ applicata orizzontalmente a un blocco di 
 
 <!--fig:start-->
 ![[HKPhO_2023_p6_f1.png]]
-*A block of mass $m$ pushed up an incline of angle $\theta$ by a horizontal force $F$, accelerating from $v_1$ to $v_2$ over distance $d$; the surface has kinetic friction coefficient $\mu_k$.*
+*Un blocco di massa $m$ viene spinto lungo un piano inclinato di angolo $\theta$ da una forza orizzontale $F$, accelerando da $v_1$ a $v_2$ su una distanza $d$; la superficie ha un coefficiente di attrito cinetico $\mu_k$.*
 <!--fig:end-->
 
 - **(A)** $-642\ \text{J}$

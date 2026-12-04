@@ -408,7 +408,7 @@ Qui si presume che l'acqua non entri nella coppa per piccole profondità di imme
 Per spingere la coppa più in profondità nell'acqua, il lavoro deve essere fatto contro la forza buoyant.
 Il livello di aria presente nella tazza è quindi compresso dalla pressione dell'acqua. Il secondo equilibrio
 si verifica a maggiore profondità, quando esattamente 200 ml di aria rimangono nella coppa. Usando
-the hydrostatic pressure $p = \rho g h$ at depth $h$ and the ideal gas law $p V = n R T$, it follows that
+la pressione idrostatica $p = \rho g h$ alla profondità $h$ e la legge dei gas ideali $p V = n R T$, ne consegue che
 $$p_0 V_0 = (p_0 + \rho g h) V = \frac{4}{5} (p_0 + \rho g h) V_0 .$$
 (3.2)
 Qui $p_0 \approx 1{,}01 \cdot 10^5 \text{ N/m}^2$ indica la pressione atmosferica. Riorganizzazione dà
@@ -1390,7 +1390,7 @@ Massa solare
 $M_S = 1{,}99 \cdot 10^{30} \text{ kg}$
 Costante solare (potenza della radiazione solare in orbita terrestre)
 $E_0 = 1367 \text{ W/m}^2$
-9.a) Determine the orbital velocity $v_2$ with which the probe arrived at the orbit of the planet
+9.a) Determinare la velocità orbitale $v_2$ con cui la sonda è giunta sull'orbita del pianeta
 Giove. Supponiamo che solo la forza gravitazionale del
 Sun è in grado di intervenire. Determine i componenti di velocità $v_{2,\phi}$ tangentiali e $v_{2,r}$ perpendicolare a
 L'orbita di Giove. (6,0 p.p.)
@@ -1399,7 +1399,7 @@ La sonda può lasciare il sistema solare con la massima velocità possibile. Pot
 La durata del manovra è limitata rispetto al periodo orbitale e il
 La forza gravitazionale tra la sonda e Giove è dominante.
 9.b) Determina la velocità radial $v_r(r)$ e in particolare la velocità limitante $v_r(\infty)$
-of the probe after the swing-by manoeuvre as a function of the distance $r$ from the Sun. (6,0 p.p.)
+della sonda dopo la manovra di sorvolo gravitazionale in funzione della distanza $r$ dal Sole. (6,0 p.p.)
 Dopo che la sonda aveva, nel 1980 a 20 AE, si è spostata abbastanza lontano dal Sole per
 predict the influence of various forces accurately enough, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable, inexplicable,
 Un piccolo componente che è stato scoperto nella sua accelerazione. Questa cosiddetta anomalia pionieristica ha
@@ -1414,7 +1414,7 @@ La crescita delle acque di carbonio è stata aumentata nel 1990 per $r = 50$ AE,
 gravità nel campo gravitazionale del Sole. (6,0 p.p.)
 L'accelerazione osservata, inesplicata, era indeed of a similar order of magnitude, but pointed
 verso il sole. Pertanto, sono stati anche studiati ulteriori effetti, come il vento solare, l'influenza di altri
-celestial bodies, the recoil from the radio module, and above all non isotropic thermal
+corpi celesti, il rinculo del modulo radio e, soprattutto, termico non isotropo
 Le emissioni che, a fine fine, a parte le deviazioni all'interno delle incertezze, sono state in grado di fornire un'efficacia di
 spiegazione dell'anomalia del pioniere.
 Soluzione
@@ -1449,12 +1449,12 @@ Così
 $$v_2 = \sqrt{v_1^2 + 2 \phi(r_E) \cdot (1 - 1/5{,}2)} \approx 10{,}1 \text{ km/s} .$$
 (9.6)
 Per l'investigazione della manovra swing-by, il componente radial $v_{2,r}$ e il tangenziale
-sono necessari i componenti $v_{2,\phi}$ di questa velocità relativa al Sole. Il conservation of angular momentum $v_\phi r = \text{const.}$ dà
+Sono necessari i componenti $v_{2,\phi}$ di questa velocità rispetto al Sole. La conservazione del momento angolare $v_\phi r = \text{const.}$ dà
 $$v_{2,\phi} = v_1/5{,}2 \approx 7{,}5 \text{ km/s}$$
 e quindi
 $$v_{2,r} = \sqrt{v_2^2 - v_{2,\phi}^2} \approx 6{,}7 \text{ km/s} .$$
 (9.7)
-$^a$If the probe had been launched against the orbital velocity of the Earth, the difference would have to be
+$^a$Se la sonda fosse stata lanciata in direzione opposta alla velocità orbitale della Terra, la differenza dovrebbe essere
 considerato qui. Ma poiché la sonda non avrebbe raggiunto Giove, questo caso non è rilevante.
 9.b)
 Calcoli e spiegazioni
@@ -1493,7 +1493,7 @@ A una distanza $r$ dal Sole, la sonda riceve una potenza di radiazione per area 
 $$\frac{P}{A} = E_0 \left(\frac{1 \text{ AE}}{r}\right)^2 ,$$
 (9.15)
 dove $A = \pi d^2/4$ dà l'area cross-sectional del campione. Questo comporta una forza
-sulla prova di $F = \dot{p} = P/c$. Here the reflected part of the radiation transfers
+sulla prova di $F = \dot{p} = P/c$. Qui la parte riflessa della radiazione trasferisce
 Due volte l'impulso, quindi per l'accelerazione
 $$a_\text{Strahlung}(r) = \frac{F}{m} = \frac{(2 \cdot 0{,}8 + 0{,}2) P}{m c} = \frac{1{,}8\, \pi d^2 E_0}{4 m c} \left(\frac{1 \text{ AE}}{r}\right)^2$$
 (9.16)

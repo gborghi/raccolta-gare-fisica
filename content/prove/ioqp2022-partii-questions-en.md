@@ -79,7 +79,7 @@ Un blocco di massa $m = 0.1\ \text{kg}$ è attaccato a una molla (una estremità
   % wall (hatched)
   \draw[thick] (0,0) -- (0,1.4);
   \foreach \y in {0,0.2,...,1.3} {\draw (-0.25,\y) -- (0,\y+0.25);}
-  % spring (coil)
+% molla (a spirale)
   \draw[thick,decorate,decoration={coil,aspect=0.6,segment length=4mm,amplitude=3mm}] (0,0.9) -- (8.4,0.9);
   % connector to block
   \draw[thick] (8.4,0.9) -- (9.0,0.9);
@@ -164,7 +164,7 @@ Density $\rho$ of air outside the fireball = $1.22\ \text{kg/m}^3$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-La prima esplosione di una bomba atomica fu la prova della Trinità nel Nuovo Messico nel 1945. This explosion released a very large amount of energy $E$ which created an expanding fireball (known as the Trinity fireball). Una foto di questa palla di fuoco presa $0.025\ \text{s}$ dopo l'esplosione è mostrata nella foto qui sotto.
+La prima esplosione di una bomba atomica fu quella dell'esperimento Trinity nel Nuovo Messico nel 1945. Questa esplosione rilasciò una quantità molto grande di energia $E$, creando una palla di fuoco in espansione (conosciuta come la palla di fuoco di Trinity). Una foto di questa palla di fuoco, scattata $0.025\ \text{s}$ dopo l'esplosione, è mostrata nella foto qui sotto.
 
 <!--fig:start-->
 **Quesito 2**

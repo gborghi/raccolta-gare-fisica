@@ -561,7 +561,7 @@ Un gruppo di studenti di biologia in escursione sulle spiagge di Goa ha raccolto
 ![[INJSO2017-Question_p5_f4.png]]
 <!--fig:end-->
 
-While they were putting the animals in the jar with sea water, they noticed that one of the animal's 1/3$^\text{rd}$ body part was missing. L' animale ferito (con solo 2/3 $^\text{rd}$ del suo corpo) è stato portato in laboratorio e è stato permesso di crescere in laboratorio in condizioni adeguate. Per loro sorpresa la parte del corpo del animale che era stata persa si era rigenerata. Quale animale sarebbe stato raccolto?
+Mentre mettevano gli animali nel barattolo con l'acqua di mare, notarono che mancava una delle parti del corpo dell'animale, 1/3$^\text{rd}$. L'animale ferito (con solo 2/3 $^\text{rd}$ del suo corpo) fu portato in laboratorio e gli fu permesso di crescere in laboratorio in condizioni adeguate. Con loro sorpresa, la parte del corpo dell'animale che era andata perduta si era rigenerata. Quale animale sarebbe stato raccolto?
 
 - a) Planaria
 - b) Granchio di ermitto

@@ -902,7 +902,7 @@ con $\hat{r}$ come vettore di posizione di un punto arbitrario nello spazio. Una
 
 2. Allo stesso modo, mostrare che la forza di Lorentz è perpendicolare alla posizione istantanea della particella, $\vec{F} \perp \vec{r}$. Usando questo, e scrivendo il vettore di posizione della particella in termini di magnitudine e direzione, $\vec{r} = r\hat{r}$, derivi l'equazione differenziale per $r(t)$. Risolvi questa equazione con le condizioni iniziali a $t = 0$, $r(0) = r_{\min}$ e $\dot{r}(0) = 0$. Dal risolto $r(t)$, determinare il significato fisico di $r_{\min}$. **(2 punti)**
 
-3. Mostrare che, sebbene la coppia $\vec{\tau}$ che agisce sulla particella non sia scomparsa, può tuttavia essere scritta come derivata di un certo vettore, $\vec{\tau} = -\mathrm{d}\vec{L}_{em}/\mathrm{d}t$, il che implica che la quantità conservata per questo movimento non è la stessa momentum angolare della particella $\vec{L}$, ma piuttosto la combinazione $\vec{J} = \vec{L} + \vec{L}_{em}$. Calcolare esplicitamente il vettore $\vec{L}_{em}$. Verificare che il vettore $\vec{L}_{em}$ sia, infatti, il momento angolare del campo elettromagnetico definito dall'integrale
+3. Mostrare che, sebbra la coppia $\vec{\tau}$ che agisce sulla particella non sia scomparsa, può tuttavia essere scritta come derivata di un certo vettore, $\vec{\tau} = -\mathrm{d}\vec{L}_{em}/\mathrm{d}t$, il che implica che la quantità conservata per questo movimento non è la stessa momentum angolare della particella $\vec{L}$, ma piuttosto la combinazione $\vec{J} = \vec{L} + \vec{L}_{em}$. Calcolare esplicitamente il vettore $\vec{L}_{em}$. Verificare che il vettore $\vec{L}_{em}$ sia, infatti, il momento angolare del campo elettromagnetico definito dall'integrale
 
    $$\epsilon_0 \int_{\mathbb{R}^3} \vec{r} \times \left[\vec{E}(\vec{r}') \times \vec{B}(\vec{r}')\right] \mathrm{d}V',$$
 
@@ -1335,7 +1335,7 @@ Rispondere alle seguenti domande con la rappresentazione del problema descritta 
 
 Supponendo che le persone malate e sane siano ben mescolate nella rete, annotare la probabilità approssimativa di un vertice scelto a caso di grado $k$ (connesso ad $k$ altre persone) per la parte periodica della funzione di onde di Bloch. Scopri la probabilità media che i vertici di grado $k$ siano **esattamente** $n$ vertici sani nel proprio quartiere in termini di $k$, $n$ e $x$. La distribuzione di $n$ che ne deriva ha un nome?
 
-   Taking that into account, what is the probability $\varphi_m^{(k)}(x)$ of there being less or equal to $m$ sick people in the neighborhood of that vertex? **(1 punto)**
+Tenendo conto di ciò, qual è la probabilità $\varphi_m^{(k)}(x)$ che nel vicinato di quel vertice ci siano meno o al massimo $m$ persone malate? **(1 punto)**
 
 2. Con tale risultato, annotare il numero previsto di malati $N_S$ al tempo $t + \Delta t$ utilizzando $N_S$ al passo temporale precedente $t$. In ogni fase, utilizzare
 

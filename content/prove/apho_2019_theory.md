@@ -560,7 +560,7 @@ Quando l'elettrone viene accelerato a causa del campo magnetico emette radiazion
 
 <!--fig:start-->
 ![[APhO_2019_theory_Q2_p4_f1.png]]
-*Figure 3: The diagram on the left shows the distribution of power in radiation from an electron accelerating up the page in the frame at which the electron in momentarily at rest. Il diagramma a destra mostra la distribuzione della potenza di radiazione per lo stesso elettrone nel quadro dell'osservatore, dove la maggior parte delle radiazioni viene emessa nel cono anteriore. Nel quadro degli osservatori, la direzione dell'accelerazione dell'elettrone è indicata da un vettore etichettato a e la direzione della sua velocità è indicata da un vettore etichettato v.*
+*Figura 3: Il diagramma a sinistra mostra la distribuzione della potenza nella radiazione emessa da un elettrone che accelera verso l'alto nel foglio, nel sistema di riferimento in cui l'elettrone è momentaneamente a riposo. Il diagramma a destra mostra la distribuzione della potenza di radiazione per lo stesso elettrone nel sistema di riferimento dell'osservatore, dove la maggior parte della radiazione viene emessa nel cono anteriore. Nel sistema di riferimento degli osservatori, la direzione dell'accelerazione dell'elettrone è indicata da un vettore etichettato a, e la direzione della sua velocità è indicata da un vettore etichettato v.*
 <!--fig:end-->
 
 **C.2** Trova la durata di una quantità di moto, $\Delta t$, di radiazione sincrotronico osservato da un elettrone con fattore lorentz $\gamma$, viaggiando ad un angolo $\phi$ verso il campo magnetico. *(0.5pt)*
@@ -593,7 +593,7 @@ Si presume che il campo magnetico del plasma dei getti sia congelato. Consideran
 
 **D.2** Trova $f(\epsilon)$, la distribuzione delle energie elettroniche dopo l'espansione adiabatica di un nodo sferico a un volume $V$ sulla distribuzione delle densità di energia elettronica, dato che il nodo di volume $V_0$ ha una distribuzione iniziale di elettroni $f_0(\epsilon) = \kappa_0 \epsilon^{-p}$, dove $f_0(\epsilon)\,d\epsilon$ è la densità numerica di particelle con energie tra $\epsilon$ e $\epsilon + d\epsilon$. *(1.0pt)*
 
-**D.3** How will synchrotron cooling affect the distribution of the electrons? Dopo un intervallo di tempo in cui gli elettroni sono stati sottoposti a raffreddamento a sincrotron, la distribuzione delle energie elettroniche in funzione di $\epsilon$ sarà più ripida, più bassa o non cambierà. Giustificare la risposta con le equazioni, considerando due energie elettroniche $\epsilon_1 < \epsilon_2$. *(0.3pt)*
+**D.3** In che modo il raffreddamento a sincrotrone influenzerà la distribuzione degli elettroni? Dopo un intervallo di tempo in cui gli elettroni sono stati sottoposti a raffreddamento a sincrotrone, la distribuzione delle energie elettroniche in funzione di $\epsilon$ sarà più ripida, più bassa o non cambierà. Giustificare la risposta con le equazioni, considerando due energie elettroniche $\epsilon_1 < \epsilon_2$. *(0.3pt)*
 
 La tabella seguente riassume alcune osservazioni di nodi (regioni più luminose) nei getti di due AGN, Centaurus A (Cen A) e M87.
 

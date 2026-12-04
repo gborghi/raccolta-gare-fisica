@@ -159,7 +159,7 @@ Determina la temperatura a cui il filo si riscalda ora.
 Problema minore (10 punti)
 Immagine spostata
 Una lente sottile forma un'immagine di un oggetto, come mostrato nella figura.
-Determina la lunghezza focale della lente. Usare il ruler tracciato come scala. Inoltre, disegni l'immagine risultante quando una seconda, identica lente è posta direttamente dietro la prima.
+Determina la lunghezza focale della lente. Usa il righello tracciato come scala. Inoltre, disegna l'immagine risultante quando una seconda lente identica è posta direttamente dietro la prima.
 
 **Topic:** [[Newtonian Mechanics]], [[Circuits]], [[Geometric Optics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Thin Lens & Mirror Equation (metodo)|Thin Lens & Mirror Equation]], [[Physical Modeling (metodo)|Physical Modeling]]

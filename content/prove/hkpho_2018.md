@@ -1349,7 +1349,7 @@ Per semplificare l'analisi, si assuma che la trave sia priva di massa. Il contra
 
 <!--fig:start-->
 ![[HKPhO_2018_p21_f2.png]]
-*Parametrized see-saw trebuchet: massless beam pivoted at height $h$ above the origin $O$, with the projectile (mass $m$, at distance $l_2$, speed $v_2$) and the counterweight (mass $M$, at distance $l_1$, speed $v_1$); the beam makes angle $\phi$ with the horizontal.*
+*Trebuchet a altalena parametrizzato: trave priva di massa, articolata a un'altezza $h$ sopra l'origine $O$, con il proiettile (massa $m$, a distanza $l_2$, velocità $v_2$) e il contrappeso (massa $M$, a distanza $l_1$, velocità $v_1$); la trave forma un angolo $\phi$ con l'orizzontale.*
 <!--fig:end-->
 
 **(a)** Trovare la relazione tra la velocità del contrappeso ($v_1$) e quella del proiettile ($v_2$) all'angolo $\phi$.

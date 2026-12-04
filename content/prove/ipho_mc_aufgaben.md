@@ -236,13 +236,13 @@ D More than twice the circumference of the can
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Displacement of a ruler**
+**Spostamento di un righello**
 
 L'estremità di un ruoter si trova su un cilindrico, che a sua volta si trova su un tavolo. Il ruoter è spostato orizzontalmente in modo che il can ruota attraverso il tavolo. Né il ruoter né il can slips.
 
 Per quale distanza si è spostato il rucker rispetto al tavolo quando il lattino ha fatto una rivoluzione completa?
 
-A Half the circumference of the can
+A: Metà della circonferenza della lattina
 
 B La circonferenza del can
 
@@ -719,7 +719,7 @@ D $2{,}8\ \mathrm{Hz}$
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Double spring pendulum**
+**Pendolo a molla doppia**
 
 In ciascuno dei due pendoli a molla mostrati, un corpo di massa $m$ oscilla senza attrito. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse, cosicché i corpi oscillano con frequenze diverse:
 
@@ -1223,7 +1223,7 @@ D $R_1 = 470\ \Omega$ and $R_2 = 150\ \Omega$
 
 **Diode e resistori**
 
-Un diodo è un componente elettronico che, in termini semplificati, agisce come un completo isolante in una direzione (la direzione inversa). In direzione opposta (the forward direction) il diodo lascia quasi nessun corrente passare fino a una certa tensione; above this voltage, however, it behaves approximately like an ideal conductor.
+Un diodo è un componente elettronico che, in termini semplificati, agisce come un isolante completo in una direzione (la direzione inversa). Nella direzione opposta (la direzione diretta), il diodo lascia passare quasi nessuna corrente fino a una certa tensione; al di sopra di questa tensione, tuttavia, si comporta approssimativamente come un conduttore ideale.
 
 Il circuito mostrato contiene un diodo e due resistori con valori di resistenza $R_1$ e $R_2$. Il grafico mostra i valori misurati della corrente $I$ come funzione della tensione applicata $U$.
 

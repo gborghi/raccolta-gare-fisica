@@ -140,7 +140,7 @@ Fisica caotica
 
 Mentre sorta le sue note di fisica, Hanna trova un grafico che non può inserire. Sfortunatamente, ha dimenticato di etichettare gli assi. Nel suo libro, tuttavia, trova tre esperimenti ai quali pensa che i valori misurati possano corrispondere.
 
-• L'osservazione di una bouncy ball after it impacts a flat, solid surface located $20\ \text{cm}$ above the floor: the graph shows the height of the bouncy ball (in cm) as a function of time (in ms) after the bounce.
+• L'osservazione di una palla rimbalzante dopo che impatta su una superficie piana e solida posta a $20\ \text{cm}$ sopra il pavimento: il grafico mostra l'altezza della palla rimbalzante (in cm) in funzione del tempo (in ms) successivamente al rimbalzo.
 • Il carico di un condensatore con una capacità di $6.8\ \mu\text{F}$ attraverso un resistore $3.3\ \text{M}\Omega$. Il condensatore è inizialmente caricato a una voltage di $20\ \text{V}$. Il grafico rappresenta la tensione del condensatore (in V) come funzione di tempo (in s).
 • Il riscaldamento di $100\ \text{ml}$ di acqua in un recipiente con dispositivo di riscaldamento elettrico (potenza: $350\ \text{W}$). L'acqua inizia ad avere temperatura ambientale. Il grafico mostra la temperatura dell'acqua (in $^\circ\text{C}$) come funzione di tempo (in s).
 

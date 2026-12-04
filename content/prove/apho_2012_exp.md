@@ -154,7 +154,7 @@ Utilizzare il pendolo con pesi a fessura $M_\mathrm{w}$ come carico. Appiccare i
 
 ![Fig.3](../_attaccamenti/APhO_2012_exp/APhO_2012_exp_Q1_p5_f3.png)
 
-Il valore minimo di angolo $\theta$ è ottenuto quando il cavo passa su due barre parallele senza alcun contatto con il ponte centrale (Fig.3). By winding the cord around the vertical post and shifting the position of the effort the angle $\theta$ can be changed by steps of $\pi/2$. Il carico $M_\mathrm{w}$ deve essere sospeso dal tubo a cui è montata la piastra acrilica a rotura.
+Il valore minimo dell'angolo $\theta$ si ottiene quando il cavo passa su due barre parallele senza alcun contatto con il ponte centrale (Fig.3). Avvolgendo il cavo attorno al montante verticale e spostando la posizione dell'azione, l'angolo $\theta$ può essere variato a step di $\pi/2$. Il carico $M_\mathrm{w}$ deve essere sospeso dal tubo a cui è montata la piastra acrilica a rottura.
 
 Per aumentare l'angolo $\theta$ il cavo deve essere girato attorno al polo verticale centrale. Per osservare se il cavo che sospende il carico scivola sopra il tubo, viene fornita una piastra acrilica trasparente. Puoi usare la lente di ingrandimento con torcia per vedere se il cavo si scivola sopra il tubo. Idealmente si deve notare lo sforzo $M_\mathrm{p}$ quando il carico $M_\mathrm{w}$ è sull'orlo di scendere (superando lo attrito statico). Ma non è possibile. Tuttavia, è possibile determinare l'intervallo $[M_{p1}, M_{p2}]$ entro il quale si trova questo valore. Poiché questo intervallo è una misura dell'incertezza nella magnitudine di $M_\mathrm{p}$, deve essere ridotto il più possibile.
 
@@ -397,7 +397,7 @@ In un sistema di circuiti abbinati con corrente $i_1$ in un circuito il flusso m
 
 $$\phi = L_1 i_1 + M_{12} i_2$$
 
-Where $L_1$ is the self inductance of that circuit and $M_{12}$ is the mutual inductance of the coupled system. Un'equazione simile vale per l'inverso, con $M_{12} = M_{21}$.
+Dove $L_1$ è l'autoinduttanza di quel circuito e $M_{12}$ è l'induttanza mutua del sistema accoppiato. Un'equazione simile vale per l'inverso, con $M_{12} = M_{21}$.
 
 #### Circuito L-R
 
@@ -559,17 +559,17 @@ La produzione di ac del generatore può avere una certa asimmetria. In tal caso,
 
 **m)** Grafico di trama di $X_{\mathrm{PE}}$ contro $X_R$. Tenendo conto delle probabili incertezze delle quantità tracciate, scrivere l'equazione che fornisce la relazione tra la reazione primaria effettiva e la reazione riflessa. (0.6)
 
-**n)** Rappresenta graficamente la relazione tra $R_R$ e $R_L$ nel raggio di studio e trova il valore di $R_L$ per il quale la resistenza riflessa raggiunge il massimo. *If needed, take some more observations to supplement the observations in Part 2 for locating the point with greater precision.* (0.6)
+**n)** Rappresenta graficamente la relazione tra $R_R$ e $R_L$ nell'ambito dello studio e trova il valore di $R_L$ per il quale la resistenza riflessa raggiunge il massimo. *Se necessario, effettua ulteriori osservazioni per integrare quelle della Parte 2, al fine di individuare il punto con maggiore precisione.* (0.6)
 
 #### PARTE 4: Effetti Eddy Current [1.2]
 
-**o)** A model based on the analysis of the data in **Part 3** suggests how to estimate the ratio of inductance and resistance seen by the eddy currents set up in the core of a coil connected to a power source.
+**o)** Un modello basato sull'analisi dei dati della **Parte 3** suggerisce come stimare il rapporto tra induttanza e resistenza visto dalle correnti parassite che si instaurano nel nucleo di una bobina collegata a una sorgente di alimentazione.
 
 L'analisi dei dati di **parte 2 ((i)** e **(j)** dovrebbe dimostrare che $R_{\mathrm{PE}} = R_P + R_R$. Il rapporto tra $X_{\mathrm{PE}}$ e $X_R$ è ottenuto da **Parte 3(m)**.
 
-Refer to the data collected in **Part 1(c)** and **Part 2** respectively to determine the ratio of inductance and resistance as seen by eddy currents in the aluminium core when the power supply is connected to coil 1 and coil 2 respectively. (0.8)
+Fare riferimento ai dati raccolti rispettivamente nella **Parte 1(c)** e nella **Parte 2** per determinare il rapporto tra induttanza e resistenza visto dalle correnti parassite nel nucleo di alluminio quando l'alimentatore è collegato rispettivamente alla bobina 1 e alla bobina 2. (0.8)
 
-**p)** Connect the coils as in **Part 2 Fig.3** and insert the piece of aluminium rod into the core in the aluminium core. Il rapporto tra $R_{\mathrm{PE}}$ e $R_R$ è ottenuto da **Parte 3(m)**.
+**p)** Collegare le bobine come in **Parte 2 Fig.3** e inserire il pezzo di barra d'alluminio nel nucleo, all'interno del nucleo d'alluminio. Il rapporto tra $R_{\mathrm{PE}}$ e $R_R$ si ottiene da **Parte 3(m)**.
 
 Impostare $R' = 300$ ohms e $R_L = 1000$ ohms. Raggiustare la magnitudine di $V_A$ pari a 9,0 V. Fare le misure necessarie e calcolare la dissipazione di potenza dovuta alle correnti di artigliamento nel nucleo di alluminio. (0.4)
 

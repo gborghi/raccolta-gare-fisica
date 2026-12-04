@@ -739,7 +739,7 @@ Calcoli e spiegazioni
 Risultato per la capacità della rete di condensatori tra vertici A e B:
 10.b)
 Calcoli e spiegazioni
-Result for the capacitance of the capacitor network between adjacent vertices:
+Risultato per la capacità della rete di condensatori tra vertici adiacenti:
 Ulteriori fogli di lavoro
 Grafico
 

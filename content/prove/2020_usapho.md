@@ -597,7 +597,7 @@ b. Si prevede di eseguire un esperimento per determinare $\lambda$ in una stanza
 
 c. Ora supponiamo di mettere una conchiglia emisferica trasparente di spessore $s$ e indice di rifrazione $n$ sopra la fonte in modo che tutta la luce dalla fonte che colpisce direttamente la parete destra passa attraverso la conchiglia, e tutta la luce dalla fonte che colpisce lo specchio prima non passa attraverso la conchiglia.
 
-At what $y$ is the fringe closest to the bottom-most corner now? (Potresti trovare conveniente usare $\lfloor x \rfloor$, il più grande numero intero sotto $x$.) Qual è l'intervallo tra i margini ora? Ignorare qualsiasi riflessione o diffrazione dalla conchiglia emisferica.
+A quale $y$ si trova ora il bordo più vicino all'angolo più in basso? (Potresti trovare conveniente usare $\lfloor x \rfloor$, il più grande numero intero minore di $x$.) Qual è l'intervallo tra i margini ora? Ignora qualsiasi riflessione o diffrazione provenienti dalla conchiglia emisferica.
 
 d. Supponiamo che il guscio emisfero sia rimosso, e invece osserviamo il modello di interferenza sulla parete superiore. Per il numero intero più vicino, qual è il numero totale di margini che appaiono sulla parete superiore? Si può supporre che $d \ll L$.
 

@@ -61,7 +61,7 @@ Una lunga serie di osservazioni delle eclissi ha permesso di valutare con precis
 *Figura 1: Le orbite della terra $E$ attorno al sole e di un satellite $M$ attorno a Giove $J$. La distanza media della terra $E$ dal Sole è $R_E = 149.6 \times 10^6\ \text{km}$. La distanza massima è $R_{E,\max} = 1.015\,R_E$. Il periodo di rivoluzione della Terra è di 365 giorni e di Giove di 11,9 anni. La distanza del satellite $M$ dal pianeta Giove è $R_M = 422 \times 10^3\ \text{km}$.*
 <!--fig:end-->
 
-**a.** Use Newton's law of gravitation to estimate the distance of Jupiter to the Sun. Determinare la velocità angolare relativa $\omega$ della terra rispetto al quadro di riferimento SoleGiove ($SJ$). Calcolare la velocità della terra rispetto a $SJ$.
+**a.** Utilizzare la legge di gravitazione universale di Newton per stimare la distanza di Giove dal Sole. Determinare la velocità angolare relativa $\omega$ della Terra rispetto al sistema di riferimento Sole-Giove ($SJ$). Calcolare la velocità della Terra rispetto a $SJ$.
 
 **b.** Prendi un nuovo quadro in cui Giove è a riposo rispetto al Sole. Determinare la velocità angolare relativa $\omega$ della terra rispetto al quadro di riferimento SoleGiove ($SJ$). Calcolare la velocità della terra rispetto a $SJ$.
 
@@ -71,7 +71,7 @@ Una lunga serie di osservazioni delle eclissi ha permesso di valutare con precis
 
 **e.** Estimare la velocità della luce dal risultato sopra indicato. Indicare le fonti di errori della stima e calcolare l'ordine di grandezza dell'errore.
 
-**f.** We know that the mass of the earth $= 5.98 \times 10^{24}\ \text{kg}$ and 1 month $= 27\text{d}\ 7\text{h}\ 3\text{m}$. Trova la massa del pianeta Giove.
+**f.** Sappiamo che la massa della Terra è $= 5.98 \times 10^{24}\ \text{kg}$ e 1 mese è $= 27\text{d}\ 7\text{h}\ 3\text{m}$. Trova la massa del pianeta Giove.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1G7DtkdhH0clQzRw7KWv2F592Z9tgjtVj/view)
 

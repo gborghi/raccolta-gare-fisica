@@ -70,7 +70,7 @@ where $\mathbf{E}_+$ and $\mathbf{E}_-$ are the electric fields immediately abov
 
 **Ballone elettrostatico**  Data limite 31 marzo 2012
 
-In this question we will investigate various aspects of a hypothetical aerostatic flying machine which we shall call **electrostatic balloon**. L'idea è quella di prendere una pellicola metallica elettricamente conduttiva e di formarla in una sfera di raggio $R$ (considerare che la pellicola sia essenzialmente senza peso e posseda una resistenza strutturale sufficiente). Quindi evacuare completamente e, per bilanciare la pressione atmosferica, caricare il palloncino con una carica elettrostatica appropriata $Q$. La forza galleggiante deriverà dal principio di Archimede, come avviene con un normale pallone a aria calda, e la macchina sarà in grado di trasportare un carico utile di massa $M$.
+In questa domanda esamineremo vari aspetti di una macchina volante aerostatica ipotetica che chiameremo **pallone elettrostatico**. L'idea è quella di prendere una pellicola metallica elettricamente conduttiva e di formarla in una sfera di raggio $R$ (si consideri che la pellicola sia essenzialmente priva di peso e possieda una resistenza strutturale sufficiente). Quindi evacuare completamente e, per bilanciare la pressione atmosferica, caricare il pallone con una carica elettrostatica appropriata $Q$. La forza di galleggiamento deriverà dal principio di Archimede, come avviene con un normale pallone a aria calda, e la macchina sarà in grado di trasportare un carico utile di massa $M$.
 
 ### Problemi
 
@@ -367,7 +367,7 @@ In a particular experiment an ampoule containing molecular hydrogen is illuminat
 
 <div class="qlang-split" data-lang="it"></div>
 
-**The Bohr's molecule** — Deadline April 30, 2012
+**La molecola di Bohr** — Scadenza: 30 aprile 2012
 
 Nel 1913 Niels Bohr pubblicò il suo famoso modello dell'atomo di idrogeno spiegando per la prima volta la formula di Rydberg per lo spettro di emissioni dell'idrogeno atomico. Secondo il modello di Bohr, l'elettrone nell'atomo di idrogeno ruota intorno al nucleo carico positivamente lungo una delle orbite 'stazionarie' consentite soddisfacendo la condizione:
 $$
@@ -570,7 +570,7 @@ $$
 e^x \approx 1 + x \qquad \text{and} \qquad (1+x)^\alpha \approx 1 + \alpha x. \tag{2}
 $$
 
-**1.D.** How does the heat capacity $C_P(T)$ of the pore contents depend on temperature? Supponiamo che l'acqua non evapori completamente.
+**1.D.** In che modo la capacità termica $C_P(T)$ del contenuto dei pori dipende dalla temperatura? Supponiamo che l'acqua non evapori completamente.
 
 A temperatura $T_0 = 3.0 \times 10^2\ \text{K}$, la pressione di vapore saturazione è $P_0 = 3.5\ \text{kPa}$ e l'acqua liquida occupa $\delta = 0.3\ \%$ del volume dei pori. La massa molare dell'acqua è $M = 18 \times 10^{-3}\ \text{kg/mole}$, la densità è $\rho_w = 9.5 \times 10^2\ \text{kg/m}^3$, la capacità termico specifica è $c_w = 4.2 \times 10^3\ \text{J/K·mole}$ e il calore specifico di evaporazione è $L = 2.3 \times 10^6\ \text{J/kg}$. Costante universale del gas è $R = 8.3\ \text{J/K·mole}$. Supponiamo che la densità non dipenda dalla temperatura e dalla pressione.
 
@@ -867,7 +867,7 @@ $$
 v = \sqrt{gd} \tag{1}
 $$
 
-Facciamo una derivazione molto semplice della velocità del tsunami utilizzando un modello semplice di una metà di onda di tsunami utilizzando un modello di serbatoio d'acqua come mostrato di seguito. L'acqua si tende avanti e indietro da sinistra a destra, dato un lieve squilibrio iniziale di altezza. In questo modo l'altezza $a$ oscilla nel tempo. Let us assume that the width of the water tank is half the wavelength of the tsunami wave $\lambda$. La lunghezza del serbatoio d'acqua è $L$. Nota: per l'onda di tsunami (acqua bassa) supponiamo: $a \ll d \ll \lambda$.
+Facciamo una derivazione molto semplice della velocità dello tsunami utilizzando un modello semplice di una mezza onda di tsunami, con un modello di serbatoio d'acqua come mostrato di seguito. L'acqua si muove avanti e indietro da sinistra a destra, data una lieve squilibrio iniziale di altezza. In questo modo l'altezza $a$ oscilla nel tempo. Supponiamo che la larghezza del serbatoio d'acqua sia metà della lunghezza d'onda dell'onda di tsunami $\lambda$. La lunghezza del serbatoio d'acqua è $L$. Nota: per l'onda di tsunami (acqua bassa) supponiamo: $a \ll d \ll \lambda$.
 
 ![[WoPhO_2012_Q6_p3_f3.png]]
 **Figura 3:** Modello di serbatoio d'acqua di un'onda di tsunami per stimare la sua velocità d'onda.
@@ -889,7 +889,7 @@ Utilizzare l'equazione di velocità del tsunami come indicato in Eq. Uno sopra.
 
 **3.A.** Calcolare la velocità e il periodo medio dello tsunami nell'oceano indiano con profondità $d = 4000\ \text{m}$ e lunghezza d'onda $\lambda = 100\ \text{km}$. Quale oggetto si sta muovendo vicino a questa velocità? (bicicletta, auto, aereo aerei passeggeri?).
 
-**3.B.** Viene installato un sistema di allarme per tsunami vicino a una regione costiera con un profilo del fondo marino che può essere modellato come mostrato alla figura 4: una profondità costante seguita da una regione di profondità che diminuisce linearmente. Abbiamo una boia di avvertimento per i tsunami che può rilevare un'onda di tsunami a $t = 0$. Calculate the time $\Delta t$ when the tsunami will hit the land!
+**3.B.** Viene installato un sistema di allarme per tsunami vicino a una regione costiera con un profilo del fondo marino che può essere modellato come mostrato nella figura 4: una profondità costante seguita da una regione di profondità che diminuisce linearmente. Abbiamo una boa di avvertimento per i tsunami che può rilevare un'onda di tsunami a $t = 0$. Calcola il tempo $\Delta t$ in cui lo tsunami colpirà la terraferma!
 
 ### Parte 4. Caratteristiche dei tsunami sull'impatto sulla terra
 

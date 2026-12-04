@@ -1161,7 +1161,7 @@ Nota: Due punti adiacenti si riferiscono a due punti adiacenti sul tetraedro.
 
 <!--fig:start-->
 ![[OPhO_2020_Open_p16_f33.png]]
-*Three unit circles, each centered at an intersection point of the other two, with the central triangle marked.*
+*Tre cerchi unitari, ciascuno avente come centro un punto d'intersezione degli altri due, con il triangolo centrale evidenziato.*
 <!--fig:end-->
 
 
@@ -1882,7 +1882,7 @@ Find the time it takes for the axle to return to its original orientation. Answe
 
 <!--fig:start-->
 ![[OPhO_2020_Open_p23_f53.png]]
-*A spinning bicycle wheel ($\omega$) with a massless axle; a ball of velocity $v$ strikes the axle at distance $h$ from the wheel's center.*
+*Una ruota di bicicletta che gira ($\omega$) con un asse privo di massa; una sfera di velocità $v$ colpisce l'asse a una distanza $h$ dal centro della ruota.*
 <!--fig:end-->
 
 Trovare il tempo necessario affinché l’asse ritorni alla sua orientazione originale. Rispondere in secondi e arrotondare a tre cifre significative.

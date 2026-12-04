@@ -266,7 +266,7 @@ Positrone, e diffusione Compton. Nel 1923 è stato dimostrato che i fotoni porta
 energia quantificata. Usando il rapporto massa-energia di Einstein $E = mc^2$ e la quantificazione della
 la energia fotonica $E = h\nu$, e sapendo che la fonte di radiazione $^{137}$Cs che ha una media vita $30{,}17$ anni
 e emette $\gamma = 661{,}6\ \text{keV}$ di radiazioni gamma, determinare:
-1  Equation di conservazione di energia e di momentum nell'interazione tra radiazione gamma ed elettrone.
+1 Equazione di conservazione dell'energia e della quantità di moto nell'interazione tra radiazione gamma ed elettrone.
 (05)
 2  Relazione tra gamma incidentale e diffusa in massa dell'elettrone e angolo di
 diffusione. (10)

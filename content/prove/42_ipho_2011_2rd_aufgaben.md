@@ -365,7 +365,7 @@ perpendicolare alla velocità.
 a) La particella è forzata in orbita circolare dal campo magnetico. Determinazione
 radius dell'orbita circolare a funzione delle quantità indicate.
 Considerate un elettrone e un protone che sono entrambi accelerati ad un'energia di $45\ \text{GeV}$ e conservati nel ring di stoccaggio del LHC con una circonferenza di $27\ \text{km}$.
-Calcolare quale campo magnetico è necessario in each of the two cases to force the particles onto
+Calcolare quale campo magnetico è necessario in ciascuno dei due casi per forzare le particelle su
 l'orbita circolare. (3,5 punti)
 b) Le particelle accelerate e elettricamente cariche irradiano energia attraverso il cosiddetto "radiamento di frenata". Usando un'analisi dimensionale, determinare un'espressione per il
 potenza $P$ di una particella a funzione della sua carica $q$, la velocità di luce $c$,
@@ -376,7 +376,7 @@ c) A CERN, tra il 1989 e il 2000, è stato operato il Large Electron Positron Co
 acceleratore in cui un fascio di elettroni e un fascio di positroni opposti
 sono stati portati a collisione con un'energia di $45\ \text{GeV}$ ciascuno. In the same ring (con
 LHC è situato oggi.
-Calcolare quanto più piccola la perdita di energia attraverso la radiazione di frenata è per i protoni rispetto agli elettroni della stessa energia, cioè Give the ratio of the radiated
+Calcolare di quanto sia minore la perdita di energia per effetto della radiazione di frenamento nei protoni rispetto agli elettroni della stessa energia, cioè fornire il rapporto della radiazione emessa
 Poteri.
 Il prossimo grande acceleratore pianificato sarà di nuovo un acceleratore di positroni elettronici,
 ma con un centro di massa di $1\ \text{TeV}$. Justify why it is sensitive
@@ -397,7 +397,7 @@ La produzione di particelle nuove nel centro di massa
 durante la collisione.
 d) Calcolare l'energia disponibile nel centro di massa quando due protoni collidono con un'energia per protone di $E_0$ ogni volta. La energia $E_0$
 dovrebbe essere molto più grande del resto dell'energia di un protone. (2 punti)
-e) Repeat this calculation for the case in which a proton beam with an energy
+e) Ripetere questo calcolo per il caso in cui un fascio di protoni con un'energia
 of $E_\text{Proton} = 2 E_0$ strikes a stationary hydrogen target. Il target idrogeno può essere considerato
 come una raccolta di protoni praticamente liberi con energia cinetica negligible. 5 punti)
 3.3
@@ -428,7 +428,7 @@ Il treno passa vicino al tunnel dell'acceleratore in due luoghi dell'anello dell
 it. Altrimenti la strada è lontana
 dal tunnel dell'acceleratore. La voltage scende lungo i binari tra questi
 due location è di circa 10 V. Le correnti di perdita
-through the vacuum chamber può essere modellato da un
+attraverso la camera a vuoto può essere modellato da un
 current-carrying wire that runs
 lungo il centro della camera per la pompa a vuoto. Inoltre, per le specificità di resistenza di terra e alluminio, si possono assumere valori di $100\ \Omega\,\text{m}$ e $2{,}7\cdot10^{-8}\ \Omega\,\text{m}$ rispettivamente.
 Leibniz Institute for the Pedagogy of Natural Sciences and Mathematics, Olshausenstr. 62, D - 24098 Kiel
@@ -440,7 +440,7 @@ Estimando il corretto ordine di magnitudo e non circa un risultato esatto. 7 pun
 
 <!--fig:start-->
 ![[_attachments/42_IPhO_2011_2Rd_Aufgaben/42_IPhO_2011_2Rd_Aufgaben_p5_f2.png]]
-*Cross-section of the LEP vacuum chamber*
+*Sezione trasversale della camera a vuoto LEP*
 <!--fig:end-->
 
 **Topic:** [[Special Relativity]], [[Magnetism]], [[Nuclear & Particle Physics]]

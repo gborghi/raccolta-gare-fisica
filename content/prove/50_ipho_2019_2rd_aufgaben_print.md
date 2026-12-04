@@ -75,7 +75,7 @@ Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/50_IPhO_2019_2Rd_Aufgaben_print/50_IPhO_2019_2Rd_Aufgaben_print_p2_f1.png]]
-*bucket with cork tied to the bottom*
+*secchio con un tappo di sughero legato al fondo*
 <!--fig:end-->
 
 **Topic:** [[Fluid Mechanics]], [[Newtonian Mechanics]]
@@ -498,7 +498,7 @@ ha aiutato il suo insegnante a condurre diversi esperimenti di immaginazione.
 Per questo posizionato un oggetto a una distanza di
 50 cm da uno dei lenti o da una combinazione di
 due lenti posizionate vicino l'una all'altra, e
-Measure the distance between the lens (or lens system) and
+Misura la distanza tra la lente (o il sistema di lenti) e
 l'immagine reale risultante dell'oggetto.
 La tabella di fianco mostra le distanze di immagine misurate negli esperimenti individuali. Sfortunatamente, dal secondo esperimento in poi,
 il maestro ha dimenticato di scrivere
@@ -802,7 +802,7 @@ un condensatore di capacità C e una bobina di inductanza L sono collegati a una
 Il grafico seguente mostra l'amplitude
 I del corrente nel circuito come un
 funzione della frequenza f della sinusoidale voltazione alternativa.
-Which of the following circuit diagrams correctly represents
+Quale dei seguenti schemi di circuito rappresenta correttamente
 Il circuito usato?
 100
 200
@@ -1359,8 +1359,8 @@ A causa della radiazione solare, nel corso delle mattine, i pacchetti di aria a 
 e salire verso l'alto. Come essi alzano questi pacchetti di espansione e raffreddare attraverso il
 lavoro che svolgono nel farlo. Il tasso di raffreddamento degli air parcels è $\Gamma_d = 0{,}0098\ \text{K}\,\text{m}^{-1}$. Le parcelle d'aria non continuano più a salire una volta che la loro temperatura è uguale alla temperatura dell'aria circostante.
 13.a) Considerare un parcello d'aria che ha una temperatura di $\vartheta_1 = 18\ ^\circ\text{C}$ a livello di terra. In a
-Common graph, plot both the temperature of the surrounding air and that of the
-rising air parcel as a function of the height above the ground. - Trama
+Grafico comune: si riportano sia la temperatura dell'aria circostante sia quella del
+Massa d'aria in ascesa in funzione dell'altezza sul suolo. - Trama
 l'altezza sull'asse verticale. Determine, dal grafico o calcolatamente,
 a che altezza l'aria del pacco si alza. (8,0 pts.)
 Quando la temperatura in aria raggiunge il cosiddetto punto di rugiada, l'umidità contenuta nel
@@ -1382,13 +1382,13 @@ Answer section
 13.a)
 Grafico
 Calcoli e spiegazioni
-Result for the height up to which the air parcel rises:
+Risultato per l'altezza fino alla quale il pacchetto d'aria sale:
 50° IPhO 2019 - 2° round exam
 Codice: Codice
 19 / 24
 13.b)
 Calcoli e spiegazioni
-Result for the temperature of the air parcels at ground level when the first cumulus clouds appear:
+Risultato per la temperatura dei pacchetti d'aria al livello del suolo quando compaiono i primi cumuli:
 13.c)
 Calcoli e spiegazioni
 Risultato per le altezze del lato inferiore e la cima delle nuvole:

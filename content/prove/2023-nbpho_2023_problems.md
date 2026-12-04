@@ -123,7 +123,7 @@ La sfera è costituita da plastica PCTFE di densità $\rho_p = 2130\ \text{kg m}
 ![[_attachments/2023 NBPhO_2023_problems/2023 NBPhO_2023_problems_q02_f2.png]]
 <!--fig:end-->
 
-i) (1.5 points) What is the wall thickness $d$ of the sphere?
+i) (1,5 punti) Qual è lo spessore della parete $d$ della sfera?
 
 (ii) (1,5 punti) Qual è la pressione $p_2$ all'interno della sfera appena prima dell'esplosione? La pressione esterna è $p_a = 1.0 \times 10^5$ Pa.
 

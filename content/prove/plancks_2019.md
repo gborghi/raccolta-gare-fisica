@@ -103,7 +103,7 @@ dove $N_{\text{ad}}$ è il numero di siti superficiali che contengono adsorbati 
 
 **(b, 2 punti)** Che cos'è $\Theta$ nelle situazioni limitanti di pressione alta e bassa $p$? Qual è la pressione caratteristica $p_{1/2}$ quando la metà delle zone superficiali sono occupate?
 
-Next we consider the situation where adsorbing molecules can form multilayers on the surface.[^1] We define $N_i$ as the number of surface sites having exactly $i$ adsorbates. Si utilizzano le stesse ipotesi (1-3) di cui sopra. Inoltre, supponiamo che: le costanti di velocità ($k'_a$ e $k'_d$) per l'adsorzione e la desorzione nel livello superiore della superficie; (1) determinano la costante di equilibrio $K' = k'_a/k'_d$ per questi livelli superiori e descrivono le interazioni adsorbato-adsorbato. Per descrivere le interazioni adsorbato-adsorbato, definiamo quindi due nuove costanti di velocità $k'_a$ e $k'_d$. La costante di equilibrio per le interazioni adsorbato-adsorbato è $K' = k'_a/k'_d$.
+Successivamente consideriamo la situazione in cui le molecole adsorbenti possono formare multistrati sulla superficie.[^1] Definiamo $N_i$ come il numero di siti superficiali che presentano esattamente $i$ adsorbati. Si utilizzano le stesse ipotesi (1-3) di cui sopra. Inoltre, supponiamo che: le costanti di velocità ($k'_a$ e $k'_d$) per l'adsorbimento e la desorbimento nel livello superiore della superficie; (1) determinino la costante di equilibrio $K' = k'_a/k'_d$ per questi livelli superiori e descrivano le interazioni adsorbato-adsorbato. Per descrivere le interazioni adsorbato-adsorbato, definiamo quindi due nuove costanti di velocità $k'_a$ e $k'_d$. La costante di equilibrio per le interazioni adsorbato-adsorbato è $K' = k'_a/k'_d$.
 
 [^1]: Il modello per l'adsorzione multicolline è chiamato isoterma BET dopo Stephen Brunauer, Paul Hugh Emmett ed Edward Teller: "Adsorzione di gas in strati multimolecolari", J. Am. - Chimica. - Soc. 1938, 60(2) pp 309-319. DOI = 10,1021/ja01269a023
 
@@ -924,7 +924,7 @@ $$
 V = \mu v^2 + \lambda v^4,\qquad \lambda > 0\tag{17}
 $$
 
-dove $\mu$ e $\lambda$ sono parametri reali del potenziale di Higgs e $\phi$ è il campo di Higgs. Which condition needs $\mu^2$ to fulfil so that a non-vanishing $v$ exists? Qual è la massa misurata del bosone di misura? (Si possono usare relazioni utili prima per collegare le due immagini, quella della massa e quella della corrente superficiale.)
+dove $\mu$ e $\lambda$ sono parametri reali del potenziale di Higgs e $\phi$ è il campo di Higgs. Quale condizione deve soddisfare $\mu^2$ affinché esista un $v$ non nullo? Qual è la massa misurata del bosone di misura? (Si possono usare relazioni utili in precedenza per collegare le due immagini, quella della massa e quella della corrente superficiale.)
 
 **Fonte:** [Testo (PDF) — p.14](https://drive.google.com/file/d/1xKKsuEJdOfO3yw8ACv5XdQhhEeZe6OMX/view)
 **Topic:** [[Nuclear & Particle Physics]], [[Electromagnetism]]

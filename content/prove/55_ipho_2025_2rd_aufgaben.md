@@ -472,7 +472,7 @@ Code: Code
 Problema 6 Twigli su un viaggio (problema MC)
 (5,0 p. d.)
 Max e Sepp sono gemelli. Il loro 20° compleanno condiviso, Max parte dalla Terra
-on a journey into space at the constant speed $\beta c$, where $c$ is the speed of light
+in un viaggio nello spazio a velocità costante $\beta c$, dove $c$ è la velocità della luce
 e $0 < \beta < 1$. Exactly five years later suo fratello gemello Sepp anche parte e segue Max a
 $v = 0{,}8\,c$.
 Il giorno in cui Sepp si ritrova con suo fratello Max, si rendono conto che i due possono ancora festeggiare
@@ -593,7 +593,7 @@ $I'$
 $U$
 $B'=$?
 $a$
-What is now the magnitude $B'$ of the magnetic flux density of the magnetic field generato dal
+Qual è ora la magnitudo $B'$ della densità di flusso magnetico del campo magnetico generato da
 - attuale al centro del cubo?
 A
 $0$
@@ -612,7 +612,7 @@ Corretta risposta:
 55° IPhO 2025 - 2° Round Exam
 Codice: Codice
 Long problemi
-Work on the following three problems similarly in the boxes provided. A differenza dei
+Affronta i seguenti tre problemi in modo analogo negli spazi forniti. A differenza dei
 problemi di scelta multipla, non sono state indicate le opzioni di risposta. Descrivere la soluzione
 Quindi è facile da seguire, ma non è troppo lungo. Quindi se, per esempio, si utilizza
 La legge della conservazione dell'energia, scrivete brevemente.
@@ -773,14 +773,14 @@ Si deve indagare su questo comportamento mediante un modello semplice. Si assuma
 $$k = \frac{E A}{\ell}.$$
 
 (8.1)
-Qui $E$ denotes the elastic modulus of the steel cable, $A$ its
+Qui $E$ denota il modulo elastico del cavo d'acciaio, $A$ il suo
 area di sezione trasversale e $\ell$ la lunghezza del cavo. La massa del cavo
 è da trascurare rispetto al massa della cabina.
 Supponiamo inoltre che la ruota di guida e il cavo siano
 completamente bloccato dal freno e che l'attrito può altrimenti
 - Non lo so.
 8. (a) Determinazione di un'espressione per la forza di ripristino
-the elevator cabin when it is displaced in the vertical direction by a small distance $x$
+la cabina dell'ascensore quando viene spostata nella direzione verticale di una piccola distanza $x$
 con $|x| \ll \ell$ dalla sua rispettiva posizione restante. (punto 2.0)
 Counterweight
 Cappella
@@ -791,7 +791,7 @@ Fig. 2. Sketch dell'ascensore
 con la sua sospensione.
 La forza di restauro porta ad un'oscillazione verticale della cabina dell'ascensore
 8.b) Date il periodo $T$ di questa oscillazione e esprime il periodo in termini di quantità $E$, $A$, $\ell$
-as well as the total mass $m$ of the elevator cabin with the people inside it. (Punto di riferimento)
+nonché la massa totale $m$ della cabina dell'ascensore con le persone al suo interno. (Punto di riferimento)
 55° IPhO 2025 - 2° Round Exam
 Codice: Codice
 La tabella seguente mostra i periodi di oscillazione $T$ determinati da Sophia e Alexander per
@@ -835,7 +835,7 @@ La riga inferiore della tabella con valori per $T'$ è necessaria solo nell'ulti
 Anche i rapporti di Alexander e Sophie motivano il loro circolo di amici. Ripetono il
 esperimento in un altro giorno con un'ulteriore massa di $500\ \text{kg}$ nella cabina dell'ascensore
 - I due hanno molti amici. I periodi di oscillazione determinati in questo caso sono elencati come $T'$ nella tabella sopra.
-8.d) Usando i dati, approximately determine the mass $m$ of the elevator cabin with Sophia
+8.d) Utilizzando i dati, determina approssimativamente la massa $m$ della cabina dell'ascensore con Sophia
 E Alexander in esso. (7,0 p.s.)
 Il modello considerato è solo un approccio più o meno buono alla realtà.
 8.e) Indicare almeno due aspetti fisici che in realtà probabilmente portano a deviazioni dal modello. (punto 2.0)
@@ -972,7 +972,7 @@ Per questo, considerate una cella, presa in modo semplificato per essere a forma
 Indice di refrazione di $n_1 = 1{,}33$.
 Un fascio laser con una potenza $P = 500\ \text{mW}$ colpisce la cellula perpendicolare, come disegnato accanto. At the interfaces
 Un trasferimento di impulso avviene attraverso la riflessione. La frazione $R$ del
-incident photons reflected at the interface between two
+fotoni incidenti riflessi all'interfaccia tra due
 media with refractive indices $n$ and $n'$ is
 
 $$R = \left(\frac{n - n'}{n + n'}\right)^2.$$
@@ -984,8 +984,8 @@ $n_2$
 $n_1$
 Fig. 3. Un laser beam colpisce
 - La cella.
-Denote by $E$ the energy of a photon in the laser beam and by $p$ its momentum. Con
-Planck's constant $h$, the following hold independently of the medium in which the photon is located
+Si indichi con $E$ l'energia di un fotone nel fascio laser e con $p$ la sua quantità di moto. Con
+Costante di Planck $h$: valgono le seguenti affermazioni indipendentemente dal mezzo in cui si trova il fotone.
 
 $$E = h f \qquad \text{sowie} \qquad p = \frac{h}{\lambda}.$$
 
@@ -996,7 +996,7 @@ con index refractive $n$ può essere scritto come
 $$p = \frac{n E}{c},$$
 
 dove $c$ indica la velocità della luce in vuoto. (punto 2.0)
-9.b) Considerare l'impatto dei fotoni del fascio laser sul muro della cella frontale e determinare un'espressione per il trasferimento di momentum $\Delta p_1$ al muro della cella. (4,0 p.)
+9.b) Considerare l'impatto dei fotoni del fascio laser sul muro della cella frontale e determinare un'espressione per il trasferimento di momento $\Delta p_1$ al muro della cella. (4,0 p.)
 9.c) Derivare un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono sul fronte e sul retro
 cell wall, rispettivamente. (4,0 p.)
 Le due forze conducono entrambi ad un'accelerazione della cellula come un tutto e ad un
@@ -1211,7 +1211,7 @@ Fig. 4. Grafici delle apparenti resistenze $|Z|$ dei tre box a funzione della fr
 $\omega$ della volta applicata AC.
 Potete assumere che tutti i componenti siano ideali e che gli elementi presenti nel
 Le scatole non sono né short-circuited né hanno terminali aperti. Circuiti che differiscono solo da
-Swap the order of the elements in a series connection or the arrangement of the
+Inverti l'ordine degli elementi in una connessione in serie o la disposizione dei
 Gli individui di una connessione parallela possono essere considerati equivalenti e
 Non è necessario considerarlo separatamente.
 10. (a) Fornisci tutti i possibili diagrammi di circuiti distinti per la costruzione dei tre box A, B e

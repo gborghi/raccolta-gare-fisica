@@ -240,7 +240,7 @@ Come illustrato nella figura precedente, supponiamo che C sia il centro del nost
 
 **F** Utilizzare il movimento del guscio per trovare una relazione tra $\mathrm{d}a(t)/\mathrm{d}t$, $a(t)$ e la densità di energia di massa $\rho(t)$. (Nella relazione finale, se si incontra una costante a seconda della condizione iniziale, può essere mantenuta come è.) *(5 punti) *
 
-**G** Based on the model described in Part (F), is the expansion of the universe (a) accelerating or (b) decelerating? Scegli tra le lettere a) o b). *(1 punto) *
+**G** Sulla base del modello descritto nella Parte (F), l'espansione dell'universo è (a) in accelerazione oppure (b) in decelerazione? Scegli tra le lettere a) o b). *(1 punto) *
 
 Per la vostra informazione, nel 1998, è stato scoperto un nuovo tipo di componente energetico del nostro universo. In effetti, modifica la conclusione della parte (G).
 
@@ -358,7 +358,7 @@ In materials with spin-orbit coupling (spin-spin couplings can be ignored), an e
 
 ### Effetti del campo magnetico sui superconduttori (Marchi totali: 20)
 
-Un elettrone è una particella elementare che porta una carica elettrica e un momento magnetico intrinseco legato alla sua momentum angolare spin. A causa delle interazioni di Coulomb, gli elettroni nel vuoto sono repulsivi l'uno all'altro. Tuttavia, in alcuni metalli, la forza netta tra gli elettroni può diventare attraente a causa delle vibrazioni della rete. Quando la temperatura del metallo è sufficientemente bassa, inferiore a una certa temperatura critica $T_c$, gli elettroni con i momenti opposti e le rotazioni opposte possono formare coppie chiamate coppie Cooper. Formando coppie Cooper, ogni elettrone riduce la sua energia di $\Delta$ rispetto ad un elettrone di libera propagazione nel metallo che ha energia $\dfrac{p^2}{2m_e}$, dove $p$ è il momento e $m_e$ è la massa di un elettrone. Le coppie Cooper possono fluire senza resistenza e il metallo diventa un superconduttore.
+Un elettrone è una particella elementare che porta una carica elettrica e un momento magnetico intrinseco legato al suo momento angolare di spin. A causa delle interazioni di Coulomb, gli elettroni nel vuoto si respingono a vicenda. Tuttavia, in alcuni metalli, la forza netta tra gli elettroni può diventare attrattiva a causa delle vibrazioni della rete. Quando la temperatura del metallo è sufficientemente bassa, inferiore a una certa temperatura critica $T_c$, gli elettroni con momenti opposti e rotazioni opposte possono formare coppie chiamate coppie Cooper. Formando coppie Cooper, ogni elettrone riduce la propria energia di $\Delta$ rispetto a un elettrone in propagazione libera nel metallo, che ha energia $\dfrac{p^2}{2m_e}$, dove $p$ è il momento e $m_e$ è la massa di un elettrone. Le coppie Cooper possono fluire senza resistenza e il metallo diventa un superconduttore.
 
 Tuttavia, anche a temperature inferiori a $T_c$, la superconduttività può essere distrutta se il superconduttore è sotto l'influenza di un campo magnetico esterno. In questo problema, si scoprirà come coppie Cooper possono essere distrutte da campi magnetici esterni attraverso due effetti.
 

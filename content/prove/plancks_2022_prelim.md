@@ -65,7 +65,7 @@ State any assumptions you have made to get to your answer.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**The Stellar Engine Solution**
+**La soluzione del motore stellare**
 
 *An emergency meeting has been called, and your team has been summoned to the Omega Threat Level Situation Room.*
 
@@ -504,9 +504,9 @@ The parameter $A$ is typically determined by experiments.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**The Firefly Dance**
+**La Danza delle Lucciole**
 
-> *A team of biologists on the space station are struggling to understand the patterns they see from the fireflies in their lab. It is up to you as physicists to show them biologists up and investigate the synchronization of fireflies.*
+> *Una squadra di biologi sulla stazione spaziale sta faticando a comprendere i pattern che osserva nelle lucciole presenti nel loro laboratorio. Spetta a voi, in qualità di fisici, dimostrare la vostra superiorità rispetto ai biologi e indagare sulla sincronizzazione delle lucciole.*
 
 Le luci di fuoco sono uno degli esempi più spettacolari di sincronizzazione nella natura. I maschi si radunano sugli alberi e si accendono e si spegnevano in unisono di notte per attirare le femmine.
 
@@ -531,7 +531,7 @@ $$
 
 In caso di $\Theta$ è preceduto da $\theta$, ovvero $\Theta - \theta \in (0,\pi)$, la volpe di fuoco accelera ($\dot\theta > \omega$). Il parametro $A$ è chiamato * resistenza alla reazione* della volpe da fuoco, che misura la capacità della volpe da fuoco di modificare la sua frequenza istantanea.
 
-We say that the firefly has been **entrained** by the stimulus if it successfully matches the frequency of the stimulus.
+Diciamo che la lucciola è stata **sincronizzata** dallo stimolo se riesce a eguagliare con successo la frequenza dello stimolo.
 
 **(a) (1 segno)** Definendo due quantità senza dimensioni $\tau$ (tempo senza dimensioni) e $\mu$, costruire un'equazione differenziale *single* per una funzione $\phi$ che descriva la dinamica di sincronizzazione data dal modello di cui sopra.
 

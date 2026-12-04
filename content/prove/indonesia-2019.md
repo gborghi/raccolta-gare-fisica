@@ -123,7 +123,7 @@ A-D-B-C, determine when car B is located exactly in the middle of car D and car 
 Quattro auto A, B, C e D, rispettivamente, sono in moto su autostrada a due vie (Est-
 Occidente) con una velocità costante. Auto A, auto B e auto C stanno guidando verso est,
 mentre la macchina D sta guidando verso ovest. È noto:
-$\cdot$ Car A passes through car B at 10.00.
+$\cdot$ L'auto A supera l'auto B alle 10.00.
 $\cdot$ La vettura A passa attraverso la macchina C alle 11.00.
 $\cdot$ La vettura A è nella stessa posizione della vettura D alle 12.00.
 $\cdot$ La vettura B è nella stessa posizione della vettura D alle 14.00.

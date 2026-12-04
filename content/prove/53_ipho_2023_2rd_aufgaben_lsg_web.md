@@ -365,7 +365,7 @@ supposto che la costante di proporzionalità sia identica per entrambi i resisto
 Per il set (3.1) e (3.2) equal, one obtains
 $$R \Delta T = \frac{U^2}{\kappa} .$$
 (3.3)
-Denote by $R_1$ and $R_2$ the sought resistors and by $I_1$ and $I_2$ the currents
+Si indichino con $R_1$ e $R_2$ le resistenze cercate, e con $I_1$ e $I_2$ le correnti.
 Flowing attraverso i resistori. Poiché le resistori sono collegate in parallelo, per la
 totale corrente $I$ in circuito che esso detiene
 $$I = I_1 + I_2 = \frac{U}{R_1} + \frac{U}{R_2} = U \left( \frac{1}{R_1} + \frac{1}{R_2} \right) .$$
@@ -392,7 +392,7 @@ One è anche portato alla stessa risposta opzione se la temperatura ambiente non
 Le temperature in $^\circ\text{C}$ sono sostituite con (3.6). In risposta all'opzione D, il
 Il lato sinistro di (3.3) è circa uguale per entrambi i resistori, ma la resistenza totale della connessione parallela
 non corrisponde ai valori indicati.
-$^a$Alternatively and without approximation, the Stefan-Boltzmann law can also be applied, which then, in place of (3.2),
+$^a$In alternativa e senza approssimazione, si può applicare anche la legge di Stefan-Boltzmann, la quale, allora, al posto di (3.2),
 leads to the expression $P_\text{th} = \kappa' (T^4 - T_0^4)$. Invece delle differenze di temperatura, le differenze di temperatura
 di cui sono utilizzate le quatri potenze delle temperature (in Kelvin) sono quindi utilizzate in (3.6), e uno ottiene $R_1 \approx 46\ \Omega$ e $R_2 \approx 10\ \Omega$.
 La risposta rimane così.
@@ -406,7 +406,7 @@ Boltzmann)
 1.0
 Usando le regole per correnti e voltaggi in connessioni parallele (3.4)
 0.5
-Setting the powers equal and stating expressions for the resistors (3.6)
+Uguagliando le potenze e scrivendo le espressioni per le resistenze (3.6)
 1.0
 Stating the correct solution
 2.0
@@ -517,7 +517,7 @@ Stating the correct solution
 Problema 4 Pendole doppio spruzzatura (problema MC)
 (cfr.
 (idea: gruppo problematico della fisica olimpica - Thomas Hellerl)
-In both spring pendulums shown in the figure, a body of mass $m$
+In entrambi i pendoli a molla mostrati nella figura, un corpo di massa $m$
 Oscilla senza attrito. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke, tuttavia, sono diverse. Pertanto, dopo uno spostamento, i corpi oscillano con frequenze diverse.
 $f_1$ e $f_2$.
 $m$
@@ -552,7 +552,7 @@ $x$
 $\vec{F}_1$
 $\vec{F}_2$
 In condizioni di equilibrio, ciascuna molla esercita una trazione con la forza $F_0$. A seguito di uno spostamento di $x$ rispetto alla posizione di equilibrio, la molla di sinistra esercita una forza di intensità $F_1 = F_0 + D_1 x$ e la molla di destra una forza di intensità
-$F_2 = F_0 - D_2 x$ on $m$. We obtain for the total force acting on the oscillating mass $m$.
+$F_2 = F_0 - D_2 x$ su $m$. Si ottiene, per la forza totale che agisce sulla massa oscillante, $m$.
 $$F(x) = -F_1 + F_2 = -(F_0 + D_1 x) + (F_0 - D_2 x) = -(D_1 + D_2) x$$
 (4.3)
 53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
@@ -569,7 +569,7 @@ Risposta corretta: B
 Classificazione - Pendolo doppio di molla (problema MC)
 Punti
 4
-Stating the relation between spring constant, frequency and mass
+Enunciare la relazione tra costante elastica, frequenza e massa
 1.0
 Riconoscendo che le costanti di primavera
 1.0
@@ -1659,7 +1659,7 @@ $v$ / km $\text{s}^{-1}$
 1,0
 $h$ / km
 $p_\text{atm}$ / $10^5$ Pa
-Fig. 6. Velocity $v$ of the rocket (left) as well as air pressure $p_\text{atm}$ of the atmosphere (right) as a
+Fig. 6. Velocità $v$ del razzo (a sinistra), nonché pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) come a
 funzione dell'altitudine $h$ sopra il suolo.
 9.b) Usando i dati dei grafici, stimare l'altitudine sopra il terreno a cui il
 La forza di attrito sul razzo è massima. (6,0 p.p.)
@@ -1702,8 +1702,8 @@ Molcole di aria colpiscono il razzo. Qui $A = \pi d^2/4$ indica l'area cross-sec
 is
 $$F = \frac{\Delta p}{\Delta t} = \frac{\Delta n\, \Delta p_\text{Molekül}}{\Delta t} = \frac{\pi}{4} d^2 v^2 \rho_\text{atm} (1 - \cos \alpha) .$$
 (9.3)
-Il cambiamento di momentum per unità di tempo corrisponde, secondo la seconda legge di Newton, esattamente alla
-sought friction force $F$ on the rocket. Con i dati $d = 3{,}7$ m, $\alpha = 90^\circ$,
+La variazione di quantità di moto per unità di tempo corrisponde, secondo la seconda legge di Newton, esattamente alla
+forza di attrito ricercata $F$ sul razzo. Con i dati $d = 3{,}7$ m, $\alpha = 90^\circ$,
 $v = 2{,}0\ \text{km s}^{-1}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg m}^{-3}$, il valore della forza di frattura viene fuori a
 $$F \approx 4{,}3 \cdot 10^4\ \text{N} .$$
 (9.4)
@@ -1721,7 +1721,7 @@ Per determinare quando la forza di attrito sul razzo diventa massima,
 $v^2 \cdot p_\text{atm}$ come funzione dell'altitudine $h$. Con l'aiuto dei dati del grafico, questo può essere fatto, per esempio. graficamente,
 Come mostrato al fianco.
 Dal grafico, dall'altitudine
-at which the maximum friction force acts on
+al quale agisce la forza di attrito massima su
 il razzo viene fuori a circa
 $$h_\text{Max Q} \approx (15 \pm 1)\ \text{km} .$$
 (9.5)
@@ -1745,7 +1745,7 @@ Fig. 7. Prodotto $v^2 \cdot p_\text{atm}$ at rocket launch as a
 funzione dell'altitudine $h$ sopra il suolo.
 In alternativa, l'altitudine può anche essere stimata con la seguente considerazione: la velocità $v$ è, con l'eccezione del primo circa 7 km, a una buona approssimativa proporzionale alla
 Altezza $h$. Così la forza di frattura è approssimativamente proporzionale a $h^2 e^{-h/h_\text{scale}}$ con un
-scale height $h_\text{scale}$ of 8.4 km determinable from the pressure graph. Setting the derivative of this function to zero, l'altitudine per il massimo carico dovuto alla forza di attrito può essere stimata
+L'altezza di scala $h_\text{scale}$ di 8,4 km è determinabile dal grafico della pressione. Ponendo a zero la derivata di questa funzione, si può stimare l'altitudine per il carico massimo dovuto alla forza di attrito.
 per essere due volte più alto della scala, cioè circa 16 chilometri.
 9.c)
 Calcoli e spiegazioni
@@ -1759,7 +1759,7 @@ L'atmosfera terrestre è molto sottile rispetto al diametro della Terra (cfr. Qu
 la grafica per la pressione atmosferica nella dichiarazione del problema). Pertanto, per un
 low Earth orbit, il raggio orbitale può essere presunto essere di circa $R_E = 6{,}37 \cdot 10^6$ m. By
 53° IPhO 2023 - 2° Round Exam - Sample Solution - 07.12.2022
-rearranging (9.6), the velocity $v_1$ required for the circular orbit can thus be
+riarrangiamento (9.6), la velocità $v_1$ richiesta per l'orbita circolare può quindi essere
 determinato ad essere
 $$v_1 = \sqrt{\frac{G m_E}{R_E}} = 7{,}91\ \text{km s}^{-1} .$$
 (9.7)
@@ -1973,7 +1973,7 @@ Con un barometro di Goethe, si possono misurare i cambiamenti di pressione dell'
 chiuso in cima, che è pieno di aria nella parte superiore e di acqua nella parte inferiore. Questo
 la parte inferiore è collegata all'atmosfera attraverso un tubo riser verticale aperto in cima.
 La pressione dell'aria esterna, il livello dell'acqua nello sput del
-Barometro di cassa o di rissi. At constant ambient temperature, the air pressure change $\Delta p$ is the sole cause
+Barometro di cassa o di rissi. A temperatura ambiente costante, la variazione di pressione dell'aria $\Delta p$ è l'unica causa
 di un cambiamento del livello di acqua $\Delta h$ nel tubo riser.
 Considerate un semplice barometro Goethe, come mostrato nello schizzo. Le aree cross-sectionali del
 riser tube and of the vessel are $A = 0{,}30\ \text{cm}^2$ and $A_i = 20\ \text{cm}^2$, respectively. Al di sotto della pressione dell'aria
@@ -2037,7 +2037,7 @@ $$\Delta p \approx 4{,}0\ \text{hPa} .$$
 Calcoli e spiegazioni
 In espressione approssimativa (10.7), il quotiente $\frac{A}{V_i}$ è l'unico vessel rimanente
 parametri che influenzano la relazione tra pressione e altezza di cambiamento. Per un
-version of the Goethe barometer scaled down by a factor 2, $A$ is only $\frac{1}{4}$ of the
+versione del barometro di Goethe ridotta di un fattore 2, $A$ è solo $\frac{1}{4}$ del
 il valore originale e $V_i$ solo $\frac{1}{8}$. Quindi il quotiente $\frac{A}{V_i}$ è quindi due volte più grande.
 Così, per il cambiamento di altezza $\Delta h_\text{skal}$ nel barometro di Goethe a scala, con l'aiuto di
 di (10.7), one obtains

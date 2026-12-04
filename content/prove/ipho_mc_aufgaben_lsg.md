@@ -720,7 +720,7 @@ What is the oscillation frequency (natural frequency) of the system shown below,
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Problema 16  Double spring pendulum**
+**Problema 16 Pendolo a molla doppia**
 
 In ciascuno dei due pendoli a molla mostrati, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Di conseguenza, dopo essere stati spostati, i corpi oscillano con frequenze diverse, $f_1$ e $f_2$.
 
@@ -1622,7 +1622,7 @@ Quali sono i valori approssimati dei due resistori?
 
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p49_f3.png]]
-*Infrared image of the resistors*
+*Immagine a infrarossi delle resistenze*
 <!--fig:end-->
 
 
@@ -2053,7 +2053,7 @@ What is the focal length of the lens? (Positive focal lengths denote converging 
 
 **Problem 44 – Two Images**
 
-Una foto di una bottiglia da bere situata a una distanza di circa $35\,\text{cm}$ dalla fotocamera è stata scattata con una fotocamera smartphone. In the photo, the background about $5{,}8\,\text{m}$ away appears blurred. Se un obiettivo è ora posizionato direttamente davanti alla fotocamera, il fondo appare nitido attraverso il obiettivo nella foto.
+È stata scattata con una fotocamera di smartphone una foto di una bottiglia da bere posta a una distanza di circa $35\,\text{cm}$ dalla fotocamera. Nella foto, lo sfondo, distante circa $5{,}8\,\text{m}$, appare sfocato. Se ora un obiettivo è posizionato direttamente davanti alla fotocamera, nella foto lo sfondo appare nitido attraverso l'obiettivo.
 
 Qual è la lunghezza focale della lente? (Lenti di convergenza e di divergenza)
 
@@ -2064,7 +2064,7 @@ Qual è la lunghezza focale della lente? (Lenti di convergenza e di divergenza)
 
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p62_f4.png]]
-*Photo without lens, bottle sharp*
+*Foto senza obiettivo, bottiglia nitida*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/IPhO_MC_Aufgaben_Lsg/IPhO_MC_Aufgaben_Lsg_p62_f5.png]]

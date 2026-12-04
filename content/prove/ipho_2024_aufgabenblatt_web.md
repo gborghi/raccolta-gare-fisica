@@ -242,7 +242,7 @@ due rotori di contro-rotante dell'aeromobile hanno un diametro di 1,2 m e il
 Il peso totale dell'elicottero è di circa 1,8 kg.
 Durante lo sviluppo di Ingenuity on Earth, le condizioni nell'atmosfera marziana dovevano essere prese in considerazione. Su Terra, la cui atmosfera vicino al suolo ha una densità di
 1.2 kg $m-3$, the helicopter took off at 500 rotor revolutions per minute. La densità
-of the Martian atmosphere near the ground, by contrast, is only about 0.020 kg $m-3$. Marte ha
+dell'atmosfera marziana vicino al suolo, invece, è solo di circa 0,020 kg $m-3$. Marte ha
 un diametro di circa 6,8 $\cdot$ 103 km e una massa di circa 6,4 $\cdot$ 1023 kg
 Usando i dati forniti, si determina l'accelerazione gravitazionale su Marte. Estimati
 Quante rivoluzioni al minuto devono essere i rotori di Ingenuity su Marte al minimo per il decollo dell'elicottero.

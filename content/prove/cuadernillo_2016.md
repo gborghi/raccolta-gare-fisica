@@ -30165,7 +30165,7 @@ L'applicazione di un'ulteriore forza separa la massa della sua posizione da
 Il sistema di controllo è stato stabilito in modo che il sistema di controllo sia in equilibrio e si verifichi un nuovo allungamento. Se poi si rilascia la massa,
 si presenta una forza recupero elastica che fa iniziare a oscillare la massa con
 Il movimento armonico semplice, il periodo T delle oscillazioni è una funzione della massa 
-il valore di m e della costante elastica di spring k e il suo valore può essere calcolato mediante 
+il valore di m e della costante elastica di spring k e il suo valore può essere calcolato mediante
 l'equazione che collega il periodo T a m e K, e che non dipende dalla larghezza A di 
 le oscillazioni. Questa equazione è:
 𝑇= 2𝜋 𝑚

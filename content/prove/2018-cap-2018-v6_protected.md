@@ -360,7 +360,7 @@ Due aste di lunghezza $l_1$ e $l_2$ sono tenute tra due pareti rigide distanti $
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f5.png]]
-*Two rods between rigid walls*
+*Due aste tra pareti rigide*
 <!--fig:end-->
 
 

@@ -258,7 +258,7 @@ b. Se $K_b$ e $K_s$ sono entrambi molto più piccoli di uno, in quale voce (s) $
 
 Per correggere l'errore causato dal magnetismo indotto della nave può essere utilizzata una coppia di sfere di ferro posizionate nello stesso piano orizzontale della bussola ma a una distanza $d$.
 
-Just like the ship, the iron balls will become magnetic because of the Earth's field $B_e$. Come sfere, le palle agiranno singolarmente come dipoli. Un dipolo può essere pensato come il campo prodotto da due monopoli magnetici di forza $\pm m$ a due punti diversi.
+Proprio come la nave, le sfere di ferro diventeranno magnetiche a causa del campo terrestre $B_e$. Come sfere, le palle agiranno singolarmente come dipoli. Un dipolo può essere concepito come il campo prodotto da due monopoli magnetici di forza $\pm m$ in due punti diversi.
 
 Il campo magnetico di un solo polo è
 
@@ -418,7 +418,7 @@ Potresti lavorare al più basso ordine non triviale negli angoli attraverso i qu
 
 d. Una fila di dominosi che si rovescia può essere considerata avere una velocità di propagazione della lunghezza $l+t$ divisa per il tempo tra collisioni successive. Quando il primo domino riceve una spinta minima abbastanza grande da rovesciare e avviare una reazione in catena di rovesciamento, la velocità aumenta con ogni domino, ma si avvicina a una velocità asimptotica $v$.
 
-Supponiamo che ci sia una fila di domino su un altro pianeta. Questi dominosi hanno la stessa densità dei dominosi precedentemente considerati, ma sono due volte più alti, larghi e spessi e collocati con un spazio di $2l$ tra di loro. If this row of dominoes topples with the same asymptotic speed $v$ previously found, what is the local gravitational acceleration on this planet?
+Supponiamo che su un altro pianeta ci sia una fila di domino. Questi domino hanno la stessa densità dei domino considerati in precedenza, ma sono due volte più alti, larghi e spessi, e sono disposti con uno spazio di $2l$ tra loro. Se questa fila di domino crolla con la stessa velocità asintotica $v$ trovata in precedenza, qual è l'accelerazione di gravità locale su questo pianeta?
 
 <!--fig:start-->
 ![[_attachments/2017-USAPhO-exam-2/2017-USAPhO-exam-2_p8_f4.png]]

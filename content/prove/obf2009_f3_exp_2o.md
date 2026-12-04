@@ -153,7 +153,7 @@ Messa il ghiaccio nel bicchiere e aggiungi un po' d'acqua. Quando il ghiaccio in
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_exp_2o/OBF2009_F3_exp_2o_p4_f5.png]]
-*Ruler scale for thermoscope calibration*
+*Scala del righello per la calibrazione del termoscopio*
 <!--fig:end-->
 
 **Topic:** [[Thermodynamics]], [[Kinetic Theory]]

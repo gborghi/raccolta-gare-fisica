@@ -49,7 +49,7 @@ Usando la foto, determinare il diametro della lente della fotocamera.
 
 <!--fig:start-->
 ![[_attachments/47_IPhO_2016_1Rd_Handzettel_web/47_IPhO_2016_1Rd_Handzettel_web_p2_f1.png]]
-Foto di un ruler con bokeh
+Foto di un righello con bokeh
 <!--fig:end-->
 
 **Topic:** [[Geometric Optics]]
@@ -501,7 +501,7 @@ $\dots$ around the wide world
 L'International Physics Olympiad  IPhO for short  è una competizione per giovani appassionati di fisica da tutto il mondo, che una volta all'anno misurano le loro abilità e competono per medaglie. Stati di tutto il mondo partecipano - ormai quasi 90. Il concorso consiste di due esami di cinque ore, uno teorico e uno sperimentale. C'è un ampio programma di supporto - e naturalmente molte opportunità di contatti con persone da tutto il mondo.
 Il 47° IPhO si svolgerà a luglio 2016 a Zurigo, in Svizzera.
 $\dots$ e in Germania
-Ogni paese partecipante invia fino a cinque olimpici all'IPhO, che competono individualmente. Il team tedesco è composto dal best from the selection competition sostenuto dal Ministero federale dell'istruzione e della ricerca e dalla Conferenza permanente dei ministri dell'istruzione. Questa competizione è composta da quattro round, su cui ulteriori informazioni possono essere trovate sul back of the problem leaflet.
+Ogni paese partecipante invia fino a cinque olimpionici all'IPhO, i quali competono individualmente. La squadra tedesca è composta dai migliori selezionati tramite la competizione di selezione sostenuta dal Ministero federale dell'istruzione e della ricerca e dalla Conferenza permanente dei ministri dell'istruzione. Questa competizione è composta da quattro round; ulteriori informazioni al riguardo possono essere trovate sul retro del foglietto dei problemi.
 In aggiunta alla partecipazione alla competizione internazionale, molti premi attraenti sono stati ottenuti. I problemi stampati su questo foglio per il primo round sono risolti come compiti. Solo lavoro individuale è consentito.
 Il termine di presentazione per le soluzioni lavorate del primo round ai docenti è il 07.09.2015. In singoli casi, altri appuntamenti possono essere concordati tra i partecipanti e i loro insegnanti. Tuttavia, entro il 22 settembre, il lavoro deve essere corretto e trasmesso ai coordinatori regionali. Per qualificarsi al secondo round, sono necessari 30 punti su 40 possibili.
 I partecipanti che nell'anno scolastico 2015/2016 non hanno ancora raggiunto il livello second-to-last possono guadagnare un bonus point con il problema junior.
@@ -539,7 +539,7 @@ L'IPhO è uno dei sei concorsi scientifici nazionali organizzati dall'IPN  the S
 Oltre alle competizioni di selezione per le Olimpiadi internazionali in Biologia (IBO), Chimica (IChO), e Fisica (IPhO), queste includono l'International Junior Science Olympiad (IJSO), l'European Science Olympiad (EUSO), nonché la Federal Environmental Competition (BUW). Insieme si rivolge agli studenti dall'inizio dell'istruzione secondaria fino alla fine degli anni scolastici e, con la loro stretta rete, offre la possibilità di supporto duraturo alle capacità e agli interessi scientifici.
 Ulteriori informazioni sulle Olimpiadi di Scienza sono disponibili su www.scienceolympiaden.de.
 1° round
-Quando? Registrazione dall'aprile 2015. Submission of the solution to the subject teacher by 07.09. Receipt of the assessment and the work by the responsible regional coordinators by 22.09.
+Quando? Iscrizione a partire da aprile 2015. Invio della soluzione all'insegnante della materia entro il 07.09. Ricezione della valutazione e del lavoro da parte dei coordinatori regionali responsabili entro il 22.09.
 - Chi?
 Tutti coloro che nell'anno scolastico 2015/2016 frequentano una scuola tedesca di istruzione generale e sono nati dopo il 30.06.1996
 

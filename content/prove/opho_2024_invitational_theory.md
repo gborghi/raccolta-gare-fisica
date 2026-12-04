@@ -278,7 +278,7 @@ Supponiamo che si verifichino alcune fluttuazioni di densità, che portano quest
 
 **(e)** Trova la velocità angolare $\omega$ della nuvola, supponendo che la nuvola ruota uniformemente. Prendete il momento angolare totale della nuvola a $\sqrt{\langle L^2 \rangle}\,\hat{z}$, che avete trovato nella parte (b).
 
-**(f)** What is the new temperature of the cloud, $T'$?
+**(f)** Qual è la nuova temperatura della nube, $T'$?
 
 ### 3.3
 
@@ -290,7 +290,7 @@ Per le ultime due parti, supponiamo che il potenziale gravitazionale sia quadrat
 
 **(h)** Supponiamo che tutto il materiale rimanente, alcune particelle $N$ a temperatura $T'$, iniziino a fissarsi in un gas. Qual è il valore atteso per $r^2$, la distanza tra queste particelle e l'asse di rotazione, una volta raggiunti i loro stati più stabili?
 
-**(i)** What is the approximate variance in the orbital inclination for this leftover material — that eventually begins to form asteroids and planets? (a prima ordine in $\omega^2$)
+**(i)** Qual è la varianza approssimativa dell'inclinazione orbitale di questo materiale residuo — che alla fine inizia a formare asteroidi e pianeti? (a prima ordine in $\omega^2$)
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RJ_qIR9t_tKq42wNvZXZNUiF7sloXszn/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]

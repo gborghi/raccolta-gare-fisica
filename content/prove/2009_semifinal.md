@@ -225,7 +225,7 @@ Una pistola a patate spara una patata orizzontalmente in un cilindro mezzo apert
 
 I parametri $P_0$, $P_{\text{atm}}$, $V_0$ e $A$ sono fissi, ma la lunghezza complessiva $L$ del barile può essere variabile.
 
-**(a)** What is the maximum kinetic energy $E_{\text{max}}$ with which the potato can exit the barrel? Esprimere la risposta in termini di $P_0$, $P_{\text{atm}}$ e $V_0$.
+**(a)** Qual è l'energia cinetica massima $E_{\text{max}}$ con cui la patata può uscire dalla canna? Esprimere la risposta in termini di $P_0$, $P_{\text{atm}}$ e $V_0$.
 
 **(b)** Qual è la lunghezza $L$ in questo caso? Esprimere la risposta in termini di $P_0$, $P_{\text{atm}}$, $V_0$ e $A$.
 

@@ -307,7 +307,7 @@ For the cylinder-step system, which of the following quantities are not conserve
 7. Un cilindro ha un raggio $R$ e un peso $G$. Rolle senza scivolare verso il gradino come mostrato di seguito.
 Per il sistema di scalinata a cilindro, quali delle seguenti quantità non vengono conservate durante la collisione?
 - **A.** Momento lineare
-- **B.** Momentum angolare
+- **B.** Momento angolare
 - **C.** Energia
 - **D.** Tutti i precedenti sono conservati.
 - **E.** Non sono conservate almeno due di queste caratteristiche.

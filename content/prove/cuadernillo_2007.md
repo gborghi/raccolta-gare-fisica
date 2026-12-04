@@ -12946,7 +12946,7 @@ j) ¿Cuánto se comprime el resorte?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ruota di morte (loop e spring)**
+**Ruota della morte (loop e spring)**
 
 111. - Buona erba, Tucumán. Blu. 
 Il circo che è arrivato in città offre uno spettacolo di motociclisti molto interessante. Questo .

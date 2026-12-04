@@ -6782,7 +6782,7 @@ PT31. - Il primo Capraro Institute.
 San Carlo di Bariloche. 
  
 Il coyote ha appena installato il suo temuto trappola per schiacciare le piste. Questa.
-Consiste in una grande roccia spinta orizzontalmente attraverso una sorgente dal
+Consiste in una grande roccia spinta orizzontalmente attraverso una molla dal
 alto di una scogliera alta 5 m, come mostrato nella figura. Il bipèdo si avvicina al
 Il percorso, che passa a 12 m dal recico, a 180 km/h come indicato dal radar di marca ACME. 
 Sotto la rigore dell'aria e utilizzando g = 10 m/s2 

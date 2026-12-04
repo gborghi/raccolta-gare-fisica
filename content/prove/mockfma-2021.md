@@ -1022,8 +1022,8 @@ A
 21. Su una tavola orizzontale senza attrito si trova una barra uniforme di lunghezza $l = 1\ \text{m}$ e massa $m$. Un leggero, elastico
 un filo di lunghezza rilassata $l_0 = l/\sqrt{3}$ ha le sue estremità attaccate alle estremità dell'asta. Una piccola perla di
 la massa $M = m/2$ è incastrata nel filo e fissata al suo punto medio (la perla non è bloccata al cavo).
-Il filo viene tirato dal suo punto medio lontano dalla canna fino a che ciascuna delle sue due porzioni ha la stessa
-lunghezza come la canna, come mostrato di seguito. Trova la distanza percorsa dalla perla mentre si accelera, dopo
+Il filo viene tirato dal suo punto medio lontano dall'asta fino a che ciascuna delle sue due porzioni ha la stessa
+lunghezza come l'asta, come mostrato di seguito. Trova la distanza percorsa dalla perla mentre si accelera, dopo
 il sistema viene rilasciato.
 $m$
 $M$
@@ -1037,7 +1037,7 @@ Vista panoramica del sistema poco prima del rilascio.
 - **D.** 0.577 m
 - **E.** 0.244 m
 Le seguenti informazioni sono pertinenti per i problemi 22 e 23.
-Un'agglomeratrice viene inserita in un foro semisferico di raggio $R$ con la superficie interna con un coefficiente di attrito $\mu$. Il cocco è costituito da una grande massa sferica $M$ collegata a una canna uniforme
+Un'agglomeratrice viene inserita in un foro semisferico di raggio $R$ con la superficie interna con un coefficiente di attrito $\mu$. Il cocco è costituito da una grande massa sferica $M$ collegata a un'asta uniforme
 di massa $m$ e lunghezza $2R$. Il lolipop fa un angolo $\theta$ rispetto all'orizzontale e al foro
 Come mostrato sulla foto e il buco è fissato.
 $\theta$

@@ -358,8 +358,8 @@ In ogni parte di questo problema, l'ultima sottoparte ti chiede di verificare ch
 
 a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. L'asta si muove nella direzione del suo asse a velocità $v$.
 
-   i. Qual è la potenza per unità di lunghezza $P$ fornita alla canna?
-   ii. Qual è il campo magnetico $B$ sulla superficie della canna? Disegna la direzione su un diagramma.
+   i. Qual è la potenza per unità di lunghezza $P$ fornita all'asta?
+   ii. Qual è il campo magnetico $B$ sulla superficie dell'asta? Disegna la direzione su un diagramma.
 iii. Calcolare il vettore di Poynting, disegnare la sua direzione su un diagramma e verificare che sia conforme al tasso di trasferimento di energia.
 
 b. Un condensatore di piastra parallela è costituito da due dischi di raggio $R$ separati da una distanza $d \ll R$. Il condensatore porta carica $Q$ e viene caricato da una corrente costante $I$.

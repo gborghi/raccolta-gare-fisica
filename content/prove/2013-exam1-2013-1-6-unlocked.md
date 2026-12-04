@@ -636,7 +636,7 @@ of water. At equilibrium, what portion of the rod is above water?
 <div class="qlang-split" data-lang="it"></div>
 
 15. Un'asta uniforme è parzialmente immersa in acqua con un'estremità sospesa, come mostrato nella figura. La densità dell'asta è di 5/9 che
-di acqua. In equilibrio, quale parte della canna è sopra l'acqua?
+di acqua. In equilibrio, quale parte dell'asta è sopra l'acqua?
 
 - **A.** 0.25
 - **B.** 0.33
@@ -731,17 +731,17 @@ is still stationary but at an angle to the vertical.)
 <div class="qlang-split" data-lang="it"></div>
 
 17. Due piccole masse uguali sono attaccate da un'asta leggera. Questo oggetto orbita intorno a un pianeta; la lunghezza dell'asta è
-inferiore al raggio orbitale, ma non trascurabile. La canna ruota intorno al suo asse in modo tale che rimanga
+inferiore al raggio orbitale, ma non trascurabile. L'asta ruota intorno al suo asse in modo tale che rimanga
 Verticale rispetto al pianeta.
-• C'è una forza nella canna? Se sì, è tensione o compressione?
+• C'è una forza nell'asta? Se sì, è tensione o compressione?
 • L'equilibrio è stabile, instabile o neutrale rispetto a una piccola perturbazione nell'angolo del
-- La canna? (Supponiamo che questa perturbazione mantenga il tasso di rotazione, in modo che nel quadro di rotazione co-
+- L'asta? (Supponiamo che questa perturbazione mantenga il tasso di rotazione, in modo che nel quadro di rotazione co-
 è ancora fermo ma in angolo verso la verticale.)
-- **A.** Non c'è forza nella canna; l'equilibrio è neutrale.
-- **B.** La canna è in tensione; l'equilibrio è stabile.
-- **C.** La canna è in compressione; l'equilibrio è stabile.
-- **D.** La canna è in tensione; l'equilibrio è instabile.
-- **E.** La canna è in compressione; l'equilibrio è instabile.
+- **A.** Non c'è forza nell'asta; l'equilibrio è neutrale.
+- **B.** L'asta è in tensione; l'equilibrio è stabile.
+- **C.** L'asta è in compressione; l'equilibrio è stabile.
+- **D.** L'asta è in tensione; l'equilibrio è instabile.
+- **E.** L'asta è in compressione; l'equilibrio è instabile.
 
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p6_f2.png]]

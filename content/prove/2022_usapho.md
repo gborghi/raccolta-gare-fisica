@@ -45,7 +45,7 @@ More precisely, consider a horizontal rod. Imagine making a cut somewhere in the
 
 Quando si tiene una matita orizzontale dalla punta, si devono esercitare due tipi di forze: una forza al rialzo per sostenere il peso della matita e una coppia di forze opposte che torsionano la matita per mantenerla in piattaforma. Questo secondo tipo di forza è chiamato il momento di flessione ****.
 
-Prendiamo più precisamente una canna orizzontale. Immaginate di fare un taglio da qualche parte nel mezzo della canna, e pensate al momento di piegatura a quel punto come la coppia che la metà sinistra della canna esercita sulla metà destra (o equivalentemente, la coppia che la metà destra esercita sulla metà sinistra), misurata intorno al punto di taglio.
+Prendiamo più precisamente un'asta orizzontale. Immaginate di fare un taglio da qualche parte nel mezzo dell'asta, e pensate al momento di piegatura a quel punto come la coppia che la metà sinistra dell'asta esercita sulla metà destra (o equivalentemente, la coppia che la metà destra esercita sulla metà sinistra), misurata intorno al punto di taglio.
 
 **(a)** Si consideri un'asta di lunghezza $\ell$ e massa uniforme per unità di lunghezza $\lambda$, tenuta orizzontale. Qual è la grandezza del momento di piega $M$ che si deve esercitare alla fine dell'asta per tenerla orizzontale (cioè il momento di piega alla fine sostenuta)?
 

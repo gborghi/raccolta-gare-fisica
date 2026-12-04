@@ -64,7 +64,7 @@ ha una molla con un'estremità fissa sul muro (K= 50 N/m). Calcolo:
 a) La velocità del primo corpo prima dello scontro 
 b) La velocità dopo l'urto 
 c) Dopo l'impatto, l'insieme di entrambi i corpi si alza o non dal pavimento? 
-d) Qual è la massima compressione della sorgente ? 
+d) Qual è la massima compressione della molla ? 
 e) Se una volta compresso il spruzzatore, resta a riposo 
  
  
@@ -972,7 +972,7 @@ colpisce con una molla di costante elastica 15 N/m.
 La molla subisce una contrazione massima di 2 m. Se il coefficiente di attrito dinamico tra 
 il blocco e piano è 0,2, calcolare: 
 a) Qual è il modulo di velocità del blocco all'istante dello scontro? 
-b) Dopo aver colpito la sorgente, il blocco si sposta sul piano. Che distanza percorre?
+b) Dopo aver colpito la molla, il blocco si sposta sul piano. Che distanza percorre?
 lo stesso fino a quando si ferma? 
 c) Supponendo che il piano abbia una lunghezza di soli 2,10 m misurata dal bordo della molla 
 se il blocco si ferma sul piano o se cade, e in questo caso a che punto

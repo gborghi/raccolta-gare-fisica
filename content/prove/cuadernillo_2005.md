@@ -4692,7 +4692,7 @@ lunghezza.
  
 Calcola la costante elastica della primavera così che possa arrivare al punto C e poter girare. 
  
-d) Se in J fosse inserita un'altra sorgente con una costante elastica uguale a quella precedente, calcola la
+d) Se in J fosse inserita un'altra molla con una costante elastica uguale a quella precedente, calcola la
 compressione massima della nuova stagione.
 
 

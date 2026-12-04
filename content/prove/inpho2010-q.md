@@ -273,7 +273,7 @@ $K' - K =$
 
 <div class="qlang-split" data-lang="it"></div>
 
-(Parte A, Q4) Considera un'isolazione elettrica uniforme e magneticamente impenetrabile con una lunghezza $l$, un raggio $R$ (con $l \gg R$) e un momento di inerzia $I$ intorno all'asse orizzontale (vedi figura 1). 3). Una corda senza massa viene arrotolata intorno alla superficie della conchiglia e una massa appesa verticalmente $m$ è attaccata alla sua fine libera e rilasciata dal riposo al tempo $t = 0$.
+(Parte A, Q4) Considera un'isolazione elettrica uniforme e magneticamente impenetrabile con una lunghezza $l$, un raggio $R$ (con $l \gg R$) e un momento di inerzia $I$ intorno all'asse orizzontale (vedi figura 1). 3). Una corda senza massa viene arrotolata intorno alla superficie del guscio e una massa appesa verticalmente $m$ è attaccata alla sua fine libera e rilasciata dal riposo al tempo $t = 0$.
 
 [ 1 + 1 + 1 + 2 + 2 + 1 + 2 + 1.5 + 2 + 1.5 = 15 ]
 

@@ -763,7 +763,7 @@ $$f = \left(1 + \frac{v}{c}\right) f_0$$
 
 b) Se la Terra invia un segnale radio di 2 GHz a un satellite in movimento, che poi riflette il segnale di nuovo sulla Terra a una frequenza superiore a 3,8 kHz, a che velocità si muove il satellite nella direzione della propagazione delle onde radio? (3 punti)
 
-2. Un modello semplice di un atomo consiste di elettroni che orbitano intorno a un nucleo carico positivo. La meccanica quantistica prevede che questo arredo si traduca in una struttura di conchiglia per gli elettroni in orbita, dove questi elettroni possono occupare solo livelli di energia discreti. Gli spazi e le posizioni di questi livelli sono specifici per ogni elemento.
+2. Un modello semplice di un atomo consiste di elettroni che orbitano intorno a un nucleo carico positivo. La meccanica quantistica prevede che questo arredo si traduca in una struttura di guscio per gli elettroni in orbita, dove questi elettroni possono occupare solo livelli di energia discreti. Gli spazi e le posizioni di questi livelli sono specifici per ogni elemento.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q13_f2.png]]
 

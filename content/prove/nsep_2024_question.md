@@ -3605,7 +3605,7 @@ Una barra uniforme OA di lunghezza $L$ è liberamente rotata ad una estremità O
 <!--fig:end-->
 
 - (a) L'asta può eseguire piccole oscillazioni angolari con periodo di tempo $T = 2\pi\sqrt{\dfrac{L}{2g}}$
-- b) La canna viene portata in posizione orizzontale e poi rilasciata dal riposo. La velocità angolare della canna nel momento in cui è verticale è $\omega = \sqrt{\dfrac{3g}{L}}$
+- b) L'asta viene portata in posizione orizzontale e poi rilasciata dal riposo. La velocità angolare dell'asta nel momento in cui è verticale è $\omega = \sqrt{\dfrac{3g}{L}}$
 - (c) Quando l'asta oscillante si trova in posizione verticale, si rompe al punto medio C senza generare alcuna forza impulsiva, l'angolo più grande da verticale raggiunto dalla parte superiore OC dell'asta è 60°.
 - (d) Dopo la rottura, la parte inferiore cade semplicemente rotando verticalmente intorno al suo centro.
 

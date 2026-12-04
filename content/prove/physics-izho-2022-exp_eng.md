@@ -252,9 +252,9 @@ To determine the setup parameters, the period of small oscillations of the cylin
 
 **Esperimento 2: attrito di rotolamento**
 
-In realtà, anche in assenza di scivolamento tra i corpi, ci sono forze di attrito chiamate forze di attrito in rotazione. In questo esperimento, la seguente configurazione viene utilizzata per studiare l'attrito di rotolamento. Una piccola canna è rigidamente attaccata alla superficie laterale di un massiccio cilindro solido, la cui prolungatura immaginaria attraversa l'asse del cilindro. Il cilindro è posizionato sulle due lastre orizzontali in modo da poterli rotolare senza scivolare. In questo caso, la canna si trova sempre nel divario tra le piastre.
+In realtà, anche in assenza di scivolamento tra i corpi, ci sono forze di attrito chiamate forze di attrito in rotazione. In questo esperimento, la seguente configurazione viene utilizzata per studiare l'attrito di rotolamento. Una piccola asta è rigidamente attaccata alla superficie laterale di un massiccio cilindro solido, la cui prolungatura immaginaria attraversa l'asse del cilindro. Il cilindro è posizionato sulle due lastre orizzontali in modo da poterli rotolare senza scivolare. In questo caso, l'asta si trova sempre nel divario tra le piastre.
 
-Utilizziamo la seguente notazione: il raggio del cilindro $R$, la massa del cilindro $M$, la massa della canna allegata $m$, che può essere considerata significativamente inferiore alla massa del cilindro, la distanza dal centro di massa della canna all'asse del cilindro $l$.
+Utilizziamo la seguente notazione: il raggio del cilindro $R$, la massa del cilindro $M$, la massa dell'asta allegata $m$, che può essere considerata significativamente inferiore alla massa del cilindro, la distanza dal centro di massa dell'asta all'asse del cilindro $l$.
 
 Di solito, la formula per la forza di attrito di rotolamento è scritta come
 

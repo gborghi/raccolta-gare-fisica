@@ -482,15 +482,15 @@ Considerate un solenoide cilindrico con raggio $r$, lunghezza $\ell \gg r$ e gir
 di un filo continuo, con la parte superiore che si collega di nuovo alla parte inferiore, come mostrato a sinistra.
 
 Nel mezzo del solenoide, una parte del filo viene sostituita con l'assemblaggio mostrato a destra. A
-la canna conduttrice uniforme di massa $m$ e di raggio $r$ è collegata alla metà inferiore del solenoide,
-e è libero di ruotare attorno all'asse di simmetria del solenoide. L'estremità della canna scivola su una fissa
+l'asta conduttrice uniforme di massa $m$ e di raggio $r$ è collegata alla metà inferiore del solenoide,
+e è libero di ruotare attorno all'asse di simmetria del solenoide. L'estremità dell'asta scivola su una fissa
 Anello conduttore, che è attaccato alla metà superiore del solenoide. Questo assemblaggio e il solenoide
 formano un conduttore continuo, con corrente totale $I$.
 
 a. Qual è l'inductanza di questo sistema? Supponiamo $nr \gg 1$, in modo che il campo magnetico prodotto da
-la corrente nella canna e nell'anello è trascurabile.
+la corrente nell'asta e nell'anello è trascurabile.
 
-b. Quando la canna è all'interno di un campo magnetico verticale uniforme $B$, trova la coppia che essa sperimenta in
+b. Quando l'asta è all'interno di un campo magnetico verticale uniforme $B$, trova la coppia che essa sperimenta in
 i termini $I$, $B$ e $r$.
 
 c. Se l'asta ruota con velocità angolare $\omega$, gli elettroni all'interno hanno una velocità tangenziale. Trova
@@ -500,11 +500,11 @@ Ora consideriamo le dinamiche di questo sistema in alcune semplici situazioni. P
 trascurare le perdite energetiche dovute a attrito, resistenza e radiazioni.
 
 d. In primo luogo, supponiamo che il sistema inizialmente non porti corrente, e l'intero sistema è all'interno di un uniforme
-campo magnetico esterno $B_0$ parallelo all'asse del solenoide. Se alla canna viene data una piccola iniziale
+campo magnetico esterno $B_0$ parallelo all'asse del solenoide. Se all'asta viene data una piccola iniziale
 velocità angolare, la sua velocità angolare oscillerà nel tempo. Trova il periodo di queste oscillazioni.
 
 e. Quindi, supponiamo che non ci sia un campo magnetico esterno, $B_0 = 0$, e al tempo $t = 0$, il sistema porta
-corrente $I_0$ e la canna ha velocità angolare zero.
+corrente $I_0$ e l'asta ha velocità angolare zero.
 
   i. La velocità angolare dell'asta $\omega(t)$ si avvicina a un valore $\omega_0$ dopo un lungo periodo di tempo. Che cos'è $\omega_0$?
 

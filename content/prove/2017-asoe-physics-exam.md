@@ -841,9 +841,9 @@ c⃝Australian Science Innovations 2017 ABN 81731558309
 Domanda 13
 Tempo di programmazione: 25 minuti
 Un modello semplice, ideale e bidimensionale di trampolino è mostrato qui sotto. Due poli di altezza P sono fissati in
-il terreno a distanza di D. Una sorgente di lunghezza S è unita a ciascun polo e alle altre estremità di
+il terreno a distanza di D. Una molla di lunghezza S è unita a ciascun polo e alle altre estremità di
 Le molle sono unite a una lunghezza di materiale non allungato che è sufficiente a farsi adattare tra le
-- Le sorgenti. Si presume che le sorgenti e il materiale non abbiano massa.
+- Le molle. Si presume che le molle e il materiale non abbiano massa.
 D
 P
 S
@@ -853,7 +853,7 @@ la molla, che è la lunghezza extra della molla estesa, quindi $F_\text{spring} 
 Il lavoro svolto da una forza costante F che muove un oggetto a
 Distanza $\Delta s$ è $W = F\Delta s$. Come mostrato nel diagramma a destra,
 il lavoro svolto per estendere una molla a breve distanza $\Delta s$ è la superficie
-del rettangolo grigio. Il lavoro svolto per estendere una sorgente a
+del rettangolo grigio. Il lavoro svolto per estendere una molla a
 un'estensione di $\Delta x$ è l'area del triangolo riempita di diagonali
 linee, $W_\text{spring} = \tfrac{1}{2}k(\Delta x)^2$.
 Forza
@@ -862,11 +862,11 @@ $\Delta x$
 F
 $\Delta s$
 $k\Delta x$
-a) On p. 6 del libro di risposte, disegna la forma delle sorgenti e del materiale, e le forze che agiscono
+a) On p. 6 del libro di risposte, disegna la forma delle molle e del materiale, e le forze che agiscono
 il sistema combinato di persona e materiale, se una persona siede ferma sul centro del trampolino.
 La persona inizia a saltare sul trampolino e poi arriva a uno stato in cui il trampolino ideale è
 Le rimbalzano in aria ad un'altezza H ogni rimbalzo.
-b) On p. 6 del libro di risposte, disegna la forma delle sorgenti e del materiale, e le forze che agiscono
+b) On p. 6 del libro di risposte, disegna la forma delle molle e del materiale, e le forze che agiscono
 sulla combinazione di persona e sistema materiale, quando la persona si trova al punto più basso del rimbalzo
 sul trampolino. giustificare le differenze e le somiglianze tra le bozze per le parti a) e b).
 c) sugli assi di p. 7 del libro delle risposte, disegnare la grandezza di ogni forza come funzione di

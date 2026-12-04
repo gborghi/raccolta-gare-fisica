@@ -3804,11 +3804,11 @@ Un bloque de masa $m$ cae desde altura $h$ sobre un resorte vertical de constant
 
 **2013  Teoria T1: Caduta di un blocco su una molla**
 
-Un blocco di massa $m$ cade da una altezza $h$ su una sorgente verticale di costante $k$ e lunghezza naturale $L_0$, compresendolo.
+Un blocco di massa $m$ cade da una altezza $h$ su una molla verticale di costante $k$ e lunghezza naturale $L_0$, compresendolo.
 
 - **A.** Trovare la compressione massima $\Delta x_{max}$.
-- **B.** Determina il tempo che il blocco è in contatto con la sorgente.
-- **C.** Se il blocco si attacca alla sorgente, trovare la posizione di equilibrio e la frequenza di oscillazione.
+- **B.** Determina il tempo che il blocco è in contatto con la molla.
+- **C.** Se il blocco si attacca alla molla, trovare la posizione di equilibrio e la frequenza di oscillazione.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]

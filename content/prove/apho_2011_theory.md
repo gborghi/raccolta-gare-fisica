@@ -233,7 +233,7 @@ Vorremmo capire perché questa configurazione supporta due forme di movimento di
 1. La frizione è sempre cinetica. Questo è noto come modalità di scivolamento puro.
 2. Friczione cinetica e statica alternano. Questo è noto come modalità stick-slip. Il movimento di scivolamento è la fonte del grido che si verifica comunemente.
 
-**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente la frizione cinetica. Supponiamo $0 < v_0 < u$. L'allungamento della sorgente **** $x$ oscilla come funzione di $t$.
+**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente la frizione cinetica. Supponiamo $0 < v_0 < u$. L'allungamento della molla **** $x$ oscilla come funzione di $t$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**a1. (0,6 punti)** Trova il periodo $T_0$ e l'ampiezza $A$ di queste oscillazioni.
 

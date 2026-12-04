@@ -162,7 +162,7 @@ We consider now the above case to the case of a perfectly flexible polymer that 
 
 **Configurazioni delle molecole di DNA** (Helmut Schiessel  Leiden University)
 
-Il DNA è un polimero piuttosto rigido. Le sue proprietà meccaniche possono essere ben approssimate dal modello di catena simile a vermi, che descrive il DNA come una barra elastica con lunghezza di contorno fissa e un'energia di piegatura locale (per lunghezza) che viene data da $(A/2)\cdot(1/R^2)$. Qui $A$ indica il modulo di piegatura della canna e $R$ il raggio di curvatura locale.
+Il DNA è un polimero piuttosto rigido. Le sue proprietà meccaniche possono essere ben approssimate dal modello di catena simile a vermi, che descrive il DNA come una barra elastica con lunghezza di contorno fissa e un'energia di piegatura locale (per lunghezza) che viene data da $(A/2)\cdot(1/R^2)$. Qui $A$ indica il modulo di piegatura dell'asta e $R$ il raggio di curvatura locale.
 
 Le forme di tali asta in varie condizioni di confine sono state elaborate da Leonhard Euler nel 1744, vedi Figura 1. Queste forme, le cosiddette Euler elasticas, sono descritte da funzioni ellitte difficili da gestire. Un approssimazione utile che in genere si devia solo del 10% dal risultato esatto è l'approssimazione circolo-linea. Uno sostituisce la forma esatta con un insieme di linee rette e sezioni di cerchi che sono collegati senza problemi. Per esempio, consideriamo la metà della figura 8 che Euler chiama Fig. 8 (vedi figura 1). Si ottiene questa forma quando si piega un fascio in modo tale che le sue due estremità si toccino, un problema di minimizzazione rilevante che chiede come distribuire la curvatura lungo l'asta in una figura senza tensione (vedi Figura 1).
 

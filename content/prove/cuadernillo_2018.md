@@ -5948,7 +5948,7 @@ Città autonoma di Buenos Aires.
  
 Un'azienda progetta un sistema di stagni (dove) per caricare blocchi di ghiaccio in un 
 - Un camion. Il blocco di ghiaccio viene posizionato su un supporto H davanti alla molla e un motore 
-la corrente elettrica comprime la sorgente spingendo H verso sinistra. Smetendosi di scendere, il
+la corrente elettrica comprime la molla spingendo H verso sinistra. Smetendosi di scendere, il
 Blocco di ghiaccio si accelera verso il ramp ABC. Quando la primavera si decomprime
 Tutto il blocco di ghiaccio perde contatto con la stagione A. La massa del blocco di 
 Il ghiaccio è di 55 kg. 
@@ -14581,7 +14581,7 @@ per un piano inclinato dove colpisce con una molla di costante elastica k=400N/m
 Blocco scivola 20 cm prima di arrivare al riposo momentaneamente compresso il 
 molla. Non c'è attrito tra il blocco e il piano. L'inclinazione del piano è di 30°. 
 a) Determina la distanza d. 
-b) Determina la velocità del blocco al momento in cui colpisce la sorgente. 
+b) Determina la velocità del blocco al momento in cui colpisce la molla. 
                                                                                 
  
  

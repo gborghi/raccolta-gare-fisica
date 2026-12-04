@@ -219,9 +219,9 @@ about the rod is
 
 5. Un top elettrico per giocattoli è composto da due parti: un disco di plastica di massa $m_1$ e di raggio $r$ e un metallo sottile
 un'asta di massa $m_2$ e lunghezza $\ell$ fissata al lato inferiore del disco perpendicolare al suo centro. A
-un piccolo generatore incollato all'interno della parte superiore consente di ruotare con una potenza media $P$ circa la canna da
+un piccolo generatore incollato all'interno della parte superiore consente di ruotare con una potenza media $P$ circa l'asta da
 tempo $t = 0$ a $t = t_0$. La parte superiore non si precece. Al tempo $t = t_0$, la velocità angolare della parte superiore
-circa la canna è
+circa l'asta è
 - **A.** $\sqrt{Pt_0(m_1r^2 + m_2\ell^2)}$.
 - **B.** $\sqrt{Pt_0\left(m_1r^2 + \dfrac{2}{3}m_2\ell^2\right)}$.
 - **C.** $\sqrt{Pt_0\left(m_1r^2 + \dfrac{1}{6}m_2\ell^2\right)}$.

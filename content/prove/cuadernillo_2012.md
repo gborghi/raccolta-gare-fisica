@@ -404,7 +404,7 @@ Qualsiasi altra K 'quando raggiungerà la massa M1 dopo il secondo
  
 Aiuti: 
  
-L'energia storata da una sorgente che subisce una compressione x 
+L'energia storata da una molla che subisce una compressione x 
 è dato da Er = (1/2) k(x) 2 
  
 La forza di rottura dinamica è data da Fd = cN dove N è la forza 

@@ -4081,7 +4081,7 @@ Un blocco di 2 kg viene lasciato libero su un piano inclinato verso il basso sen
 a distanza di 4 m da una molla di costante k = 100N/m. El 
 La molla è fissata lungo il piano inclinato, il quale forma un angolo di 30º con
 la linea orizzontale. 
-1. Trovare la compressione massima della sorgente, ammettere che manca di
+1. Trovare la compressione massima della molla, ammettere che manca di
 massa. 
 2. Se il piano inclinato non è liscio, ma il coefficiente di rottura dinamico
 La massa e il volume sono 0.2, per trovare la compressione massima. 

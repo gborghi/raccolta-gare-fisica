@@ -19601,11 +19601,11 @@ Dovremo misurare le masse che impiccheremo dalla primavera e il periodo di oscil
 - Le stesse. 
  
 Obiettivo dell'esperienza 
-Determinare la costante elastica della sorgente con il metodo dinamico. 
+Determinare la costante elastica della molla con il metodo dinamico. 
  
 Elementi disponibili 
 Per realizzare questa esperienza si dispone di: 
-Una sorgente
+Una molla
 Un supporto costituito da un piccolo tiratore in legno con un chiodo alla punta. 
 Portate di filo 
 Le taglie di massa nota. Massa di una scaglia = 7,6 g ± 0,1 g 
@@ -19629,7 +19629,7 @@ e tirando giù l'estremità inferiore, si spostano
  
 OAF 2020- 119 
 una larghezza molto piccola verticalmente verso il basso. Quando lo rilascerete noterete che 
-La massa accanto alla sorgente oscilla verticalmente (fare attenzione che la massa oscilla sempre verticalmente)
+La massa accanto alla molla oscilla verticalmente (fare attenzione che la massa oscilla sempre verticalmente)
 L'oscillazione sia in questo senso, se si fa cerchi o movimenti pendolari dovete
 ricominciare da capo) 
 3. Misura con precisione il periodo di oscillazione della massa accoppiata alla molla. Si 

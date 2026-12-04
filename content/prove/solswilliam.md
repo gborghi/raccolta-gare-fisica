@@ -316,10 +316,10 @@ $$\theta \approx 53^\circ \implies \boxed{B}$$
 Problema 8
 Supponiamo che l'asta abbia un angolo $\phi$ con l'orizzontale. In un tempo $t$, la perla percorrerà una distanza
 $$d = \frac{1}{2}at^2 = \frac{1}{2}gt^2 \sin \phi$$
-lungo la canna. Ora consideriamo l'insieme di punti che possono essere raggiunti da P in un tempo $t$. Quella serie di
+lungo l'asta. Ora consideriamo l'insieme di punti che possono essere raggiunti da P in un tempo $t$. Quella serie di
 I punti hanno una distanza radial $r \propto \sin \phi$, che si può riconoscere come la forma polare di un cerchio! In
 In particolare, l'insieme di punti raggiungibili in tempo $t$ è un cerchio con P come punto superiore.
-Da queste informazioni possiamo determinare che il tempo più breve è raggiunto se la canna è posta al punto
+Da queste informazioni possiamo determinare che il tempo più breve è raggiunto se l'asta è posta al punto
 il punto di tangenza di due cerchi: il cerchio centrato all'origine, e il cerchio il cui superiore più
 Il punto è P ed è tangente al cerchio centrato all'origine. Usando la geometria, possiamo determinare
 che

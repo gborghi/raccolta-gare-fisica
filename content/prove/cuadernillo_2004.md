@@ -20345,12 +20345,12 @@ Obiettivo:
 Quando un oggetto si attacca all'estremità di una stagnola, la sua lunghezza cambia allungandosi a causa del peso.
 di oggetto e di rigidità o elasticità della resorsione. Se allontanamo questo oggetto dalla posizione di
 equilibrio, vedremo che questo inizierà a oscillare su un asse verticale. 
-L'obiettivo di questo esperimento è determinare la costante elastica di due sorgenti diverse per due.
+L'obiettivo di questo esperimento è determinare la costante elastica di due molle diverse per due.
 la scelta di un metodo più affidabile. 
  
 Lista dei materiali: 
 • 
-Due sorgenti
+Due molle
  
 • 
 Supporto
@@ -20384,7 +20384,7 @@ La costante elastica k
 Parte 1 
 Appoggiate un'estremità della resorte al supporto e misurate l'allungamento naturale della stessa. 
 
-Ora appoggiate il recipiente all'altra estremità della sorgente. Aggiungi l'acqua con la prova e
+Ora appoggiate il recipiente all'altra estremità della molla. Aggiungi l'acqua con la prova e
 il pipeta e misurare le variazioni nell'allungamento naturale per ciascun peso. 
 Grafica i risultati e ottieni il rapporto di proporzionalità k tra la variazione dell'allungamento 
 della primavera e della forza esercitata. (F  vs. ∆X), con le rispettive unità Scrivi questa relazione come 

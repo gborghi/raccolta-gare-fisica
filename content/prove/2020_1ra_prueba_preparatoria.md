@@ -997,7 +997,7 @@ b) Determina la velocità massima raggiunta dal uomo in caduta. (3 punti)
 La velocità massima raggiunge quando passa attraverso la posizione di equilibrio. Come le forze che agiscono
 Le energie meccaniche del sistema sono conservate. In posizione iniziale, con
 L'uomo sulla piattaforma: l'energia cinetica iniziale è 0 J, l'energia potenziale della molla è 0 J, poiché
-La sorgente non è estesa, e l'energia potenziale gravitazionale è 0 J, per il sistema di coordinate.
+La molla non è estesa, e l'energia potenziale gravitazionale è 0 J, per il sistema di coordinate.
 - E' stato scelto. Quindi l'energia meccanica del sistema è $E = 0$ J.
 Nella posizione di equilibrio l'energia del sistema è:
 

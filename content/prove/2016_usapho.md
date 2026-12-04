@@ -337,25 +337,25 @@ Any computation that you do must be shown on a separate sheet of paper, and not 
 
 ## Domanda A3
 
-In tutto questo problema il sistema di riposo inerziale della canna sarà chiamato sistema di riposo della canna, mentre il sistema di riposo inerziale del cilindro sarà chiamato sistema di riposo del cilindro.
+In tutto questo problema il sistema di riposo inerziale dell'asta sarà chiamato sistema di riposo dell'asta, mentre il sistema di riposo inerziale del cilindro sarà chiamato sistema di riposo del cilindro.
 
 Un'asta si muove a velocità costante di $v = \frac{4}{5}c$ verso destra rispetto a un cilindro vuoto. L'asta passa attraverso il cilindro, e poi fuori dall'altro lato. L'estremità sinistra dell'asta si allinea con l'estremità sinistra del cilindro nel tempo $t = 0$ e $x = 0$ nel quadro del cilindro e nel tempo $t' = 0$ e $x' = 0$ nel quadro dell'asta.
 
 L'estremità sinistra del bastone si allinea con l'estremità sinistra del cilindro allo stesso tempo che l'estremità destra del bastone si allinea con l'estremità destra del cilindro nel quadro del cilindro; in questo quadro di riferimento la lunghezza del cilindro è $15$ m.
 
-Per quanto segue, esegire diagrammi precisi e a scala dei movimenti delle estremità della canna e del cilindro sui grafici forniti. L'asse orizzontale corrisponde a $x$, l'asse verticale corrisponde a $ct$, dove $c$ è la velocità della luce. Sia le griglie verticali che le griglie orizzontali hanno un spaziamento $5.0$ di metro.
+Per quanto segue, esegire diagrammi precisi e a scala dei movimenti delle estremità dell'asta e del cilindro sui grafici forniti. L'asse orizzontale corrisponde a $x$, l'asse verticale corrisponde a $ct$, dove $c$ è la velocità della luce. Sia le griglie verticali che le griglie orizzontali hanno un spaziamento $5.0$ di metro.
 
-- a. Scrittura delle linee mondiali della parte sinistra della canna (RL), della parte sinistra del cilindro (CL), della parte destra della canna (RR) e della parte destra del cilindro (CR) nella cornice del cilindro.
-- b. Fai lo stesso nel telaio della canna.
+- a. Scrittura delle linee mondiali della parte sinistra dell'asta (RL), della parte sinistra del cilindro (CL), della parte destra dell'asta (RR) e della parte destra del cilindro (CR) nella cornice del cilindro.
+- b. Fai lo stesso nel telaio dell'asta.
 - c. Su entrambi i diagrammi indicare chiaramente i seguenti quattro eventi con le lettere A, B, C e D.
-- A: L'estremità sinistra della canna è nello stesso punto dell'estremità sinistra del cilindro
-- B: L'estremità destra della canna è nello stesso punto dell'estremità destra del cilindro
-- C: L'estremità sinistra della canna è nello stesso punto dell'estremità destra del cilindro
-- D: L'estremità destra della canna è nello stesso punto dell'estremità sinistra del cilindro
+- A: L'estremità sinistra dell'asta è nello stesso punto dell'estremità sinistra del cilindro
+- B: L'estremità destra dell'asta è nello stesso punto dell'estremità destra del cilindro
+- C: L'estremità sinistra dell'asta è nello stesso punto dell'estremità destra del cilindro
+- D: L'estremità destra dell'asta è nello stesso punto dell'estremità sinistra del cilindro
 - d. In caso B viene emessa una piccola particella P che si sposta verso sinistra a una velocità costante $v_P = \frac{4}{5}c$ nel telaio del cilindro.
   - i. Segna la linea mondiale di P nel telaio del cilindro.
-  - ii. Segna la linea mondiale di P nel quadro della canna.
-- e. Ora consideriamo il seguente nel quadro del cilindro. L'estremità destra della canna si ferma istantaneamente all'evento B ed emette un lampo di luce, e l'estremità sinistra della canna si ferma istantaneamente quando la luce la raggiunge. Determinare la lunghezza finale della canna dopo che è fermata. Si può supporre che la canna si comprima uniformemente senza altre deformazioni.
+  - ii. Segna la linea mondiale di P nel quadro dell'asta.
+- e. Ora consideriamo il seguente nel quadro del cilindro. L'estremità destra dell'asta si ferma istantaneamente all'evento B ed emette un lampo di luce, e l'estremità sinistra dell'asta si ferma istantaneamente quando la luce la raggiunge. Determinare la lunghezza finale dell'asta dopo che è fermata. Si può supporre che l'asta si comprima uniformemente senza altre deformazioni.
 
 Qualsiasi calcolo che si fa deve essere mostrato su un foglio di carta separato, e non sui grafici. Il lavoro grafico che non supporta il calcolo potrebbe non ricevere il pieno merito.
 

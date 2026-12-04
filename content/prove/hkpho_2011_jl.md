@@ -1400,7 +1400,7 @@ Come mostrato nella figura, una particella $A$ di massa $2m$ e carica portante $
 
 (a) Trova il periodo dell'oscillazione angolare.
 
-b) Trova la tensione massima nella canna.
+b) Trova la tensione massima nell'asta.
 
 **Fonte:** [Testo (PDF) — p.12](https://drive.google.com/file/d/1oA0ki7i4tg6bLrXzrEXTha1UAWWdMHQD/view)
 **Topic:** [[Electrostatics]] ; [[Oscillations & Waves]]

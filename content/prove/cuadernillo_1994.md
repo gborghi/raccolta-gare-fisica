@@ -721,7 +721,7 @@ b) Luego de comprimir el resorte, indicar si el bloque puede llegar hasta la pos
 
 Un blocco di 1 kg si schianta contro una molla orizzontale senza peso la cui costante è di 2 N/m. Il blocco si comprime sulla molla e si deforma a 4 metri dalla posizione di riposo. Essendo il coefficiente di ruggine dinamico fra blocco e superficie orizzontale $=0,25$.
 a) Calcolare la velocità del blocco all'istante dello scontro.
-b) Dopo aver compresso la sorgente, indicare se il blocco può raggiungere la posizione 1 dove c'è un muro, e farlo a che velocità colpirà. (Figura)
+b) Dopo aver compresso la molla, indicare se il blocco può raggiungere la posizione 1 dove c'è un muro, e farlo a che velocità colpirà. (Figura)
 
 
 <!--fig:start-->

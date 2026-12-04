@@ -7340,11 +7340,11 @@ Una resorte si deforma 5 cm appeso a un corpo di massa = 2 kg. Il corpo,
 appeso alla prima molla, si appoggia su una molla di k = 300 N/m, che si
 si trova verticale sul fondo di un contenitore vuoto. L'allungamento della primavera di cui 
 la massa appesa è in questo caso 3 cm. Poi si riempie il contenitore con acqua, lasciando il
-corpo immerso. Si osserva che in questo caso le sorgenti si deformano rispetto alla loro
+corpo immerso. Si osserva che in questo caso le molle si deformano rispetto alla loro
 lunghezza naturale, 2 cm la parte inferiore e 0,5 cm la parte superiore. Si sa che il corpo è in stato di...
 composto da due sostanze di densità δ1 = 1,2 g/cm3 e δ1 = 1,8 g/cm3. 
-a) Calcolare la costante elastica della sorgente che sostiene la massa. 
-b) Calcolare la deformazione della sorgente inferiore alla massa appoggiata. 
+a) Calcolare la costante elastica della molla che sostiene la massa. 
+b) Calcolare la deformazione della molla inferiore alla massa appoggiata. 
 c) Calcolare la densità del corpo immerso. 
 d) Calcolare la percentuale di massa di ciascuna sostanza.
 

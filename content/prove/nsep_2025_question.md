@@ -3162,7 +3162,7 @@ Statement (2): In equilibrium the energy stored in the spring is 0.039 J.
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sottile canna uniforme, di lunghezza $\ell = 0.200\ \text{m}$ e di massa trascurabile, è attaccata al pavimento con una cerniera senza attrito in un punto fisso P. Una sorgente orizzontale collega l'altra estremità della canna a un muro verticale. La canna è in un campo magnetico uniforme $B = 0.500\ \text{T}$ diretto verso il piano di carta. C'è una corrente $i = 10.0\ \text{A}$ nella canna nella direzione indicata. Costante della forza della molla è $5.00\ \text{N/m}$. La canna è in equilibrio a $\theta = \tan^{-1}\dfrac{4}{3}$.
+Una sottile asta uniforme, di lunghezza $\ell = 0.200\ \text{m}$ e di massa trascurabile, è attaccata al pavimento con una cerniera senza attrito in un punto fisso P. Una sorgente orizzontale collega l'altra estremità dell'asta a un muro verticale. L'asta è in un campo magnetico uniforme $B = 0.500\ \text{T}$ diretto verso il piano di carta. C'è una corrente $i = 10.0\ \text{A}$ nell'asta nella direzione indicata. Costante della forza della molla è $5.00\ \text{N/m}$. L'asta è in equilibrio a $\theta = \tan^{-1}\dfrac{4}{3}$.
 
 Dichiarazione (1): la coppia dell'asta a causa della forza magnetica è di 0,1 Nm nel senso orario.
 

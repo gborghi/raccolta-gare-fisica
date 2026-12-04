@@ -17480,7 +17480,7 @@ elettrolitico di massa
 che si trova in un recinto metallico di massa 
  
 e di orientamento verso il sud. 
-Le quattro estremità inferiori sono situate in piccole sorgenti che
+Le quattro estremità inferiori sono situate in piccole molle che
 La struttura è stata costruita in modo da permettere al recipiente di essere utilizzato come supporto per il recinto, servendo di legame tra il recipiente e la superficie dove
 Questo è alloggiato. L'altezza della molla è 
 . 
@@ -17516,7 +17516,7 @@ Indicando la natura di ciascuna. Realizzare il diagramma delle forze corrisponde
 voltage applicato (∆V), che coinvolge tutti i parametri fisici associati ai 
 I fenomeni che si presentano nel fatto sotto osservazione. 
 6-Ricoltare il rapporto funzionale ottenuto dal punto 1 al punto 5.
-i valori di conduzione e di costanza delle sorgenti che supportano l'area. 
+i valori di conduzione e di costanza delle molle che supportano l'area. 
  
  
 Figura 4 Il percorso di Cliff è all'esterno di quello della nave. Entrambi, tuttavia, 

@@ -13116,7 +13116,7 @@ sulla stessa rampa.
 Si chiede di determinare: 
 a) Forza con cui il carrello colpirà la primavera. 
 b) velocità del carrello immediatamente prima di colpire la stazione di partenza. 
-c) Energia dissipata colpiscendo la sorgente.
+c) Energia dissipata colpiscendo la molla.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

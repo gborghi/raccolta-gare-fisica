@@ -354,7 +354,7 @@ relativistic effects. The mass of the sun is $M_\odot = 2.0 \times 10^{30}$ kg, 
 
 3. Una barra uniforme di lunghezza $2R$ è collocata all'interno di una ciotola emisferica fissa e senza attrito di raggio $R$. In
 equilibrio, l'asta fa un angolo $\theta$ con l'orizzontale. Supponiamo che l'asta e la ciotola siano ideali
-La parte superiore della tavola è rigida, ma la parte superiore della tavola e la parte superiore della canna sono entrambi leggermente arrotondati, in modo che ci sia un
+La parte superiore della tavola è rigida, ma la parte superiore della tavola e la parte superiore dell'asta sono entrambi leggermente arrotondati, in modo che ci sia un
 direzione normale ben definita nei punti che toccano. Trova un'espressione analitica per $\theta$ e valuta
 - E' in grado di tre cifre significative.
 

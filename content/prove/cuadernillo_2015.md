@@ -3523,7 +3523,7 @@ Calcolare:
  
 a) La velocità del blocco al punto A. 
  
-b) La lunghezza massima di compressione della sorgente R1. 
+b) La lunghezza massima di compressione della molla R1. 
  
 c) La velocità del blocco in cima alla loma dopo che ha rimbalzato in
 Loma de altura h1 = 1,20 m, con una velocità di 4 m/s in direzione verso una molla R1 
@@ -6990,7 +6990,7 @@ Si desidera determinare:
 a) Calcolare con quale energia il blocco arriva al punto B. 
 b) Determinare il coefficiente di frizione cinetica tra il blocco e la superficie rugosa 
 B-C. 
-Calcolare la velocità con cui il blocco tocca la sorgente prima di comprimere.
+Calcolare la velocità con cui il blocco tocca la molla prima di comprimere.
 
 
 <!--fig:start-->

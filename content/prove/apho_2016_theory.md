@@ -236,7 +236,7 @@ Consideriamo ora come la gravità di Newton influisce sul fattore di scala $a(t)
 
 ![[APhO_2016_theory_Q2_p3_f1.png]]
 
-Come illustrato nella figura precedente, supponiamo che C sia il centro del nostro universo (questa ipotesi può essere rimossa nella relatività generale di Einstein, che è al di là del campo di applicazione di questa domanda). Tagliamo la materia in conchiglie intorno a C. Concentriamoci su una scia sottile (la sfera nella figura precedente) la cui distanza di commutazione dal centro è $r$ (ricordate che questa distanza di commutazione è una costante nel tempo).
+Come illustrato nella figura precedente, supponiamo che C sia il centro del nostro universo (questa ipotesi può essere rimossa nella relatività generale di Einstein, che è al di là del campo di applicazione di questa domanda). Tagliamo la materia in gusci intorno a C. Concentriamoci su una scia sottile (la sfera nella figura precedente) la cui distanza di commutazione dal centro è $r$ (ricordate che questa distanza di commutazione è una costante nel tempo).
 
 **F** Utilizzare il movimento del guscio per trovare una relazione tra $\mathrm{d}a(t)/\mathrm{d}t$, $a(t)$ e la densità di energia di massa $\rho(t)$. (Nella relazione finale, se si incontra una costante a seconda della condizione iniziale, può essere mantenuta come è.) *(5 punti) *
 

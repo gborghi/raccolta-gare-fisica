@@ -188,7 +188,7 @@ Considere $g = 10\ \text{m/s}^2$
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 2
-Due sorgenti identiche, sia di costante $k = 200\ \text{N/m}$ che di lunghezza naturale $l_0$, sono fissate in
+Due molle identiche, sia di costante $k = 200\ \text{N/m}$ che di lunghezza naturale $l_0$, sono fissate in
 le estremità opposte di una pista piana come mostrato nella figura.
 
 Un blocco di $5\ \text{kg}$ viene spinto contro la molla sinistra compresso $0{,}15\ \text{m}$. El
@@ -201,7 +201,7 @@ $\mu = 0{,}08$ e la lunghezza AB è $0{,}25\ \text{m}$, trovi:
 - **B.** velocità del blocco in B.
 - **C.** la compressione massima della molla destra.
 
-Dopo aver compresso la sorgente a destra, il blocco passa di nuovo attraverso il tratto AB e
+Dopo aver compresso la molla a destra, il blocco passa di nuovo attraverso il tratto AB e
 Rilassato nella primavera di sinistra,
 
 d) Quanto tempo ci vuole per fermarsi dopo che il tratto AB ha iniziato a passare

@@ -243,13 +243,13 @@ Altre domande:
 (p) Al di sotto di quale valore massimo del coefficiente di rottura $c$ la
 la massa $M_1$ raggiungerebbe la massa $M_2$ per la prima volta?
 
-q) Se si cambia il valore della costante elastica di sorgente $k$ per un valore
+q) Se si cambia il valore della costante elastica di molla $k$ per un valore
 cualquiera distinto $k'$ ¿Hasta donde llegará la masa $M_1$ después del segundo
 - Un colpo?
 
 Aiuti:
 
-Energia "stallata" da una sorgente sottoposta a compressione $x$
+Energia "stallata" da una molla sottoposta a compressione $x$
 è data da $E_r = \tfrac{1}{2}k(\Delta x)^2$
 
 La forza di rottura dinamica è data da $F_d = cN$ dove $N$ è la forza

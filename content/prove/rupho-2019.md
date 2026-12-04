@@ -42,11 +42,11 @@ Figure 1: Problem 1
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 1. Su un tavolo orizzontale liscio si trova un manubrio, costituito da due palle di dimensioni puntine che
-le masse $m_1$ e $m_2$ collegate da una luce rigida (la deformazione della canna può essere considerata piccola rispetto alla sua
+le masse $m_1$ e $m_2$ collegate da una luce rigida (la deformazione dell'asta può essere considerata piccola rispetto alla sua
 dimensione) l'asta di lunghezza $L$. Al tempo $t = 0$, una forza orizzontale costante $F$ inizia ad agire sulla sfera di massa
 $m_1$. Il vettore della forza applicata produce sempre lo stesso angolo acuto $\alpha$ con l'asta (vedere figura 1).
 Si consideri che in tale movimento l'accelerazione angolare dell'asta rimane costante. In un certo momento $\tau$
-all'inizio del movimento, la canna si è rivelata completamente distaccata per un istante (cioè,
+all'inizio del movimento, l'asta si è rivelata completamente distaccata per un istante (cioè,
 né compresso né esteso.
 1. Trova la velocità angolare $\omega$ della rotazione dell'asta al tempo $\tau$.
 2. Trova l'accelerazione angolare dell'asta $\frac{d\omega}{dt}$.

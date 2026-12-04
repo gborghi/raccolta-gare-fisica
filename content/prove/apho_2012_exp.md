@@ -504,7 +504,7 @@ L'apparecchio fornito per l'esperimento è costituito dai seguenti elementi:
 1. Generatore di onde sinusoide con uscita di circa 10 V (rms) a frequenza 1000 Hz
 2. Un multimetro digitale (DMM) da utilizzare come voltmeter
 3. Un paio di bobine coassiali rotate l'una intorno all'altra su un pezzo vuoto cilindrico di bobina non magnetica non conduttrice
-4. Fabbrica di canna di alluminio che può essere montata all'interno della bobina
+4. Fabbrica di asta di alluminio che può essere montata all'interno della bobina
 5. Due serie di dieci resistori montati su una tavola acrilica: uno composto da resistori da 100 ohms e l'altro da resistori da 10 ohms con prese di pin di banana
 6. La resistenza richiesta per il carico $R_L$ o la resistenza al campionamento $R'$ può essere selezionata utilizzando questa scheda di resistenza e i pezzi di filo di connessione. Si dispone di una tabella acrilica separata con una resistenza di 300 ohm che può essere utilizzata per la resistenza al campionamento quando l'altra tabella viene utilizzata per la resistenza al carico.
 7. Un insieme di cinque fili rossi e cinque neri con pinci di banana alle estremità (il paio di fili rossi e neri più lunghi è destinato all'uso come sonde DMM).

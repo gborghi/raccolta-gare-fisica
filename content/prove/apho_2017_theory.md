@@ -858,7 +858,7 @@ Un altro fattore importante nella dinamica di rotazione di uno stadio di razzo d
 Mettiamo un guscio sferico non magnetica a pareti sottili con spessore $D$ e raggio $R$ in un campo magnetico uniforme $\vec{B}$, che cambia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un angolo di formazione vettoriale costante $\alpha$ con la direzione $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale del guscio è $\rho$.
 
 ![[APhO_2017_theory_Q3_p4_f4.png]]
-*Fig. 4: conchiglia sferica in campo magnetico*
+*Fig. 4: guscio sferico in campo magnetico*
 
 **C.1** *(1.0pt) * Trova il momento magnetico indotto $\vec{\mu}$ del guscio, trascurando la sua auto-induzione. Fornire la risposta per $\vec{\mu}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
 
@@ -881,7 +881,7 @@ $$
 \vec{B} = \frac{\mu_0}{4\pi} \left( \frac{3(\vec{\mu} \cdot \vec{r})\vec{r}}{r^5} - \frac{\vec{\mu}}{r^3} \right). \tag{1}
 $$
 
-Il razzo "Kerbodyne 42" di livello superiore è in gran parte fatto di legno, e l'unico materiale conduttivo è utilizzato per il suo serbatoio di combustibile criogenici. La struttura di interazione della fase con il campo geomagnetico è quindi quella della conchiglia sferica con spessore di parete $D = 2$ mm, raggio $R = 4$ m e resistenza $\rho = 2.7 \cdot 10^{-8} \, \Omega \cdot \text{m}$.
+Il razzo "Kerbodyne 42" di livello superiore è in gran parte fatto di legno, e l'unico materiale conduttivo è utilizzato per il suo serbatoio di combustibile criogenici. La struttura di interazione della fase con il campo geomagnetico è quindi quella del guscio sferico con spessore di parete $D = 2$ mm, raggio $R = 4$ m e resistenza $\rho = 2.7 \cdot 10^{-8} \, \Omega \cdot \text{m}$.
 
 **C.4** *(1.3pt) * Trova la coppia $\vec{M}(u)$ che agisce sul palco, in quanto ruota attorno all'asse perpendicolare al piano orbitale con velocità angolare $\omega$ collineare a $Z$. Fornire la risposta sotto forma di proiezioni di $\vec{M}(u)$ su $XYZ$.
 

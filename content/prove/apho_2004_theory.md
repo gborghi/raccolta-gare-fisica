@@ -330,7 +330,7 @@ $$\int \frac{dV}{V} = \ln V$$
 
 &nbsp;&nbsp;&nbsp;&nbsp;**b.** Calcolare il lavoro svolto dal pistone nel comprimere i gas. *[0,5 pts]*
 
-&nbsp;&nbsp;&nbsp;&nbsp;**c.** After the volume of gases reaches the value $V_F = V_0/4$, piston AB displaces slowly to the right and makes a quasi-static and isothermal process of expansion of both substances (water and nitrogen) to the initial total volume $2V_0$. Continuare a disegnare il diagramma della domanda 2.a. la curva che rappresenta questo processo *[2.0 pts]*
+&nbsp;&nbsp;&nbsp;&nbsp;**c.** Dopo che il volume dei gas raggiunge il valore $V_F = V_0/4$, il pistone AB si sposta lentamente verso destra e determina un processo quasi statico e isotermo di espansione di entrambe le sostanze (acqua e azoto) fino al volume totale iniziale $2V_0$. Continuare a disegnare il diagramma della domanda 2.a. la curva che rappresenta questo processo *[2.0 pts]*
 
 *Suggetta per 2. *
 

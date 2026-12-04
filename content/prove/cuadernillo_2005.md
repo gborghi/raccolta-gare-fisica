@@ -1564,7 +1564,7 @@ c2) Qual è la potenza del motore, espressa in HP?
  
 Quando il carro esce dal montecarga punto A in figura- (massa = 200kg), inizialmente a riposo, 
 percorre un tratto orizzontale in un tempo di 10 secondi, arrivando alla fine dello stesso punto B- con un
-velocità di 6 m/s; se il coefficiente di frizione cinetica tra ruote e rulli è di 0,15, è richiesto 
+velocità di 6 m/s; se il coefficiente di attrito cinetica tra ruote e rulli è di 0,15, è richiesto 
 che risponde: 
  
 d) Qual è il valore della forza media che spinge il carro? 
@@ -1754,7 +1754,7 @@ a. Una palla di tennis ha una massa di 70 g e si avvicina a una racket con una v
 La palla rimbalza e torna sulla stessa strada da cui veniva con una velocità di 5 m.s-1. Il pallone
 è in contatto con la racket per 0,2 secondi. Calcolare: 
  
-i. il momento finale e iniziale della palla; 
+i. la quantità di moto finale e iniziale della palla; 
  
 ii. l'impulso trasmesso alla palla; 
  
@@ -4680,7 +4680,7 @@ il frattura, che termina in un loop di 2 m di radio.
  
 a) Sviluppa il diagramma delle forze che agiscono in C. 
 b) Calcolare la velocità con cui il carrello raggiunge il punto più alto del loop. 
-(c) Se il carrello è stato spinto da una sorgente di 0,4 m di lunghezza naturale,
+(c) Se il carrello è stato spinto da una molla di 0,4 m di lunghezza naturale,
 La parte IJ ha un'arrestazione μC = 0,3 e 4 m di 
 lunghezza. 
  
@@ -4692,7 +4692,7 @@ lunghezza.
  
 Calcola la costante elastica della primavera così che possa arrivare al punto C e poter girare. 
  
-d) Se in J fosse inserita un'altra sorgente con una costante elastica uguale a quella precedente, calcola la
+d) Se in J fosse inserita un'altra molla con una costante elastica uguale a quella precedente, calcola la
 compressione massima della nuova stagione.
 
 
@@ -6051,7 +6051,7 @@ log
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PT54 Axon come capacitore (sistema nervoso)**
+**PT54 Axon come condensatore (sistema nervoso)**
 
 PT54. Rosario, Santa Fe. Verde
  
@@ -17187,7 +17187,7 @@ T2 = 4π2 · M / K
 espressione: T2 = 4π2 · (M + fm) / K dove f è una certa frazione. Determina il valore di 
 K e il valore di f mediante regolazione di una retta, utilizzando almeno cinque masse diverse. 
  
-4. Per una massa che ritieni adeguata, determina il cambiamento di amplitudine di oscillazione in 
+4. Per una massa che ritieni adeguata, determina il cambiamento di ampiezza di oscillazione in 
 funzione del tempo. Mostra graficamente il suo comportamento e proponga una formula
 analisi di regolazione. Trova per alcune delle diverse ampiezze misurate il valore di K 
 e li paragoni con quelli che hai trovato nel punto precedente.
@@ -18694,7 +18694,7 @@ b) Grafica della deflessione della barra e in funzione del peso P
  
 c) Sulla base del grafico precedente, determinare il modulo di Young E 
  
-d) Per una singola lunghezza, fare un grafico di amplitudine di oscillazione in funzione della
+d) Per una singola lunghezza, fare un grafico di ampiezza di oscillazione in funzione della
 Frequenza 
  
 e) Trovare la frequenza (e) di risonanza 

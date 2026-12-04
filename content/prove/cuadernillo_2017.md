@@ -6528,7 +6528,7 @@ Eduardo Castex, La Pampa.
  
 Un serbatoio di acqua cilindrica vuoto, si riempie con un flusso Q= 0,5 m3/sec. 
 costante. 
-In fondo ha un cilindro con un pistone sostenuto da una sorgente costante K= 2000 
+In fondo ha un cilindro con un pistone sostenuto da una molla costante K= 2000 
 N/m. 
 Mentre l'altezza h dell'acqua aumenta, essa si ritira sotto pressione fino a raggiungere
 a un tubo verticale 
@@ -7337,14 +7337,14 @@ PT24. Scuola tecnica N° 9 Luis A. - Hoorgo
 Città di Buenos Aires. 
  
 Una resorte si deforma 5 cm appeso a un corpo di massa = 2 kg. Il corpo,
-appeso alla prima sorgente, si appoggia su una sorgente di k = 300 N/m, che si
+appeso alla prima molla, si appoggia su una molla di k = 300 N/m, che si
 si trova verticale sul fondo di un contenitore vuoto. L'allungamento della primavera di cui 
 la massa appesa è in questo caso 3 cm. Poi si riempie il contenitore con acqua, lasciando il
-corpo immerso. Si osserva che in questo caso le sorgenti si deformano rispetto alla loro
+corpo immerso. Si osserva che in questo caso le molle si deformano rispetto alla loro
 lunghezza naturale, 2 cm la parte inferiore e 0,5 cm la parte superiore. Si sa che il corpo è in stato di...
 composto da due sostanze di densità δ1 = 1,2 g/cm3 e δ1 = 1,8 g/cm3. 
-a) Calcolare la costante elastica della sorgente che sostiene la massa. 
-b) Calcolare la deformazione della sorgente inferiore alla massa appoggiata. 
+a) Calcolare la costante elastica della molla che sostiene la massa. 
+b) Calcolare la deformazione della molla inferiore alla massa appoggiata. 
 c) Calcolare la densità del corpo immerso. 
 d) Calcolare la percentuale di massa di ciascuna sostanza.
 
@@ -15785,7 +15785,7 @@ La gravità terrestre è di g=9.8
 s2, determinare la lunghezza della canna 
 metallica. 
 b) Determinare l'energia meccanica del sistema in base ai dati e alla
-amplitudine di oscillazione. 
+ampiezza di oscillazione. 
 c) dimostrare che, per piccole oscillazioni, l'energia meccanica è 
 proporzionale al quadrato dell'ampiezza. 
 d) Supponendo che il peso scenda da una certa altezza  in un tempo τ, determinare il 
@@ -15941,7 +15941,7 @@ che l'oggetto non riesce a colpire la regola, ma rimane sul suolo del
 dispositivo a distanza d/2 dall'estremità inferiore sinistra. Si può indicare
 la sua densità sapendo questo? 
 f) Se si rompe il dispositivo che permette di accelerare tutti gli oggetti alla stessa velocità 
-velocità, viene sostituito lo stesso da una sorgente di costante K, che in ogni 
+velocità, viene sostituito lo stesso da una molla di costante K, che in ogni 
 lancio viene compresso Δx. E' ora la velocità di uscita V la stessa per 
 tutti gli oggetti? Esprimere la sua voce. Aggiustare l'espressione generica del punto di riferimento 
 l'impatto per funzionare con il nuovo meccanismo.
@@ -17315,7 +17315,7 @@ b) quanto velocemente si muove l'insieme dopo l'accoppiamento?
  
 Supponiamo che l'estremità delle vie abbia un sistema di
 frenatura costituita da un ammortizzatore 
-per un elemento che si comporta come un spring di 
+per un elemento che si comporta come una molla di 
 K costante come si può vedere nella figura 2. Si 
 K=700N/cm e il gruppo di vagoni raggiungerà il fine 
 di rotaia con velocità V0 = 6m/s. 
@@ -19186,7 +19186,7 @@ Consideriamo che l'elettrone è una sfera di radio R con una carica Q distribuit
 superficie. Se pensiamo che sia un conducente carico, possiamo calcolare la differenza di 
 Potenziale tra la sua superficie e l'infinito e quindi calcolare la sua capacità. 
 h) Scrivere l'espressione analitica della capacità così calcolata. 
-i) Scrivi poi l'espressione dell'energia di un capacitore carico che ne possiede
+i) Scrivi poi l'espressione dell'energia di un condensatore carico che ne possiede
 capacità. 
  
 Albert Einstein determinò nel 1905 che una particella in riposo ha un'energia E0 = 
@@ -30066,7 +30066,7 @@ Introduzione
 In un semplice pendolo, la composizione delle forze che agiscono dà come risultato una
 La forza F tangente alla traccia, che tende a riportarla alla sua posizione di equilibrio e che 
 La velocità di movimento del 
-il pendolo assomiglia al semplice movimento armonico. Per piccole amplitudini la
+il pendolo assomiglia al semplice movimento armonico. Per piccole ampiezze la
 La lunghezza dell'arco s sul percorso del pendolo si somiglia alla distanza d e il
 periodo può essere calcolato a partire dall'espressione: 
  

@@ -166,7 +166,7 @@ I problemi:
 attraversando il corpo come mostrato nella figura. El
 Blocco, che inizialmente era a riposo su una
 superficie senza rasatura apprezzabile, è legata a
-una sorgente la cui costante elastica è di 450 N/m. Si
+una molla la cui costante elastica è di 450 N/m. Si
 il blocco si muove a 5 cm di distanza dopo il
 l'impatto, determinare:
 a) Il lavoro svolto dalla pallottola per spostare il

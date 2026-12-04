@@ -229,7 +229,7 @@ h) Indicare che la funzione $f(z) = \frac{i(1 - z)}{(1 + z)}$ mappa il cerchio u
 
 (i) Trovare il potenziale elettrostatico nella regione tra una barra infinita di densità di carica $\lambda$ e una conchiglia cilindrica conduttrice concentrica di raggio $R$.
 
-(j) Ora consideriamo la stessa canna infinita sospesa sopra una piastra conduttrice a terra ad un'altezza $h$. Utilizzare i risultati per le domande h) e i) per derivare il potenziale elettrostatico $\phi$ nella regione sopra la targa.
+(j) Ora consideriamo la stessa asta infinita sospesa sopra una piastra conduttrice a terra ad un'altezza $h$. Utilizzare i risultati per le domande h) e i) per derivare il potenziale elettrostatico $\phi$ nella regione sopra la targa.
 
 k) Considerare la curva $C$ mostrata nella figura seguente. Vi viene data che l'immagine di $\mathrm{d}l$ è $\mathrm{d}l'$. Se prendiamo qualche elemento di linea $\mathrm{d}l$ sulla curva $C$, trovi il fattore di scalazione per la sua immagine $\mathrm{d}l'$ di $f(C)$. Questo è noto come una trasformazione conforme **in cui la mappatura è una funzione olomorfa**.
 

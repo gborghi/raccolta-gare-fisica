@@ -331,7 +331,7 @@ Pweinhold@t-online.de
 <div class="qlang-split" data-lang="it"></div>
 
 **Torno 3**
-Quando? Primavera 2008
+Quando? Molla 2008
 Quando? Inizio 2008
 Quando? A partire da maggio 2007. La data esatta di scadenza per la consegna può essere ottenuta dai vostri insegnanti o trovata sul sito web dell'IPhO.
 Quando? Da settembre alla fine di ottobre 2007.

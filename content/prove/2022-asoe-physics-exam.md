@@ -651,7 +651,7 @@ Considereremo lo stato di stabilità in cui la temperatura della piastra non cam
 
 2. Qual è la temperatura a due terzi della lunghezza della piastra da sinistra? 1 punto
 
-3. Disegnare un grafico della temperatura della canna in funzione della distanza dal lato sinistro. (3 punti)
+3. Disegnare un grafico della temperatura dell'asta in funzione della distanza dal lato sinistro. (3 punti)
 
 Immaginate ora una piastra di rame unita lungo la sua larghezza a una piastra di alluminio come mostrato nel diagramma. La conducibilità termica del rame è circa 2,5 volte quella dell'alluminio, sia la piastra di rame che quella di alluminio hanno la stessa lunghezza $l$.
 
@@ -763,13 +763,13 @@ $$f = \left(1 + \frac{v}{c}\right) f_0$$
 
 b) Se la Terra invia un segnale radio di 2 GHz a un satellite in movimento, che poi riflette il segnale di nuovo sulla Terra a una frequenza superiore a 3,8 kHz, a che velocità si muove il satellite nella direzione della propagazione delle onde radio? (3 punti)
 
-2. Un modello semplice di un atomo consiste di elettroni che orbitano intorno a un nucleo carico positivo. La meccanica quantistica prevede che questo arredo si traduca in una struttura di conchiglia per gli elettroni in orbita, dove questi elettroni possono occupare solo livelli di energia discreti. Gli spazi e le posizioni di questi livelli sono specifici per ogni elemento.
+2. Un modello semplice di un atomo consiste di elettroni che orbitano intorno a un nucleo carico positivo. La meccanica quantistica prevede che questo arredo si traduca in una struttura di guscio per gli elettroni in orbita, dove questi elettroni possono occupare solo livelli di energia discreti. Gli spazi e le posizioni di questi livelli sono specifici per ogni elemento.
 
 ![[_attachments/2022-asoe-physics-exam/2022-asoe-physics-exam_q13_f2.png]]
 
 I fotoni in arrivo possono eccitare gli elettroni in questi gusci verso i gusci più alti, solo se il fotone ha un'energia che corrisponde esattamente allo spazio energetico tra i livelli ($\Delta E = hf$). Questo è indicato in precedenza, dove $n$ indica il livello di energia. Poiché solo specifiche energie fotoniche eccitano determinate transizioni, la conoscenza degli spettri di transizione ci consente di identificare in modo unico gli elementi. Può verificarsi anche il processo inverso: dopo che un elettrone è stato eccitato, decadrà al livello originale ed emetterà un fotone con questa differenza di energia. Tuttavia, l'atomo rimane in stato eccitato per un certo periodo di tempo prima di decadere.
 
-a) C'è anche un'altra struttura di livello energetico all'interno di ciascuna conchiglia. Di conseguenza, possono verificarsi transizioni associate a questa struttura. Per il rubidio-85, le transizioni entro il livello di energia $n = 5$ possono essere eccitate con fotoni di lunghezza d'onda 780,0 e 794,8 nm. Usando queste informazioni, calcolare le energie di questi fotoni in eV. (3 punti)
+a) C'è anche un'altra struttura di livello energetico all'interno di ciascun guscio. Di conseguenza, possono verificarsi transizioni associate a questa struttura. Per il rubidio-85, le transizioni entro il livello di energia $n = 5$ possono essere eccitate con fotoni di lunghezza d'onda 780,0 e 794,8 nm. Usando queste informazioni, calcolare le energie di questi fotoni in eV. (3 punti)
 
 I fisici possono "adattare" (aumentare o diminuire leggermente) la lunghezza d'onda di un laser, in modo che gli atomi con determinate velocità siano più probabili di essere assorbiti. La detunzione rossa si riferisce a rendere la lunghezza d'onda laser leggermente più lunga (più rossa), mentre la detunzione blu rende la lunghezza d'onda più breve (più blu).
 

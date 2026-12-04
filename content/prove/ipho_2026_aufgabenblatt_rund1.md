@@ -107,7 +107,7 @@ I campioni delle profondità dei ghiacci dell'Artico e dell'Antartide possono fo
 Considerate un campione del nucleo glaciale che ha circa la forma di un cilindro con diametro $d = 9{,}8\ \text{cm}$ e altezza $h = 2{,}0\ \text{cm}$. La massa del campione è $m_\text{Eis} = 119{,}5\ \text{g}$.
 1.a) Calcolare la densità approssimativa del campione e determinare da quale profondità del ghiaccio esso proviene.
 In realtà il campione non è perfettamente cilindrico, il che dà luogo ad errori nella determinazione della densità. Un metodo alternativo per determinare la densità evita questo problema.
-Per questo, un bicchiere è riempito di acqua e posto su una scala. Il campione viene poi aggiunto al beaker in modo che galleggi in acqua. Finalmente, il campione è spinto sotto l'acqua con un oggetto puntato. Le masse mostrate dalla scala in queste tre situazioni sono $m_1 = 726{,}3\ \text{g}$ (beaker with water), $m_2 = 845{,}8\ \text{g}$ (with the sample added) e $m_3 = 873{,}0\ \text{g}$ (with the sample pushed down).
+Per questo, un bicchiere è riempito di acqua e posto su una scala. Il campione viene poi aggiunto al becher in modo che galleggi in acqua. Infine, il campione è spinto sotto l'acqua con un oggetto appuntito. Le masse mostrate dalla scala in queste tre situazioni sono $m_1 = 726{,}3\ \text{g}$ (becher con acqua), $m_2 = 845{,}8\ \text{g}$ (con il campione aggiunto) e $m_3 = 873{,}0\ \text{g}$ (con il campione spinto verso il basso).
 1.b) Usare questo per determinare un valore più accurato per la densità del campione e la profondità a cui è stato preso.
 Non fare presupposto sulla forma del campione e utilizzare per la densità di acqua il valore
 $\rho_\text{Wasser} = 1000\ \text{kg m}^{-3}$.
@@ -140,7 +140,7 @@ sono meglio affamato
 direttamente vicino a
 Il poster!
 Problemi e altri materiali per download
-Map of Greenland with the position of the NEEM camp (map by Uwe Dedering, CC BY-SA 3.0).
+Mappa della Groenlandia con la posizione del campo NEEM (mappa di Uwe Dedering, CC BY-SA 3.0).
 No
 Relazione tra la densità del ghiaccio nel sito di perforazione NEEM e la profondità.
 400
@@ -211,7 +211,7 @@ Determina le magnitudini delle accelerazioni $a_1$ a $a_4$ e esprimile come un m
 $a_1$ L'accelerazione di una palla da tennis con una massa di 57,0 g che, durante un servizio, è uniformemente accelerata su una distanza di 40 cm a una velocità di 150 km h$^{-1}$.
 $a_2$ L'accelerazione di una calzatura bagnata in un batteria di lavanderia con un diametro di 50 cm durante il ciclo di spin a 1400 rivoluzioni al minuto.
 $a_3$ L'accelerazione vissuta da un elettrone tra le piastre di un condensatore che sono 10 cm separati, attraverso le cui piastre è applicata una voltage di 1,0 V.
-$a_4$ The gravitational acceleration caused by the Sun at $1{,}0 \cdot 10^5$ km above the photosphere.
+$a_4$ L'accelerazione di gravità causata dal Sole a $1{,}0 \cdot 10^5$ km sopra la fotosfera.
 
 **Topic:** [[Newtonian Mechanics]], [[Electrostatics]], [[Gravitation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]

@@ -85,7 +85,7 @@ Determinar el número de oscilaciones en función del coeficiente de rozamiento 
 
 **1991  Teoria P1: Oscillazioni di un corpo in un piano inclinato**
 
-Da una sorgente di costante elasticità $k$ e lunghezza naturale $L$ si appende un blocco di massa $m$. Il blocco è inizialmente situato a una distanza $l$ dal punto fisso O. Quando si lascia scendere, scende. Il piano inclinato presenta attrito, il che significa che il blocco oscilla un certo numero di volte fino a fermarsi.
+Da una molla di costante elasticità $k$ e lunghezza naturale $L$ si appende un blocco di massa $m$. Il blocco è inizialmente situato a una distanza $l$ dal punto fisso O. Quando si lascia scendere, scende. Il piano inclinato presenta attrito, il che significa che il blocco oscilla un certo numero di volte fino a fermarsi.
 
 Determinare il numero di oscillazioni in funzione del coefficiente di rottura cinematica.
 
@@ -680,7 +680,7 @@ Usando los materiales disponibles (resorte, masas, regla, soporte), determinar l
 
 <div class="qlang-split" data-lang="it"></div>
 
-**1999  Sperimentale: misurazione della costante di una sorgente**
+**1999  Sperimentale: misurazione della costante di una molla**
 
 Usando i materiali disponibili (resor, massa, regola, supporto), determinare la costante elastica della resorsione e la massa propria della resorsione.
 
@@ -1167,9 +1167,9 @@ Dos masas $m$ están unidas por un resorte de constante $k$ y longitud natural $
 
 <div class="qlang-split" data-lang="it"></div>
 
-2001  Teoria P1: Due masse unite da una sorgente in un tubo rotativo
+2001  Teoria P1: Due masse unite da una molla in un tubo rotativo
 
-Due masse $m$ sono unite da una sorgente di costante $k$ e lunghezza naturale $l_0$ all'interno di un tubo liscio orizzontale che ruota a velocità angolare $\omega$ attorno ad un asse verticale che passa attraverso l'estremità del tubo.
+Due masse $m$ sono unite da una molla di costante $k$ e lunghezza naturale $l_0$ all'interno di un tubo liscio orizzontale che ruota a velocità angolare $\omega$ attorno ad un asse verticale che passa attraverso l'estremità del tubo.
 
 - **A.** Trovare la posizione di equilibrio delle masse.
 - **B.** Determinare le frequenze dei modi normali di oscillazione.
@@ -1650,9 +1650,9 @@ Un capacitor de placas paralelas de área $A$ y separación $d$ contiene un diel
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2003  Teoria P2: Capacitore con dieletrico non lineare**
+**2003  Teoria P2: Condensatore con dieletrico non lineare**
 
-Un capacitore di piastre parallele di area $A$ e separazione $d$ contiene un dielettrico la cui capacità dipende dal campo: $\varepsilon = \varepsilon_0(1 + \alpha E^2)$.
+Un condensatore di piastre parallele di area $A$ e separazione $d$ contiene un dielettrico la cui capacità dipende dal campo: $\varepsilon = \varepsilon_0(1 + \alpha E^2)$.
 
 - **A.** Trovare il rapporto tra la carica $Q$ e la tensione $V$.
 - **B.** Calcolare l'energia immagazzinata.
@@ -2899,7 +2899,7 @@ Un cilindro solido di massa $m$ e di raggio $R$ viene lanciato su una superficie
 
 - **A.** Trovare il tempo $t^*$ in cui il cilindro inizia a girare senza scivolare.
 - **B.** Calcolare la velocità di trasmissione finale e la velocità angolare.
-- **C.** Determinare la frazione di energia dissipata da frizione.
+- **C.** Determinare la frazione di energia dissipata da attrito.
 
 **Topic:** [[Rotational Dynamics]], [[Newtonian Mechanics]]
 **Metodi:** [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -2946,7 +2946,7 @@ Un capacitor esférico de radios $a$ y $b$ ($b > a$) tiene el conductor interno 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2009  Teoria P2: Capacitore sferico come acceleratore di particelle**
+**2009  Teoria P2: Condensatore sferico come acceleratore di particelle**
 
 Un conduttore sferico a raggi $a$ e $b$ ($b > a$) ha il conduttore interno a potenziale $V_0$ e l'esterno a terra. Una particella di carico $q$ e massa $m$ parte del riposo da $r = a$.
 
@@ -3802,13 +3802,13 @@ Un bloque de masa $m$ cae desde altura $h$ sobre un resorte vertical de constant
 
 <div class="qlang-split" data-lang="it"></div>
 
-**2013  Teoria T1: Caduta di un blocco su una sorgente**
+**2013  Teoria T1: Caduta di un blocco su una molla**
 
-Un blocco di massa $m$ cade da una altezza $h$ su una sorgente verticale di costante $k$ e lunghezza naturale $L_0$, compresendolo.
+Un blocco di massa $m$ cade da una altezza $h$ su una molla verticale di costante $k$ e lunghezza naturale $L_0$, compresendolo.
 
 - **A.** Trovare la compressione massima $\Delta x_{max}$.
-- **B.** Determina il tempo che il blocco è in contatto con la sorgente.
-- **C.** Se il blocco si attacca alla sorgente, trovare la posizione di equilibrio e la frequenza di oscillazione.
+- **B.** Determina il tempo che il blocco è in contatto con la molla.
+- **C.** Se il blocco si attacca alla molla, trovare la posizione di equilibrio e la frequenza di oscillazione.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -4816,9 +4816,9 @@ Un bloque de masa $m$ está unido a un resorte de constante $k$ en una superfici
 
 **2017  Teoria T1: Blocco su superficie mezzo liscio mezzo rugoso**
 
-Un blocco di massa $m$ è unito a una sorgente di costante $k$ su una superficie orizzontale. La metà sinistra della superficie è liscia e la metà destra ha un coefficiente di ruggine $\mu$.
+Un blocco di massa $m$ è unito a una molla di costante $k$ su una superficie orizzontale. La metà sinistra della superficie è liscia e la metà destra ha un coefficiente di ruggine $\mu$.
 
-- **A.** Descrivere il movimento del blocco (amplitudini successive, posizione di equilibrio effettivo).
+- **A.** Descrivere il movimento del blocco (ampiezze successive, posizione di equilibrio effettivo).
 - **B.** Trovare la posizione di riposo finale del blocco.
 - **C.** Calcolare il numero di oscillazioni fino a quando il blocco si ferma.
 
@@ -5514,7 +5514,7 @@ Dos vasos comunicantes: uno fijo y uno suspendido de un resorte de constante $k_
 
 **2019  Teoria T3: Vasole comunicanti con recipiente sospeso in primavera**
 
-Due vasi comunicanti: uno fisso e uno sospeso di una sorgente di costante $k_{resorte}$ e area di sezione $S$. Il sistema contiene un gas ideale sopra il liquido nel recipiente mobile.
+Due vasi comunicanti: uno fisso e uno sospeso di una molla di costante $k_{resorte}$ e area di sezione $S$. Il sistema contiene un gas ideale sopra il liquido nel recipiente mobile.
 
 - **A.** Calcolare il cambiamento di pressione del gas quando il livello del liquido cambia.
 - **B.** Dimostra che la costante di resorsione effettiva del sistema è $k_{ii} = \rho S g / 3$.

@@ -42,7 +42,7 @@ Make reasonable assumptions, when the ball hits the floor and calculate the heig
 
 **1. [6 punti] Danza sul pavimento**
 
-Ci sono varie app che registrano l'intensità di un segnale audio. Un'app (WaveEditorTM qui) visualizza il segnale audio come un'onda, la cui amplitudine è proporzionale alla altezza del segnale audio. Uno smartphone con questa app che registra il segnale sonoro è tenuto su un piano piano uniforme di una classe.
+Ci sono varie app che registrano l'intensità di un segnale audio. Un'app (WaveEditorTM qui) visualizza il segnale audio come un'onda, la cui ampiezza è proporzionale alla altezza del segnale audio. Uno smartphone con questa app che registra il segnale sonoro è tenuto su un piano piano uniforme di una classe.
 
 Una palla di acciaio sferica perfettamente piccola viene lanciata in modo tale che tocchi quasi il soffitto e ritorna senza colpire. La palla colpisce il pavimento e poi continua a saltare. L'app registra il segnale sonoro prodotto quando la palla colpisce il pavimento ad ogni rimbalzo. Viene mostrato uno screenshot della registrazione. I timestamp (in secondi) dei primi otto salti consecutivi sono mostrati anche accanto al picco. Ad esempio, l'app registra un picco a $10.260$ s quando la palla colpisce il pavimento per la prima volta.
 
@@ -264,9 +264,9 @@ Potreste trovare utile la seguente differenziazione
 
 $$D = \frac{d}{d\theta}\left[\tan^{-1}(q\tan\theta)\right] = \frac{1}{1 + (q\tan\theta)^2}\left[q(\sec^2\theta)\right] \quad (4.1)$$
 
-a) [1 marchio] Indicare un'espressione per il campo elettrico ($\vec{E}_0$) dovuto alla canna infinita in un punto dell'anello quando $\alpha=0$ in termini di $x$, $y$ e $\theta$, e quantità correlate.
+a) [1 marchio] Indicare un'espressione per il campo elettrico ($\vec{E}_0$) dovuto all'asta infinita in un punto dell'anello quando $\alpha=0$ in termini di $x$, $y$ e $\theta$, e quantità correlate.
 
-b) [2 punti] In un istante l'anello fa un angolo $\alpha$. Derivare un'espressione per il campo elettrico $\vec{E}$ dovuto alla canna infinita in un punto dell'anello in termini di $\theta$ e $\alpha$.
+b) [2 punti] In un istante l'anello fa un angolo $\alpha$. Derivare un'espressione per il campo elettrico $\vec{E}$ dovuto all'asta infinita in un punto dell'anello in termini di $\theta$ e $\alpha$.
 
 c) [1 marchio] Trova la forza netta $\vec{F}$ che agisce sull'anello.
 

@@ -174,7 +174,7 @@ I seguenti fatti sulla relatività speciale possono essere utili:
 $$\gamma = \frac{1}{\sqrt{1 - v^2/c^2}}.$$
 
 - Il fattore Lorentz dà la grandezza della dilatazione temporale; cioè, un orologio che si muove a velocità $v$ in un determinato quadro di riferimento corre lentamente di un fattore $\gamma$ in quel quadro.
-- L'impulso di una particella è dato da
+- La quantità di moto di una particella è data da
 
 $$\vec{p} = \gamma m \vec{v},$$
 
@@ -364,9 +364,9 @@ $$\vec{S} = \frac{1}{\mu_0} \vec{E} \times \vec{B}.$$
 
 In ogni parte di questo problema, l'ultima sottoparte ti chiede di verificare che il tasso di trasferimento di energia sia conforme alla formula per il vettore di Poynting. Pertanto, non è opportuno utilizzare la formula per il vettore di Poynting prima dell'ultima sottoparte!
 
-a. Una lunga canna cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. La canna si muove nella direzione del suo asse a velocità $v$.
-- i. Qual è la potenza per unità di lunghezza $P$ fornita alla canna?
-- ii. Qual è il campo magnetico $B$ sulla superficie della canna? Disegna la direzione su un diagramma.
+a. Una lunga asta cilindrica isolante ha un raggio $R$ e una densità di carica di volume uniforme $\rho$. Un campo elettrico esterno uniforme $E$ esiste nella direzione del suo asse. L'asta si muove nella direzione del suo asse a velocità $v$.
+- i. Qual è la potenza per unità di lunghezza $P$ fornita all'asta?
+- ii. Qual è il campo magnetico $B$ sulla superficie dell'asta? Disegna la direzione su un diagramma.
 - III. Calcolare il vettore di Poynting, disegnare la sua direzione su un diagramma e verificare che sia conforme al tasso di trasferimento di energia.
 
 b. Un condensatore di piastre parallele è costituito da due dischi di raggio $R$ separati da una distanza $d \ll R$. Il condensatore porta carica $Q$ e viene caricato da una corrente costante $I$.

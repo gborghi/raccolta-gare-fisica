@@ -165,7 +165,7 @@ Quando i processi di fusione si arrestano, la stella si raffredda e contrai. Una
 
 <!--fig:start-->
 ![[_attachments/48_IPhO_2017_2Rd_Aufgaben_print/48_IPhO_2017_2Rd_Aufgaben_print_p3_f1.png]]
-*Sirius A and B from the Hubble telescope*
+*Sirio A e B dal telescopio Hubble*
 <!--fig:end-->
 
 
@@ -321,10 +321,10 @@ $R = 100\ \Omega$ and a capacitor of capacitance
 $C = 3{,}0\ \mu\text{F}$. Il switch è inizialmente aperto e
 Il condensatore non è carico.
 2.b) Usando il caratteristico, determinare il
-magnitude of the current flowing through the LED immediately after closing the
+magnitudine della corrente che scorre attraverso il LED immediatamente dopo la chiusura del
 Scendiamo, e la tensione scende attraverso il LED. (cfr.
 La forma non lineare del diodo caratteristica rende un'analisi più dettagliata del comportamento del circuito difficile. Approximately, however, one can
-Capture the electrical behavior of the LED by an equivalent circuit in which a voltage source and an ohmic resistor are connected in series with an ideal diode that is
+Si cattura il comportamento elettrico del LED mediante un circuito equivalente in cui una sorgente di tensione e un resistore ohmmico sono collegati in serie con un diodo ideale che è
 completamente isolante nella direzione inversa e perfettamente conduttore nella direzione anteriore.
 0,5
 1,0
@@ -515,7 +515,7 @@ I bastoncini ampiamente usati in Asia generalmente hanno una sezione quadrata o 
 Fa' di più che solo prendere cibo, comunque. In questo problema, dovete fare qualche esperimento di fisica con
 - I bastoncini.
 Oltre ai chopsticks3 potete usare i seguenti materiali per sperimentare: stopwatch,
-Ruler, thread, tape adesive e, in aggiunta, qualsiasi altro tipo di articoli domestici.
+Regolo, filo, nastro adesivo e, in aggiunta, qualsiasi altro tipo di articoli domestici.
 Nota generale sul problema sperimentale
 • Descrivere e documentare la procedura in sufficiente dettaglio in modo che ogni passo sia facile da seguire. In particolare, schizziare le tue configurazioni sperimentali.
 • eseguire tutti i tuoi esperimenti in modo che i risultati siano il più accurati possibile.
@@ -551,7 +551,7 @@ per esempio con un altro bastone, come illustrato in Fig. 6, lightly from
 Il lato. Il strike dovrebbe essere perpendicolare all'asse principale del bastone.
 3.e) Osservare il movimento del bastone immediatamente dopo lo sciopero. Per determinare sperimentalmente la distanza d tra il punto di attacco e l'estremità più spessa del bastone, a cui il più sottile dell'estremità del bastone
 non si muove immediatamente dopo lo sciopero. Date il rapporto del valore trovato di d alla lunghezza totale del bastone. (3 punti)
-3.f) Calcolare quanto grande sia questo rapporto teoricamente per una canna molto sottile. (3 punti)
+3.f) Calcolare quanto grande sia questo rapporto teoricamente per un'asta molto sottile. (3 punti)
 Cucina
 d
 Figura 6: Striking
@@ -567,7 +567,7 @@ l'oscillazione si svolge. Per un'oscillazione a bassa pressione, il periodo non 
 decreases with time $t$. Segue una legge esponenziale della forma
 $$A(t) = A_0\, e^{-\frac{\kappa t}{\rho}} \,.$$
 Qui $A_0$ denota l'ampiezza iniziale a tempo $t = 0$, $\kappa$ un fattore che riflette la geometria del
-arrangement, and $\rho$ the resistivity of the metal.
+disposizione, e $\rho$ la resistività del metallo.
 3. g) giustificare teoricamente perché l'ampiezza nell'oscillazione debolmente dampata segue il
 - per esempio, il rapporto di riferimento. Si possono assumere piccole deflezioni
 E supponiamo che l'ampiezza cambia solo leggermente con ogni oscillazione. (3 punti)

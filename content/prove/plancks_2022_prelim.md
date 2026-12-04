@@ -65,13 +65,13 @@ State any assumptions you have made to get to your answer.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**The Stellar Engine Solution**
+**La soluzione del motore stellare**
 
 *An emergency meeting has been called, and your team has been summoned to the Omega Threat Level Situation Room.*
 
 Una scoperta scioccante è stata fatta. Tra 100 milioni di anni una stella straniera colpirà con la vostra e distruggerà la vostra civiltà. Sapete che c'è una 'zona sicura' a cinque anni luce e decidete che la migliore via d'azione è spostare la stella, piuttosto che lasciare la stazione. Il governo accetta di permetterti di costruire un dispositivo che muova la stella, ma vuole che i costi e l'impatto sulla vita quotidiana della civiltà restino il più bassi possibili.
 
-Il dispositivo userà l'impulso dei fotoni stellari per muovere la stella e a sua volta la vostra civiltà. Il dispositivo sarà realizzato con *riflettori*, un materiale riflettente ultra-sottile, che il tuo team formerà in uno specchio parabolico e posizionerà a una distanza $d_m$ dalla stella. Quando i fotoni colpiranno lo specchio, saranno riflessi con impartito impulso, colpendo e lasciando la superficie.
+Il dispositivo userà la quantità di moto dei fotoni stellari per muovere la stella e a sua volta la vostra civiltà. Il dispositivo sarà realizzato con *riflettori*, un materiale riflettente ultra-sottile, che il tuo team formerà in uno specchio parabolico e posizionerà a una distanza $d_m$ dalla stella. Quando i fotoni colpiranno lo specchio, saranno riflessi con impartito quantità di moto, colpendo e lasciando la superficie.
 
 Il tuo team chiama il dispositivo * grande-brillante-movente-stella-inatore* (o sulla Terra un *Shkadov propulsor *), è uno statito che significa che non orbiterà intorno alla stella ma rimarrà in una posizione fissa (a causa di un equilibrio di gravità e pressione della radiazione).
 
@@ -145,7 +145,7 @@ Un altro gruppo di scienziati di Cheesecake sta studiando una strategia diversa 
 >
 > L'idea principale è quella di sviluppare il combustibile più efficiente e produrre una grande quantità di questo per alimentare il motore a combustione. Come riferimento alla reazione di combustione più efficiente, gli scienziati considerano l'idrogeno, producendo $q = 288\ \text{kJ mol}^{-1}$. Altre reazioni forniranno un livello di efficienza simile.
 
-**(a) (4 marchi)** Derivare la relazione tra le velocità di scarico raggiungibili e il combustibile. Tale relazione dovrebbe basarsi puramente sulla conservazione del momento in assenza di forza esterna. Indicare come la velocità finale dipenda dalle masse della sonda spaziale vuota ($m_s$) e dal combustibile ($m_f$).
+**(a) (4 marchi)** Derivare la relazione tra le velocità di scarico raggiungibili e il combustibile. Tale relazione dovrebbe basarsi puramente sulla conservazione della quantità di moto in assenza di forza esterna. Indicare come la velocità finale dipenda dalle masse della sonda spaziale vuota ($m_s$) e dal combustibile ($m_f$).
 
 **(b) (4 punti)** Trova la stima limite superiore della velocità raggiungibile in termini di velocità della luce. Potrebbe aiutarvi a sapere che il numero di atomi nell'universo osservabile è supposto di essere $N = 10^{82}$.
 
@@ -394,7 +394,7 @@ In ogni caso la posizione di equilibrio è definita dalla lunghezza $L$ con $L >
 
 Trova il valore di $\lambda_1$.
 
-> Per le altre parti, si devono considerare oscillazioni * di piccola amplitudine * nella direzione appropriata $x$, ovvero $|x|/L \ll 1$. Potresti trovare conveniente scrivere $X = x/L$ e valutare le distanze corrette al primo ordine in $X$, ovvero ignorare i termini $X^2$ e superiori, e poi scrivere l'equazione di movimento appropriata.
+> Per le altre parti, si devono considerare oscillazioni * di piccola ampiezza * nella direzione appropriata $x$, ovvero $|x|/L \ll 1$. Potresti trovare conveniente scrivere $X = x/L$ e valutare le distanze corrette al primo ordine in $X$, ovvero ignorare i termini $X^2$ e superiori, e poi scrivere l'equazione di movimento appropriata.
 
 **(b) (3 punti)** Questa parte comprende due molle, come mostrato alla figura 3.
 
@@ -504,9 +504,9 @@ The parameter $A$ is typically determined by experiments.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**The Firefly Dance**
+**La Danza delle Lucciole**
 
-> *A team of biologists on the space station are struggling to understand the patterns they see from the fireflies in their lab. It is up to you as physicists to show them biologists up and investigate the synchronization of fireflies.*
+> *Una squadra di biologi sulla stazione spaziale sta faticando a comprendere i pattern che osserva nelle lucciole presenti nel loro laboratorio. Spetta a voi, in qualità di fisici, dimostrare la vostra superiorità rispetto ai biologi e indagare sulla sincronizzazione delle lucciole.*
 
 Le luci di fuoco sono uno degli esempi più spettacolari di sincronizzazione nella natura. I maschi si radunano sugli alberi e si accendono e si spegnevano in unisono di notte per attirare le femmine.
 
@@ -531,7 +531,7 @@ $$
 
 In caso di $\Theta$ è preceduto da $\theta$, ovvero $\Theta - \theta \in (0,\pi)$, la volpe di fuoco accelera ($\dot\theta > \omega$). Il parametro $A$ è chiamato * resistenza alla reazione* della volpe da fuoco, che misura la capacità della volpe da fuoco di modificare la sua frequenza istantanea.
 
-We say that the firefly has been **entrained** by the stimulus if it successfully matches the frequency of the stimulus.
+Diciamo che la lucciola è stata **sincronizzata** dallo stimolo se riesce a eguagliare con successo la frequenza dello stimolo.
 
 **(a) (1 segno)** Definendo due quantità senza dimensioni $\tau$ (tempo senza dimensioni) e $\mu$, costruire un'equazione differenziale *single* per una funzione $\phi$ che descriva la dinamica di sincronizzazione data dal modello di cui sopra.
 

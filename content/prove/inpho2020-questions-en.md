@@ -369,7 +369,7 @@ $$T =$$
 ![[INPHO2020-Questions-en_p6_f1.png]]
 <!--fig:end-->
 
-Una corda inestensibile senza massa di lunghezza $D$ si trova con una estremità fissa, mentre l'altra è attaccata ad una estremità di una canna uniforme di lunghezza $L$. Il sistema è inizialmente a riposo con la canna allineata lungo l'asse $x$ e la corda estesa alla sua lunghezza naturale in un angolo con l'asse $y$ $\theta$ negativo ($\cos\theta = 1/3$). In un certo istante, un proiettile di massa $m$ e dimensioni trascurabili della canna viene sparato orizzontalmente lungo la direzione $y$ positiva. Il proiettile colpisce la canna alla sua estremità destra con velocità $v_o$ e si allontana in essa, l'impatto è quasi istantaneo. Qual è la tensione ($T$) nella corda immediatamente dopo l'impatto? Supponiamo che la corda non si rompa.
+Una corda inestensibile senza massa di lunghezza $D$ si trova con una estremità fissa, mentre l'altra è attaccata ad una estremità di un'asta uniforme di lunghezza $L$. Il sistema è inizialmente a riposo con l'asta allineata lungo l'asse $x$ e la corda estesa alla sua lunghezza naturale in un angolo con l'asse $y$ $\theta$ negativo ($\cos\theta = 1/3$). In un certo istante, un proiettile di massa $m$ e dimensioni trascurabili dell'asta viene sparato orizzontalmente lungo la direzione $y$ positiva. Il proiettile colpisce l'asta alla sua estremità destra con velocità $v_o$ e si allontana in essa, l'impatto è quasi istantaneo. Qual è la tensione ($T$) nella corda immediatamente dopo l'impatto? Supponiamo che la corda non si rompa.
 
 $$T =$$
 

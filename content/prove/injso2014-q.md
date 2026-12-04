@@ -2936,7 +2936,7 @@ Pradip lives in an apartment on $4^\text{th}$ floor of a 6 storey building in Mu
 
 **iv.** In winter the outside temperature is 25°C. Tenendo il flusso d'acqua nel riscaldatore lo stesso che in estate, in che misura dovrebbe aprire il rubinetto d'acqua fredda (se è possibile controllare il flusso) per ottenere la stessa doccia a temperatura che in estate? **[1 segno]**
 
-**v.** Vinayak lives on the second floor of the same building. Sia Vinayak che Pradip hanno rubinetti e riscaldatori identici. Supponendo che tutte le altre condizioni fisiche siano identiche, se Vinayak mantiene le rubine aperte o chiuse durante tutto l'anno seguendo lo stesso modello di Pradip, allora quali sono le temperature dell'acqua che Vinayak riceve in estate e in inverno? **[2 segno]**
+**v.** Vinayak vive al secondo piano dello stesso edificio. Sia Vinayak che Pradip hanno rubinetti e scaldacqua identici. Supponendo che tutte le altre condizioni fisiche siano identiche, se Vinayak mantiene i rubinetti aperti o chiusi per tutto l'anno seguendo lo stesso schema di Pradip, allora quali sono le temperature dell'acqua che Vinayak riceve in estate e in inverno? **[2 segni]**
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]

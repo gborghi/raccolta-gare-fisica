@@ -445,18 +445,18 @@ Il trans-polyacetilene è un polimero, una molecola grande costituita da unità 
 
 In stato di base, il poliacetilene è una catena dimerizzata con legami alternativi brevi e lunghi tra atomi di carbonio. La dimerizzazione è il risultato dell'instabilità di Peierls. Ogni atomo di carbonio ha un'orbita atomica $p_z$ che è occupata da un singolo elettrone ****. C'è un sovrapposizione tra gli orbitali $p_z$ degli atomi di carbonio vicini, che consente agli elettroni di saltare da un atomo all'altro e di propagarsi lungo la catena. Gli stati elettronici da affrontare in questo problema sono composti da questi orbitali $p_z$. Tutti gli altri orbitali sono completamente occupati o vuoti e possono essere trascurati.
 
-Gli orbitali atomici non sono stati stazionari. Gli orbitali atomici hanno senso solo per gli atomi isolati. Per molecole, cristalli o polimeri la funzione d'onda di un elettrone può essere approssimata come una combinazione lineare di orbitali atomici. Ogni orbitale atomica entra nella combinazione lineare con un coefficiente/amplitudine $\psi_n$ ($n$ è l'indice atomico). In approssimazione a stretto legame (TBA), le amplitudini sconosciute $\psi_n$ soddisfano le seguenti equazioni (catena unidimensional):
+Gli orbitali atomici non sono stati stazionari. Gli orbitali atomici hanno senso solo per gli atomi isolati. Per molecole, cristalli o polimeri la funzione d'onda di un elettrone può essere approssimata come una combinazione lineare di orbitali atomici. Ogni orbitale atomica entra nella combinazione lineare con un coefficiente/ampiezza $\psi_n$ ($n$ è l'indice atomico). In approssimazione a stretto legame (TBA), le ampiezze sconosciute $\psi_n$ soddisfano le seguenti equazioni (catena unidimensional):
 
 $$e \cdot \psi_n = -t_{n,n-1}\,\psi_{n-1} - t_{n,n+1}\,\psi_{n+1} \qquad n = 0, \pm 1, \dots \text{ ($n$ is index of the atom)}$$
 
-Le equazioni TBA rappresentano il problema del valore proprio per le energie degli elettroni $e$. $|\psi_n|^2$ è la probabilità di trovare l'elettrone al $n$-esimo atomo. $t_{n,n\pm1}$ è un'ampiezza per l'elettronico che salta da $n$-th atom a $(n \pm 1)$-atom. Poiché il sovrapposizione tra gli orbitali atomici dipende dalla distanza tra gli atomi, le amplitudini di salto, $t_{n,n\pm1}$, sono anche dipendenti dalla distanza.
+Le equazioni TBA rappresentano il problema del valore proprio per le energie degli elettroni $e$. $|\psi_n|^2$ è la probabilità di trovare l'elettrone al $n$-esimo atomo. $t_{n,n\pm1}$ è un'ampiezza per l'elettronico che salta da $n$-th atom a $(n \pm 1)$-atom. Poiché il sovrapposizione tra gli orbitali atomici dipende dalla distanza tra gli atomi, le ampiezze di salto, $t_{n,n\pm1}$, sono anche dipendenti dalla distanza.
 
 1. Applicare l'approssimazione a stretto legame al poliacetilene per gli elettroni in orbitali $p_z$ e annotare le corrispondenti equazioni TBA. **(1 punto)**
-Applicare il teorema di Bloch alle amplitudini delle funzioni d'onda e scrivere il problema del valore proprio per la parte periodica della funzione d'onda di Bloch. **(1 punto)**
+Applicare il teorema di Bloch alle ampiezze delle funzioni d'onda e scrivere il problema del valore proprio per la parte periodica della funzione d'onda di Bloch. **(1 punto)**
 Scopri come l'energia degli elettroni, $e$, dipende dal numero di onde. **(1 punto)**
-Qual è il divario energetico tra gli stati occupati e quelli non occupati se le amplitudini di salto per i legami corti e lunghi sono rispettivamente $2.875$ eV e $2.125$ eV. **(1 punto)**
+Qual è il divario energetico tra gli stati occupati e quelli non occupati se le ampiezze di salto per i legami corti e lunghi sono rispettivamente $2.875$ eV e $2.125$ eV. **(1 punto)**
 
-**Signore:** Il poliacetilene è una catena dimerizzata con periodicità di due unità (CH). Il numero d'onda deve essere definito rispetto alla cellula di unità con due atomi di carbonio. Supponiamo che ci siano due distinte amplitudini di salto per il legame corto e lungo, ad esempio, $t_1$ e $t_2$.
+**Signore:** Il poliacetilene è una catena dimerizzata con periodicità di due unità (CH). Il numero d'onda deve essere definito rispetto alla cellula di unità con due atomi di carbonio. Supponiamo che ci siano due distinte ampiezze di salto per il legame corto e lungo, ad esempio, $t_1$ e $t_2$.
 
 2. Qual è l'energia media degli elettroni di **polyacetilene non dimerizzato**. **(1 punto)**
 Supponiamo che l'ampiezza di salto per la catena non dimerizzata sia $2.5$ eV.
@@ -902,7 +902,7 @@ con $\hat{r}$ come vettore di posizione di un punto arbitrario nello spazio. Una
 
 2. Allo stesso modo, mostrare che la forza di Lorentz è perpendicolare alla posizione istantanea della particella, $\vec{F} \perp \vec{r}$. Usando questo, e scrivendo il vettore di posizione della particella in termini di magnitudine e direzione, $\vec{r} = r\hat{r}$, derivi l'equazione differenziale per $r(t)$. Risolvi questa equazione con le condizioni iniziali a $t = 0$, $r(0) = r_{\min}$ e $\dot{r}(0) = 0$. Dal risolto $r(t)$, determinare il significato fisico di $r_{\min}$. **(2 punti)**
 
-3. Mostrare che, sebbene la coppia $\vec{\tau}$ che agisce sulla particella non sia scomparsa, può tuttavia essere scritta come derivata di un certo vettore, $\vec{\tau} = -\mathrm{d}\vec{L}_{em}/\mathrm{d}t$, il che implica che la quantità conservata per questo movimento non è la stessa momentum angolare della particella $\vec{L}$, ma piuttosto la combinazione $\vec{J} = \vec{L} + \vec{L}_{em}$. Calcolare esplicitamente il vettore $\vec{L}_{em}$. Verificare che il vettore $\vec{L}_{em}$ sia, infatti, il momento angolare del campo elettromagnetico definito dall'integrale
+3. Mostrare che, sebbra la coppia $\vec{\tau}$ che agisce sulla particella non sia scomparsa, può tuttavia essere scritta come derivata di un certo vettore, $\vec{\tau} = -\mathrm{d}\vec{L}_{em}/\mathrm{d}t$, il che implica che la quantità conservata per questo movimento non è la stessa momentum angolare della particella $\vec{L}$, ma piuttosto la combinazione $\vec{J} = \vec{L} + \vec{L}_{em}$. Calcolare esplicitamente il vettore $\vec{L}_{em}$. Verificare che il vettore $\vec{L}_{em}$ sia, infatti, il momento angolare del campo elettromagnetico definito dall'integrale
 
    $$\epsilon_0 \int_{\mathbb{R}^3} \vec{r} \times \left[\vec{E}(\vec{r}') \times \vec{B}(\vec{r}')\right] \mathrm{d}V',$$
 
@@ -1125,7 +1125,7 @@ per $u, v \in [0, 2\pi)$ e $c > a$ (sia $c$ che $a$ sono costanti positive). Alc
 
 3. Utilizzare il potenziale efficace per discutere della natura qualitativa delle orbite. Considerate tutti i possibili casi. **(3 punti)**
 
-4. Supponiamo che l'energia della particella sia uguale a $E = \dfrac{p_u^2}{2m(c-a)}$ ($p_u$ indica il momento generalizzato) e che la particella parte dal punto $v = 0$ ($u$ è arbitrario). Calcolare il tempo necessario per raggiungere la posizione $v = \pi$. **(3 punti)**
+4. Supponiamo che l'energia della particella sia uguale a $E = \dfrac{p_u^2}{2m(c-a)}$ ($p_u$ indica la quantità di moto generalizzato) e che la particella parte dal punto $v = 0$ ($u$ è arbitrario). Calcolare il tempo necessario per raggiungere la posizione $v = \pi$. **(3 punti)**
 
 5. Infine, supponiamo che il campo gravitazionale omogeneo sia acceso e discutete qualitativamente della sua influenza sulle orbite particolari. **(2 punti)**
 
@@ -1335,7 +1335,7 @@ Rispondere alle seguenti domande con la rappresentazione del problema descritta 
 
 Supponendo che le persone malate e sane siano ben mescolate nella rete, annotare la probabilità approssimativa di un vertice scelto a caso di grado $k$ (connesso ad $k$ altre persone) per la parte periodica della funzione di onde di Bloch. Scopri la probabilità media che i vertici di grado $k$ siano **esattamente** $n$ vertici sani nel proprio quartiere in termini di $k$, $n$ e $x$. La distribuzione di $n$ che ne deriva ha un nome?
 
-   Taking that into account, what is the probability $\varphi_m^{(k)}(x)$ of there being less or equal to $m$ sick people in the neighborhood of that vertex? **(1 punto)**
+Tenendo conto di ciò, qual è la probabilità $\varphi_m^{(k)}(x)$ che nel vicinato di quel vertice ci siano meno o al massimo $m$ persone malate? **(1 punto)**
 
 2. Con tale risultato, annotare il numero previsto di malati $N_S$ al tempo $t + \Delta t$ utilizzando $N_S$ al passo temporale precedente $t$. In ogni fase, utilizzare
 

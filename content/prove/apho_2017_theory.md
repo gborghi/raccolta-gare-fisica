@@ -275,7 +275,7 @@ Un calice di elio (vedere parte A) è riempito di reticola triangolare ($u \ll R
 
 **B.5** *(0.25pt) * Lavorare la forma della superficie di elio libero "allentata" (omissione della struttura della griglia) $z(\vec{r})$.
 
-#### Parte C. Impulso e energia (1,75 punti)
+#### Parte C. Quantità di moto e energia (1,75 punti)
 
 Il campo di velocità a lungo raggio è il contributo principale all'energia di un sistema di vortici, è insensibile alla struttura esatta del filamento. Il filamento stesso non può essere descritto correttamente dalla teoria macroscopica e le apparenti singolarità (infinità) sono insignificanti. Le quantità fisiche reali, come l'energia, della regione all'interno di un tubo sottile di raggio $a$ intorno al filamento devono essere trascurate. Al di fuori di questo tubo la densità di energia cinetica superfluo $\rho v^2/2$ (dove $\rho = \text{const}$) è analoga alla densità di energia del campo magnetico $B^2/(2\mu_0)$  entrambi sono quadratici nelle rispettive variabili. Questa analogia, insieme alla corrispondenza tra campo magnetico e velocità superfluida generata da vortici (torenti), facilita il calcolo dell'energia di flusso per un dato sistema. Ad esempio, data l'induzione di un ciclo di filo circolare $L \approx \mu_0 R \log(R/a)$, dove $R$ è il raggio del ciclo e $a$ è il raggio del filo, otteniamo l'energia del ciclo di vortice superfluido[^3]
 
@@ -283,7 +283,7 @@ $$
 U \approx 2R\rho\pi^2\kappa^2 \log(R/a) \tag{3}
 $$
 
-Il momento totale del fluido è determinato anche dalla distribuzione della velocità a lungo raggio. Si ottiene integrando la densità di impulso $\rho\vec{v}$. Ancora una volta, consideriamo un flusso generato da un ciclo di vortice circolare posizionato in piano $xy$. Dalle considerazioni di simmetria è evidente che la dinamica totale ha solo $z$:
+Il momento totale del fluido è determinato anche dalla distribuzione della velocità a lungo raggio. Si ottiene integrando la densità di quantità di moto $\rho\vec{v}$. Ancora una volta, consideriamo un flusso generato da un ciclo di vortice circolare posizionato in piano $xy$. Dalle considerazioni di simmetria è evidente che la dinamica totale ha solo $z$:
 
 $$
 P = \int \rho v_z \, dV = \rho \int\!\!\int \underbrace{\left( \int v_z \, dz \right)}_{q(x,y)} dx\, dy \tag{4}
@@ -295,7 +295,7 @@ $$
 q(x, y) = \int_{L(x,y)} \vec{v} \cdot d\vec{l} \tag{5}
 $$
 
-è costante a pezzi. In particolare, è zero per i percorsi che passano al di fuori dell'anello e $2\pi\kappa$ per i percorsi all'interno. L'impulso totale è quindi
+è costante a pezzi. In particolare, è zero per i percorsi che passano al di fuori dell'anello e $2\pi\kappa$ per i percorsi all'interno. La quantità di moto totale è quindi
 
 $$
 P = \rho \cdot \pi R^2 \cdot 2\pi\kappa = 2\pi^2\rho R^2\kappa \tag{6}
@@ -309,7 +309,7 @@ $$
 ![[APhO_2017_theory_Q1_p5_f7.png]]
 *Fig. 7: Un ciclo di vortice quasi rettangolare, $b \ll d$.*
 
-**C.1** *(0.3pt) * Considera un ciclo di vortice quasi rettangolare $b \times d$, $b \ll d$, Figura. 7. Indicare la direzione della sua dinamica $\vec{P}$. Scopri la grandezza dell'impulso.
+**C.1** *(0.3pt) * Considera un ciclo di vortice quasi rettangolare $b \times d$, $b \ll d$, Figura. 7. Indicare la direzione della sua dinamica $\vec{P}$. Scopri la grandezza della quantità di moto.
 
 **C.2** *(0,7pt) * Calcolare la sua energia $U$.
 
@@ -828,12 +828,12 @@ Le domande di cui alla sezione A riportate in appresso presentano la rotazione l
 
 **A.3** *(1.2pt) * Indichiamo con $x_0$ l'orientamento iniziale dell'asse di simmetria della fase $Cx$ rispetto al quadro di riferimento inerziale. Usando le leggi di conservazione, si trova l'angolo massimo $\psi$, che l'asse di simmetria $Cx$ dello stadio fa con $x_0$ durante la rotazione libera dello stadio.
 
-*Nota: poiché non ci sono coppie esterne che agiscono sul palco, il vettore di momentum angolare rimane costante.*
+*Nota: poiché non ci sono coppie esterne che agiscono sul palco, il vettore della quantità di moto angolare rimane costante.*
 
 ![[APhO_2017_theory_Q3_p2_f3.png]]
 *Fig. 3: Precessione*
 
-Introducendo ora il quadro di riferimento $Cx_1y_1z_1$ con $y_1$ lungo il vettore di momentum angolare costante $\vec{L}$ (Fig. 3). Questo quadro di riferimento ruota intorno a $y_1$ in modo tale che l'asse di simmetria della scena appartiene sempre al piano $Cx_1y_1$.
+Si introduce ora il sistema di riferimento $Cx_1y_1z_1$ con $y_1$ lungo il vettore di momento angolare costante $\vec{L}$ (Fig. 3). Questo sistema di riferimento ruota attorno a $y_1$ in modo tale che l'asse di simmetria della scena appartenga sempre al piano $Cx_1y_1$.
 
 **A.4** *(2.0pt) * Dati $L$, $\theta(0) = \theta_0$ e momenti di inerzia $J_x$, $J_y$, si trova la velocità angolare $\Omega(t)$ del quadro di riferimento $Cx_1y_1$ circa $y_1$ e la direzione e il valore assoluto della velocità angolare dello stadio $\vec{\omega}_s(t)$ rispetto al quadro di riferimento $Cx_1y_1$ come funzioni del tempo. Fornisce la risposta per la direzione $\vec{\omega}_s(t)$ in termini di angolo $\gamma_s(t)$ che essa fa con l'asse di simmetria $Cx$.
 
@@ -855,14 +855,14 @@ Un altro fattore importante nella dinamica di rotazione di uno stadio di razzo d
 
 ##### Torque dovuto a Eddy Currents
 
-Mettiamo una conchiglia sferica non magnetica a pareti sottili con spessore $D$ e raggio $R$ in un campo magnetico uniforme $\vec{B}$, che cambia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un angolo di formazione vettoriale costante $\alpha$ con la direzione $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale della conchiglia è $\rho$.
+Mettiamo un guscio sferico non magnetica a pareti sottili con spessore $D$ e raggio $R$ in un campo magnetico uniforme $\vec{B}$, che cambia lentamente in modo che la sua derivata $\dot{\vec{B}}$ sia un angolo di formazione vettoriale costante $\alpha$ con la direzione $\vec{B}$ (Fig. 4). La resistenza elettrica del materiale del guscio è $\rho$.
 
 ![[APhO_2017_theory_Q3_p4_f4.png]]
-*Fig. 4: conchiglia sferica in campo magnetico*
+*Fig. 4: guscio sferico in campo magnetico*
 
-**C.1** *(1.0pt) * Trova il momento magnetico indotto $\vec{\mu}$ della conchiglia, trascurando la sua auto-induzione. Fornire la risposta per $\vec{\mu}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
+**C.1** *(1.0pt) * Trova il momento magnetico indotto $\vec{\mu}$ del guscio, trascurando la sua auto-induzione. Fornire la risposta per $\vec{\mu}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
 
-**C.2** *(0.3pt) * Trova la coppia $\vec{M}$ che agisce sulla conchiglia sferica. Fornire la risposta per $\vec{M}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
+**C.2** *(0.3pt) * Trova la coppia $\vec{M}$ che agisce sul guscio sferico. Fornire la risposta per $\vec{M}$ sotto forma di proiezioni su $xyz$ (vedi figura 1. 4).
 
 ###### Mozione di atteggiamento Evoluzione nel campo magnetico terrestre
 
@@ -871,7 +871,7 @@ Scopriamo come cambia la rotazione di una fase di razzo, che si muove in un'orbi
 ![[APhO_2017_theory_Q3_p5_f5.png]]
 *Fig. 5: L'orbita*
 
-**C.3** *(0.4pt)* The Earth's magnetic field $\vec{B}_E$ can be modeled as the magnetic field of a point dipole in the Earth's center. Il suo momento di dipole $\vec{\mu}_E$ è orientato opposto all'asse $Y$. Il valore assoluto del campo magnetico terrestre $B$ al punto in cui l'orbita attraversa il piano equatoriale $XZ$ è $B_0 = 20 \, \mu T$. Trova $\vec{B}_E(u)$ in una posizione corrente dello stadio nell'orbita definita dall'angolo $u$ come mostrato nella figura. 5. La direzione positiva di $u$ è corrispondente al movimento orbitale. Fornire la risposta sotto forma di proiezioni di $\vec{B}_E(u)$ su $XYZ$.
+**C.3** *(0,4 pt)* Il campo magnetico terrestre $\vec{B}_E$ può essere modellato come il campo magnetico di un dipolo puntiforme situato nel centro della Terra. Il suo momento di dipolo $\vec{\mu}_E$ è orientato in verso opposto all'asse $Y$. Il valore assoluto del campo magnetico terrestre $B$ nel punto in cui l'orbita attraversa il piano equatoriale $XZ$ è $B_0 = 20 \, \mu T$. Determina $\vec{B}_E(u)$ in una posizione attuale dello stadio nell'orbita definita dall'angolo $u$ come mostrato nella figura. 5. La direzione positiva di $u$ corrisponde al moto orbitale. Fornisci la risposta sotto forma di proiezioni di $\vec{B}_E(u)$ su $XYZ$.
 
 *Nota: può facilitare i successivi calcoli se le proiezioni di $\vec{B}_E(u)$ sono fornite come funzioni di $2u$ invece di $u$.*
 
@@ -881,7 +881,7 @@ $$
 \vec{B} = \frac{\mu_0}{4\pi} \left( \frac{3(\vec{\mu} \cdot \vec{r})\vec{r}}{r^5} - \frac{\vec{\mu}}{r^3} \right). \tag{1}
 $$
 
-Il razzo "Kerbodyne 42" di livello superiore è in gran parte fatto di legno, e l'unico materiale conduttivo è utilizzato per il suo serbatoio di combustibile criogenici. La struttura di interazione della fase con il campo geomagnetico è quindi quella della conchiglia sferica con spessore di parete $D = 2$ mm, raggio $R = 4$ m e resistenza $\rho = 2.7 \cdot 10^{-8} \, \Omega \cdot \text{m}$.
+Il razzo "Kerbodyne 42" di livello superiore è in gran parte fatto di legno, e l'unico materiale conduttivo è utilizzato per il suo serbatoio di combustibile criogenici. La struttura di interazione della fase con il campo geomagnetico è quindi quella del guscio sferico con spessore di parete $D = 2$ mm, raggio $R = 4$ m e resistenza $\rho = 2.7 \cdot 10^{-8} \, \Omega \cdot \text{m}$.
 
 **C.4** *(1.3pt) * Trova la coppia $\vec{M}(u)$ che agisce sul palco, in quanto ruota attorno all'asse perpendicolare al piano orbitale con velocità angolare $\omega$ collineare a $Z$. Fornire la risposta sotto forma di proiezioni di $\vec{M}(u)$ su $XYZ$.
 

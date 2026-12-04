@@ -386,17 +386,17 @@ Per indagare la messa a fuoco dei raggi luminosi da specchi o lenti, il principi
 e sono focalizzati su un punto quindi hanno lo stesso tempo di viaggio lungo tutti i percorsi tra questi due
 punti. Per i seguenti problemi, a meno che non sia diversamente indicato,
 Supponiamo che la luce si diffonda nell'aria.
-c) State what shape a mirror must have in order to focus the light of a point source
+c) Indicare quale forma deve avere uno specchio affinché possa focalizzare la luce di una sorgente puntiforme.
 Completamente a un certo punto. In questa parte non è necessario dare una funzione matematica per la superficie dello specchio. (3 punti)
 d) Determinare come un specchio deve essere formato per focalizzare la luce di una fonte di luce molto lontana e piccola ad un punto. Supponiamo che il punto focale sia situato
 all'origine delle coordinate e alla fonte luminosa lungo uno degli assi delle coordinate.
 Date la forma della superficie dello specchio come funzione. (4 punti)
 e) Lasciate che un lente con indice refraettivo n sia piano su un lato e abbiate l'altro lato a
-Profile y(x) with y(0) =: y0, where the consideration here is restricted to the x-y plane.
+Profilo y(x) con y(0) =: y0, dove la trattazione qui è limitata al piano x-y.
 Lasciate che il lato piano della lente sia parallelo all'asse x.
 Determina come la lente deve essere modellata, cioè come la funzione y(x) deve guardare,
 per concentrare la luce che cade parallela all'asse y dall'infinito negativo sul lato piano
-a the point (0, d) with d $\geq y0$ behind the lens.
+il punto (0, d) con d $\geq y0$ dietro la lente.
 Finalmente considerate il caso d = y0 e state what physical meaning
 la slope della funzione y(x) ha in questo caso. 7 punti)
 1La formulazione esatta afferma che il percorso della luce è un punto stazionario del tempo funzionale.
@@ -588,17 +588,17 @@ Supponiamo che la manovra è stata effettuata in modo che la sonda può lasciare
 Sistema solare con la massima velocità possibile. Inoltre, il tempo
 Durante il quale Pioneer 10 interagisce gravitazionalmente con Giove si può presumere che sia breve rispetto al resto del pianeta.
 - Tempo di volo.
-Give the radial velocity vr(r) and in particular the limiting velocity $vr(\infty$)
+Dai la velocità radiale vr(r) e in particolare la velocità limite $vr(\infty$)
 della sonda dopo questa manovra in funzione della distanza r dal Sole. Trattamento
 Tutti i processi all'interno dell'eclittica e assumono le orbite planetarie di essere circolari. (8 punti)
 b) La forza più forte sulla sonda dopo la gravità è causata dalla pressione di radiazione dovuta a
 - Il sole. L'antenna parabolica, che a più grandi distanze punti
 verso il sole, assorbe il 20% della luce solare e riflette il resto indietro
 verso il sole.
-Determine approximately the acceleration that thereby results for the probe at a distance
-r $\gg1$ AU from the Sun. State how large the contribution was in the year 1990 for r = 50 AU. (4 punti)
+Determinare approssimativamente l'accelerazione che ne risulta per la sonda a una certa distanza.
+r $\gg1$ UA dal Sole. Indica quanto era grande il contributo nell'anno 1990 per r = 50 UA. (4 punti)
 c) Inoltre, il Sole emette il vento solare, un flusso di plasma idrogeno che raggiunge
-a una distanza di almeno 80 UA dal Sole. Near Earth, the proton density of the solar wind is n0 $\approx5 \cdot$ 106 $m-3$. La velocità delle particelle del vento solare
+a una distanza di almeno 80 UA dal Sole. Vicino alla Terra, la densità di protoni del vento solare è n0 $\approx5 \cdot$ 106 $m-3$. La velocità delle particelle del vento solare
 è v $\approx400$ km $s-1$ in the radial direction.
 Estimare l'influenza del vento solare sull'accelerazione della sonda a una distanza di 50 AU dal Sole e a distanze più grandi r. (3 punti)
 d) La grande antenna parabolica trasmette continuamente un fascio radio focalizzato con un
@@ -656,7 +656,7 @@ mp = 1,6726 $\cdot 10-27$ kg
 
 <!--fig:start-->
 ![[_attachments/43_IPhO_2012_2Rd_Aufgaben/43_IPhO_2012_2Rd_Aufgaben_p5_f3.png]]
-*Pioneer 10 probe seen from above and from the side*
+*Sonda Pioneer 10 vista dall'alto e di lato*
 <!--fig:end-->
 
 **Topic:** [[Gravitation]], [[Special Relativity]], [[Astrophysics]]
@@ -968,8 +968,8 @@ l/index.php?title=File:angolo di contatto
 - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - -
 L'energia meccanica totale del puddle now consiste nell'energia potenziale e l'energia di
 energia della superficie e dell'interfaccia. In static case il puddle assume una forma
-che minimizza l'energia totale. In the following you are to investigate drops or small puddles with fixed
-volume on a smooth plane within the framework of simple model assumptions:
+che minimizza l'energia totale. Di seguito, dovrai esaminare gocce o piccole pozze con fissato
+volume su un piano liscio nell'ambito di semplici ipotesi del modello:
 a) Supponiamo che la forma del puddle corrisponda a un cilindro piatto con altezza h e raggio r.
 L'influenza dell'angolo di contatto sulla forma geometrica deve quindi essere trascurata.
 Usare il fatto che la forma del pozzo minimizza l'energia meccanica a fissa
@@ -1015,11 +1015,11 @@ $\rho Wasser$ g b cos $\alpha$
 !
 .
 Negli effetti che si verificano. (2 punti)
-d) Now determine the velocity profile v(x) of the trickle that is established at small inclination angles $\alpha$.
+d) Ora determina il profilo di velocità v(x) del gocciolamento che si instaura a piccoli angoli di inclinazione $\alpha$.
 Nota che la velocità al substrato deve essere uguale a zero
 (v(0) = 0) e utilizzare il fatto che il profilo di velocità al vertice del
 liquid satisfies the condition dv/dx(h) = 0. (3 punti)
-e) Show with this that for the liquid volume $\Delta V$ flowing through a fixed cross-section per time $\Delta t$, the following holds
+e) Dimostrare con ciò che, per il volume di liquido $\Delta V$ che attraversa una sezione trasversale fissa nell'unità di tempo $\Delta t$, vale quanto segue
 $\Delta V$
 $\Delta t$ = sin $\alpha \rho Wasser$ g b h3
 3 $\eta$
@@ -1034,7 +1034,7 @@ Comparare l'esperimento per la determinazione della viscosità
 La viscosità dinamica dell'acqua può essere determinata anche in altri modi. Un metodo che è sperimentale semplice da portare a termine è la determinazione attraverso la resistenza di flusso attraverso
 un tubo sottile usando la legge di Hagen-Poiseuille.
 h) Determina la viscosità di acqua misurando la resistenza di flusso attraverso un
-thin tube, and compare the result with the result from the previous
+tubo sottile, e confronta il risultato con il risultato del precedente
 - La parte. 5 punti)
 Per il problema sperimentale utilizzare i seguenti valori:
 Accelerazione gravitazionale sulla Terra

@@ -574,7 +574,7 @@ La forza necessaria per comprimere o allontanarsi una molla con costante rigidit
 
 <!--fig:start-->
 ![[_attachments/OBF2009_F3_1&2o_teo/OBF2009_F3_1&2o_teo_p5_f9.png]]
-*Single spring (9a) and two springs in parallel (9b) *
+*Molla singola (9a) e due molle in parallelo (9b) *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]

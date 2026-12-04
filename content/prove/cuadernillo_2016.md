@@ -6782,7 +6782,7 @@ PT31. - Il primo Capraro Institute.
 San Carlo di Bariloche. 
  
 Il coyote ha appena installato il suo temuto trappola per schiacciare le piste. Questa.
-Consiste in una grande roccia spinta orizzontalmente attraverso una sorgente dal
+Consiste in una grande roccia spinta orizzontalmente attraverso una molla dal
 alto di una scogliera alta 5 m, come mostrato nella figura. Il bipèdo si avvicina al
 Il percorso, che passa a 12 m dal recico, a 180 km/h come indicato dal radar di marca ACME. 
 Sotto la rigore dell'aria e utilizzando g = 10 m/s2 
@@ -6795,7 +6795,7 @@ b) A che distanza dal punto di impatto deve essere il piumicino al momento
 d) Disegnare un diagramma di corpo libero della pietra un istante prima di colpire il
 corretto, indicando tutte le forze che agiscono, la velocità della pietra e
 la sua accelerazione. 
-e) Se la massa della roccia è m = 100 kg e la costante elastica della sorgente è k = 104 
+e) Se la massa della roccia è m = 100 kg e la costante elastica della molla è k = 104 
 N/m, determinare la compressione iniziale di esso. 
  
 P. 1
@@ -8413,7 +8413,7 @@ PT45. Scuola di Agricoltura.
  
 Generale Alvear, Mendoza. 
  
-Un capacitore a plache parallele ha una separazione d come 
+Un condensatore a plache parallele ha una separazione d come 
 è indicato nella figura. Si applica una differenza di potenziale 
 ΔV=40V e poi si spegne la batteria per inserire una 
 lamina dieletrica di spessore a e costante ke. 
@@ -19285,7 +19285,7 @@ c) Qual è la potenza istantanea che viene fornita dalla fonte?
  
 Erwin collega ora il componente Z in base al circuito della figura2. Inizialmente il
 Il interruttore S è in posizione 1 per sufficiente tempo in modo che il 
-Capacitore C di 22 microF è completamente carico. E poi Erwin commuta il interruttore alla
+Condensatore C di 22 microF è completamente carico. E poi Erwin commuta il interruttore alla
 Posizione 2. 
 Ricordando che durante il processo di scarico di un capacitore attraverso un
 resistenza l'intensità di corrente vale 
@@ -21873,7 +21873,7 @@ Separare la massa dalla posizione verticale e misurare il periodo di 3 ampiezze 
 OAF 2016 - 107 
 Completa la tabella seguente: 
  
-amplitudini 
+ampiezze 
 Ampiezza 1 
 Ampiezza 2 
 Ampiezza 3 
@@ -24659,7 +24659,7 @@ In un semplice pendolo, la composizione delle forze che agiscono dà come risult
 La forza F tangente alla traccia, che tende a riportarla alla sua posizione di equilibrio e che 
 La velocità di movimento del 
 il pendolo assomiglia al semplice movimento armonico. 
-Per le piccole amplitudini la lunghezza dell'arco si è sopra il percorso del pendolo.
+Per le piccole ampiezze la lunghezza dell'arco si è sopra il percorso del pendolo.
 si somiglia alla distanza d e il periodo può essere calcolato a partire dall'espressione: 
 g
 l
@@ -25988,7 +25988,7 @@ l'equazione differenziale del movimento ormone semplice, il cui periodo T è:
 E' un'equatoria che si può avere.
  
 Considerando la massa del molo, non tutte le parti di questo oscilano con la stessa 
-amplitudine. La larghezza dell'estremità inferiore è la stessa di quella della massa appesa, m, e la
+ampiezza. La larghezza dell'estremità inferiore è la stessa di quella della massa appesa, m, e la
 il punto superiore, dove il molo è soggetto, è zero. Per tenere conto del
 Il movimento del molo, nell'espressione dobbiamo aggiungere una frazione, f < 1, della massa 
 di stagno m. 
@@ -30165,7 +30165,7 @@ L'applicazione di un'ulteriore forza separa la massa della sua posizione da
 Il sistema di controllo è stato stabilito in modo che il sistema di controllo sia in equilibrio e si verifichi un nuovo allungamento. Se poi si rilascia la massa,
 si presenta una forza recupero elastica che fa iniziare a oscillare la massa con
 Il movimento armonico semplice, il periodo T delle oscillazioni è una funzione della massa 
-il valore di m e della costante elastica di spring k e il suo valore può essere calcolato mediante 
+il valore di m e della costante elastica di spring k e il suo valore può essere calcolato mediante
 l'equazione che collega il periodo T a m e K, e che non dipende dalla larghezza A di 
 le oscillazioni. Questa equazione è:
 𝑇= 2𝜋 𝑚

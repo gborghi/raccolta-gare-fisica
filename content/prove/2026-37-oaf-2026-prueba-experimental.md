@@ -81,7 +81,7 @@ Per il lancio della pallina di massa $m$ è disponibile un molo di costante $K$ 
 
 **Domande.**
 
-In un esperimento con il pendolo balistico i valori dell'angolo massimo $\theta$ sono misurati quando si lancia la massa $m$ per diversi valori di compressione della sorgente, $\Delta x$:
+In un esperimento con il pendolo balistico i valori dell'angolo massimo $\theta$ sono misurati quando si lancia la massa $m$ per diversi valori di compressione della molla, $\Delta x$:
 
 | $\Delta x$ (cm) | $\theta$ (°) |
 |---|---|

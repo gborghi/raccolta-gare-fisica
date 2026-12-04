@@ -81,11 +81,11 @@ b) montare il suo kit di prova in base al schema. Per ogni mola (una a volta) mo
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_Exp_NivelII/OBF2014_F3_Exp_NivelII_p2_f1.png]]
-*Oscillatore a mass-spring in vertical equilibrium*
+*Oscillatore massa-molla in equilibrio verticale*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_Exp_NivelII/OBF2014_F3_Exp_NivelII_p2_f2.png]]
-*Force vs. per la prima volta di un'operazione di pre-tensioned spring*
+*Forza vs. per la prima volta di un'operazione di molla precaricata*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
@@ -218,7 +218,7 @@ Se il sistema massa-mola viene tolto dall'equilibrio, inizierà a oscillare peri
 
 $$x(t) - x_{eq} = A \cdot \cos(\omega t)$$
 
-in cui $x_{eq}$ è la posizione di equilibrio, $A$ è la massima amplitude di oscillazione, $\omega = 2\pi f$ è la frequenza angolare, con $f = 1/T$ la frequenza e $T$ il periodo di una oscillazione.
+in cui $x_{eq}$ è la posizione di equilibrio, $A$ è la massima ampiezza di oscillazione, $\omega = 2\pi f$ è la frequenza angolare, con $f = 1/T$ la frequenza e $T$ il periodo di una oscillazione.
 
 Metti le quattro ruole alla fine di una delle sorgenti. Dal punto di equilibrio, spostalo di non più di 2 cm e osserva l'oscillazione del sistema.
 

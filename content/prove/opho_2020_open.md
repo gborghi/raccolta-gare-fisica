@@ -129,7 +129,7 @@ Non farmi arrivare al mio punto di arrivo. Questa domanda è stata rimossa dall'
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Distrito 12.** In una vecchia fabbrica di carbone, una cintura trasportatrice si muove a una velocità costante di $20.3\text{ m/s}$ e può fornire una potenza massima di $15\text{ MW}$. Ogni ruota della cintura trasportatrice ha un diametro di $2\text{ m}$. Tuttavia, una domanda in evoluzione ha spinto la fabbrica di carbone a riempire le loro caselle di carbone con un materiale diverso con una certa densità specifica costante. Questi "carbone" sono stati modificati per fornire una costante $18\text{ m}^3\,\text{s}^{-1}$ del nuovo materiale alla cintura trasportatrice. Supponiamo che la frizione cinetica e statica siano le stesse e che non ci sia alcuna scivolatura. Qual è la densità massima del materiale?
+**Distrito 12.** In una vecchia fabbrica di carbone, una cintura trasportatrice si muove a una velocità costante di $20.3\text{ m/s}$ e può fornire una potenza massima di $15\text{ MW}$. Ogni ruota della cintura trasportatrice ha un diametro di $2\text{ m}$. Tuttavia, una domanda in evoluzione ha spinto la fabbrica di carbone a riempire le loro caselle di carbone con un materiale diverso con una certa densità specifica costante. Questi "carbone" sono stati modificati per fornire una costante $18\text{ m}^3\,\text{s}^{-1}$ del nuovo materiale alla cintura trasportatrice. Supponiamo che l'attrito cinetica e statica siano le stesse e che non ci sia alcuna scivolatura. Qual è la densità massima del materiale?
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1bYwKB6VBMz6bBc1vojJYQs_Z7ZweG2Rh/view)
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
@@ -1161,7 +1161,7 @@ Nota: Due punti adiacenti si riferiscono a due punti adiacenti sul tetraedro.
 
 <!--fig:start-->
 ![[OPhO_2020_Open_p16_f33.png]]
-*Three unit circles, each centered at an intersection point of the other two, with the central triangle marked.*
+*Tre cerchi unitari, ciascuno avente come centro un punto d'intersezione degli altri due, con il triangolo centrale evidenziato.*
 <!--fig:end-->
 
 
@@ -1882,7 +1882,7 @@ Find the time it takes for the axle to return to its original orientation. Answe
 
 <!--fig:start-->
 ![[OPhO_2020_Open_p23_f53.png]]
-*A spinning bicycle wheel ($\omega$) with a massless axle; a ball of velocity $v$ strikes the axle at distance $h$ from the wheel's center.*
+*Una ruota di bicicletta che gira ($\omega$) con un asse privo di massa; una sfera di velocità $v$ colpisce l'asse a una distanza $h$ dal centro della ruota.*
 <!--fig:end-->
 
 Trovare il tempo necessario affinché l’asse ritorni alla sua orientazione originale. Rispondere in secondi e arrotondare a tre cifre significative.

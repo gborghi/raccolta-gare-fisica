@@ -91,7 +91,7 @@ tre masse di punti uguali possono muoversi periodicamente
 lungo una trajectoria comune a 8 forme mostrata in
 la figura (la freccia indica la direzione del movimento). Questa figura si basa su una simulazione informatica e ha una forma corretta. Se necessario, puoi
 misura le distanze dalla versione allargata di
-la figura (su un foglio separato) con una regola.
+la figura (su un foglio separato) con un righello.
 Enumeriamo i tre corpi con i numeri 1, 2 e 3, in base all'ordine in cui
 passano il punto più sinistro $P$ indicato nella figura.
 $O_2$ e $O_3$ indichino le posizioni di
@@ -218,7 +218,7 @@ air) is moving with velocity $v$
 in a frame of reference rotating with angular velocity $\Omega$, it
 feels a fictitious force called the
 Coriolis force given by $F_C/m =
-2v\Omega\sin\varphi$, where the angle $\varphi$ and the directions
+2v\Omega\sin\varphi$, dove l'angolo $\varphi$ and the directions
 are indicated in the figure below.
 
 
@@ -264,7 +264,7 @@ aria) si muove con velocità $v$
 in un quadro di riferimento che ruota con velocità angolare $\Omega$,
 sente una forza fittizia chiamata
 Forza di Coriolis data da $F_C/m =
-2v\Omega\sin\varphi$, where the angle $\varphi$ e le indicazioni
+2v\Omega\sin\varphi$, dove l'angolo $\varphi$ e le indicazioni
 sono indicati nella figura seguente.
 
 
@@ -416,7 +416,7 @@ Calda, non è così. Considerate due sfere dielettriche assolutamente elastiche 
 porta carica isotropicamente distribuita $-q$, e
 l'altro  $+q$. C'è un campo magnetico omogeneo così forte $B$, parallelo all'asse $z$, che
 l'interazione elettrostatica delle due cariche può
-non si può fare attenzione alla gravità e alla frizione
+non si può fare attenzione alla gravità e all'attrito
 - Le forze. La prima palla (cargata negativamente) si muove
 con velocità $v$ e colpisce la seconda palla
 che si trovava all'origine. La collisione è centrale e subito prima dell'impatto, la velocità della prima palla era parallela a

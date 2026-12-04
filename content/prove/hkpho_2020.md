@@ -34,12 +34,12 @@ A $1.0$-kg block and a $2.0$-kg block are pressed together on a horizontal frict
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco $1.0$-kg e un blocco $2.0$-kg sono premuti insieme su una superficie orizzontale senza attrito con una sorgente luminosa compressa tra di loro. Non sono attaccate alla sorgente. Dopo che saranno stati liberati e separati dalla sorgente,
+Un blocco $1.0$-kg e un blocco $2.0$-kg sono premuti insieme su una superficie orizzontale senza attrito con una molla luminosa compressa tra di loro. Non sono attaccate alla molla. Dopo che saranno stati liberati e separati dalla molla,
 
 - **(A)** entrambi i blocchi avranno la stessa quantità di energia cinetica.
 - **(B)** entrambi i blocchi avranno velocità uguali.
 - **(C)** il blocco più leggero avrà più energia cinetica del blocco più pesante.
-- **(D)** la grandezza del momento del blocco più pesante sarà maggiore della grandezza del momento del blocco più leggero.
+- **(D)** la grandezza della quantità di moto del blocco più pesante sarà maggiore della grandezza della quantità di moto del blocco più leggero.
 - **(E)** il blocco più pesante avrà più energia cinetica del blocco più leggero.
 
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1e0khHMKTjW0A0s4eHu8ME7x7MXRhTJA2/view)
@@ -1052,7 +1052,7 @@ A mass $m$ is connected to 3 identical springs with spring constant $k$, as show
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una massa $m$ è collegata a 3 sorgenti identiche con costante sorgente $k$, come mostrato nella figura. L'intero set viene quindi montato su un soffitto e un pavimento fissi e si permette di stabilizzarsi in equilibrio. Ora, applichiamo una forza $F$ nella direzione ascendente per spostare la massa. Qual sarà il spostamento dalla sua posizione di equilibrio?
+Una massa $m$ è collegata a 3 molle identiche con costante elastica $k$, come mostrato nella figura. L'intero set viene quindi montato su un soffitto e un pavimento fissi e si permette di stabilizzarsi in equilibrio. Ora, applichiamo una forza $F$ nella direzione ascendente per spostare la massa. Qual sarà il spostamento dalla sua posizione di equilibrio?
 
 ![[HKPhO_2020_p13_f22.png]]
 
@@ -1248,9 +1248,9 @@ Un lastro rettangolare uniforme di larghezza $5~\text{cm}$, altezza $10~\text{cm
 >
 > Le informazioni riportate di seguito possono essere utili per risolvere i problemi.
 >
-> **A. Frizione cinetica.** Un corpo in movimento su una superficie sperimenta una forza di frizione nella direzione opposta al suo movimento. La grandezza della forza di attrito è $f = \mu N$, dove $\mu$ è chiamato coefficiente di attrito cinetico e $N$ è la forza normale che agisce sul corpo.
+> **A. Attrito cinetica.** Un corpo in movimento su una superficie sperimenta una forza di attrito nella direzione opposta al suo movimento. La grandezza della forza di attrito è $f = \mu N$, dove $\mu$ è chiamato coefficiente di attrito cinetico e $N$ è la forza normale che agisce sul corpo.
 >
-> **B. L'energia potenziale elastica.** L'energia potenziale immagazzinata in una sorgente compressa è data da $E = \tfrac{1}{2}k(\Delta x)^2$, dove $k$ è la costante della sorgente e $\Delta x$ è la lunghezza compressa della sorgente.
+> **B. L'energia potenziale elastica.** L'energia potenziale immagazzinata in una molla compressa è data da $E = \tfrac{1}{2}k(\Delta x)^2$, dove $k$ è la costante della molla e $\Delta x$ è la lunghezza compressa della molla.
 
 (15 punti) Come mostrato nella figura seguente, un blocco rettangolare uniforme di massa $M$ si trova su una superficie orizzontale liscia. Un piccolo cubo di massa $m$ e lunghezza e larghezza trascurabili è situato sulla parte superiore del blocco rettangolare. Al tempo $t = 0$, il cubo si muove dall'estremità sinistra del blocco a destra con una velocità iniziale $v$. Finalmente si trova a metà della lunghezza del blocco rettangolare. È noto che il coefficiente di attrito cinetico tra il piccolo cubo e il blocco rettangolare è $\mu$ e l'accelerazione gravitazionale è $g$.
 

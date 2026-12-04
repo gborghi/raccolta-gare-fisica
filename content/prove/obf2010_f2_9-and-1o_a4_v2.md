@@ -243,7 +243,7 @@ b) A che punto è massima l'energia potenziale gravitazionale del pendolo?
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p2_f4.png]]
-*Simple pendulum oscillating between A and C *
+*Pendolo semplice che oscilla tra A e C *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
@@ -670,7 +670,7 @@ b) Qual è la velocità minima che il corpo deve avere al punto A per raggiunger
 
 <!--fig:start-->
 ![[_attachments/OBF2010_F2_9&1o_A4_v2/OBF2010_F2_9&1o_A4_v2_p4_f9.png]]
-*Frictionless track with points A through H*
+*Percorso senza attrito con i punti da A a H*
 <!--fig:end-->
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]

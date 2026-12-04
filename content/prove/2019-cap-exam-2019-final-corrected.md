@@ -1312,7 +1312,7 @@ $$E^2 = (pc)^2 + (mc^2)^2$$
 
 dove $c$ è la velocità della luce. Per una particella senza massa, questo si semplifica a $E = |p|c$.
 
-Considera un protone ultra-relativistico, la cui velocità è vicina alla velocità della luce e il cui impulso è molto più grande di $m_p c$, assorbendo un fotone di energia molto bassa (lunghe lunghezza d'onda) in una collisione frontale.
+Considera un protone ultra-relativistico, la cui velocità è vicina alla velocità della luce e il cui quantità di moto è molto più grande di $m_p c$, assorbendo un fotone di energia molto bassa (lunghe lunghezza d'onda) in una collisione frontale.
 
 (a) Determinare l'energia relativistica totale del protone $E_p$ in termini di energia (piccola) del fotone $E_\gamma$. Esprimere chiaramente e giustificare tutte le approssimative effettuate.
 

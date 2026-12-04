@@ -1083,7 +1083,7 @@ Cinque palle di poliestere con la marcatura P, Q, R, S & T sono sospese dai fili
 
 I. La palla P respinge R e attira Q.
 II. La palla S attira Q e non ha alcun effetto su T.
-III. Il Una canna carica negativamente attira sia P che T.
+III. Il Un'asta carica negativamente attira sia P che T.
 
 Quale delle seguenti opzioni descrive correttamente la natura delle spese sulle rispettive palle (0 si riferisce a non spese)?
 

@@ -896,7 +896,7 @@ A cubic block of mass $m$ and side length $b$ is placed on a smooth floor. A smo
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco cubo di massa $m$ e lunghezza laterale $b$ è posizionato su un pavimento liscio. Una barra liscia e rigida di lunghezza $L$ e di massa trascurabile si appoggia al blocco. Una sfera di massa $M$ è attaccata all'estremità superiore della canna. L'estremità inferiore della canna è fissata al punto-$O$, ma la canna può ruotare liberamente intorno al punto all'interno del piano verticale. Inizialmente l'angolo tra la canna e il pavimento è $\alpha$ mentre il sistema è a riposo. Dopo la liberazione, si deve trovare la velocità del blocco quando l'angolo tra la canna e il pavimento è $\beta$.
+Un blocco cubo di massa $m$ e lunghezza laterale $b$ è posizionato su un pavimento liscio. Una barra liscia e rigida di lunghezza $L$ e di massa trascurabile si appoggia al blocco. Una sfera di massa $M$ è attaccata all'estremità superiore dell'asta. L'estremità inferiore dell'asta è fissata al punto-$O$, ma l'asta può ruotare liberamente intorno al punto all'interno del piano verticale. Inizialmente l'angolo tra l'asta e il pavimento è $\alpha$ mentre il sistema è a riposo. Dopo la liberazione, si deve trovare la velocità del blocco quando l'angolo tra l'asta e il pavimento è $\beta$.
 
 > [!figura]
 > ![[HKPhO_2010_p18_f1.png]]
@@ -981,7 +981,7 @@ A block of mass $M_1$ is hanged by a light spring of force constant $k$ to the t
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco di massa $M_1$ è appeso con una sorgente leggera di forza costante $k$ alla barra superiore di un telaio U inverso di massa $M_2$ sul pavimento. Il blocco viene spinto verso il basso dalla sua posizione di equilibrio per una distanza $x$ e quindi rilasciato. Trova il valore minimo di $x$ in modo tale che il telaio U inverso lasci il pavimento per un momento.
+Un blocco di massa $M_1$ è appeso con una molla leggera di forza costante $k$ alla barra superiore di un telaio U inverso di massa $M_2$ sul pavimento. Il blocco viene spinto verso il basso dalla sua posizione di equilibrio per una distanza $x$ e quindi rilasciato. Trova il valore minimo di $x$ in modo tale che il telaio U inverso lasci il pavimento per un momento.
 
 > [!figura]
 > ![[HKPhO_2010_p20_f1.png]]
@@ -1311,7 +1311,7 @@ A photon of angular frequency $\omega$ carries energy $\hbar\omega/2\pi$ and mom
 
 **(10 punti)**
 
-Un fotone di frequenza angolare $\omega$ porta energia $\hbar\omega/2\pi$ e impulso $\hbar\omega/2\pi c$, dove $h$ è la costante di Planck e $c$ è la velocità della luce nel vuoto. Quando un fotone incontra un atomo, può essere assorbito dall'atomo. La probabilità $P$ che un atomo assorba un fotone dipende dalla frequenza fotonica **nel quadro di riposo** dell'atomo $\omega_a$, vale a dire $P(\omega_a) = \dfrac{A}{(\omega_a - \omega_0)^2 + \gamma^2}$, dove $A$, $\gamma$ e $\omega_0$ sono costanti. Poco dopo aver assorbito il fotone, l'atomo emette di nuovo un fotone della stessa frequenza in una direzione arbitraria. In un breve periodo l'atomo assorbe molti fotoni da un raggio laser in una direzione e emette di nuovo fotoni in tutte le direzioni. Pertanto, in media nel tempo, l'atomo sperimenta una forza che può rallentare la sua velocità. Questo è il principio del raffreddamento degli atomi con il laser.
+Un fotone di frequenza angolare $\omega$ porta energia $\hbar\omega/2\pi$ e quantità di moto $\hbar\omega/2\pi c$, dove $h$ è la costante di Planck e $c$ è la velocità della luce nel vuoto. Quando un fotone incontra un atomo, può essere assorbito dall'atomo. La probabilità $P$ che un atomo assorba un fotone dipende dalla frequenza fotonica **nel quadro di riposo** dell'atomo $\omega_a$, vale a dire $P(\omega_a) = \dfrac{A}{(\omega_a - \omega_0)^2 + \gamma^2}$, dove $A$, $\gamma$ e $\omega_0$ sono costanti. Poco dopo aver assorbito il fotone, l'atomo emette di nuovo un fotone della stessa frequenza in una direzione arbitraria. In un breve periodo l'atomo assorbe molti fotoni da un raggio laser in una direzione e emette di nuovo fotoni in tutte le direzioni. Pertanto, in media nel tempo, l'atomo sperimenta una forza che può rallentare la sua velocità. Questo è il principio del raffreddamento degli atomi con il laser.
 
 - **(a)** Un atomo si muove nella direzione positiva $x$ con velocità $v$ ($v \ll c$), e un fotone con frequenza $\omega$ si muove nella direzione negativa $x$. Qual è la frequenza del fotone $\omega_a$ nel quadro di riposo dell'atomo? (2 punti)
 - **(b)** Supponiamo che l'atomo si muova nella direzione positiva $x$ con velocità $v$, e due fasci laser identici brillano lungo la direzione positiva $x$ e la direzione negativa $x$, rispettivamente. Ci sono $n$ fotoni da ogni fascio che collidono con l'atomo per unità di tempo. Trova l'espressione per la forza media $F$ che agisce sull'atomo. Se l'espressione contiene $\omega_a$, è necessario sostituirla con la risposta di cui alla lettera a). (6 punti)

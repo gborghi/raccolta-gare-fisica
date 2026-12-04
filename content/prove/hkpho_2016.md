@@ -1104,7 +1104,7 @@ A uniform rod (mass $m$, length $L$) is placed partially within and partially ou
 
 **Problemi aperti  Problema 2: Rod in vasca semisferica (9 punti).**
 
-Una barra uniforme (massa $m$, lunghezza $L$) è collocata parzialmente all'interno e parzialmente all'esterno di una ciotola emisferica fissa (radio $R$, dove $L > R$). La ciotola si posa su un tavolo orizzontale. Quando la canna è in equilibrio, la canna fa un angolo $\theta$ con l'orizzontale. $AB$ è la lunghezza della canna parzialmente all'interno della ciotola. Ignora tutte le frizioni.
+Una barra uniforme (massa $m$, lunghezza $L$) è collocata parzialmente all'interno e parzialmente all'esterno di una ciotola emisferica fissa (radio $R$, dove $L > R$). La ciotola si posa su un tavolo orizzontale. Quando l'asta è in equilibrio, l'asta fa un angolo $\theta$ con l'orizzontale. $AB$ è la lunghezza dell'asta parzialmente all'interno della ciotola. Ignora tutte le frizioni.
 
 a) Derivare l'angolo $\theta$ e la lunghezza $AB$. Esprimere le risposte in termini di $L$ e $R$.
 

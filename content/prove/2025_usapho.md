@@ -368,7 +368,7 @@ b. Il campo elettrico degli antinodi delle onde in piedi nel risonatore è una s
 $$E_{\text{before}}(t) = \sum_{k=-\infty}^{+\infty} E_k \cos\!\left(k\,\Delta\omega\, t\right).$$
 Ora supponiamo di introdurre un mezzo di guadagno (come un cristallo dopato) nella cavità laser. Il mezzo di guadagno assorbe completamente la luce in arrivo e la emette nuovamente su un intervallo finito di frequenze angolari $N$ incentrate intorno a una frequenza angolare $\omega_0$, che coincide con uno dei valori $\omega_m$ definiti sopra. All'interno di questa larghezza di banda, il mezzo di guadagno amplifica e supporta le oscillazioni di tutti $\omega_m$ che rientrano nell'intervallo. (Supponiamo che $N$ sia un numero impar.)
 
-Supponiamo che ciascuna di queste frequenze angolari $N$, anche denominate modi, abbia la stessa amplitudine $E_0$, e che le loro fasi siano bloccate in modo tale che vi sia una fase relativa zero tra di loro a $t = 0$. Questa condizione è nota come **locking mode**. Impostare la loro fase comune in modo che tutti i campi elettrici siano espressi come funzioni cosini, coerenti con la forma di $E_{\text{before}}(t)$.
+Supponiamo che ciascuna di queste frequenze angolari $N$, anche denominate modi, abbia la stessa ampiezza $E_0$, e che le loro fasi siano bloccate in modo tale che vi sia una fase relativa zero tra di loro a $t = 0$. Questa condizione è nota come **locking mode**. Impostare la loro fase comune in modo che tutti i campi elettrici siano espressi come funzioni cosini, coerenti con la forma di $E_{\text{before}}(t)$.
 
    i. Scrivere un'espressione per il campo elettrico totale $E_{\text{after}}(t)$ come la somma di queste $N$ frequenze angolari spaziate ugualmente (con fase relativa zero).
 

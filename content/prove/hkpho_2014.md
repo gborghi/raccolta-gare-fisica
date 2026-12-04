@@ -808,7 +808,7 @@ In comparison of a pendulum with large-angle oscillations (period $T_L$ and magn
 
 <div class="qlang-split" data-lang="it"></div>
 
-Nel confronto di un pendolo con oscillazioni ad angolo ampio (periodo $T_L$ e magnitudo $A_L$, tensione massima nella corda $F_L$) con un pendolo con oscillazioni ad angolo piccolo (periodo $T_S$ e amplitudine $A_S$, tensione massima nella corda $F_S$), quale delle seguenti è vero?
+Nel confronto di un pendolo con oscillazioni ad angolo ampio (periodo $T_L$ e magnitudo $A_L$, tensione massima nella corda $F_L$) con un pendolo con oscillazioni ad angolo piccolo (periodo $T_S$ e ampiezza $A_S$, tensione massima nella corda $F_S$), quale delle seguenti è vero?
 
 - **(A)** $T_L > T_S$ e $F_L < F_S$.
 - **(B)** $T_L < T_S$ e $F_L > F_S$.
@@ -1119,7 +1119,7 @@ Two identical uniform thin rods (mass $m$, and length $L$) are connected at righ
 
 **Un movimento del pendolo fisico (10 punti)**
 
-Due barre sottili identiche (massa $m$ e lunghezza $L$) sono collegate in angolo retto per formare una forma rigida "T" a testa in giù. Il centro di una canna è collegato ad una estremità di un'altra. La forma "T" a testa in giù è sospesa e permette di formare un movimento di pendolo, come mostrato nella figura. 4.
+Due barre sottili identiche (massa $m$ e lunghezza $L$) sono collegate in angolo retto per formare una forma rigida "T" a testa in giù. Il centro di un'asta è collegato ad una estremità di un'altra. La forma "T" a testa in giù è sospesa e permette di formare un movimento di pendolo, come mostrato nella figura. 4.
 
 a) L'energia cinetica del sistema è $\dfrac{17}{24}mv^2$, dove $v$ è la velocità del punto di incontro delle due barre. Derivare l'equazione del movimento del pendolo in termini di $m$, $L$ e $g$.
 

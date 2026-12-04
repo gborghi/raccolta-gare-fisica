@@ -272,7 +272,7 @@ Correct answer:
 
 Problema 4 PENDULA DEL PRIMPIO DEL PRINCIPIO (problema MC)
 (cfr.
-In each of the two spring pendulums shown in the figure, a body of mass $m$ oscillates
+In ciascuno dei due pendoli a molla mostrati nella figura, un corpo di massa $m$ oscilla.
 senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillano a frequenze diverse.
 $f_1$ e $f_2$.
 $m$
@@ -298,7 +298,7 @@ Corretta risposta:
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p5_f3.png]]
-*Single and coupled spring pendulums*
+*Pendoli a molla singoli e accoppiati*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]
@@ -365,7 +365,7 @@ Le forze di marea che lo riscaldano quando vengono convertite in lavoro fratturo
 Consider a celestial body of radius $r$ orbiting a planet of mass $M_P$ on an orbit
 con semi-major axis $a$ e eccentricità $e$. Per le orbite chiuse, l'eccentricità
 è un valore con $0 \leq e < 1$, indicando quanto l'orbita deviasse da un'orbita circolare.
-Il potere di riscaldamento sperimentato dal corpo può essere espresso come
+La potenza di riscaldamento sperimentato dal corpo può essere espresso come
 $$P \approx \frac{21}{100}\, r^5\, e^2\, \frac{G^\alpha M_P^\beta}{a^\gamma}.$$
 Quali sono i valori degli esponenti $\alpha$, $\beta$ e $\gamma$?
 A
@@ -565,7 +565,7 @@ Svolgere i seguenti tre problemi anche negli spazi forniti. A differenza dei pro
 
 <!--fig:start-->
 ![[_attachments/53_IPhO_2023_2Rd_Aufgaben/53_IPhO_2023_2Rd_Aufgaben_p8_f5.png]]
-*Laser beam in the glass block*
+*Raggio laser nel blocco di vetro*
 <!--fig:end-->
 
 
@@ -642,13 +642,13 @@ Tuttavia, questo non è rilevante per i seguenti problemi.
 L'accuratezza della misurazione è, tuttavia, influenzata anche da ciò che è situato lungo il percorso della luce.
 8.b) Vuoi misurare la lunghezza di un acquario a sottili pareti pieno di acqua.
 Spiega qualitativamente perché una misurazione attraverso l'acquario dà valori diversi
-che una misurazione con un ruler. (punto 2.0)
+che una misurazione con un righello. (punto 2.0)
 Questo effetto può essere utilizzato per determinare l'indice di refraczione di un materiale trasparente con un rangefinder laser.
 Nell'esperimento sketched adjacent, un rangefinder laser a montaggio fisso è usato per misurare la distanza verso il fondo di un cilindro di vetro.
 partialmente riempito di un liquido. I valori di distanza visualizzati dal laser rangefinder per vari volumi di liquidi sono mostrati nella tabella seguente. Il diametro interno del cilindro di vetro è $8{,}00\ \text{cm}$.
 8.c) Usando la serie di misure, determinare l'indice di refrazione $n$ del
 liquido. Per farlo, creare un grafico appropriato. (9,0 p.s.)
-Valori misurati della distanza $\ell$ measured by the laser rangefinder as a function of the liquid volume $V$
+Valori misurati della distanza $\ell$ misurati dal telemetro laser in funzione del volume del liquido $V$
 contenuti nel cilindro
 
 | $V$ / L | $\ell$ / m | $V$ / L | $\ell$ / m |
@@ -823,7 +823,7 @@ può supporre che il movimento delle molecole d'aria nell'atmosfera sia insignif
 Le collisioni della punta del razzo con le molecole d'aria, trattate per semplicità come elastica, il razzo sperimenta una forza di attrito.
 9.a) Derivo di un'espressione per la forza di frizione che agisce sul razzo
 come a function of the parameters $d$, $\alpha$, $v$, and $\rho_\text{atm}$. Determinazione
-la magnitudo della forza di frizione per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$,
+la magnitudo della forza di attrito per i valori $d = 3{,}7\ \text{m}$, $\alpha = 90^\circ$,
 $v = 2{,}0\ \text{km/s}$ e $\rho_\text{atm} = 1{,}0 \cdot 10^{-3}\ \text{kg/m}^3$. (4,0 p.)
 R
 O
@@ -873,7 +873,7 @@ $v$ / km s$^{-1}$
 1,0
 $h$ / km
 $p_\text{atm}$ / $1 \cdot 10^5$ Pa
-Fig. 4. Velocity $v$ of the rocket (left) and air pressure $p_\text{atm}$ of the atmosphere (right) as a
+Fig. 4. Velocità $v$ del razzo (a sinistra) e pressione dell'aria $p_\text{atm}$ dell'atmosfera (a destra) come a
 funzione dell'altitudine $h$ sopra il suolo.
 9.b) Usando i dati dei grafici, stimare l'altitudine sopra il terreno a cui il
 La forza di attrito sul razzo è massima. (6,0 p.p.)

@@ -240,7 +240,7 @@ percorrere 1 m in orizzontale senza rughe, salire per un pendio inclinato
 30 ̊ il cui coefficiente di rottura è di 0,2, fino a raggiungere un'altezza h = 1,5 m.
  :
 - **A.** Fare uno studio energetico del processo.
-- **B.** Calcola ragionevolmente la costante elastica della sorgente.
+- **B.** Calcola ragionevolmente la costante elastica della molla.
 
 DINAMICIA-GRAVITÀ
 L'esercizio delle domande

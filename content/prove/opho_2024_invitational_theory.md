@@ -193,7 +193,7 @@ Ora, supponiamo che l'interfaccia tra il gas e il liquido abbia una conduzione t
 
 Se la bolla inizia a raggio $R_0$, trova il tempo approssimativo $\tau$ fino a quando non si riduce a raggio $(R_0 + R_f)/2$. Esprimere la risposta al numero più basso nella quantità $\alpha = R_0/R_f - 1$.
 
-**(d)** Successivamente, la bolla inizia a oscillarsi intorno a $R_0$ con amplitudine $R_0\delta_0$, dove $\delta_0 \ll 1$; supponiamo che le oscillazioni siano molto più veloci della contrazione. Trova il raggio finale medio temporale $R'_f$ della bolla, fino all'ordine più basso in $\delta_0$. Esprimi qualitativamente la ragione di qualsiasi differenza tra $R'_f$ e $R_f$.
+**(d)** Successivamente, la bolla inizia a oscillarsi intorno a $R_0$ con ampiezza $R_0\delta_0$, dove $\delta_0 \ll 1$; supponiamo che le oscillazioni siano molto più veloci della contrazione. Trova il raggio finale medio temporale $R'_f$ della bolla, fino all'ordine più basso in $\delta_0$. Esprimi qualitativamente la ragione di qualsiasi differenza tra $R'_f$ e $R_f$.
 
 **(e)** Considerata la situazione di cui alla parte (d), trovare il tempo approssimativo $\tau'$ fino a quando il raggio medio temporale della bolla si riduca a $(R_0 + R'_f)/2$, fino ai livelli più bassi di $\alpha' = R_0/R'_f - 1$ e $\delta_0$.
 
@@ -278,7 +278,7 @@ Supponiamo che si verifichino alcune fluttuazioni di densità, che portano quest
 
 **(e)** Trova la velocità angolare $\omega$ della nuvola, supponendo che la nuvola ruota uniformemente. Prendete il momento angolare totale della nuvola a $\sqrt{\langle L^2 \rangle}\,\hat{z}$, che avete trovato nella parte (b).
 
-**(f)** What is the new temperature of the cloud, $T'$?
+**(f)** Qual è la nuova temperatura della nube, $T'$?
 
 ### 3.3
 
@@ -290,7 +290,7 @@ Per le ultime due parti, supponiamo che il potenziale gravitazionale sia quadrat
 
 **(h)** Supponiamo che tutto il materiale rimanente, alcune particelle $N$ a temperatura $T'$, iniziino a fissarsi in un gas. Qual è il valore atteso per $r^2$, la distanza tra queste particelle e l'asse di rotazione, una volta raggiunti i loro stati più stabili?
 
-**(i)** What is the approximate variance in the orbital inclination for this leftover material — that eventually begins to form asteroids and planets? (a prima ordine in $\omega^2$)
+**(i)** Qual è la varianza approssimativa dell'inclinazione orbitale di questo materiale residuo — che alla fine inizia a formare asteroidi e pianeti? (a prima ordine in $\omega^2$)
 
 **Fonte:** [Testo (PDF) — p.7](https://drive.google.com/file/d/1RJ_qIR9t_tKq42wNvZXZNUiF7sloXszn/view)
 **Topic:** [[Astrophysics]], [[Gravitation]]

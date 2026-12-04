@@ -119,7 +119,7 @@ are at the same height. Which of the following statements is incorrect?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Tom lancia una palla a Wes, che è a una distanza $l$. Tom can control the time of flight $t$ of the ball by choosing
+3. Tom lancia una palla a Wes, che si trova a una distanza $l$. Tom può controllare il tempo di volo $t$ della palla scegliendo
 qualsiasi velocità fino a $v_\text{max}$ e qualsiasi angolo di lancio tra $0^\circ$ e $90^\circ$. Ignorare la resistenza dell'aria e assumere Tom e Wes
 sono alla stessa altezza. Quale delle seguenti affermazioni è errata?
 - **A.** Se $v_\text{max} < \sqrt{gl}$, la palla non può raggiungere Wes.
@@ -301,7 +301,7 @@ it takes to stop is $t$.
 
 <div class="qlang-split" data-lang="it"></div>
 
-7. Una macchina leggera e un camion pesante hanno lo stesso impulso. Il camion pesa dieci volte più della macchina. Come si fa
+7. Una macchina leggera e un camion pesante hanno lo stesso quantità di moto. Il camion pesa dieci volte più della macchina. Come si fa
 le loro energie cinetiche si confrontano?
 - **A.** L'energia cinetica del camion è maggiore di un fattore 100
 - **B.** L'energia cinetica del camion è maggiore di un fattore 10
@@ -635,8 +635,8 @@ of water. At equilibrium, what portion of the rod is above water?
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Una canna uniforme è parzialmente immersa in acqua con un'estremità sospesa, come mostrato nella figura. La densità della canna è di 5/9 che
-di acqua. In equilibrio, quale parte della canna è sopra l'acqua?
+15. Un'asta uniforme è parzialmente immersa in acqua con un'estremità sospesa, come mostrato nella figura. La densità dell'asta è di 5/9 che
+di acqua. In equilibrio, quale parte dell'asta è sopra l'acqua?
 
 - **A.** 0.25
 - **B.** 0.33
@@ -730,18 +730,18 @@ is still stationary but at an angle to the vertical.)
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Due piccole masse uguali sono attaccate da una canna leggera. Questo oggetto orbita intorno a un pianeta; la lunghezza della canna è
-inferiore al raggio orbitale, ma non trascurabile. La canna ruota intorno al suo asse in modo tale che rimanga
+17. Due piccole masse uguali sono attaccate da un'asta leggera. Questo oggetto orbita intorno a un pianeta; la lunghezza dell'asta è
+inferiore al raggio orbitale, ma non trascurabile. L'asta ruota intorno al suo asse in modo tale che rimanga
 Verticale rispetto al pianeta.
-• C'è una forza nella canna? Se sì, è tensione o compressione?
+• C'è una forza nell'asta? Se sì, è tensione o compressione?
 • L'equilibrio è stabile, instabile o neutrale rispetto a una piccola perturbazione nell'angolo del
-- La canna? (Supponiamo che questa perturbazione mantenga il tasso di rotazione, in modo che nel quadro di rotazione co-
+- L'asta? (Supponiamo che questa perturbazione mantenga il tasso di rotazione, in modo che nel quadro di rotazione co-
 è ancora fermo ma in angolo verso la verticale.)
-- **A.** Non c'è forza nella canna; l'equilibrio è neutrale.
-- **B.** La canna è in tensione; l'equilibrio è stabile.
-- **C.** La canna è in compressione; l'equilibrio è stabile.
-- **D.** La canna è in tensione; l'equilibrio è instabile.
-- **E.** La canna è in compressione; l'equilibrio è instabile.
+- **A.** Non c'è forza nell'asta; l'equilibrio è neutrale.
+- **B.** L'asta è in tensione; l'equilibrio è stabile.
+- **C.** L'asta è in compressione; l'equilibrio è stabile.
+- **D.** L'asta è in tensione; l'equilibrio è instabile.
+- **E.** L'asta è in compressione; l'equilibrio è instabile.
 
 <!--fig:start-->
 ![[_attachments/2013 exam1-2013-1-6-unlocked/2013 exam1-2013-1-6-unlocked_p6_f2.png]]
@@ -817,7 +817,7 @@ Il sistema si evolve solo attraverso le forze interne. Qual è lo stato dopo un 
 
 Le seguenti informazioni si applicano alle domande 19, 20 e 21.
 Un semplice esperimento di pendolo viene costruito da una massa puntaria $m$ attaccata a un pivot da una barra senza massa di lunghezza
-$L$ in un campo gravitazionale costante. La canna viene rilasciata da un angolo $\theta_0 < \pi/2$ in riposo e il periodo di movimento è
+$L$ in un campo gravitazionale costante. L'asta viene rilasciata da un angolo $\theta_0 < \pi/2$ in riposo e il periodo di movimento è
 risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 <!--fig:start-->
@@ -859,7 +859,7 @@ risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 <div class="qlang-split" data-lang="it"></div>
 
-19. A quale angolo $\theta_g$ durante lo swing è la tensione della canna maggiore?
+19. A quale angolo $\theta_g$ durante lo swing è la tensione dell'asta maggiore?
 - **A.** La tensione è maggiore al punto $\theta_g = \theta_0$.
 - **B.** La tensione è maggiore al punto $\theta_g = 0$.
 - **C.** La tensione è maggiore ad un angolo $\theta_g$ con $0 < \theta_g < \theta_0$.
@@ -896,7 +896,7 @@ risultato $T_0$. Ignora la resistenza e l'attrito dell'aria.
 
 <div class="qlang-split" data-lang="it"></div>
 
-20. Qual è il valore massimo della tensione nella canna?
+20. Qual è il valore massimo della tensione nell'asta?
 - **A.** $mg$
 - **B.** $2mg$
 - **C.** $mL\theta_0/T_0^2$

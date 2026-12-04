@@ -163,7 +163,7 @@ A spring is compressed under the action of a constant force $F$. The compression
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una molla viene compressa sotto l'azione di una forza costante $F$. La compressione della molla è $\xi$. Ora la forza $F$ viene invertita improvvisamente e la sua magnitudine è raddoppiata. La massima estensione della sorgente oltre la sua lunghezza naturale sarà ora (la sorgente obbedisce alla legge di Hook).
+Una molla viene compressa sotto l'azione di una forza costante $F$. La compressione della molla è $\xi$. Ora la forza $F$ viene invertita improvvisamente e la sua magnitudine è raddoppiata. La massima estensione della molla oltre la sua lunghezza naturale sarà ora (la molla obbedisce alla legge di Hook).
 
 - (a) $2\,\xi$
 - (b) $3\,\xi$
@@ -253,7 +253,7 @@ An air filled parallel plate capacitor, with plate area $A$ and plate separation
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un condensatore di piastre parallele riempito di aria, con superficie $A$ e separazione $d$, è collegato a una batteria di emf $V$ volt con una resistenza interna trascurabile. Una delle piastre del condensatore vibra con amplitudine $a$ ($a \ll d$) e frequenza angolare $\omega$. Se la corrente istantanea nel circuito raggiunge un valore massimo $I_0$, l'ampiezza delle vibrazioni $a$ è pari a
+Un condensatore di piastre parallele riempito di aria, con superficie $A$ e separazione $d$, è collegato a una batteria di emf $V$ volt con una resistenza interna trascurabile. Una delle piastre del condensatore vibra con ampiezza $a$ ($a \ll d$) e frequenza angolare $\omega$. Se la corrente istantanea nel circuito raggiunge un valore massimo $I_0$, l'ampiezza delle vibrazioni $a$ è pari a
 
 - (a) $\dfrac{I_0\,d^2}{\epsilon_0\,\omega V A}$
 - (b) $\dfrac{2 I_0\,d}{\epsilon_0\,\omega V A}$
@@ -980,7 +980,7 @@ A uniform rod of length $\ell$ swings from a pivot as a physical pendulum. The p
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una barra uniforme di lunghezza $\ell$ oscilla da un pivot come pendolo fisico. La posizione del pivot può essere variata lungo la lunghezza della canna. Il periodo minimo di tempo con il quale la canna può oscillare con una posizione adeguata del pivot è $T = 2\pi\sqrt{\dfrac{L}{g}}$, quando $L$ è uguale a
+Una barra uniforme di lunghezza $\ell$ oscilla da un pivot come pendolo fisico. La posizione del pivot può essere variata lungo la lunghezza dell'asta. Il periodo minimo di tempo con il quale l'asta può oscillare con una posizione adeguata del pivot è $T = 2\pi\sqrt{\dfrac{L}{g}}$, quando $L$ è uguale a
 
 - (a) $\dfrac{\ell}{2}$
 - (b) $\dfrac{\ell}{\sqrt{2}}$
@@ -3604,9 +3604,9 @@ Una barra uniforme OA di lunghezza $L$ è liberamente rotata ad una estremità O
 
 <!--fig:end-->
 
-- (a) La canna può eseguire piccole oscillazioni angolari con periodo di tempo $T = 2\pi\sqrt{\dfrac{L}{2g}}$
-- b) La canna viene portata in posizione orizzontale e poi rilasciata dal riposo. La velocità angolare della canna nel momento in cui è verticale è $\omega = \sqrt{\dfrac{3g}{L}}$
-- (c) Quando la canna oscillante si trova in posizione verticale, si rompe al punto medio C senza generare alcuna forza impulsiva, l'angolo più grande da verticale raggiunto dalla parte superiore OC della canna è 60°.
+- (a) L'asta può eseguire piccole oscillazioni angolari con periodo di tempo $T = 2\pi\sqrt{\dfrac{L}{2g}}$
+- b) L'asta viene portata in posizione orizzontale e poi rilasciata dal riposo. La velocità angolare dell'asta nel momento in cui è verticale è $\omega = \sqrt{\dfrac{3g}{L}}$
+- (c) Quando l'asta oscillante si trova in posizione verticale, si rompe al punto medio C senza generare alcuna forza impulsiva, l'angolo più grande da verticale raggiunto dalla parte superiore OC dell'asta è 60°.
 - (d) Dopo la rottura, la parte inferiore cade semplicemente rotando verticalmente intorno al suo centro.
 
 **Topic:** [[Rotational Dynamics]]

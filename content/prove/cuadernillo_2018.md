@@ -5948,7 +5948,7 @@ Città autonoma di Buenos Aires.
  
 Un'azienda progetta un sistema di stagni (dove) per caricare blocchi di ghiaccio in un 
 - Un camion. Il blocco di ghiaccio viene posizionato su un supporto H davanti alla molla e un motore 
-la corrente elettrica comprime la sorgente spingendo H verso sinistra. Smetendosi di scendere, il
+la corrente elettrica comprime la molla spingendo H verso sinistra. Smetendosi di scendere, il
 Blocco di ghiaccio si accelera verso il ramp ABC. Quando la primavera si decomprime
 Tutto il blocco di ghiaccio perde contatto con la stagione A. La massa del blocco di 
 Il ghiaccio è di 55 kg. 
@@ -5974,7 +5974,7 @@ spostamento del blocco da A a C rispetto al tempo. (Non mettere numeri sui
 e) La decompressione della molla dura 0,42 secondi. Determina la forza media che esercita 
 la primavera sul blocco. 
 f) Il motore elettrico è collegato a una fonte di potenza di 120 V e si forma una 
-corrente di 6,8A. Se il motore impiega 1,5 secondi per comprimere la sorgente, calcola il 
+corrente di 6,8A. Se il motore impiega 1,5 secondi per comprimere la molla, calcola il 
 performance del motore. 
 
  
@@ -13259,9 +13259,9 @@ mínimo de H para lograr que esto ocurra.
 PT97. ESETP N° 703 José Toschke. 
 Port Madryn, Chubut. 
  
-Un corpo di 10 kg è propulso con una sorgente di costante elastica k= 1600 N/m per
+Un corpo di 10 kg è propulso con una molla di costante elastica k= 1600 N/m per
 un pista con scarsa ruggine, tranne nel tratto AB (4 metri di lunghezza e μd = 
-0.4). La compressione iniziale della sorgente è di 0,5 m. Il corpo viaggia lungo la pista fino a
+0.4). La compressione iniziale della molla è di 0,5 m. Il corpo viaggia lungo la pista fino a
 raggiungere un massimo di H e tornare indietro. Calcolare 
  
  
@@ -14577,11 +14577,11 @@ PT112. - Scuola Emmaus.
 Il Palomar, Buenos Aires. 
  
 Un blocco di massa m=1kg parte dal riposo e scivola una distanza d verso il basso 
-per un piano inclinato dove colpisce con una sorgente di costante elastica k=400N/m. El 
+per un piano inclinato dove colpisce con una molla di costante elastica k=400N/m. El 
 Blocco scivola 20 cm prima di arrivare al riposo momentaneamente compresso il 
 molla. Non c'è attrito tra il blocco e il piano. L'inclinazione del piano è di 30°. 
 a) Determina la distanza d. 
-b) Determina la velocità del blocco al momento in cui colpisce la sorgente. 
+b) Determina la velocità del blocco al momento in cui colpisce la molla. 
                                                                                 
  
  
@@ -20830,7 +20830,7 @@ velocità di 28,8 km/h. Mentre sale sul rampo viene colpito da una forza di
  
 a) Rappresentare i diagrammi di corpo libero del blocco mentre sale per la
 Ramp e mentre scende per la stessa 
-b) Calcolare la forza di frizione tra il blocco e la rampa. 
+b) Calcolare la forza di attrito tra il blocco e la rampa. 
 c) Calcolare la distanza che il blocco percorrerà sul piano inclinato prima di 
 fermarsi e raggiungere la massima altezza sull'orizzonte. Utilizzare 
 Concetti di kinematica e dinamica 
@@ -26393,7 +26393,7 @@ resistenza, che è definita come la resistenza offerta da un materiale lungo 1 m
 e un'area di 1 m2 al passo del corrente. La sua unità nel Sistema Internazionale è Ω 
 x m. 
 La resistenza di qualsiasi materiale non è costante, dipende dalla temperatura (si
-Questo è dovuto al fatto che gli ioni del conduttore vibranti con diverse amplitudini, che fa più.
+Questo è dovuto al fatto che gli ioni del conduttore vibranti con diverse ampiezze, che fa più.
 probabile che un elettrone in movimento colpisca un ione, impedendo così la trascinata dei
 L'elettro­no­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­ro­ne­no­no­ne­ro­ne­ro­ne­no­ne­ro­ne­ne­ro­ne­ne­ro­ne­ne­ro­ne­ne­ro­ne­ne­ro­ne­ne­ro­ne­ne­no­ne­ro­ne­ne­ro­ne­ne­ne­ro­ne­ne­ne­ro­ne­ne­ne­re­re­ne­re­re­ne­re­ne­re­ne­re­ne­re­ne­re­ne­re­ne­re­ne­re­ne­ne­re­ne­ne­ne­re­ne­ne­re­ne­re­ne­ne­ne­ne­ne­re­ne­ne­ne­re­ne­ne­ne­ne­ne­ne­ne­re­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­re­ne­ne­ne­ne­ne­ne­ne­re­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne­ne
 come le impurità o i campi magnetici a cui è sottoposto. 
@@ -32192,7 +32192,7 @@ Introduzione
 In un semplice pendolo, la composizione delle forze che agiscono dà come risultato una
 La forza F tangente alla traccia, che tende a riportarla alla sua posizione di equilibrio e che 
 La velocità di movimento del 
-il pendolo assomiglia al semplice movimento armonico. Per piccole amplitudini la
+il pendolo assomiglia al semplice movimento armonico. Per piccole ampiezze la
 La lunghezza dell'arco s sul percorso del pendolo si somiglia alla distanza d e il
 periodo può essere calcolato a partire dall'espressione: 
  
@@ -41638,7 +41638,7 @@ Primo test preparatorio: Meccanica - Problema teorico 3
 
 Un blocco A di 20 kg è collegato a un altro blocco B di 30 kg tramite una corda inespandibile senza massa. La corda passa attraverso un pole senza attrito come mostrato nella figura.
 
-Il blocco B è collegato a una sorgente che ha una massa scarsa, una lunghezza naturale di 20 cm e una costante forza di 250 N/m. Il piano su cui è appoggiato il blocco A non presenta attrito. Inizialmente il blocco B è a 40 cm dal pavimento. Quando il blocco B viene rilasciato, entrambi i blocchi iniziano a oscillare. (Il piano inclinato forma un angolo di 30° con l'orizzontale.)
+Il blocco B è collegato a una molla che ha una massa scarsa, una lunghezza naturale di 20 cm e una costante forza di 250 N/m. Il piano su cui è appoggiato il blocco A non presenta attrito. Inizialmente il blocco B è a 40 cm dal pavimento. Quando il blocco B viene rilasciato, entrambi i blocchi iniziano a oscillare. (Il piano inclinato forma un angolo di 30° con l'orizzontale.)
 
 a) Sviluppa un diagramma isolato delle forze per ogni blocco.
 b) Sullacciate le equazioni di movimento.

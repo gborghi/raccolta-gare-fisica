@@ -755,7 +755,7 @@ a)
 l'angolo tra gli sci di Emily è $\alpha$.
 b) Disegnare tutte le forze come vettori che agiscono su Emily mentre aregge verso il basso sul diagramma a p. 6 of
 il libretto di risposte. Include l'effetto combinato delle forze di aratura come singolo vettore.
-c) At what angle $\alpha$ between the skis will Emily continue down the hill at a constant speed?
+c) Con quale angolo $\alpha$ tra gli sci Emily continuerà a scendere lungo il pendio a velocità costante?
 Joshua pensa di poter partecipare al slalom, quindi ha praticato le curve.
 d) Joshua sciga per la pendiente con gli sci puntati verso il basso e improvvisamente gira gli sci in modo che
 - Sottolineano la pendice.

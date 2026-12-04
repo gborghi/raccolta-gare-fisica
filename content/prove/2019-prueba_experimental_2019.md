@@ -155,7 +155,7 @@ g) Calcola con un trattamento statistico il valore più affidabile della trasmis
 
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p1_f1.png]]
-*Light beam through gelatine filter: I0 to I1*
+*Raggio di luce attraverso filtro gelatinoso: I0 a I1*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/2019 prueba_experimental_2019/2019 prueba_experimental_2019_p1_f2.png]]

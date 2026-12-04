@@ -1615,7 +1615,7 @@ Una macchina si muove su una strada di cemento orizzontale con una velocità uni
 
 $S_1$: l'accelerazione dell'auto è zero
 $S_2$: nessuna forza agisce sull'auto
-$S_3$: L'energia cinetica e l'impulso lineare della vettura sono costanti durante questo movimento
+$S_3$: L'energia cinetica e la quantità di moto lineare della vettura sono costanti durante questo movimento
 $S_4$: Motore della macchina non funziona
 
 Scegli la scelta giusta:

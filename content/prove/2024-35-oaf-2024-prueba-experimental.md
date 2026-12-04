@@ -96,7 +96,7 @@ In una nave che orbita intorno alla Terra non si può usare una bilancia per pes
 
 **Modello teorico.**
 
-Se si colloca una massa $M$ su una sorgente ideale (senza massa) di costante elastica $k$ e si dà un piccolo impulso verticale, $M$ oscilla armonicamente con un periodo di tempo
+Se si colloca una massa $M$ su una molla ideale (senza massa) di costante elastica $k$ e si dà un piccolo impulso verticale, $M$ oscilla armonicamente con un periodo di tempo
 
 $$T = 2\pi\sqrt{\frac{M}{k}}, \quad (1)$$
 
@@ -149,7 +149,7 @@ f) Determina il valore della costante $\alpha$.
 
 <!--fig:start-->
 ![[_attachments/2024 35 OAF 2024 PRUEBA EXPERIMENTAL/2024 35 OAF 2024 PRUEBA EXPERIMENTAL_p2_f1.png]]
-*ISS Body Mass Device and simplified spring-platform model*
+*Dispositivo per la massa corporea ISS e modello semplificato di piattaforma a molla*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]], [[Elasticity & Materials]]

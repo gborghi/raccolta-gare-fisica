@@ -331,6 +331,7 @@ Trovare $\alpha$ e esprimerlo in termini di $u, c$.
 
 
 
+$g=9.80\text{m}/\text{c}^2$
 <span class="atom-split" id="q03" data-atom="q03" data-title="IZhO 2014 — Quesito 3" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Meccanica,object/wire"></span>
 
 <div class="qlang-switch" data-default="en"></div>
@@ -464,6 +465,8 @@ dove $P$ indica la potenza del flusso termico tra le facce opposte di un paralle
 *metamateriale: reticolo metallico e blocco*
 <!--fig:end-->
 
+$P_{\mathrm{ext}}$
+$$P_{\mathrm{ext}}=\alpha(T_{s}-T_{0})\,,$$
 **Topic:** [[Electromagnetism]], [[Thermodynamics]], [[Elasticity & Materials]]
 **Metodi:** [[Ampère's Law (metodo)|Ampère's Law]], [[Calculus-Integration (metodo)|Calculus-Integration]], [[Differential Equations (metodo)|Differential Equations]], [[Stress-Strain Analysis (metodo)|Stress-Strain Analysis]]
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]], [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]

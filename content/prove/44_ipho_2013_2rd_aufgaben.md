@@ -91,7 +91,7 @@ Si può assumere che i componenti siano ideali e che gli elementi in tutte le sc
 
 <!--fig:start-->
 ![[_attachments/44_IPhO_2013_2Rd_Aufgaben/44_IPhO_2013_2Rd_Aufgaben_p2_f1.png]]
-*circuit diagrams for the three black boxes*
+*schemi dei circuiti per le tre scatole nere*
 <!--fig:end-->
 
 
@@ -332,7 +332,7 @@ a) Sostengono che il trasporto del calore dai pellet di piombo ai dintorni si ve
 convezione. (6 punti)
 La caduta dei granelli è rallentata da attrito d'aria, in modo che dopo qualche tempo la velocità del
 i pellets si avvicinano a velocità terminale costante $v_f$. Figura 2 dà
-il ratio, occurring for the pellets used, of the instantaneous fall velocity $v$
+il rapporto, per i pellet utilizzati, della velocità di caduta istantanea $v$
 con riguardo all'aria circostante alla velocità terminale, come funzione del tempo.
 Fig. 2: Grafico del rapporto della velocità di caduta istantanea $v$ di un pellet di lead alla velocità terminale $v_f$ come funzione di tempo.
 b) Estimare il minimo necessario di altezza di cascata per la torre e lo stato descritto

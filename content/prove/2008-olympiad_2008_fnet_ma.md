@@ -865,7 +865,7 @@ position of the mass move to the bottom of the box?
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. Una massa $m$ è in equilibrio sospesa da una sorgente verticale di lunghezza naturale $L$ e una sorgente
+17. Una massa $m$ è in equilibrio sospesa da una molla verticale di lunghezza naturale $L$ e una molla
 costante $k$ all'interno di una casella come mostrato:
 La scatola inizia ad accelerare verso l'alto con l'accelerazione $a$. Quanto più vicino si avvicina l'equilibrio
 la posizione della massa si sposta verso il fondo della scatola?
@@ -954,7 +954,7 @@ $t = t_0$ its acceleration is $a_0$. What is its acceleration at $t = 2t_0$? Ign
 <div class="qlang-split" data-lang="it"></div>
 
 19. Un'auto ha un motore che fornisce una potenza costante. Accelera dal riposo al tempo $t = 0$ e al
-$t = t_0$ la sua accelerazione è $a_0$. Qual è la sua accelerazione a $t = 2t_0$? Ignorare la perdita di energia dovuta alla frizione.
+$t = t_0$ la sua accelerazione è $a_0$. Qual è la sua accelerazione a $t = 2t_0$? Ignorare la perdita di energia dovuta all'attrito.
 - **A.** $\frac{1}{2}a_0$
 - **B.** $\frac{1}{\sqrt{2}}a_0$
 - **C.** $a_0$

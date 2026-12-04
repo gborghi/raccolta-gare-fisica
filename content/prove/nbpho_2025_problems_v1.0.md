@@ -71,7 +71,7 @@ with which the centre of mass of the dumbbell departs from the wall.
 1. FLOYING DUMBBELL (10 punti)  Jaan Kalda.
 In questo problema, studieremo la dinamica di un manubrio costituito da due acciai
 sfere, ciascuna con raggio $r = 1$ cm, collegate
-con una canna di acciaio di diametro $d = 1$ mm e
+con un'asta di acciaio di diametro $d = 1$ mm e
 lunghezza $l = 10$ cm, in assenza di gravità.
 Salvo indicazioni diverse, supponiamo che l'acciaio sia
 Perfettamente elastica. È possibile semplificare i calcoli supponendo $l \gg r$.
@@ -80,7 +80,7 @@ di acciaio è $Y = 2 \times 10^{11}$ Pa e la densità
 di acciaio è $\rho = 7800\ \text{kg m}^{-3}$, determinare il
 periodo $T$ di oscillazioni longitudinali libere di
 Il dumbbell. (Non considerare oscillazioni
-con onde in piedi nella canna dove il
+con onde in piedi nell'asta dove il
 Il modulo di Young è il rapporto tra la tensione di un materiale (forza per
 area) alla sua tensione (deformazione relativa).
 ii) (2 punti) Calcolare il tempo di impatto $\tau$ quando
@@ -103,7 +103,7 @@ il valore di $\alpha_0$. Suggerimento: $\min\left(\dfrac{\sin x}{x}\right) \appr
 V) (2 punti) Sulla base delle ipotesi del
 attività precedenti, lasciamo $\alpha > \alpha_0$. Inoltre, supponiamo che, mentre l'acciaio è altamente elastico, è
 non infinitamente così: qualsiasi oscillazione eccitata in
-la canna decadrà quando la palla posteriore
+l'asta decadrà quando la palla posteriore
 colpisce il muro. Determina la velocità
 con cui il centro di massa del manubrio si allontana dal muro.
 
@@ -583,15 +583,15 @@ possible value for $t$ and express the corresponding value of $v$ in terms of $m
 Una barra di massa $m$ porta una carica $q$; entrambe le
 la carica e la massa sono distribuite in modo omogeneo su tutta la sua lunghezza $l$. Il sistema
 è in un campo magnetico di forza omogeneo
-$B$, parallelo all'asse $z$- mentre la canna è
+$B$, parallelo all'asse $z$- mentre l'asta è
 nel piano $x$–$y$-. Non si possono fare niente, tranne che...
-per la forza Lorentz. Una fine della canna è
+per la forza Lorentz. Una fine dell'asta è
 Verniciato in rosso, e l'altro blu.
-(i) (2 punti) Considerare il caso in cui la canna
+(i) (2 punti) Considerare il caso in cui l'asta
 ruota attorno al suo centro di massa. Che cosa ?
-deve essere la velocità angolare $\omega$ per la forza di tensione meccanica al centro della canna
+deve essere la velocità angolare $\omega$ per la forza di tensione meccanica al centro dell'asta
 - Per essere zero?
-(ii) (4 punti) Considerate ora un caso in cui l'estremità blu della canna è inizialmente all'origine
+(ii) (4 punti) Considerate ora un caso in cui l'estremità blu dell'asta è inizialmente all'origine
 ($x = y = 0$), e la parte rossa alla $x = l$. Il
 la velocità iniziale di fine blu è zero mentre il rosso
 la velocità della fine è $v$, parallela all'asse $y$. Si gira
@@ -722,7 +722,7 @@ regione di sovra-densità a forma di barra. Quando si muove all'interno di tale 
 Il valore di energia totale per
 La massa delle stelle è aumentata in modo monotono. - Sono finita .
 Con il tempo, questa regione di sovra-densità ha iniziato a "svolgere", a causa dei periodi di oscillazione delle stelle.
-in piano verticale a seconda della loro amplitudine di oscillazione $z_m$, e si è evoluta in una spirale
+in piano verticale a seconda della loro ampiezza di oscillazione $z_m$, e si è evoluta in una spirale
 La foto che segue (Antoja et al. 2018, Natura
 561, 360). Un'osservazione che devi fare
 L'esplorazione di seguito è che l'ordine delle stelle

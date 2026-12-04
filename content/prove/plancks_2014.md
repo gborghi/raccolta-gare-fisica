@@ -206,7 +206,7 @@ Un gas di elettroni bidimensionale (2DEG) può esistere all'interfaccia tra semi
 
 <!--fig:start-->
 ![[PLANCKS_2014_p8_f1.png]]
-*Figure 3: Schematic illustration of the potential energy landscape of a AlGaAs-GaAs interface (black dashed line). The area where the 2DEG is formed can be approximated by a triangular barrier (gray solid line).*
+*Figura 3: Illustrazione schematica del paesaggio dell'energia potenziale di un'interfaccia AlGaAs-GaAs (linea tratteggiata nera). L'area in cui si forma il 2DEG può essere approssimata mediante una barriera triangolare (linea continua grigia).*
 <!--fig:end-->
 
 Per la funzione d'onda, usa l'ansatz seguente, in cui $k$ è il vettore d'onda.
@@ -322,7 +322,7 @@ $$
 
 <!--fig:start-->
 ![[PLANCKS_2014_p9_f1.png]]
-*Figure 4: Tracks of particles from a collision of lead atomic nuclei, reconstructed by the ALICE experiment at the CERN Large Hadron Collider.*
+*Figura 4: Tracce di particelle provenienti da una collisione di nuclei atomici di piombo, ricostruite dall'esperimento ALICE presso il Large Hadron Collider del CERN.*
 <!--fig:end-->
 
 ### Particelle cariche in campi magnetici
@@ -607,7 +607,7 @@ and the recursion found under part **[1]** to derive an equation that $P(x)$ mus
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Connecting the dots**  *Henk Blöte, Leiden University*
+**Collegare i puntini**  *Henk Blöte, Università di Leida*
 
 Alcuni problemi bidimensionali nella fisica statistica, come un sistema di polimeri, e i modelli Ising, XY e Heisenberg, possono essere formulati in termini di somma su tutte le configurazioni di cicli non intersezionati in un piano. Nell'esame di questi modelli di loop si presenta il seguente problema.
 
@@ -885,7 +885,7 @@ $$
 
 <!--fig:start-->
 ![[PLANCKS_2014_p20_f1.png]]
-*Figure 9: Example of a magnetic skyrmion. The magnetization points up at the skyrmion core and down away from the core.*
+*Figura 9: Esempio di skyrmion magnetico. La magnetizzazione punta verso l'alto nel nucleo dello skyrmion e verso il basso allontanandosi dal nucleo.*
 <!--fig:end-->
 
 Un materiale ferromagnetico ben al di sotto della sua temperatura critica è caratterizzato da una direzione di magnetizzazione $\mathbf{m}(\mathbf{x})$ (un versore) che può, in generale, essere funzione della posizione tridimensionale $\mathbf{x}$. Per i ferromagneti ordinari, l'energia è data da

@@ -3447,7 +3447,7 @@ b. Quando la palla perde contatto con la targa dopo il rimbalzo, la sua energia 
 i. l'altezza h che raggiunge la palla dopo il rimbalzo, 
 ii. la velocità della palla quando lascia la scheda dopo il rimbalzo. 
  
-c. Usando le risposte a. e b., determinare la variazione del momento della palla durante il 
+c. Usando le risposte a. e b., determinare la variazione della quantità di moto della palla durante il 
 - Rimbolsi. 
  
 d. Se l'interazione palla-placca avviene in 0.02 s, qual è la forza media della placca 
@@ -6025,7 +6025,7 @@ Sen ( α  +  β ) = sen α . cos β +  cos α . sen β          y        Cos ( �
  
 In un sistema di gru gru gru, un commerciante trasporta i bolli lungo il suo deposito. Questa è la
 scivola, dopo essere stato caricato, lungo una superficie rugosa che produce una forza di
-la frizione con un coefficiente di ruggine dinamico μ = 0,20. Per spingere il suo lavoro, ha un'ottima
+l'attrito con un coefficiente di ruggine dinamico μ = 0,20. Per spingere il suo lavoro, ha un'ottima
 La temperatura di produzione è di circa 20 °C. a), che può comprimere 1 m (Fig. b). Il grilletto ha
 una massa m2= 200 kg e la carica m1= 100 kg; le barre rigide AC e BC, di lunghezza diversa, 
 hanno una massa dispregiata e anche la corda che sostiene il carico. Supponiamo che nel tratto
@@ -11513,7 +11513,7 @@ c) Cuál será la variación de longitud en el resorte.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Due blocchi in pista, looping e spring**
+**Due blocchi in pista, looping e molla**
 
 82. Città di Buenos Aires. Verde. 
  
@@ -12506,7 +12506,7 @@ D y la fuerza con que el bloque comprimió a la pista cuando pasó por el punto 
 
 91. Città di Buenos Aires. Verde. 
  
-La sorgente del punto A ha una costante K=500 N/m e quando si scomprime lancia il blocco di 
+La molla del punto A ha una costante K=500 N/m e quando si scomprime lancia il blocco di 
 massa m=200g verso l'alto lungo il binario ABCD. Calcolare la velocità del blocco quando si arriva a 
 D e la forza con cui il blocco ha compresso la pista quando ha attraversato il punto superiore C.
 
@@ -12807,7 +12807,7 @@ Il percorso di questa pista non è stato effettuato da corpi non volanti.
 Al termine di questo piano inclinato, si impregna con un'altra superficie orizzontale, la cui lunghezza è tale 
 che permette di ottenere, per il riscaldo, una velocità alla fine del 90 per cento di quella che aveva al piede del
 piatto inclinato, e possiede un μ = 0,25. 
-I corpi infine colpiscono una sorgente compressa 0,5 m, essendo per questo 
+I corpi infine colpiscono una molla compressa 0,5 m, essendo per questo 
 tramo μ = 0,3. 
 Calcolare: 
 1) Qual è l'accelerazione che il bambino impressione sul bagliotto? 
@@ -13111,12 +13111,12 @@ c) Energía disipada al chocar con el resorte.
  
 Un carrello di 50 kg si scivola su un ramp di 1 m di altezza, formando un angolo.
 20° con la linea orizzontale. Il coefficiente di rottura tra il piano e il carrello è di 0,1. En el 
-all'estremità inferiore si trova una sorgente. Dopo l'impatto, il carrello raggiunge 0,5 metri di altezza.
+all'estremità inferiore si trova una molla. Dopo l'impatto, il carrello raggiunge 0,5 metri di altezza.
 sulla stessa rampa. 
 Si chiede di determinare: 
 a) Forza con cui il carrello colpirà la primavera. 
 b) velocità del carrello immediatamente prima di colpire la stazione di partenza. 
-c) Energia dissipata colpiscendo la sorgente.
+c) Energia dissipata colpiscendo la molla.
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

@@ -126,7 +126,7 @@ situato vicino al centro del Latty
 - Oh, sì. Per semplicità, supponiamo che l'orbita del
 Star è nel piano del disegno e che
 L'orbita non è influenzata da effetti relativistici.
-What mass can be estimated from the data for the
+Quale massa può essere stimata dai dati per il
 buco nero presunto al centro della Via Lattea, espresso come un multiple della massa solare con
 $M_\text{Sonne} = 1{,}99 \cdot 10^{30}\ \text{kg}$?
 La massa del buco nero corrisponde al più
@@ -380,7 +380,7 @@ mass $m = 2{,}0 \cdot 10^{-10}\ \text{kg}$ and charge $q = 2{,}0 \cdot 10^{-12}\
 sono disposti in vuoto, come schizziati insieme, in un hexagono regolare di lunghezza di bordo $a = 10\ \mu\text{m}$. Al centro dell'esagono c'è una settima particella di polvere, anch'essa inizialmente a riposo, con la stessa
 mass $m$ but opposite charge $-q$. Il
 le particelle sono ora rilasciate.
-What is the velocity of one of the positively charged
+Qual è la velocità di una delle cariche positive?
 particelle di polvere relative alla particella di polvere a carica negativa
 dopo che le particelle si sono mosse lontano l'una dall'altra?
 A about $5{,}5\ \text{m s}^{-1}$
@@ -706,7 +706,7 @@ Fonte di controllo
 v
 2d
 Fig. 5. Sketch del percorso del raggio di elettroni.
-Design as simple as possible a configuration of the magnetic field that leads to the described
+Progetta una configurazione del campo magnetico il più semplice possibile che porti a quella descritta.
 il percorso del fascio di elettroni. You may use different
 campi per diverse regioni. Spiega la tua configurazione e giustifica perché porta al descritto
 il percorso del fascio di elettroni.

@@ -261,7 +261,7 @@ Determine quando e a quale punto sul binario si è verificato il collasso delle 
 
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_1Rd_Handzettel_web/49_IPhO_2018_1Rd_Handzettel_web_p3_f3.png]]
-*Positions of boxes A and B on the rail*
+*Posizioni delle casse A e B sulla rotaia*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Momentum]]

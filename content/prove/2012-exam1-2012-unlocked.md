@@ -114,8 +114,8 @@ toppling?
 
 <div class="qlang-split" data-lang="it"></div>
 
-3. Un triangolo equilaterale si trova su un piano inclinato. La frizione è troppo alta per scivolare in qualsiasi circostanza.
-Ma se l'aereo è abbastanza inclinato può sbalzarsi giù dalla collina. Qual è l'inclinazione dell'angolo necessaria per iniziare
+3. Un triangolo equilaterale si trova su un piano inclinato. L'attrito è troppo alta per scivolare in qualsiasi circostanza.
+Ma se il piano è abbastanza inclinato può sbalzarsi giù dalla collina. Qual è l'inclinazione dell'angolo necessaria per iniziare
 - Che cosa?
 - **A.** 30 gradi
 - **B.** 45 gradi
@@ -315,7 +315,7 @@ speed of 2.0 m/s when it first comes in contact with the spring. How far will th
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Un blocco di massa $m = 3.0\ \text{kg}$ si muove su superficie orizzontale verso una sorgente senza massa con costante sorgente
+8. Un blocco di massa $m = 3.0\ \text{kg}$ si muove su superficie orizzontale verso una molla senza massa con costante elastica
 $k = 80.0\ \text{N/m}$. Il coefficiente di attrito cinetico tra il blocco e la superficie è $\mu_k = 0.50$. Il blocco ha un
 velocità di 2,0 m/s quando viene a contatto per la prima volta con la molla. Quanto sarà compresso il guadagno?
 - **A.** 0.19 m
@@ -789,11 +789,11 @@ According to the data, the relationship between period T and amplitude A is best
 
 <div class="qlang-split" data-lang="it"></div>
 
-17. In seguito è mostrato un diagramma log/log per i dati raccolti di amplitudine e periodo di oscillazione per determinate zone non lineari.
+17. In seguito è mostrato un diagramma log/log per i dati raccolti di ampiezza e periodo di oscillazione per determinate zone non lineari.
 oscillatore.
 log (A)
 log (T)
-Secondo i dati, la relazione tra periodo T e amplitudine A è meglio data da
+Secondo i dati, la relazione tra periodo T e ampiezza A è meglio data da
 - **A.** $T = 1000 A^2$
 - **B.** $T = 100 A^3$
 - **C.** $T = 2A + 3$
@@ -840,7 +840,7 @@ when the box is released? Ignore air resistance.
 
 <div class="qlang-split" data-lang="it"></div>
 
-18. Una massa appesa al soffitto di una scatola da una sorgente ideale. Con la scatola tenuta fissa, la massa viene data un'inizio
+18. Una massa appesa al soffitto di una scatola da una molla ideale. Con la scatola tenuta fissa, la massa viene data un'inizio
 velocità e oscilla con un movimento puramente verticale. Quando la massa raggiunge il punto più basso del suo movimento, la scatola
 viene rilasciato e viene permesso di cadere. all'osservatore all'interno della casella, quale delle seguenti quantità non cambia
 quando la scatola viene rilasciata? Ignora la resistenza dell'aria.
@@ -1001,7 +1001,7 @@ The ball is placed here
 <div class="qlang-split" data-lang="it"></div>
 
 21. Un sistema di molla è installato come segue: una piattaforma di peso di 10 N è posta sopra due molli, ciascuna con molla
-costante 75 N/m. In cima alla piattaforma si trova una terza sorgente con una costante sorgente di 75 N/m. Se una palla di peso di
+costante 75 N/m. In cima alla piattaforma si trova una terza molla con una costante elastica di 75 N/m. Se una palla di peso di
 5.0 N viene quindi fissato alla parte superiore della terza molla e poi lentamente abbassato, per quanto l'altezza della molla
 Cambiamento del sistema di primavera?
 Altezza originale
@@ -1095,7 +1095,7 @@ gravità (g)?
 - **A.** Una scala di molla (che si legge in unità di forza) e una massa nota.
 - **B.** Una barra di lunghezza nota, di massa sconosciuta e un orologio fermo.
 - **C.** Un piano inclinato di inclinazione nota, diversi carri di diverse masse note e un orologio fermo.
-- **D.** Un lanciatore che lancia proiettili a velocità nota, un proiettile di massa nota e un bastone di misura.
+- **D.** Un lanciatore che lancia proiettili a velocità nota, un proiettile di massa nota e un metro.
 - **E.** Un motore con potenza di uscita nota, massa nota, un pezzo di corda di lunghezza sconosciuta e un orologio fermo.
 
 **Topic:** [[Newtonian Mechanics]], [[Gravitation]]

@@ -719,9 +719,9 @@ b) Luego de comprimir el resorte, indicar si el bloque puede llegar hasta la pos
 
 **11. Capitale federale, verde**
 
-Un blocco di 1 kg si schianta contro una sorgente orizzontale senza peso la cui costante è di 2 N/m. Il blocco si comprime sulla sorgente e si deforma a 4 metri dalla posizione di riposo. Essendo il coefficiente di ruggine dinamico fra blocco e superficie orizzontale $=0,25$.
+Un blocco di 1 kg si schianta contro una molla orizzontale senza peso la cui costante è di 2 N/m. Il blocco si comprime sulla molla e si deforma a 4 metri dalla posizione di riposo. Essendo il coefficiente di ruggine dinamico fra blocco e superficie orizzontale $=0,25$.
 a) Calcolare la velocità del blocco all'istante dello scontro.
-b) Dopo aver compresso la sorgente, indicare se il blocco può raggiungere la posizione 1 dove c'è un muro, e farlo a che velocità colpirà. (Figura)
+b) Dopo aver compresso la molla, indicare se il blocco può raggiungere la posizione 1 dove c'è un muro, e farlo a che velocità colpirà. (Figura)
 
 
 <!--fig:start-->
@@ -3604,7 +3604,7 @@ Elabore un informe explicando como determinar\'ia la densidad de un s\'olido o u
 
 **66. La RIOJA, Azul**
 
-Scrivi un rapporto che spieghi come determinare la densità di un liquido o di un olio utilizzando solo una sorgente, una regola graduata e una prova.
+Scrivi un rapporto che spieghi come determinare la densità di un liquido o di un olio utilizzando solo una molla, una regola graduata e una prova.
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -4510,7 +4510,7 @@ Considerar que el peso espec\'ifico del agua es $p$.
 
 **84. Capitale federale, verde**
 
-Un cilindro di peso (P), di raggio (r) e di altezza (h), è sospeso da una molla (k), la cui estremità superiore B è fissata; il cilindro è immerso nell'acqua. Nella posizione di equilibrio, supponendo che la costante esttica della sorgente sia uguale a "C" e che l'accio dell'acqua si riduca a un'ulteriore forza di Archimedes. Determinare l'equazione del movimento del cilindro attorno alla sua posizione di equilibrio, supponendo che la costante esttica della sorgente sia uguale a "C" e l'accio dell'acqua si riduca a un'ulteriore forza di Archimedes. (Figura)
+Un cilindro di peso (P), di raggio (r) e di altezza (h), è sospeso da una molla (k), la cui estremità superiore B è fissata; il cilindro è immerso nell'acqua. Nella posizione di equilibrio, supponendo che la costante esttica della molla sia uguale a "C" e che l'accio dell'acqua si riduca a un'ulteriore forza di Archimedes. Determinare l'equazione del movimento del cilindro attorno alla sua posizione di equilibrio, supponendo che la costante esttica della molla sia uguale a "C" e l'accio dell'acqua si riduca a un'ulteriore forza di Archimedes. (Figura)
 Considerare che il peso specifico dell'acqua è $p$.
 
 

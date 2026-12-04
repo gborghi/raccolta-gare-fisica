@@ -209,7 +209,7 @@ il cui interno è mantenuto a una temperatura costante di $-18{,}0\ ^\circ\text{
 la cabina è "riscalda" a una temperatura di $6{,}5\ ^\circ\text{C}$. Supponiamo che il freezer del petto funziona come
 - Una pompa di calore ideale.
 Quando il congelatore viene preso fuori e spento, il suo contenuto si riscalda lentamente. A
-quarter of an hour after switching off, the temperature of the contents is still $-12{,}4\ ^\circ\text{C}$, half an
+Un quarto d'ora dopo lo spegnimento, la temperatura del contenuto è ancora $-12{,}4\ ^\circ\text{C}$, mezzo un
 ora dopo aver spento $-8{,}1\ ^\circ\text{C}$. Supponiamo per semplicità che la temperatura del
 contenuto è lo stesso ovunque e che la capacità di calore del freezer completo è circa $80\ \text{kJ K}^{-1}$.
 3. (a) Determine what temperature would approximately be established in the cabin after a longer time
@@ -303,7 +303,7 @@ Una semplice soluzione di sapone e bolla può essere fatta con acqua, liquido e 
 Potresti anche usare un'altra soluzione di soap bubble. In ogni caso,
 State la ricetta che avete usato.
 Oltre alla soluzione di soap-bubble, puoi usare i seguenti materiali per sperimentare:
-una scala di cucina, un stopwatch, una catena, un ruler, un rod, un thread, un wire, una canna da bere e
+una scala di cucina, un stopwatch, una catena, un righello, un'asta, un filo, un filo metallico, una canna da bere e
 altri tipici oggetti domestici.
 Bubble di sapone
 Con una canna da bere precedentemente immersa nella soluzione di bolle di sapone, le bolle di sapone possono essere facilmente prodotte. Su una superficie umida, forme di bolle di sapone emisferiche.
@@ -316,7 +316,7 @@ il cui punto di fine e $\eta$ la viscosità di aria, che a $20\ ^\circ\text{C}$ 
 Si può assumere un'incertezza dell'1% per il valore della viscosità. La viscosità aumenta con
 temperatura di circa 0,27% per $^\circ\text{C}$.
 4. (a) Sosteni che il tempo per rilasciare completamente l'aria da una bolla di sapone è proporzionale al
-Quarto potere del suo raggio iniziale. In questo modo, determinare sperimentalmente
+Quarta potenza del suo raggio iniziale. In questo modo, determinare sperimentalmente
 la tensione superficiale della soluzione di bolla di sapone. (11 pag.)
 Catenario
 Se le estremità di una catena sono tenute fisse, un catenario forma come un

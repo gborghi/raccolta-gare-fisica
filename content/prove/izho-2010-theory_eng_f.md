@@ -245,11 +245,11 @@ Lo scopo di questa domanda è determinare il limite superiore dello spettro ener
 
 Nelle seguenti domande, dovrai misurare l’energia in elettroni-volt $eV$ e i momenti in $eV/c$, dove $c$ è la velocità della luce nel vuoto. La massa a riposo del protone è $m_p = 938 \times 10^6\ eV/c^2$, la massa a riposo del mesone pi è $m_\pi = 140 \times 10^6\ eV/c^2$. La costante di Boltzmann è $k = 1.38 \times 10^{-23}\ J/K$.
 
-1. Stima l’energia più probabile $E_\gamma$ e il corrispondente momento $p_\gamma$ dei fotoni residui, dato che corrispondono alla radiazione di corpo nero a temperatura $T = 2.7\ K$. Nelle seguenti domande si assume che il fotone iniziale nelle reazioni (1) e (2) abbia l’energia e il momento trovati nella Domanda 1.
+1. Stima l’energia più probabile $E_\gamma$ e il corrispondente quantità di moto $p_\gamma$ dei fotoni residui, dato che corrispondono alla radiazione di corpo nero a temperatura $T = 2.7\ K$. Nelle seguenti domande si assume che il fotone iniziale nelle reazioni (1) e (2) abbia l’energia e la quantità di moto trovati nella Domanda 1.
 
 2. La massa a riposo $m$ di una particella è relativa all’energia relativistica totale $E$ e al momento $\vec{p}$ di questa particella in un qualsiasi sistema di riferimento inerziale come $E^2/c^2 - \vec{p}^2 = m^2 c^2$. Qui, la quantità $mc^2$ non dipende dal sistema di riferimento ed è l’energia interna totale della particella. Scrivi un’espressione corrispondente per l’energia interna totale di un sistema costituito da due particelle non interagenti (cioè, l’energia totale nel sistema di riferimento in cui il momento totale del sistema fisico è uguale a zero) che hanno le energie totali $E_1$, $E_2$ e i momenti $\vec{p}_1$, $\vec{p}_2$.
 
-Per un’analisi più approfondita, potresti aver bisogno della legge di trasformazione relativistica del momento e dell’energia della particella. Nel passaggio dal sistema di riferimento inerziale $S$ a un sistema di riferimento inerziale $S'$, che si muove lungo la direzione positiva dell’asse $Z$ ($OZ \uparrow\uparrow OZ$) con la velocità $V_0$ nel sistema di riferimento, energia e momento si trasformano come le coordinate del punto dello spazio-tempo $(x,y,z,t) \to (x',y',z',t')$:
+Per un’analisi più approfondita, potresti aver bisogno della legge di trasformazione relativistica della quantità di moto e dell’energia della particella. Nel passaggio dal sistema di riferimento inerziale $S$ a un sistema di riferimento inerziale $S'$, che si muove lungo la direzione positiva dell’asse $Z$ ($OZ \uparrow\uparrow OZ$) con la velocità $V_0$ nel sistema di riferimento, energia e quantità di moto si trasformano come le coordinate del punto dello spazio-tempo $(x,y,z,t) \to (x',y',z',t')$:
 
 $$
 p_z c = G(p'_z c + \frac{V_0}{c} E'),
@@ -276,7 +276,7 @@ $$
 
 3. Determina l’energia minima possibile del protone per cui la reazione (2) diventa possibile:
 
-a) nel centro di massa del protone e del fotone $p + \gamma$ (cioè, il sistema di riferimento in cui il momento totale del protone e del fotone è zero);
+a) nel centro di massa del protone e del fotone $p + \gamma$ (cioè, il sistema di riferimento in cui la quantità di moto totale del protone e del fotone è zero);
 
 b) nel sistema di riferimento della Galassia.
 

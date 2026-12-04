@@ -145,7 +145,7 @@ perpendicolare l'uno all'altro, e è refratto
 Entro il primo blocco. Il
 l'indice di refraczione del vetro è di 1.5. Al di fuori
 I blocchi sono aria.
-Which of the following figure excerpts shows
+Quale dei seguenti estratti di figure mostra
 il percorso del raggio di luce refratto dopo di esso
 Esce dal secondo blocco?
 Il percorso del raggio di luce all'interno del blocco è
@@ -954,7 +954,7 @@ con l'intensità della luce che è riflessa a un non rivestito
 - Il mio corpo è un'arma. Per fare questo, calcolare il rapporto di queste intensità. (7 punti)
 Nonostante il rivestimento descritto, l'intensità della luce riflessa è piccola ma
 Non zero.
-8.c) State and justify how the coating would have to be changed in order to achieve a significantly
+8.c) Indica e motiva in che modo si dovrebbe modificare il rivestimento per ottenere in misura significativa
 migliore effetto anti-riflessione alla lunghezza d'onda considerata. (cfr.
 Answer section
 8.a)
@@ -1082,7 +1082,7 @@ Codice: Codice
 
 <!--fig:start-->
 ![[_attachments/51_IPhO_2020_2Rd_Aufgaben/51_IPhO_2020_2Rd_Aufgaben_p11_f9.png]]
-*Photo of the wind-powered Blackbird vehicle*
+*Foto del veicolo Blackbird a propulsione eolica*
 <!--fig:end-->
 
 
@@ -1225,11 +1225,11 @@ In realtà, la velocità dei nuclei non è identica per tutti i nuclei. Perché
 Alcuni nuclei hanno più energia cinetica di altri, la fusione nucleare può già essere installata a
 - le temperature inferiori. In questo caso, considerate un plasma che è costituito da parti uguali.
 di deuterium e tritium nuclei con una densità di particelle di $n = 1{,}0 \cdot 10^{20}\ \text{m}^{-3}$ ciascuno.
-Let the temperature of the plasma be $T = 1{,}0 \cdot 10^8\ \text{K}$.
+Sia $T = 1{,}0 \cdot 10^8\ \text{K}$ la temperatura del plasma.
 Per mantenere il plasma a queste alte temperature e quindi mantenere la fusione nucleare per un periodo più lungo, le perdite energetiche del plasma devono essere compensate.
 I neutroni elettricamente neutri rilasciati nella fusione lasciano il plasma molto rapidamente
 e la loro energia cinetica non è più disponibile al plasma. Inoltre, le perdite energetiche si verificano attraverso la radiazione e il trasporto. Il totale di perdita risultante $P_V$ del
-plasma can be expressed by means of the internal thermal energy of the plasma $U$ and the so-called
+il plasma può essere espresso mediante l'energia termica interna del plasma $U$ e il cosiddetto
 energia confinement time $\tau$ as
 $$P_V = \frac{U}{\tau} .$$
 51° IPhO 2020 - 2° round exam
@@ -1246,7 +1246,7 @@ contiene elettroni. (4,0 p.)
 Per l'uso tecnico della fusione nucleare, oltre a mantenere la temperatura è anche necessario limitare il plasma spazialmente per il più lungo possibile. Per compensare il
 La pressione plasmatica e quindi la concentrazione plasmatica sono limitate, un campo magnetico viene applicato. Il
 La pressione prodotta da questo campo può, in una stima semplificata, essere espressa dalla densità del flusso magnetico $B$ e $\mu_0$ (numerical factors that arise may be set to 1).
-10.d) Estimare how large the magnetic flux density $B$ must be in order to confine the described plasma.
+10.d) Stimare quanto deve essere grande la densità di flusso magnetico $B$ per confinare il plasma descritto.
 (6,0 p.p.)
 Answer section
 10.a)
@@ -1257,7 +1257,7 @@ Calcoli e spiegazioni (continuato)
 Result for the kinetic energies:
 10.b)
 Calcoli e spiegazioni
-Result for the temperature of the plasma:
+Risultato per la temperatura del plasma:
 51° IPhO 2020 - 2° round exam
 Codice: Codice
 10.c)

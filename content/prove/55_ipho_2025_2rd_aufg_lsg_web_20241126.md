@@ -534,13 +534,13 @@ Equazione ideale del gas di stato. Pertanto, allo stesso volume, la forza che ag
 di volume è inferiore all'espansione isobarica e il lavoro fatto è complessivo
 - Piu' piccolo.
 Risposta corretta: A
-$^a$For a small expansion $\Delta V$ of the volume, the gas does work $\Delta W = p\, \Delta V$ on the surroundings. Il
+$^a$Per una piccola espansione $\Delta V$ del volume, il gas compie un lavoro $\Delta W = p\, \Delta V$ sull'ambiente circostante. Il
 Total work done then results from summing up, cioè: integrazione, tutti i contributi.
 Gradamento - Gas expansion (problema MC)
 Punti
 Usando che il lavoro fatto corrisponde all'area sotto la curva dello stato
 1.0
-Stating (es. graphically) the area in the isobaric case
+Indicazione (es. graficamente) dell'area nel caso isobarico
 1.0
 Stating (es. Graficamente) l'area nel caso isotermale
 1.0
@@ -1189,7 +1189,7 @@ Lavora sui seguenti tre problemi anche negli spazi appositi. A differenza dei pr
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p15_f8.png]]
-*Equivalent configuration of conductors in the cube*
+*Configurazione equivalente dei conduttori nel cubo*
 <!--fig:end-->
 
 
@@ -1855,14 +1855,14 @@ $n_1$
 Fig. 8. Un laser beam colpisce
 - La cella.
 Let $E$ denota l'energia di un fotone nel fascio laser e $p$ la sua velocità. Con
-Planck's constant $h$, the following hold independently of the medium in which the photon is located
+Costante di Planck $h$: valgono le seguenti affermazioni indipendentemente dal mezzo in cui si trova il fotone.
 $$E = h f \quad \text{and} \quad p = \frac{h}{\lambda} .$$
 Qui $f$ e $\lambda$ indicano la frequenza e la lunghezza d'onda del fotone, rispettivamente.
 9. (a) Sosteni, utilizzando le relazioni sopra, che il momento del fotone in un mezzo
 con index refractive $n$ può essere scritto come
 $$p = \frac{n E}{c} ,$$
 dove $c$ indica la velocità di vuoto della luce. (punto 2.0)
-9.b) Considerare i fotoni del fascio laser che colpisce il muro della cella frontale e determinare un'espressione per il trasferimento di momentum $\Delta p_1$ al muro della cella. (4,0 p.)
+9.b) Considerare i fotoni del fascio laser che colpisce la parete della cella frontale e determinare un'espressione per il trasferimento di momento $\Delta p_1$ alla parete della cella. (4,0 p.)
 9.c) Derivo di un'espressione per ciascuna delle forze $F_1$ e $F_2$ che agiscono sul fronte e sul retro
 cell wall, rispettivamente. (4,0 p.)
 Le due forze conducono entrambi ad un'accelerazione della cellula come un tutto e a un
@@ -1886,10 +1886,10 @@ $$p = \frac{h}{\lambda} = \frac{h n f}{c} = \frac{n E}{c} .$$
 (9.2)
 9.b)
 Calcoli e spiegazioni
-At the front cell wall, a fraction $R$ of the photons is reflected, where
+Sulla parete frontale della cella, una frazione $R$ dei fotoni viene riflessa, dove
 $$R = \left( \frac{n_1 - n_2}{n_1 + n_2} \right)^2 \approx 1{,}86 \cdot 10^{-3} .$$
 (9.3)
-Let $E$ now denote the energy of all photons striking the cell wall and $p$ their
+Sia ora $E$ l'energia di tutti i fotoni che colpiscono la parete della cella, e $p$ i loro
 - E' un'ottima forza. Poi, con (9.2), in analogia alla considerazione di fotoni individuali, si afferma che
 $$p = \frac{n_1 E}{c} .$$
 (9.4)
@@ -1901,20 +1901,20 @@ Dal momento che la dinamica totale prima e dopo l'interazione con il muro cellul
 - la velocità
 $$\Delta p_1 = p - p_r - p_t = \frac{E}{c} \left\{ (1 + R) n_1 - (1 - R) n_2 \right\} .$$
 (9.6)
-è trasferito al muro della cellula anteriore. The expression can be rewritten with the expression for $R$
+è stato trasferito al muro della cellula anteriore. L'espressione può essere riscritta con l'espressione per $R$
 to
 $$\Delta p_1 = \frac{E}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
 (9.7)
 Il trasferimento di impulso è negativo e quindi orientato verso sinistra nella figura.
 9.c)
 Calcoli e spiegazioni
-Only a fraction $1 - R$ of the photons reaches the rear cell wall. Dal momento che la transizione si svolge ora
+Solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella. Dal momento che la transizione avviene ora
 il medium con index refractive $n_2$ into the medium with index refractive $n_1$,
 Le due indici sono interscambiate in (9.6). Il coefficiente di riflessione rimane identico,
-così che il trasferimento di impulso $\Delta p_2$ al rear cell wall è dato da
+così che il trasferimento di quantità di moto $\Delta p_2$ al rear cell wall è data da
 $$\Delta p_2 = \frac{E}{c} \left\{ (n_2 - n_1) + R (n_2 + n_1) \right\} = 2 \frac{n_2 E}{c} \frac{n_2 - n_1}{n_2 + n_1} .$$
 (9.8)
-Le forze sulle pareti cellulari risultano come trasferimento di momentum per unità di tempo come
+Le forze sulle pareti cellulari risultano come trasferimento di quantità di moto per unità di tempo come
 $$F_1 = \frac{\Delta p_1}{\Delta t} = \frac{P}{c} \left\{ (n_1 - n_2) + R (n_1 + n_2) \right\} = -2 \frac{n_1 P}{c} \frac{n_2 - n_1}{n_2 + n_1}$$
 (9.9)
 e
@@ -1952,21 +1952,21 @@ Usando $\lambda f = c/n$ (9.1)
 Deriving the result (9.4)
 1.0
 9.b)
-Determinare il momento dei fotoni riflessi in (9.5)
+Determinare tà dia quantità di moto dei fotoni riflessi in (9.5)
 1.0
 Determinare il momento dei fotoni trasmessi in (9.5)
 1.0
 Usando la conservazione del momento
 1.0
-Determinando il trasferimento di momentum al muro della cella anteriore (9.6) o (9.7)
+Determinando il trasferimento di quantità di moto al muro della cella anteriore (9.6) o (9.7)
 1.0
 (solo 0,5 pts. se la direzione non è riconosciuta)
 9.c)
-Using that only a fraction $1 - R$ of the photons reaches the rear cell wall
+Poiché solo una frazione $1 - R$ dei fotoni raggiunge la parete posteriore della cella
 0.5
 Recognizing that $R$ does not change
 0.5
-Determinare il trasferimento di momentum al rear cell wall (9.8)
+Determinare il trasferimento di quantità di moto alla parete posteriore della cella (9.8)
 1.0
 L'idea che le forze corrispondono al tempo di cambiamento dei momenti
 1.0
@@ -1979,7 +1979,7 @@ Deriving an expression for the total force (9.11)
 1.0
 Calcolo del valore della forza totale (9.11)
 0.5
-Deriving an expression for the deformation force (9.12) (with or without 1/2)
+Derivazione di un'espressione per la forza di deformazione (9.12) (con o senza 1/2)
 1.0
 Calcolo del valore della forza di deformazione (9.12)
 0.5
@@ -2188,7 +2188,7 @@ C
 Per scoprire come i componenti delle scatole sono collegati, le scatole sono collegate a
 una fonte di tensione AC con frequenza variabile e la magnitudine di impedanza,
 i.e. la magnitudine dell'impedenza complessa, è determinata. Le seguenti grafiche mostrano il comportamento del
-impedance magnitude $|Z|$ delle boxes a function of the angular frequency $\omega$ of the AC voltage.
+modulo dell'impedenza $|Z|$ delle box in funzione della frequenza angolare $\omega$ della tensione alternata.
 A
 20
 40
@@ -2229,10 +2229,10 @@ Fig. 10. Grafici delle magnitudini di impedanza $|Z|$ dei tre box a funzione del
 $\omega$ della volta applicata AC.
 Potete assumere che tutti i componenti siano ideali e che gli elementi presenti nel
 Le scatole non sono né short-circuited né hanno terminali aperti. Circuiti che differiscono solo da
-interchanging the order of the elements in a series connection or the arrangement of the
+scambiando l'ordine degli elementi in una connessione in serie o la disposizione dei
 Gli individui di una connessione parallela possono essere considerati equivalenti e
 Non è necessario considerarlo separatamente.
-10. (a) State all possible, distinct circuit sketches for the construction of the three boxes A, B e
+10. (a) Elencare tutti i possibili schizzi distinti di circuito per la costruzione delle tre scatole A, B e
 C che sono compatibili con i rispettivi comportamenti delle magnitudini di impedanza. Justify
 I circuiti e il perché di altri non sono possibili. (cfr.
 10.b) Usando i grafici, determinare i valori $R$, $L$ e $C$. (5,0 p. d.)
@@ -2258,7 +2258,7 @@ devono essere disposti paralleli e in serie con il resistore, in modo che in ogn
 uno dei rami paralleli è conduttivo a frequenze angolari molto alte o molto basse
 e il comportamento è determinato dal resistente.
 Il circuito in box A è quindi già fixed e deve corrispondere al circuito
-Le informazioni disponibili sono state riportate in Fig. 11. Interchanging the order of the components
+Le informazioni disponibili sono state riportate in Fig. 11. Scambiando l'ordine dei componenti
 Il sistema di controllo è stato modificato per la prima volta nel corso del periodo di controllo.
 A una frequenza angolare di circa $40 \cdot 10^3\ \text{s}^{-1}$, l'impedenza magnitude di box A diventa così grande
 che non può più essere mostrato nel grafico. Questo comportamento è quindi adatto
@@ -2282,7 +2282,7 @@ C
 R
 Cassa C - Tipo II
 Fig. 11. Sketch dei circuiti nelle tre scatole
-A, B e C compatibili con i dati forniti. Interchanging the order of the components è
+A, B e C compatibili con i dati forniti. Scambiare l'ordine dei componenti è
 Considerato equivalente e non indicato separatamente.
 Cassa B
 Per le piccole frequenze angolari, la magnitudine di impedanza di box B diventa arbitraramente grande, per le grandi
@@ -2331,7 +2331,7 @@ $$Z_{C\,II} = \frac{(R + i \omega L) \left( R - \dfrac{i}{\omega C} \right)}{2 R
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p27_f12.png]]
-*Circuit schemes in the three boxes A B C*
+*Schema dei circuiti nei tre riquadri A B C*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126/55_IPhO_2025_2Rd_Aufg_Lsg_web_20241126_p28_f13.png]]

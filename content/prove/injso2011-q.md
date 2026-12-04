@@ -584,7 +584,7 @@ Which of the above is/are in correct? [1]
 
 Il movimento perpetuo di un corpo non può essere raggiunto sulla terra , in quanto viola la legge della
 
-i) conservazione dell'impulso
+i) conservazione della quantità di moto
 ii) conservazione dell'energia
 iii) legge di conservazione della massa
 
@@ -2326,7 +2326,7 @@ A reel rests on a friction less surface. Two forces each of magnitude F are appl
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un rulli si basa su una superficie meno attritiva. Due forze di magnitudo F sono applicate in direzione opposta sui bordi della canna come mostrato nella figura seguente. Quali delle seguenti quantità sono non zero e costanti:
+Un rulli si basa su una superficie meno attritiva. Due forze di magnitudo F sono applicate in direzione opposta sui bordi dell'asta come mostrato nella figura seguente. Quali delle seguenti quantità sono non zero e costanti:
 
 (i) impulso angolare (ii) accelerazione angolare (iii) forza totale (iv) coppia totale (v) impulso lineare totale (vi) energia cinetica totale (vii) momento di inerzia (viii) energia cinetica di traslazione [1]
 

@@ -333,7 +333,7 @@ The pendulum initially is given a small angular velocity counterclockwise and is
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pendolo motore 1.** Un pendolo è costituito da una barra senza massa di lunghezza $l = 0.5000 \text{ m}$ e da una massa puntaria $m = 15.00 \text{ kg}$ appesa ad una estremità. L'angolo tra la canna e la verticale è $\theta$. Un motore collegato al pivot fornisce una coppia. Il valore massimo di questa coppia è a seconda dell'angolo e viene dato da:
+**Pendolo motore 1.** Un pendolo è costituito da una barra senza massa di lunghezza $l = 0.5000 \text{ m}$ e da una massa puntaria $m = 15.00 \text{ kg}$ appesa ad una estremità. L'angolo tra l'asta e la verticale è $\theta$. Un motore collegato al pivot fornisce una coppia. Il valore massimo di questa coppia è a seconda dell'angolo e viene dato da:
 
 $$\tau(\theta) = \frac{1 + \cos\theta}{2}\,\tau_0 \quad \text{for } 0 \le \theta \le 90^\circ.$$
 
@@ -745,7 +745,7 @@ $$\int \frac{1}{\sqrt{x^2 - 1}}\,dx = \cosh^{-1}(x) + C$$
 
 <div class="qlang-split" data-lang="it"></div>
 
-Follin ha sviluppato un nuovo filamento rivoluzionario per lampadine. Il filamento è a forma di una conchiglia sferica di raggio $3 \text{ cm}$ e spessore $0.5 \text{ mm}$, e le estremità del filamento sono diametralmente opposte. Per attaccare i fili, il filamento è leggermente appiattito sulle estremità, formando due cerchi di raggio $0.01 \text{ mm}$, ognuno dei quali è completamente coperto dal corrispondente filo di contatto. Se la resistenza del materiale filamentare è $0.050 \ \Omega \cdot \text{m}$, quale è la resistenza dell'ampolla di Follin?
+Follin ha sviluppato un nuovo filamento rivoluzionario per lampadine. Il filamento è a forma di un guscio sferico di raggio $3 \text{ cm}$ e spessore $0.5 \text{ mm}$, e le estremità del filamento sono diametralmente opposte. Per attaccare i fili, il filamento è leggermente appiattito sulle estremità, formando due cerchi di raggio $0.01 \text{ mm}$, ognuno dei quali è completamente coperto dal corrispondente filo di contatto. Se la resistenza del materiale filamentare è $0.050 \ \Omega \cdot \text{m}$, quale è la resistenza dell'ampolla di Follin?
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Topic:** [[Circuits]]
@@ -888,7 +888,7 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Oscillatore di sapone.** Su un tavolo liscio si trova un telaio quadrato costituito da quattro barre omogenee di lunghezza $\ell = 50 \text{ cm}$ e massa $m = 150 \text{ g}$ che sono incastrate insieme negli angoli. Ogni cerniera (senza massa) porta una carica $q = 1.5 \cdot 10^{-6} \text{ C}$. Prima di mettere il telaio sul tavolo, veniva inserito in una miscela di sapone liquido che lasciava un film di sapone all'interno del telaio definito dalle barre. La tensione superficiale di tale acqua saponeosa è $\sigma = 0.035 \text{ N/m}$. Si scopre che è possibile avere piccole oscillazioni di amplitudine in cui gli angoli opposti del telaio hanno velocità opposte (all'infuori/in direzione del centro). Qual è la rispettiva frequenza angolare delle oscillazioni?
+**Oscillatore di sapone.** Su un tavolo liscio si trova un telaio quadrato costituito da quattro barre omogenee di lunghezza $\ell = 50 \text{ cm}$ e massa $m = 150 \text{ g}$ che sono incastrate insieme negli angoli. Ogni cerniera (senza massa) porta una carica $q = 1.5 \cdot 10^{-6} \text{ C}$. Prima di mettere il telaio sul tavolo, veniva inserito in una miscela di sapone liquido che lasciava un film di sapone all'interno del telaio definito dalle barre. La tensione superficiale di tale acqua saponeosa è $\sigma = 0.035 \text{ N/m}$. Si scopre che è possibile avere piccole oscillazioni di ampiezza in cui gli angoli opposti del telaio hanno velocità opposte (all'infuori/in direzione del centro). Qual è la rispettiva frequenza angolare delle oscillazioni?
 
 **Fonte:** [Testo (PDF) — p.9](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Topic:** [[Oscillations & Waves]], [[Electrostatics]]
@@ -977,7 +977,7 @@ dove $p$ è la pressione del gas, $m$ è la massa delle molecole del gas, $k_B$ 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un solenoide funziona anche come una sorgente di costante sorgente $k = 50 \text{ N/m}$. È collegato in serie con una resistenza di resistenza molto piccola. Una estremità del solenoide è fissata saldamente al filo mentre l'altra è dotata di un anello di conduttore di massa $m = 0.25 \text{ kg}$ che può scivolare senza attrito sul filo, ma rimane sempre in contatto. L'induttanza è $L_0 = 3.0 \text{ mH}$ alla sua lunghezza rilassata $\ell_0 = 20 \text{ cm}$. Se l'estremità libera del solenoide è leggermente spostata, si trova la frequenza angolare delle oscillazioni risultanti. La corrente iniziale attraverso il circuito è $I = 8 \text{ A}$. Supponiamo che la potenza termica perduta dalla resistenza sia trascurabile.
+Un solenoide funziona anche come una molla di costante elastica $k = 50 \text{ N/m}$. È collegato in serie con una resistenza di resistenza molto piccola. Una estremità del solenoide è fissata saldamente al filo mentre l'altra è dotata di un anello di conduttore di massa $m = 0.25 \text{ kg}$ che può scivolare senza attrito sul filo, ma rimane sempre in contatto. L'induttanza è $L_0 = 3.0 \text{ mH}$ alla sua lunghezza rilassata $\ell_0 = 20 \text{ cm}$. Se l'estremità libera del solenoide è leggermente spostata, si trova la frequenza angolare delle oscillazioni risultanti. La corrente iniziale attraverso il circuito è $I = 8 \text{ A}$. Supponiamo che la potenza termica perduta dalla resistenza sia trascurabile.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Topic:** [[Electromagnetic Induction]], [[Oscillations & Waves]]
@@ -1004,7 +1004,7 @@ Un solenoide funziona anche come una sorgente di costante sorgente $k = 50 \text
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Trill del diavolo.** Considera una stringa di lunghezza $L = 1 \text{ m}$ e di densità di massa lineare $\lambda = 1 \text{ g/m}$, fissata su entrambe le estremità e vibrante nella prima modalità normale con amplitudine $A = 0.125 \text{ cm}$. Un dito senza attrito, trascurabilmente piccolo, inizialmente al punto di fine destro, scivola lentamente verso sinistra, appiattendo l'oscillazione mentre va. Quando la parte vibrante della corda ha lunghezza $L_2 = 12.5 \text{ cm}$, trovare la nuova amplitudine delle vibrazioni $A_2$, in metri. Si può supporre $A_2 \ll L_2$. I diagrammi non sono necessariamente disegnati su scala.
+**Trill del diavolo.** Considera una stringa di lunghezza $L = 1 \text{ m}$ e di densità di massa lineare $\lambda = 1 \text{ g/m}$, fissata su entrambe le estremità e vibrante nella prima modalità normale con ampiezza $A = 0.125 \text{ cm}$. Un dito senza attrito, trascurabilmente piccolo, inizialmente al punto di fine destro, scivola lentamente verso sinistra, appiattendo l'oscillazione mentre va. Quando la parte vibrante della corda ha lunghezza $L_2 = 12.5 \text{ cm}$, trovare la nuova ampiezza delle vibrazioni $A_2$, in metri. Si può supporre $A_2 \ll L_2$. I diagrammi non sono necessariamente disegnati su scala.
 
 **Fonte:** [Testo (PDF) — p.10](https://drive.google.com/file/d/1KrrudlWdKwNcn8EOK2Ad9hmpYkG9ViCH/view)
 **Topic:** [[Oscillations & Waves]]
@@ -1087,7 +1087,7 @@ Un solenoide funziona anche come una sorgente di costante sorgente $k = 50 \text
 
 <div class="qlang-split" data-lang="it"></div>
 
-**A Tired Flappy Bird.** A flappy bird can jump multiple times in the air. Ogni volta che salta in aria, può cambiare improvvisamente velocità e direzione. Per ogni salto, l'uccello può decidere quando saltare e in quale direzione. Tra i salti, l'uccello cade liberamente sotto la gravità, che lo tira giù all'accelerazione $g$. Say, our tired flappy bird starts off the cliff of height $H$ with the jumping velocity $V[1] = V_0$. I successivi salti in aria hanno velocità diminuenti, cioè il salto $n$-th ha velocità $V[n] = V_0/n$ ($n > 1$). Questo maestoso animale vietnamita vuole viaggiare il più lontano possibile orizzontalmente prima di atterrare a terra. Trova la distanza orizzontale massima che l'uccello può percorrere (indicata come $L$ nella figura seguente) in metri, dato che $H = 100 \text{ m}$ e $V_0 = 10 \text{ m/s}$. Si noti che ogni velocità di salto è la velocità totale dell'uccello dopo il salto (piuttosto che ad esempio aggiungendo la sua velocità prima del salto).
+**Un Flappy Bird stanco.** Un Flappy Bird può saltare più volte in aria. Ogni volta che salta in aria, può cambiare improvvisamente velocità e direzione. Per ogni salto, l'uccello può decidere quando saltare e in quale direzione. Tra i salti, l'uccello cade liberamente sotto l'effetto della gravità, che lo tira giù con accelerazione $g$. Diciamo che il nostro Flappy Bird stanco parte dalla scogliera di altezza $H$ con la velocità di salto $V[1] = V_0$. I salti successivi in aria hanno velocità decrescenti, cioè il salto $n$-esimo ha velocità $V[n] = V_0/n$ ($n > 1$). Questo maestoso animale vietnamita vuole percorrere orizzontalmente la distanza più grande possibile prima di atterrare a terra. Trova la distanza orizzontale massima che l'uccello può percorrere (indicata come $L$ nella figura seguente) in metri, dato che $H = 100 \text{ m}$ e $V_0 = 10 \text{ m/s}$. Si noti che ogni velocità di salto è la velocità totale dell'uccello dopo il salto (piuttosto che, ad esempio, ottenuta sommando la sua velocità prima del salto).
 
 ![[OPhO_2024_Open_p11_f2.png]]
 

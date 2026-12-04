@@ -209,7 +209,7 @@ Suppose initially the center of mass of the dipole is at rest at the origin, $\v
 
 **Movimento di un dipolo elettrico in un campo magnetico**
 
-In presenza di un campo magnetico costante e uniforme $\vec{B}$, il movimento traslazionale di un sistema di cariche elettriche è accoppiato al suo movimento di rotazione. Di conseguenza, le leggi di conservazione del momento e della componente del momento angolare lungo la direzione di $\vec{B}$ sono modificate dalla forma abituale. Questo è illustrato in questo problema considerando il movimento di un dipolo elettrico costituito da due particelle di massa uguale $m$ e carica $q$ e $-q$ rispettivamente ($q > 0$). Le due particelle sono collegate da una rigida canna isolante di lunghezza $\ell$, la cui massa può essere trascurata. Il $\vec{r}_1$ deve essere il vettore di posizione della particella con carica $q$, $\vec{r}_2$ quella dell'altra particella e $\vec{\ell} = \vec{r}_1 - \vec{r}_2$. Denotare per $\vec{\omega}$ la velocità angolare della rotazione intorno al centro di massa del dipolo. Detona rispettivamente $\vec{r}_{CM}$ e $\vec{v}_{CM}$ la posizione e i vettori di velocità del centro di massa. Gli effetti relativistici e gli effetti delle radiazioni elettromagnetiche possono essere trascurati.
+In presenza di un campo magnetico costante e uniforme $\vec{B}$, il movimento traslazionale di un sistema di cariche elettriche è accoppiato al suo movimento di rotazione. Di conseguenza, le leggi di conservazione del momento e della componente del momento angolare lungo la direzione di $\vec{B}$ sono modificate dalla forma abituale. Questo è illustrato in questo problema considerando il movimento di un dipolo elettrico costituito da due particelle di massa uguale $m$ e carica $q$ e $-q$ rispettivamente ($q > 0$). Le due particelle sono collegate da una rigida asta isolante di lunghezza $\ell$, la cui massa può essere trascurata. Il $\vec{r}_1$ deve essere il vettore di posizione della particella con carica $q$, $\vec{r}_2$ quella dell'altra particella e $\vec{\ell} = \vec{r}_1 - \vec{r}_2$. Denotare per $\vec{\omega}$ la velocità angolare della rotazione intorno al centro di massa del dipolo. Detona rispettivamente $\vec{r}_{CM}$ e $\vec{v}_{CM}$ la posizione e i vettori di velocità del centro di massa. Gli effetti relativistici e gli effetti delle radiazioni elettromagnetiche possono essere trascurati.
 
 Si noti che la forza magnetica che agisce su una particella di carica $q$ e la velocità $\vec{v}$ è $q\,\vec{v} \times \vec{B}$, dove il prodotto incrociato di due vettori $\vec{A}_1 \times \vec{A}_2$ è definito, in termini di componenti $x, y, z$ dei vettori, da:
 
@@ -243,7 +243,7 @@ Supponiamo che inizialmente il centro di massa del dipolo sia a riposo all'origi
 
 - a) Se la magnitudine di $\omega_0$ è inferiore a un valore critico $\omega_c$, il dipolo non farà una rotazione completa rispetto al suo centro di massa. Trova $\omega_c$.
 - (b) Per un $\omega_0 > 0$ generale, qual è la distanza massima $d_m$ nella direzione $x$ che il centro di massa può raggiungere?
-- (c) Qual è la tensione sulla canna? Esprimere come funzione della velocità angolare $\omega$.
+- (c) Qual è la tensione sull'asta? Esprimere come funzione della velocità angolare $\omega$.
 
 **Topic:** [[Electromagnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Conservation Laws (metodo)|Conservation Laws]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -326,7 +326,7 @@ $$I = I_0 \exp\!\left\{-\left\langle \left[(\vec{k}-\vec{k}_0)\cdot \vec{u}(t)\r
 
 In Eq.(1), $I$ e $I_0$ sono rispettivamente le intensità a temperatura $T$ e zero assoluto. $\vec{k}_0$ e $\vec{k}$ sono vettori d'onda di elettroni incidenti e di elettroni diffratti, rispettivamente. Le cornette angolari $\langle\ \rangle$ sono utilizzate per indicare la media nel tempo. Si noti che la relazione tra il vettore d'onda $\vec{k}$ e il momento $\vec{p}$ di una particella è $\vec{k} = 2\pi \vec{p}/h$, dove $h$ è la costante di Planck.
 
-Per misurare le amplitudini di vibrazione degli atomi superficiali di un cristallo metallico, un fascio di elettroni collimato con energia cinetica di 64,0 eV incide su una superficie del cristallo ad un angolo di incidenza di $15.0^\circ$. Il rilevatore è configurato per misurare gli elettroni riflessi specolarmente. Solo elettroni dispersi in modo elastico vengono rilevati. La figura mostra un grafico di $\ln(I/I_0)$ rispetto alla temperatura $T$. 3b.
+Per misurare le ampiezze di vibrazione degli atomi superficiali di un cristallo metallico, un fascio di elettroni collimato con energia cinetica di 64,0 eV incide su una superficie del cristallo ad un angolo di incidenza di $15.0^\circ$. Il rilevatore è configurato per misurare gli elettroni riflessi specolarmente. Solo elettroni dispersi in modo elastico vengono rilevati. La figura mostra un grafico di $\ln(I/I_0)$ rispetto alla temperatura $T$. 3b.
 
 Supponiamo che l'energia totale di un atomo che vibra nella direzione della superficie normale sia data da $k_B T$, dove $k_B$ è la costante di Boltzmann.
 

@@ -952,7 +952,7 @@ Nel corso della mattina, i pacchetti d'aria sul terreno sono riscaldati dai ragg
 
 Quando la temperatura negli air parcels raggiunge il cosiddetto dew point, l'umidità nell'aria inizia a condensi e formano nuvole. Il dew point è la temperatura alla quale l'aria di una certa umidità deve essere raffreddata a pressione costante per ottenere la condensazione. Il punto di rugiada è pressuribondo e quindi cambia anche con l'altezza sopra il suolo. Supponiamo che il punto di rugiada nell'aria che si trova sulla superficie della Terra sia $\vartheta_T = 7.0\ ^\circ\text{C}$ e diminuisca con altezza a un ritmo $\gamma_T = 0.0018\ \text{K\,m}^{-1}$.
 
-- (B) Le prime nuvole cumulative appaiono nel corso della mattina. Determina la temperatura degli air parcels on the ground when the first cumulus clouds appear.
+- (B) I primi cumuli cumulativi compaiono nel corso della mattinata. Determina la temperatura dei pacchetti d'aria al suolo quando compaiono i primi cumuli.
 
 Il calore di condensazione rilasciato durante la condensazione riduce il tasso di raffreddamento dei parcelle di aria in aumento al tasso di lapse adiabatico saturo $\gamma_m = 0.0060\ \text{K\,m}^{-1}$. Nel pomeriggio, la temperatura dell'aria a terra è $\vartheta_2 = 26\ ^\circ\text{C}$ e il punto di rugiada è ancora $7.0\ ^\circ\text{C}$. Alcune nuvole cumulative possono essere viste nel cielo.
 

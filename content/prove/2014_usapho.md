@@ -40,7 +40,7 @@ Un monovolume di altezza totale $h$ circonda una pista circolare di raggio $R$ i
 
 a. Supponiamo che $h \ll R$. Quale velocità angolare $\omega$ deve sostenere il monovolante?
 
-b. Ora modellare il monovolume come una barra uniforme di lunghezza $h$, dove $h$ è inferiore a $R$ ma non trascurabile. Questo modello raffinato introduce una correzione del risultato precedente. Qual è la nuova espressione per la velocità angolare $\omega$? Supponiamo che la canna rimanga nel piano formato dalle direzioni verticale e radiale e che $R$ sia misurata dal centro del cerchio al punto di contatto al suolo.
+b. Ora modellare il monovolume come una barra uniforme di lunghezza $h$, dove $h$ è inferiore a $R$ ma non trascurabile. Questo modello raffinato introduce una correzione del risultato precedente. Qual è la nuova espressione per la velocità angolare $\omega$? Supponiamo che l'asta rimanga nel piano formato dalle direzioni verticale e radiale e che $R$ sia misurata dal centro del cerchio al punto di contatto al suolo.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]] [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]] [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -203,7 +203,7 @@ b. Assume that the point charge $q$ is now located on the $x$ axis at a point $x
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una carica di punto positivo $q$ si trova all'interno di una conchiglia di conduttore sferica vuota neutrale. Il rivestimento è di radius interno $a$ e radius esterno $b$; $b - a$ non è trascurabile. Il guscio è incentrato sull'origine.
+Una carica di punto positivo $q$ si trova all'interno di un guscio sferico conduttore cavo e neutro. Il rivestimento è di radius interno $a$ e radius esterno $b$; $b - a$ non è trascurabile. Il guscio è incentrato sull'origine.
 
 <!--fig:start-->
 ![[_attachments/2014_USAPhO/2014_USAPhO_p5_f1.png]]
@@ -211,7 +211,7 @@ Una carica di punto positivo $q$ si trova all'interno di una conchiglia di condu
 
 a. Supponiamo che la carica puntologica $q$ sia situata all'origine nel centro stesso del guscio.
 
-  i. Determinare la grandezza del campo elettrico al di fuori della conchiglia conduttrice a $x = b$.
+  i. Determinare la grandezza del campo elettrico al di fuori del guscio conduttore a $x = b$.
 
   ii. Segnare un grafico della grandezza del campo elettrico lungo l'asse $x$ sulla scheda di risposta fornita.
 
@@ -221,7 +221,7 @@ iii. Determinare il potenziale elettrico a $x = a$.
 
 b. Supponiamo che la carica puntaria $q$ sia ora situata sull'asse $x$ in un punto $x = 2a/3$.
 
-  i. Determinare la grandezza del campo elettrico al di fuori della conchiglia conduttrice a $x = b$.
+  i. Determinare la grandezza del campo elettrico al di fuori del guscio conduttore a $x = b$.
 
   ii. Segnare un grafico della grandezza del campo elettrico lungo l'asse $x$ sulla scheda di risposta fornita.
 
@@ -229,7 +229,7 @@ iii. Determinare il potenziale elettrico a $x = a$.
 
   iv. Segnare un grafico del potenziale elettrico lungo l'asse $x$ sulla scheda di risposta fornita.
 
-  v. Segnare una figura che mostra le linee di campo elettrico (se del caso) all'interno, all'interno e all'esterno della conchiglia conduttrice sulla scheda di risposta fornita. Dovresti mostrare almeno otto linee di campo in qualsiasi regione distinta che abbia un campo non zero.
+  v. Segnare una figura che mostra le linee di campo elettrico (se del caso) all'interno, all'interno e all'esterno del guscio conduttore sulla scheda di risposta fornita. Dovresti mostrare almeno otto linee di campo in qualsiasi regione distinta che abbia un campo non zero.
 
 **Topic:** [[Electrostatics]]
 **Metodi:** [[Gauss's Law (metodo)|Gauss's Law]] [[Electric Potential Method (metodo)|Electric Potential Method]] [[Superposition Principle (metodo)|Superposition Principle]]

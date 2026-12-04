@@ -649,7 +649,7 @@ A particle moving with constant velocity along $X$-axis has angular momentum $p 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una particella che si muove con velocità costante lungo l'asse $X$ ha unità di momentum angolare $p = 120$ circa un punto di riferimento in piano $XY$. Quale delle seguenti affermazioni è corretta?
+Una particella che si muove con velocità costante lungo l'asse $X$ ha un'unità di momento angolare $p = 120$ rispetto a un punto di riferimento nel piano $XY$. Quale delle seguenti affermazioni è corretta?
 
 - a) Se il punto di riferimento è spostato parallelo all'asse $Y$, il momento angolare non deve necessariamente cambiare.
 - b) Se si prende il punto di riferimento per raddoppiare la distanza attuale dall'origine, la velocità angolare istantanea diventa la metà del valore attuale.

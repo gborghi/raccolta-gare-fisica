@@ -1125,7 +1125,7 @@ In un laboratorio didattico c'è un corpo di circa 2 kg che è bloccato tra due 
 
 <!--fig:start-->
 ![[_attachments/Prova_OBF2015_F1_Nivel_IIa/Prova_OBF2015_F1_Nivel_IIa_p6_f6.png]]
-*Mass between two equal springs*
+*Massa tra due molle uguali*
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]]

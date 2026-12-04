@@ -646,7 +646,7 @@ il blocco viene rilasciato e termina quando il blocco è di nuovo a riposo, il
 - l'energia potenziale gravitazionale;
 - energia potenziale elastica.
 Utilizzare gli stessi assi per tutti e tre gli schizzi e etichettare chiaramente ogni riga.
-c) Una sezione di terreno accidentato a una distanza $d$ dalla scogliera è ridotta liscia (senza frizione) e una sezione di terra
+c) Una sezione di terreno accidentato a una distanza $d$ dalla scogliera è ridotta liscia (senza attrito) e una sezione di terra
 la seconda molla, con costante $k_2 = 2k_1$ è collocata su di essa, come mostrato di seguito.
 - sugli assi di p. 5 del libro di risposte, disegna la compressione massima del nuovo
 la molla in funzione della compressione massima della molla di lancio. Solo considerare

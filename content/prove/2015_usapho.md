@@ -259,7 +259,7 @@ Un grande blocco di massa $m_b$ si trova su una superficie orizzontale senza att
 
 a. A seconda del valore di $A$, il moto può essere suddiviso in due tipi: un moto che non subisce perdite di energia per attrito e un moto che invece le subisce. Determina il valore $A_c$ che separa i due tipi di moto. Esprimi la tua risposta in termini di uno o tutti i seguenti: $\mu$, l'accelerazione di gravità $g$, le masse $m_t$ e $m_b$, e la costante elastica della molla $k$.
 
-b. Considerate ora lo scenario $A \gg A_c$. In questo scenario l'ampiezza dell'oscillazione del blocco superiore misurata rispetto alla posizione di equilibrio originale cambierà con il tempo. Determinare la magnitudine del cambiamento di amplitudine, $\Delta A$, dopo una oscillazione completa, in funzione di una o tutte le $A$, $\mu$, $g$ e della frequenza angolare di oscillazione del blocco superiore $\omega_t$.
+b. Considerate ora lo scenario $A \gg A_c$. In questo scenario l'ampiezza dell'oscillazione del blocco superiore misurata rispetto alla posizione di equilibrio originale cambierà con il tempo. Determinare la magnitudine del cambiamento di ampiezza, $\Delta A$, dopo una oscillazione completa, in funzione di una o tutte le $A$, $\mu$, $g$ e della frequenza angolare di oscillazione del blocco superiore $\omega_t$.
 
 c. Supponiamo ancora che $A \gg A_c$. Qual è la velocità massima del blocco inferiore durante il primo ciclo di oscillazione completo del blocco superiore?
 

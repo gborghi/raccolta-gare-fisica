@@ -846,7 +846,7 @@ Write two equations for conservation of momentum, accounting for the scattering 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Scrivere due equazioni per la conservazione del momento, tenendo conto degli angoli di dispersione $\phi$ e $\theta$. (4 punti)
+Scrivere due equazioni per la conservazione della quantità di moto, tenendo conto degli angoli di dispersione $\phi$ e $\theta$. (4 punti)
 
 **Topic:** [[Conservation of Momentum]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Vector Decomposition (metodo)|Vector Decomposition]]
@@ -976,7 +976,7 @@ If two particles are now electrically charged, they will experience a repulsive 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Se due particelle sono ora cariche elettricamente, sperimenteranno una forza repulsiva durante tutto il processo. La conservazione dell'impulso è ancora valida in questo caso? Spiegate perché. 2 punti)
+Se due particelle sono ora cariche elettricamente, sperimenteranno una forza repulsiva durante tutto il processo. La conservazione della quantità di moto è ancora valida in questo caso? Spiegate perché. 2 punti)
 
 **Topic:** [[Conservation of Momentum]], [[Electrostatics]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Momentum (metodo)|Conservation of Momentum]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -1086,7 +1086,7 @@ Which graph corresponds to which element, and which is the thicker piece? Explai
 
 Usando la stessa configurazione sperimentale, supponiamo ora che ci sia una fonte di sondaggio di particelle $\alpha$ (alfa). Le particelle $\alpha$ sono semplicemente nuclei di elio-4 (cioè Nessun elettrone, solo il nucleo). Queste $\alpha$-particelle sono prodotte da una fonte di Americium-241, che subisce quindi un decadimento alfa. Il processo di decadimento alfa produce particelle alfa con un'energia di $5.486\,\text{MeV}$.
 
-Diciamo che hai due pezzi di metallo grey elementare. Uno è un pezzo speso, l'altro è sottile. Sai che uno è composto da ferro e l'altro da stagno, ma hai dimenticato quale è quale! Luckily, you have made measurements of the scattered $\alpha$-particles using the experimental apparatus. La figura mostra gli spettri energetici ottenuti da ciascun campione. L'asse $x$ è l'energia della particella scatenata $\alpha$, misurata ad un angolo $\theta = 175^\circ$. L'asse $y$ è proporzionale al numero di particelle $\alpha$ misurate con tale energia.
+Diciamo che hai due pezzi di metallo grey elementare. Uno è un pezzo speso, l'altro è sottile. Sai che uno è composto da ferro e l'altro da stagno, ma hai dimenticato quale è quale! Per fortuna, hai effettuato misurazioni delle particelle $\alpha$ sparse usando l'apparato sperimentale. La figura mostra gli spettri energetici ottenuti da ciascun campione. L'asse $x$ è l'energia della particella scatenata $\alpha$, misurata ad un angolo $\theta = 175^\circ$. L'asse $y$ è proporzionale al numero di particelle $\alpha$ misurate con tale energia.
 
 Quale grafico corrisponde a quale elemento, e quale è il pezzo più speso? Spiegate il vostro ragionamento con calcolo e parole. (4 punti)
 

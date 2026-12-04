@@ -530,7 +530,7 @@ A 2-kg rock is suspended by a massless string from one end of a uniform 1-meter 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una roccia di 2 kg è sospesa da una corda senza massa da una estremità di un bastone di misura uniforme di 1 metro. Qual è la massa del bastone di misura se è bilanciato da una forza di supporto al punto di 0,20 metri?
+Una roccia di 2 kg è sospesa da una corda senza massa da una estremità di un metro uniforme di 1 metro. Qual è la massa del metro se è bilanciato da una forza di supporto al punto di 0,20 metri?
 
 - **A.** 0.20 kg
 - **B.** 1.00 kg
@@ -1370,7 +1370,7 @@ Find the ratio $L/d$. (3 pts)
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Domanda 3133:** Una canna sottile e uniforme ha massa $m$ e lunghezza $L$. L'accelerazione dovuta alla gravità deve essere $g$. L'inerzia di rotazione della canna intorno al suo centro sia $md^2$.
+**Domanda 3133:** Un'asta sottile e uniforme ha massa $m$ e lunghezza $L$. L'accelerazione dovuta alla gravità deve essere $g$. L'inerzia di rotazione dell'asta intorno al suo centro sia $md^2$.
 
 Trova il rapporto $L/d$. (3 punti)
 
@@ -1414,7 +1414,7 @@ Find an expression for $\beta$ in terms of $k$. (7 pts)
 
 <div class="qlang-split" data-lang="it"></div>
 
-La canna è sospesa da un punto a una distanza $kd$ dal centro e subisce piccole oscillazioni con una frequenza angolare $\beta\sqrt{g/d}$.
+L'asta è sospesa da un punto a una distanza $kd$ dal centro e subisce piccole oscillazioni con una frequenza angolare $\beta\sqrt{g/d}$.
 
 Trova un'espressione per $\beta$ in termini di $k$. (7 punti)
 

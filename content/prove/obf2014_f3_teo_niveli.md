@@ -134,7 +134,7 @@ La figura mostra un semplice pendolo ideale in diverse posizioni diverse oscilla
 
 <!--fig:start-->
 ![[_attachments/OBF2014_F3_TEO_NivelI/OBF2014_F3_TEO_NivelI_p1_f2.png]]
-*Pendulum oscillating between positions A and B *
+*Pendolo che oscilla tra le posizioni A e B *
 <!--fig:end-->
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]

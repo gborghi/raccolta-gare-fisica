@@ -309,7 +309,7 @@ A sphere of mass 0.2 kg is suspended from the ceiling by a light spring whose fo
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sfera di massa di 0,2 kg è sospesa dal soffitto da una sorgente luminosa la cui costante di forza è di 3,2 N/m. È proiettata verticalmente verso il basso a una velocità di 0,5 m/s dalla sua posizione di equilibrio. Qual è la sua massima accelerazione nel successivo movimento?
+Una sfera di massa di 0,2 kg è sospesa dal soffitto da una molla luminosa la cui costante di forza è di 3,2 N/m. È proiettata verticalmente verso il basso a una velocità di 0,5 m/s dalla sua posizione di equilibrio. Qual è la sua massima accelerazione nel successivo movimento?
 
 - **A.** 2.0 m/s²
 - **B.** 8.0 m/s²
@@ -634,7 +634,7 @@ Negative charge is uniformly distributed on a semicircular plastic rod. What is 
 
 <div class="qlang-split" data-lang="it"></div>
 
-La carica negativa è distribuita uniformemente su una canna di plastica semicircolare. Qual è la direzione della forza del campo elettrico al punto S?
+La carica negativa è distribuita uniformemente su un'asta di plastica semicircolare. Qual è la direzione della forza del campo elettrico al punto S?
 
 - **A.** A
 - **B.** B
@@ -768,7 +768,7 @@ Un ione segue un percorso circolare in un campo magnetico uniforme. Quale singol
 
 The number of field lines crossing a given area is given by the electric flux. For a closed surface (like a cube or sphere) the total electric flux is given by Gauss's law:
 
-$$\text{Electric flux through a closed surface} = Q/\epsilon_0 \quad (1)$$
+$$\text{flusso elettrico attraverso una superficie chiusa} = Q/\epsilon_0 \quad (1)$$
 
 where $Q$ is the net charge inside the closed surface. A point charge $Q = 24q$ is placed somewhere inside a cube. The electric flux through the bottom surface of the cube is measured to be $\phi = \dfrac{3.98q}{\epsilon_0}$. What is the approximate location of the charge?
 
@@ -789,7 +789,7 @@ where $Q$ is the net charge inside the closed surface. A point charge $Q = 24q$ 
 
 Il numero di linee di campo che attraversano una determinata area è dato dal flusso elettrico. Per una superficie chiusa (come un cubo o una sfera) il flusso elettrico totale è dato dalla legge di Gauss:
 
-$$\text{Electric flux through a closed surface} = Q/\epsilon_0 \quad (1)$$
+$$\text{flusso elettrico attraverso una superficie chiusa} = Q/\epsilon_0 \quad (1)$$
 
 dove $Q$ è la carica netta all'interno della superficie chiusa. Una carica puntologica $Q = 24q$ è collocata da qualche parte all'interno di un cubo. Il flusso elettrico attraverso la superficie inferiore del cubo è misurato a $\phi = \dfrac{3.98q}{\epsilon_0}$. Qual è la posizione approssimativa della carica?
 
@@ -1619,7 +1619,7 @@ Derive an equation that relates the wavelength $\lambda$ of the incoming photon 
 
 Un acceleratore lineare è una macchina utilizzata per fornire radioterapia ai pazienti affetti da cancro. Spara raggi molto precisi di fotoni ad alta energia nel corpo del paziente, e questi fotoni interagiscono con elettroni e atomi nelle cellule tumorali per ucciderlo. In questa domanda, esploriamo un'interazione di Compton tra un fotone e un elettrone.
 
-L'elettrone è originariamente a riposo, ha una massa $m_o$ ed energia $m_o c^2$. Un fotone in entrata con energia $\dfrac{hc}{\lambda}$ e impulso $\dfrac{h}{\lambda}$, dove $\lambda$ è la lunghezza d'onda del fotone, collide con questo elettrone e trasferisce parte della sua energia, causando la dispersione dell'elettrone e del fotone in direzioni diverse. L'elettrone espulso è ora in movimento a velocità $v$ e ha una massa $m = \dfrac{m_o}{\sqrt{1 - v^2/c^2}}$ ed energia $mc^2$.
+L'elettrone è originariamente a riposo, ha una massa $m_o$ ed energia $m_o c^2$. Un fotone in entrata con energia $\dfrac{hc}{\lambda}$ e quantità di moto $\dfrac{h}{\lambda}$, dove $\lambda$ è la lunghezza d'onda del fotone, collide con questo elettrone e trasferisce parte della sua energia, causando la dispersione dell'elettrone e del fotone in direzioni diverse. L'elettrone espulso è ora in movimento a velocità $v$ e ha una massa $m = \dfrac{m_o}{\sqrt{1 - v^2/c^2}}$ ed energia $mc^2$.
 
 Derivare un'equazione che relaziona la lunghezza d'onda $\lambda$ del fotone in entrata con la lunghezza d'onda $\lambda'$ del fotone sparso in uscita e il suo angolo di sparsione $\theta$.
 

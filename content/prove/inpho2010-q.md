@@ -273,7 +273,7 @@ $K' - K =$
 
 <div class="qlang-split" data-lang="it"></div>
 
-(Parte A, Q4) Considera un'isolazione elettrica uniforme e magneticamente impenetrabile con una lunghezza $l$, un raggio $R$ (con $l \gg R$) e un momento di inerzia $I$ intorno all'asse orizzontale (vedi figura 1). 3). Una corda senza massa viene arrotolata intorno alla superficie della conchiglia e una massa appesa verticalmente $m$ è attaccata alla sua fine libera e rilasciata dal riposo al tempo $t = 0$.
+(Parte A, Q4) Considera un'isolazione elettrica uniforme e magneticamente impenetrabile con una lunghezza $l$, un raggio $R$ (con $l \gg R$) e un momento di inerzia $I$ intorno all'asse orizzontale (vedi figura 1). 3). Una corda senza massa viene arrotolata intorno alla superficie del guscio e una massa appesa verticalmente $m$ è attaccata alla sua fine libera e rilasciata dal riposo al tempo $t = 0$.
 
 [ 1 + 1 + 1 + 2 + 2 + 1 + 2 + 1.5 + 2 + 1.5 = 15 ]
 
@@ -285,13 +285,13 @@ $K' - K =$
 a) Indicare la magnitudine dell'accelerazione angolare $\alpha$ in termini di $\{m, g, R, \text{ and } I\}$.
 $\alpha =$
 
-b) Indicare la grandezza della velocità angolare $(\omega)$ della conchiglia in termini di $\{\alpha, H \text{ and } R\}$. Qui $H$ è l'altezza attraverso cui è caduta la massa $m$.
+b) Indicare la grandezza della velocità angolare $(\omega)$ del guscio in termini di $\{\alpha, H \text{ and } R\}$. Qui $H$ è l'altezza attraverso cui è caduta la massa $m$.
 $\omega =$
 
 c) Indicare l'energia cinetica totale ($K$) dell'assemblaggio in termini di $m$, $g$ e $H$.
 $K =$
 
-Lasciate che una carica $Q$ sia distribuita uniformemente sullo strato. Mentre la conchiglia ruota produce un campo magnetico ($\vec{B}$) e un campo elettrico di magnitudo $E$ associato alla forza elettromotrice in conformità con la legge di induzione di Faraday. $\alpha'$ e $\omega'$ indichino rispettivamente le magnitudini di accelerazione angolare e velocità angolare di questa conchiglia carica rotante. Ignorare le perdite di radiazioni dovute all'accelerazione.
+Lasciate che una carica $Q$ sia distribuita uniformemente sullo strato. Mentre il guscio ruota produce un campo magnetico ($\vec{B}$) e un campo elettrico di magnitudo $E$ associato alla forza elettromotrice in conformità con la legge di induzione di Faraday. $\alpha'$ e $\omega'$ indichino rispettivamente le magnitudini di accelerazione angolare e velocità angolare di questo guscio carica rotante. Ignorare le perdite di radiazioni dovute all'accelerazione.
 
 d) Campo magnetico di stato in termini di $Q$, $\omega'$ e quantità pertinenti.
 $\vec{B} =$
@@ -299,13 +299,13 @@ $\vec{B} =$
 e) Indicare il $E$ in termini di $\alpha'$ e di quantità pertinenti.
 $E =$
 
-f) Il campo elettrico produce una coppia $(\vec{\tau}_{em})$ su questa conchiglia. Indicare $\tau_{em}$ in termini di $E$ e quantità pertinenti.
+f) Il campo elettrico produce una coppia $(\vec{\tau}_{em})$ su questo guscio. Indicare $\tau_{em}$ in termini di $E$ e quantità pertinenti.
 $\tau_{em} =$
 
 g) Stato $\alpha'$.
 $\alpha' =$
 
-h) Indicare l'energia cinetica totale $(K')$ della conchiglia in termini di $m$, $g$, $H$ e quantità pertinenti.
+h) Indicare l'energia cinetica totale $(K')$ del guscio in termini di $m$, $g$, $H$ e quantità pertinenti.
 $K' =$
 
 i) Indicare la differenza di energie ottenuta nelle parti (4c) e (4h) in termini di $B$, $R$, $l$ e quantità pertinenti.

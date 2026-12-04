@@ -102,7 +102,7 @@ La massa della polla e della corda può essere trascurata. In la macchina sinist
 lunghezza $\ell$. Quando le auto sono a riposo e per piccoli spostamenti,
 il periodo del pendolo è $T$.
 Quando le auto vengono rilasciate, si muovono senza attrito sotto l'influenza della gravità.
-How must the length $\ell'$ of the simple pendulum in the left car
+Come deve essere la lunghezza $\ell'$ del pendolo semplice nella carrozza di sinistra
 essere scelto in modo che, dopo il rilascio della macchina, oscilla con il
 Periodo $T$?
 A $\ell' = \dfrac{m_A}{m_B}\,\ell$
@@ -381,7 +381,7 @@ Perfetto.
 Il grafico seguente mostra l'amplitude
 $I$ del corrente nel circuito come a
 funzione della frequenza $f$ della sinusoidale volta alternata.
-Which of the following circuit diagrams correctly represents
+Quale dei seguenti schemi di circuito rappresenta correttamente
 Il circuito usato?
 100
 200
@@ -784,11 +784,11 @@ $h f_0$.
 $v$
 $f_{Ph}$
 Un fascio laser di frequenza $f_{Ph}$ viaggia opposto alla direzione di movimento dell'atomo. Con un
-suitable choice of the frequency $f_{Ph}$, the atom can absorb a photon of the laser beam and
+con una scelta adeguata della frequenza $f_{Ph}$, l'atomo può assorbire un fotone del fascio laser e
 E poi lo emettono spontaneamente. L'emissione allora si verifica con uguale probabilità in
 Oppure contro la direzione del movimento dell'atomo.
-In the following, supponiamo che la velocità $v$ è molto inferiore alla velocità di luce $c$
-e che l'impulso dell'atomo è molto più grande dell'impulso di un singolo fotone.
+Di seguito, supponiamo che la velocità $v$ sia molto inferiore alla velocità della luce $c$
+e che la quantità di moto dell'atomo è molto più grande della quantità di moto di un singolo fotone.
 11. (a) Determina il cambiamento medio nell'energia cinetica dell'atomo nel laboratorio quando
 Assorbe un fotone e lo emette di nuovo. Quindi calcola il medio
 cambiamento della velocità dell'atomo in un processo simile.
@@ -903,7 +903,7 @@ Result:
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 12 PENDULO Semplice
-(Companion booklet of the 1st round towards the 50th IPhO 2019)
+(Opuscolo di accompagnamento del 1° turno per la 50ª IPhO 2019)
 Da un filo sottile e un peso piccolo, come una vite o una nut,
 Un semplice pendolo può essere costruito. Se l'estensione del peso è molto piccola rispetto alla lunghezza del filo $\ell$, allora per il periodo $T$ del pendolo a piccoli spostamenti
 $$T = 2\pi\sqrt{\dfrac{\ell}{g}}\,.$$

@@ -465,7 +465,7 @@ Per un insieme di particelle $N$ sotto l'influenza di un grande campo magnetico,
 $$N_\uparrow + N_\downarrow = N.$$
 La differenza tra popolazione spin up e popolazione spin down produce la magnetizzazione macroscopica lungo l'asse $z$:
 $$M = (N_\uparrow - N_\downarrow)\mu = N\mu_z.$$
-In un esperimento reale, di solito vengono applicati due campi magnetici, un campo di bias grande $B_0\mathbf{k}$ e un campo oscillante con amplitudine $2b$ perpendicolare al campo di bias ($b \ll B_0$). Inizialmente viene applicato solo il grande bias, causando che tutte le particelle si trovino negli stati di spin up ($\boldsymbol{\mu}$ è orientata nella direzione $z$ a $t = 0$). In seguito, il campo oscillante viene attivato, dove la sua frequenza $\omega$ viene scelto per essere in risonanza con la frequenza di precisione di Larmor $\omega_0$, cioè $\omega = \omega_0$. In altre parole, il campo totale dopo il tempo $t = 0$ è dato da
+In un esperimento reale, di solito vengono applicati due campi magnetici, un campo di bias grande $B_0\mathbf{k}$ e un campo oscillante con ampiezza $2b$ perpendicolare al campo di bias ($b \ll B_0$). Inizialmente viene applicato solo il grande bias, causando che tutte le particelle si trovino negli stati di spin up ($\boldsymbol{\mu}$ è orientata nella direzione $z$ a $t = 0$). In seguito, il campo oscillante viene attivato, dove la sua frequenza $\omega$ viene scelto per essere in risonanza con la frequenza di precisione di Larmor $\omega_0$, cioè $\omega = \omega_0$. In altre parole, il campo totale dopo il tempo $t = 0$ è dato da
 $$\mathbf{B}(t) = B_0\mathbf{k} + 2b\cos\omega_0 t\,\mathbf{i}.$$
 
 1. **(1.2 pts)** Nel quadro rotativo $S'$, mostrare che il campo effettivo può essere approssimato da

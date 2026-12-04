@@ -61,7 +61,7 @@ Hai già 30 punti. Allora, cosa stai aspettando?
 Problema 1 (10 punti)
 Sulla scala
 Tutti a bordo, approvati per il decollo, e poi è già in corso. Il diagramma mostra i valori misurati dei tre sensori di accelerazione, registrati con l'app "phyphox" durante un decollo di un aereo e successivamente smidati, come funzione di tempo. L'aereo iniziò a rotolare da un punto di sosta e lo smartphone giaceva su un sedile.
-1.a) Stato quale dei grafici dà l'accelerazione nella direzione della pista. Usando i dati del diagramma, approximately determine the lift-off speed $v_r$ of the aircraft during this takeoff procedure.
+1.a) Quale dei grafici fornisce l'accelerazione nella direzione della pista? Utilizzando i dati del diagramma, determina approssimativamente la velocità di stacco $v_r$ dell'aeromobile durante questa procedura di decollo.
 Tutto va bene! Per il fortunatamente raro caso in cui, durante il decollo di un aereo multi-motore, si verifichi un problema con un motore, una velocità di abortito $v_1$ è definita per motivi di sicurezza. Se un motore fa failli a una velocità $v \leq v_1$, il takeoff è abortito; a $v > v_1$ il takeoff è continuato nonostante il fallimento del motore.
 Il tasso di aborto $v_1$ e la lunghezza della pista devono soddisfare le seguenti condizioni:
 
@@ -71,7 +71,7 @@ ii. La lunghezza della pista deve essere sufficiente per raggiungere $v_1$ con t
 Ora considerate un aereo di massa $m$ con due motori, ognuno dei quali produce una forza di spinta $F_T$. The braking system produces a constant braking force $F_B$. Se non è possibile, la forza di frenata $F_B$ deve essere negligente.
 1.b) Per condizioni i. e ii., determinare un'espressione per la lunghezza minima richiesta di pista $s_i$ e $s_{ii}$, rispettivamente, come funzione dei parametri dati.
 Per una particolare scelta di $v_1$, la lunghezza minimale richiesta per soddisfare entrambe le condizioni diventa minima.
-1.c) Determine this value of $v_1$ and the minimum runway length $s_\text{min}$ for a takeoff of an Airbus A320 with the values:
+1.c) Determinare questo valore di $v_1$ e la lunghezza minima della pista $s_\text{min}$ per il decollo di un Airbus A320 con i seguenti valori:
 $m = 75\ \text{t}$, $F_T = 118\ \text{kN}$, $F_B = 100\ \text{kN}$ e $v_r = 75\ \text{m s}^{-1}$.
 
 **Topic:** [[Newtonian Mechanics]]
@@ -134,7 +134,7 @@ $a / \text{m s}^{-2}$
 
 Problema 2 (10 punti)
 Attraverso
-Sfruttando il pulsante di lana o una pelliccia sintetica, la membrana di gomma sottile di un pallone può essere caricata elettrostaticamente. Il pallone carico può quindi, come mostrato nella foto, aderire a un soffitto. In the following, considerate un pallone sferico pieno di aria il cui guscio ha una massa di $m = 2{,}7\ \text{g}$ e è caricato omogeneo con una carica $q = -4{,}0 \cdot 10^{-7}\ \text{C}$. Il pallone è tenuto contro il soffitto e rimane attaccato senza cadere.
+Sfruttando un pulsante di lana o una pelliccia sintetica, la sottile membrana di gomma di un pallone può essere caricata elettrostaticamente. Il pallone carico può quindi, come mostrato nella foto, aderire a un soffitto. In seguito, si consideri un pallone sferico pieno d'aria il cui guscio ha una massa di $m = 2{,}7\ \text{g}$ ed è caricato in modo omogeneo con una carica di $q = -4{,}0 \cdot 10^{-7}\ \text{C}$. Il pallone è tenuto contro il soffitto e rimane attaccato senza cadere.
 2. (a) Spiegare qualitativamente perché il pallone si attacca al soffitto.
 Per semplicità, supponiamo che il soffitto sia conduttore e sia fondato separatamente da un sottile strato isolante di superficie.
 2.b) Informati del metodo di carica dell'immagine. Usando questo metodo, schizzi e giustificare il corso delle linee di campo elettrico nella regione tra il pallone e il soffitto.
@@ -205,7 +205,7 @@ Eroe in posto
 I raggi laser possono essere usati per esercitare forze su particelle microscopiche. Il funzionamento di un pinzetto ottico, che viene utilizzato per esempio nello studio dei sistemi biologici, è basato su questo fenomeno. Nel 2018 Arthur Ashkin è stato premiato con il Premio Nobel di Fisica, tra le altre cose per il suo lavoro su questa tecnica. Per le particelle che sono significativamente più grandi della lunghezza d'onda della luce laser utilizzata, l'effetto di forza può essere compreso attraverso la refrazione dei raggi luminosi.
 Considerare una sfera polimerica trasparente e fissa con radius $r = 12{,}0\ \mu\text{m}$ e indice refraettivo $n = 1{,}40$. Un fascio laser colpisce la sfera, come illustrato nella figura, a una distanza $d = 6{,}0\ \mu\text{m}$ dall'asse centrale indicato. Supponiamo che non si rifletta luce.
 3.a) Disegnare il percorso del fascio laser mentre passa attraverso la sfera polimerica e determinare l'angolo $\theta$ da cui il fascio laser è deflected dalla sua direzione originale.
-Consider a photon of the laser beam with momentum magnitude $p$ that is deflected by the polymer sphere. A causa della refraczione, l'impulso cambia la sua direzione, ma la magnitudine dell'impulso è, ad una buona approssimazione, conservata.
+Si consideri un fotone del fascio laser con modulo della quantità di moto $p$, deviato dalla sfera polimerica. A causa della rifrazione, la quantità di moto cambia direzione, ma il suo modulo, a buona approssimazione, si conserva.
 3.b) Determina i risultati dei cambiamenti dei componenti di impulso lungo la direzione originale di propagazione e perpendicolare a essa.
 La sfera polimerica è ora irradiata alla posizione indicata con un laser di lunghezza d'onda $\lambda = 530\ \text{nm}$ e una potenza di $P = 1{,}0\ \text{W}$.
 3.c) Determinare le forze che agiscono sulla sfera polimerica a causa della refrazione della luce laser, lungo la direzione originale di propagazione e perpendicolare a essa.
@@ -329,7 +329,7 @@ The addresses of the state representatives, who coordinate the conduct of the fi
 Problema 4 (10 punti)
 Emptied out
 Poke un piccolo buco nella parte inferiore del muro laterale di una bottiglia di plastica piena di acqua e non si chiude. L'acqua scorre quindi dalla bottiglia in un jet, come nella foto adiacente. La forma del jet d'acqua cambia con il livello di riempimento dell'acqua nella bottiglia.
-4.a) Determina sperimentalmente la velocità $v$ a cui il jet d'acqua esce dalla bottiglia. State how you proceed in determining $v$ and take measured values for at least 10 different values of the height $h$ of the water surface in the bottle above the hole.
+4.a) Determina sperimentalmente la velocità $v$ con cui il getto d'acqua esce dalla bottiglia. Descrivi come procedi per determinare $v$ e riporta i valori misurati per almeno 10 valori diversi dell'altezza $h$ della superficie dell'acqua nella bottiglia rispetto al foro.
 4.b) Mostra che $v_\text{th} = \sqrt{2 g h}$ rappresenta un limite superiore teorico per la velocità di uscita.
 4.c) Produci un grafico adatto per confrontare i risultati delle tue misurazioni con il limite superiore teorico. Valuta come le velocità determinate sperimentalmente corrispondano al massimo teoricamente atteso.
 4.d) Indicare almeno due ragioni fisiche che possono essere responsabili di possibili deviazioni tra la previsione teorica e i risultati sperimentali. Giustificare qualitativamente come questi influenzino i risultati.
@@ -337,7 +337,7 @@ Problema minore (10 punti)
 Long line
 Le linee ad alta tensione sono utilizzate per trasportare energia elettrica su lunghe distanze. Lo sketch mostra la sezione trasversale di una linea semplice ad alta tensione. Il conduttore interno è un cavo di acciaio e i sei conduttori che si trovano all'esterno sono in alluminio. Il diametro di ciascun cavo individuale è $d = 1{,}5\ \text{cm}$ e la lunghezza della linea ad alta tensione è denotata da $L$.
 Il cavo in acciaio è importante per la stabilità meccanica ma è meno adatto per la conduzione elettrica, poiché la resistività di acciaio, $\rho_\text{St} = 1{,}5 \cdot 10^{-7}\ \Omega\,\text{m}$, è significativamente superiore a quella di alluminio, $\rho_\text{Al} = 2{,}7 \cdot 10^{-8}\ \Omega\,\text{m}$.
-Denote by $R$ the resistance of the high-voltage line. Se il cavo centrale di acciaio viene rimosso, questa resistenza aumenta di $\Delta R = 6{,}1 \cdot 10^{-4}\ \Omega$.
+Si indichi con $R$ la resistenza della linea ad alta tensione. Se il cavo centrale d'acciaio viene rimosso, questa resistenza aumenta di $\Delta R = 6{,}1 \cdot 10^{-4}\ \Omega$.
 Determine la lunghezza $L$ della linea ad alta tensione.
 r
 n
@@ -364,7 +364,7 @@ La PhysicsOlympiade in Germania è parte delle ScienceOlympiades, coordinate dal
 L'entrata con il primo round
 Nel primo round delle Olimpiadi di Fisica in Germania, i quattro problemi su questo foglio di problemi devono essere risolti da soli e come compiti per l'inizio di settembre 2026. I partecipanti che, dopo le vacanze estive, non sono ancora al secondo-to-last grade level possono guadagnare un bonus di punti con il problema junior.
 Ulteriori informazioni sulle regole, procedure e scadenze sono disponibili su www.ipho.info.
-1st round for the IPhO 2027  the procedure at a glance
+1° turno per l'IPhO 2027: la procedura in sintesi
 1
 2
 3

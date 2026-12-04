@@ -554,13 +554,13 @@ acceleration of both rods as well as the force exerted by the rods on one anothe
 <div class="qlang-split" data-lang="it"></div>
 
 7. (20 punti) Ci sono due barre simili, uniformemente spesse AB e BC, con una massa m, lunghezza l. C'è
-anche una cerniera fissa a A in modo che la canna AB possa girare intorno senza attrito.
+anche una cerniera fissa a A in modo che l'asta AB possa girare intorno senza attrito.
 Inizialmente, le barre sono tenute in posizione fermata da una forza esterna a C. A e C sono sulla linea orizzontale AD. A,B,
 e C si trovano in pianta verticale al suolo e angolo $ABC = 60^\circ$.
 La forza esterna su C viene quindi rilasciata e le barre iniziano a muoversi all'interno del piano.
 (1) Se entrambe le barre sono incollate rigide al punto B, si trova
 - l'accelerazione angolare iniziale del sistema;
-(ii) La velocità angolare della canna AB intorno al punto A quando la canna AB fa un angolo di $\theta$ con la
+(ii) La velocità angolare dell'asta AB intorno al punto A quando l'asta AB fa un angolo di $\theta$ con la
 AD orizzontale.
 (2) Se B è una cerniera senza attrito tale che BC possa ruotare intorno a B senza resistenza, trovare l'angolare iniziale
 l'accelerazione di entrambe le barre e la forza esercitata tra loro.

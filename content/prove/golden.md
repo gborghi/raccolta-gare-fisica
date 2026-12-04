@@ -173,7 +173,7 @@ $$x = \frac{v^2}{g}\sin 2\theta$$
 Possiamo calcolare l'intervallo attraverso la geometria per essere $2R(1 - \cos\theta)$. Mettere questi due uguali l'uno all'altro, possiamo risolvere per
 $v_x$ to be
 $$v_x = v\cos\theta = \sqrt{\frac{gR\cos\theta(1 - \cos\theta)}{\sin\theta}}$$
-Il cambiamento di impulso orizzontale è semplicemente $|\Delta p_x| = 2v_x$.
+Il cambiamento di quantità di moto orizzontale è semplicemente $|\Delta p_x| = 2v_x$.
 Pertanto, la massimizzazione di $v_x$ è raggiunta attraverso
 $\cos\theta = 1/\phi$.
 
@@ -278,7 +278,7 @@ la gomma, e supponiamo che la massa possa passare liberamente sul punto in cui l
 in caso speciale in cui $g/R = k/m$, determinare la frequenza delle oscillazioni. (Fonte: Morin)
 Risposta: $\omega_1 = \sqrt{\frac{k}{m\phi}}$ e $\omega_2 = \sqrt{\frac{k}{m}\frac{1}{\phi}}$
 Soluzione: $\theta$ sia l'angolo in cui la ruota è rotata, rispetto alla posizione in cui il punto di contatto della molla è sul
-- A terra. Let $\alpha$ be the clockwise angle subtended by the spring. Poi la posizione e velocità della massa alla fine di
+- A terra. Sia $\alpha$ l'angolo in senso orario sotteso dalla molla. Poi la posizione e la velocità della massa alla fine di
 le sorgenti sono:
 $$(x, y) = (R\theta - R\sin(\theta + \alpha),\ R - R\cos(\theta + \alpha))$$
 $$(\dot{x}, \dot{y}) = (R\dot{\theta} - R(\dot{\theta} + \dot{\alpha})\cos(\theta + \alpha),\ R(\dot{\theta} + \dot{\alpha})\sin(\theta + \alpha))$$
@@ -507,16 +507,16 @@ Substituting in the expression for $E(x)$, we can maximize the momentum when: $\
 Problema 9 (Relativistico Bucket Leaky)
 Una corda senza massa con una lunghezza iniziale $l$ con tensione costante $T$ ha una estremità attaccata a un muro e l'altra
 fine attaccata a un secchio senza massa contenente una massa iniziale $M = \dfrac{Tl}{c^2}$ di sabbia. Il secchio viene rilasciato e sulla
-per il muro, si perdono sabbie a un ritmo $\dfrac{dm}{dt} = \dfrac{M}{l}$. Quando è il massimo di impulso del secchio? (Fonte:
+per il muro, si perdono sabbie a un ritmo $\dfrac{dm}{dt} = \dfrac{M}{l}$. Quando è il massimo di quantità di moto del secchio? (Fonte:
 Morin)
 Risposta: $\ln(x/l) = -1/\phi$
 Soluzione: Il cambiamento di energia rispetto alla posizione è:
 $$\frac{dE}{dx} = -T + \frac{E}{x}$$
 Risolvendo questa equazione differenziale, otteniamo:
 $$E(x) = Cx - Tx\ln(x/l)$$
-in cui $C$ è una costante di integrazione. Al $x = l$, l'energia è $E = Mc^2$ quindi $B = Mc^2/l$. Possiamo scrivere l'impulso come:
+in cui $C$ è una costante di integrazione. Al $x = l$, l'energia è $E = Mc^2$ quindi $B = Mc^2/l$. Possiamo scrivere la quantità di moto come:
 $$p = \sqrt{E^2 - m^2c^4} = \sqrt{E^2 - (Mx/l\,c^2)^2} = \sqrt{E^2 - T^2x^2}.$$
-Substituendo l'espressione $E(x)$, possiamo massimizzare l'impulso quando: $\ln(x/l) = -1/\phi$.
+Substituendo l'espressione $E(x)$, possiamo massimizzare la quantità di moto quando: $\ln(x/l) = -1/\phi$.
 
 **Topic:** [[Special Relativity]], [[Conservation of Momentum]]
 **Metodi:** [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]], [[Differential Equations (metodo)|Differential Equations]], [[Conservation Laws (metodo)|Conservation Laws]]
@@ -560,7 +560,7 @@ Una massa $m$ in movimento a una velocità $v$ si decompone in due fotoni. Un fo
 e l'altro fotone si allontana ad un angolo $\theta$, come mostrato. Se l'angolo risultante è $\tan\theta = 1/2$, determinare l'angolo iniziale
 velocità $v$. (Fonte: Morin)
 Risposta: $v = \dfrac{c}{\phi}$
-Soluzione: La potenza dei fotoni di fondo e di cima sia rispettivamente $E$ e $\gamma mc^2 - E$. Conservazione dell'impulso
+Soluzione: La potenza dei fotoni di fondo e di cima sia rispettivamente $E$ e $\gamma mc^2 - E$. Conservazione della quantità di moto
 dà $p_x = \gamma mv$ e $p_y = E/c$ per il fotone superiore. Dal momento che $E^2 = p^2c^2$, otteniamo:
 $$(E/c)^2 = p_x^2 + p_y^2 \Rightarrow E = \frac{mc^2}{2\gamma}$$
 Poiché $p_y/p_x = 1/2$, possiamo espandere $\gamma$ e risolvere per $v$ per essere:
@@ -651,13 +651,13 @@ which equals zero when $n = \phi$.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 12 (Fuerza Zero dalla Sfera)
-Una carica puntologica $Q$ si trova a una distanza $r > R$ dal centro di una conchiglia sferica conduttrice non arrotondata con
+Una carica puntologica $Q$ si trova a una distanza $r > R$ dal centro di un guscio sferico conduttore non arrotondata con
 il raggio $R$ e la carica netta che è anche $Q$. A che distanza dal centro dovremmo posizionare la carica in modo tale che
 La forza è zero? (Fonte: Purcell)
 Risposta: $r = R\phi$
 Soluzione: Questo problema viene risolto applicando il metodo di carica dell'immagine. Se lasciamo $r = nR$, allora è ben noto che
 Possiamo creare le condizioni di confine necessarie inserendo una carica di immagine $q = -Q/n$ situata a una distanza $R/n$ dalla
-centro della conchiglia e una carica di immagine aggiuntiva $(1 + 1/n)Q$ situata al centro della conchiglia. Il campo netto è così:
+centro del guscio e una carica di immagine aggiuntiva $(1 + 1/n)Q$ situata al centro del guscio. Il campo netto è così:
 $$E = \frac{(1 + 1/n)Q}{(nR)^2} + \frac{-Q/n}{(n - 1/n)^2R^2}$$
 che è pari a zero quando $n = \phi$.
 

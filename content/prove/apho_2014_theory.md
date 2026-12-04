@@ -120,7 +120,7 @@ Intorno al solstizio d'inverno settentrionale, il ramo ascendente della circolaz
 
 <!--fig:start-->
 ![[APhO_2014_theory_Q1_p2_f1.png]]
-*Schematic of the Hadley circulation around the northern winter solstice. Il ramo in salita è a latitudine $\varphi_r$ (punto Z); i rami in discesa sono a $\varphi_n$ (punto P, emisfero settentrionale) e $\varphi_s$ (punto R, emisfero meridionale). I punti P, Q, Z e R sono contrassegnati lungo la circolazione. L'ovalo tracciato circonda i rami superiori; "a nord" indica verso $\varphi_n$.*
+*Schema della circolazione di Hadley attorno al solstizio d'inverno settentrionale. Il ramo ascendente si trova alla latitudine $\varphi_r$ (punto Z); i rami discendenti si trovano a $\varphi_n$ (punto P, emisfero settentrionale) e a $\varphi_s$ (punto R, emisfero meridionale). I punti P, Q, Z e R sono segnalati lungo la circolazione. L'ovale tracciato circonda i rami superiori; "a nord" indica la direzione $\varphi_n$.*
 <!--fig:end-->
 
 c) **(2 punti)** Supponiamo che non vi sia velocità del vento est-ovest intorno al punto Z. Dato che $\varphi_r = -8°$, $\varphi_n = 28°$ e $\varphi_s = -20°$, quali sono rispettivamente le velocità del vento est-ovest $u_P$, $u_Q$ e $u_R$ nei punti P, Q e R?
@@ -165,7 +165,7 @@ h) **(2 punti)** Calcolare la pressione $p_B$.
 
 k) **(2 punti)** Dimostra che l'efficienza termodinamica effettiva $\varepsilon$ per la circolazione invernale di Hadley è sempre inferiore a $\varepsilon_i$, mostrando tutti i passi matematici.
 
-(l) **(1 point)** Which of the following statements best explains why $\varepsilon$ is less than the ideal value? Indicare la risposta corretta. Ci possono essere più di una risposta corretta.
+(l) **(1 punto)** Quale delle seguenti affermazioni spiega meglio perché $\varepsilon$ è inferiore al valore ideale? Indicare la risposta corretta. Possono esserci più di una risposta corretta.
 - (I) Abbiamo ignorato il lavoro svolto contro l'attrito superficiale.
 - (II) La condensazione si verifica a una temperatura inferiore alla temperatura della fonte di calore.
 - (III) C'è evaporazione irreversibile dell'acqua sulla superficie.

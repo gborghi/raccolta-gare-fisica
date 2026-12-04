@@ -4533,7 +4533,7 @@ e ) Determine la aceleración centrípeta que posee el sistema de masas cuando o
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Rampa, frizione e pendolo (MAS)**
+**Rampa, attrito e pendolo (MAS)**
 
 PT23. Mar del Plata, Buenos Aires. Blu. 
  
@@ -11055,7 +11055,7 @@ a. Il peso del blocco.
 b. La tensione che esercita la corda per sostenere il blocco sul piano inclinato. 
 c. La forza esercitata dal blocco sul piano inclinato. 
 d. Il valore in Newton che indica il dinamometro. 
-e. Calcola l'estensione della sorgente sul dinamometro. 
+e. Calcola l'estensione della molla sul dinamometro. 
 f. L'accelerazione che il blocco acquista quando si scivola lungo il piano inclinato se si taglia la corda. 
  
 Densità del granito = 2,7 g/cm3 AB = 1,0 m AO = 40 cm 
@@ -20336,7 +20336,7 @@ Y cualquier información que considere relevante
 
 <div class="qlang-split" data-lang="it"></div>
 
-**PE23: Costante elastica della sorgente (due metodi)**
+**PE23: Costante elastica della molla (due metodi)**
 
 PE23. Città di Buenos Aires. Blu. 
  
@@ -20345,12 +20345,12 @@ Obiettivo:
 Quando un oggetto si attacca all'estremità di una stagnola, la sua lunghezza cambia allungandosi a causa del peso.
 di oggetto e di rigidità o elasticità della resorsione. Se allontanamo questo oggetto dalla posizione di
 equilibrio, vedremo che questo inizierà a oscillare su un asse verticale. 
-L'obiettivo di questo esperimento è determinare la costante elastica di due sorgenti diverse per due.
+L'obiettivo di questo esperimento è determinare la costante elastica di due molle diverse per due.
 la scelta di un metodo più affidabile. 
  
 Lista dei materiali: 
 • 
-Due sorgenti
+Due molle
  
 • 
 Supporto
@@ -20384,7 +20384,7 @@ La costante elastica k
 Parte 1 
 Appoggiate un'estremità della resorte al supporto e misurate l'allungamento naturale della stessa. 
 
-Ora appoggiate il recipiente all'altra estremità della sorgente. Aggiungi l'acqua con la prova e
+Ora appoggiate il recipiente all'altra estremità della molla. Aggiungi l'acqua con la prova e
 il pipeta e misurare le variazioni nell'allungamento naturale per ciascun peso. 
 Grafica i risultati e ottieni il rapporto di proporzionalità k tra la variazione dell'allungamento 
 della primavera e della forza esercitata. (F  vs. ∆X), con le rispettive unità Scrivi questa relazione come 

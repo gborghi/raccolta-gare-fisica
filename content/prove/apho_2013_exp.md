@@ -392,7 +392,7 @@ The wind turbine efficiency $\eta_{WT}$ is defined as the ratio of power deliver
 7. Multimetro digitale (DMM) n. 1: per la misurazione delle frequenze
 8. DMM 2 e 3
 9. Fornace: con uscita regolabile 15 V massimo e 9 V massimo
-10. Ruler (50 cm)
+10. Righello (50 cm)
 11. Stagno statico
 12. Cavi con coperte di banana alle due estremità (3 coppie)
 13. Cable con una copertura a banana e una copertura a coccodrillo ad ogni estremità (1 coppia)
@@ -451,7 +451,7 @@ $$
 P_R = \frac{1}{4}\,\rho_A\,A_0\,(v_0 + v_2)\,(v_0^2 - v_2^2) \tag{2}
 $$
 
-Il vento a valle rallenta di un fattore $\lambda$, dove $\lambda = v_2/v_0$. Per ottenere la potenza massima della turbina, $\lambda$ non può essere troppo bassa (perché il flusso di vento si fermerà) o troppo alta (il che significa che la turbina cattura molto poco potere dal vento). Trova il valore ottimale di $\lambda$ che permetterà di ottenere la potenza massima per la turbina eolica.
+Il vento a valle rallenta di un fattore $\lambda$, dove $\lambda = v_2/v_0$. Per ottenere la potenza massima della turbina, $\lambda$ non può essere troppo bassa (perché il flusso di vento si fermerà) o troppo alta (il che significa che la turbina cattura molto poca potenza dal vento). Trova il valore ottimale di $\lambda$ che permetterà di ottenere la potenza massima per la turbina eolica.
 [0.4 pt]
 
 **[A.3]** Definisce l'efficienza del rotore (o il coefficiente di potenza) $C_P$ come la potenza che può essere estratti dal rotore della turbina eolica $P_R$ rispetto alla potenza eolica disponibile $P_W$:
@@ -494,7 +494,7 @@ $$
 ![[APhO_2013_exp_p5_f1.png]]
 *Figura 5. Velocità del vento (al centro del tunnel) vs. la frequenza di rotazione del ventilatore del motore.*
 
-**[B.2]** The motor fan has fairly fixed mechanical efficiency (ratio of the wind power $P_W$ generated over the input electrical power to the motor fan $P_M$) for the rated voltage: $3\ \text{V} < V_M < 12\ \text{V}$. Questa efficienza meccanica è data da $\eta_M = P_W/P_M$. eseguire un esperimento per determinare l'efficienza meccanica $\eta_M$ e il fattore di potenza $n$ per la potenza eolica $P_W$ in Eq. 1. Segna il tuo diagramma di connessione.
+**[B.2]** La ventola motrice presenta un'efficienza meccanica piuttosto fissa (rapporto tra la potenza eolica $P_W$ generata e la potenza elettrica in ingresso alla ventola motrice $P_M$) per la tensione nominale: $3\ \text{V} < V_M < 12\ \text{V}$. Questa efficienza meccanica è data da $\eta_M = P_W/P_M$. Esegui un esperimento per determinare l'efficienza meccanica $\eta_M$ e il fattore di potenza $n$ per la potenza eolica $P_W$ nell'Eq. 1. Segna il tuo diagramma di connessione.
 [2.4 pt]
 
 #### [C] Anemometro a pallone di ping-pong [3.5 ptt]
@@ -514,7 +514,7 @@ se $C_D$ è il coefficiente di resistenza dell'oggetto, $\rho_A$ è la densità 
 
 **Instruzioni e avvertimenti:**
 
-- **A.** Inserire il filo del pendolo nella fessura con la regola stampata come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il regolare stampato aiuta a calcolare l'angolo di deviazione $\theta$.
+- **A.** Inserire il filo del pendolo nella fessura con il righello stampata come mostrato alla figura 6(d). Posiziona la palla di ping pong al centro del tunnel. Il regolare stampato aiuta a calcolare l'angolo di deviazione $\theta$.
 - **B.** **AVVERTORE:** La giunta tra il filo e la palla di ping pong è fragile. Per favore, sii gentile.
 - **C.** **AVVERTORE:** Assicuratevi che il pendolo del ping pong si muova liberamente.
 - **D.** **AVVERTORE:** Se non è necessario leggere la frequenza del motore, si prega di disconnettere la batteria da 9 V per evitare di esaurire la sua potenza.
@@ -682,7 +682,7 @@ f) Registrare i dati sulla scheda delle risposte e tracciare il grafico per dete
 #### [E] Turbina eolica [5,6 pt]
 
 ![[APhO_2013_exp_p12_f1.png]]
-*Figura 11. The wind turbine experiment setup.*
+*Figura 11. Configurazione sperimentale della turbina eolica.*
 
 Esploreremo la fisica della turbina e la sua efficienza di conversione di energia. In questo esperimento usiamo un semplice motore a corrente continua per servire come turbina eolica che converte la potenza meccanica del rotore in potenza elettrica.
 
@@ -716,7 +716,7 @@ Se avete bisogno di una fonte di corrente costante, potete usare la casella elet
 - **C.** Collegare il filo nichrom come carico alla turbina motoria utilizzando clip di coccodrillo. Si può misurare la tensione attraverso la sezione del filo separatamente semplicemente collegando il voltmeter alle entrambe estremità del filo nichrom come mostrato nella figura 13 ((b).
 
 ![[APhO_2013_exp_p14_f1.png]]
-*Figura 13. a) Connessione per la lettura di due frequenze. b) Connessione al filo nichromato come carico. Note that the voltmeter is connected at both ends of the nichrom wire.*
+*Figura 13. a) Collegamento per la lettura di due frequenze. b) Collegamento al filo di nicromo come carico. Si noti che il voltmetro è collegato a entrambe le estremità del filo di nicromo.*
 
 **[E.3]** Eseguire un esperimento per determinare il carico ottimale $R_L$ per il trasferimento massimo di potenza. In grafico la potenza consegnata a $R_L$ vs. $R_L$ o lunghezza di nichrom $l$. Cosa ci aspetti teoricamente per $R_L$?
 [2.4 pt]

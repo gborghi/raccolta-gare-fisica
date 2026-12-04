@@ -351,7 +351,7 @@ Come mostrato nella figura. 3, il sistema di molla di blocco è in equilibrio a 
 
 <div class="qlang-split" data-lang="it"></div>
 
-\*As shown in Fig. 5, un treno di lunghezza $L = 500\ \mathrm{m}$ si muove per inerzia attraverso la sezione orizzontale di una ferrovia. Tuttavia, il treno incontra una piccola collina che inclina lentamente. With what minimum speed $v$ can the train cross the hill? La base della collina ha una lunghezza $\ell = 100\ \mathrm{m}$, le lunghezze delle pendici sono $\ell_1 = 80\ \mathrm{m}$ e $\ell_2 = 60\ \mathrm{m}$. Le pendici della collina possono essere considerate linee rette e la piccola sezione di arrotondamento in cima alla collina può essere ignorata. - Non fare frattura.
+*Come mostrato nella Fig. 5, un treno di lunghezza $L = 500\ \mathrm{m}$ si muove per inerzia attraverso la sezione orizzontale di una ferrovia. Tuttavia, il treno incontra una piccola collina che si inclina lentamente. Con quale velocità minima $v$ il treno può attraversare la collina? La base della collina ha una lunghezza $\ell = 100\ \mathrm{m}$, le lunghezze dei versanti sono $\ell_1 = 80\ \mathrm{m}$ e $\ell_2 = 60\ \mathrm{m}$. I versanti della collina possono essere considerati linee rette e la piccola sezione di arrotondamento in cima alla collina può essere trascurata. - Non rompere.
 
 - **(A)** $9.6\ \mathrm{m/s}$
 - **(B)** $11.5\ \mathrm{m/s}$
@@ -484,7 +484,7 @@ Esistono alcuni sistemi stellari tripli nell'universo. Sono più lontane dalle a
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q1\* (10 punti).** L'elicottero ha una massa $m$ e mantiene la sua altezza conferendo un impulso verso il basso ad una colonna d'aria definita dal confine del flusso di scalo come mostrato nella figura. 6. Le lame dell'elica possono proiettare una velocità di aria verso il basso $v$, dove la pressione nel flusso sotto le lame è atmosferica e il raggio della sezione incrociata circolare del flusso scivolante è $r$. Negliodare qualsiasi energia di rotazione dell'aria, l'aumento della temperatura dovuto alla frizione dell'aria e qualsiasi variazione della densità dell'aria $\rho$.
+**Q1\* (10 punti).** L'elicottero ha una massa $m$ e mantiene la sua altezza conferendo un impulso verso il basso ad una colonna d'aria definita dal confine del flusso di scalo come mostrato nella figura. 6. Le lame dell'elica possono proiettare una velocità di aria verso il basso $v$, dove la pressione nel flusso sotto le lame è atmosferica e il raggio della sezione incrociata circolare del flusso scivolante è $r$. Negliodare qualsiasi energia di rotazione dell'aria, l'aumento della temperatura dovuto all'attrito dell'aria e qualsiasi variazione della densità dell'aria $\rho$.
 
 a) Determinare la potenza $P$ richiesta del motore.
 
@@ -613,7 +613,7 @@ When the satellite moves to the rear part of the earth (Fig. 9b), the light sour
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Q4\* (10 punti).** I satelliti geosincroni hanno lo stesso periodo $T$ della rotazione terrestre. They are at such a height above the earth's surface $h$ that they remain always above the same spot. Supponiamo un satellite solare geosincrono, come mostrato nella figura. 9a, invia un segnale radio direttamente ai ricevitori sulla Terra.
+**Q4\* (10 punti).** I satelliti geosincroni hanno lo stesso periodo $T$ della rotazione terrestre. Si trovano a un'altezza tale sopra la superficie terrestre $h$ che rimangono sempre sopra lo stesso punto. Supponiamo un satellite solare geosincrono, come mostrato nella figura 9a; esso invia un segnale radio direttamente ai ricevitori sulla Terra.
 
 Quando il satellite si sposta verso la parte posteriore della terra (Fig. 9b), la fonte luminosa è completamente bloccata dalla Terra nella regione ombra (comunemente conosciuta come umbra). La lunghezza dell'ombra è di solito $n$ volte ($n \approx 200$) del raggio della Terra $R_E$.
 

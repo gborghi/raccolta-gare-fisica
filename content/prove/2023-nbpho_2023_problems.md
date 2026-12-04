@@ -123,7 +123,7 @@ La sfera è costituita da plastica PCTFE di densità $\rho_p = 2130\ \text{kg m}
 ![[_attachments/2023 NBPhO_2023_problems/2023 NBPhO_2023_problems_q02_f2.png]]
 <!--fig:end-->
 
-i) (1.5 points) What is the wall thickness $d$ of the sphere?
+i) (1,5 punti) Qual è lo spessore della parete $d$ della sfera?
 
 (ii) (1,5 punti) Qual è la pressione $p_2$ all'interno della sfera appena prima dell'esplosione? La pressione esterna è $p_a = 1.0 \times 10^5$ Pa.
 
@@ -327,7 +327,7 @@ ii) (3 points) Find $\omega_2$, the angular frequency of anti-phase oscillations
 
 <div class="qlang-split" data-lang="it"></div>
 
-Due piccole masse $m$ sono collegate e appese tra le pareti con stringhe senza peso come illustrato di seguito. L'accelerazione dovuta alla gravità è $g$. Si presume che tutti i movimenti oscillatori abbiano una piccola amplitudine e che il sistema sia sempre in una delle sue modalità normali (cioè le oscillazioni sono sinusoidi).
+Due piccole masse $m$ sono collegate e appese tra le pareti con stringhe senza peso come illustrato di seguito. L'accelerazione dovuta alla gravità è $g$. Si presume che tutti i movimenti oscillatori abbiano una piccola ampiezza e che il sistema sia sempre in una delle sue modalità normali (cioè le oscillazioni sono sinusoidi).
 
 <!--fig:start-->
 ![[_attachments/2023 NBPhO_2023_problems/2023 NBPhO_2023_problems_q06_f1.png]]

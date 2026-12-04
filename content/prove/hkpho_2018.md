@@ -311,7 +311,7 @@ A uniform rod of length 1 m is supported at two points each by a pivot. The left
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una barra uniforme di lunghezza di 1 m è sostenuta a due punti ciascuno da un pivot. Il pivot sinistro è fisso e quello destro è mobile, e i coefficienti di attrito tra i pivot e la canna sono gli stessi. Le posizioni iniziali dei due pivot sono rispettivamente $x = 0.2\ \text{m}$ e $y = 0.7\ \text{m}$ dall'estremità sinistra. Ora una forza esterna verso sinistra viene applicata orizzontalmente al pivot destro. Questa forza esterna è gradualmente aumentata da $0$ fino a quando si verifica un movimento di scorrere. Qual è una trajectoria possibile di $x$ e $y$ tra le seguenti cifre?
+Una barra uniforme di lunghezza di 1 m è sostenuta a due punti ciascuno da un pivot. Il pivot sinistro è fisso e quello destro è mobile, e i coefficienti di attrito tra i pivot e l'asta sono gli stessi. Le posizioni iniziali dei due pivot sono rispettivamente $x = 0.2\ \text{m}$ e $y = 0.7\ \text{m}$ dall'estremità sinistra. Ora una forza esterna verso sinistra viene applicata orizzontalmente al pivot destro. Questa forza esterna è gradualmente aumentata da $0$ fino a quando si verifica un movimento di scorrere. Qual è una trajectoria possibile di $x$ e $y$ tra le seguenti cifre?
 
 <!--fig:start-->
 
@@ -1349,7 +1349,7 @@ Per semplificare l'analisi, si assuma che la trave sia priva di massa. Il contra
 
 <!--fig:start-->
 ![[HKPhO_2018_p21_f2.png]]
-*Parametrized see-saw trebuchet: massless beam pivoted at height $h$ above the origin $O$, with the projectile (mass $m$, at distance $l_2$, speed $v_2$) and the counterweight (mass $M$, at distance $l_1$, speed $v_1$); the beam makes angle $\phi$ with the horizontal.*
+*Trebuchet a altalena parametrizzato: trave priva di massa, articolata a un'altezza $h$ sopra l'origine $O$, con il proiettile (massa $m$, a distanza $l_2$, velocità $v_2$) e il contrappeso (massa $M$, a distanza $l_1$, velocità $v_1$); la trave forma un angolo $\phi$ con l'orizzontale.*
 <!--fig:end-->
 
 **(a)** Trovare la relazione tra la velocità del contrappeso ($v_1$) e quella del proiettile ($v_2$) all'angolo $\phi$.

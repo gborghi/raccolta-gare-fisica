@@ -328,7 +328,7 @@ Un anello di massa $m = 40\,\text{g}$ è attaccato a una mola e scivola senza at
 
 <!--fig:start-->
 ![[_attachments/OBF2007_3Fase_1&2Serie_Teorica/OBF2007_3Fase_1&2Serie_Teorica_p3_f3.png]]
-*Ring on circular wire with spring at P*
+*Anello su filo circolare con molla in P*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]], [[Oscillations & Waves]]
@@ -444,7 +444,7 @@ Una sfera di massa $m$ è appoggiata su un muro verticale senza attrito e tenuta
 
 <!--fig:start-->
 ![[_attachments/OBF2007_3Fase_1&2Serie_Teorica/OBF2007_3Fase_1&2Serie_Teorica_p3_f5.png]]
-*Sphere between vertical wall and inclined plane*
+*Sfera tra parete verticale e piano inclinato*
 <!--fig:end-->
 
 **Topic:** [[Rigid Body Statics]], [[Newtonian Mechanics]]

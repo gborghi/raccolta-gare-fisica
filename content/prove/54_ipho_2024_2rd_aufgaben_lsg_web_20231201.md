@@ -508,7 +508,7 @@ Osservazione: L'idea del problema risale all'articolo seguente: Ruiz, M. J. (201
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben_Lsg_web_20231201/54_IPhO_2024_2Rd_Aufgaben_Lsg_web_20231201_p4_f3.png]]
-*Two photos of the bottle with lens effect*
+*Due foto della bottiglia con effetto lente*
 <!--fig:end-->
 
 <div class="qlang-split" data-lang="en"></div>
@@ -737,7 +737,7 @@ Affermazione della soluzione corretta
 
 <!--fig:start-->
 ![[_attachments/54_IPhO_2024_2Rd_Aufgaben_Lsg_web_20231201/54_IPhO_2024_2Rd_Aufgaben_Lsg_web_20231201_p5_f4.png]]
-*Vertical tubes for the falling magnet*
+*Tubi verticali per il magnete in caduta*
 <!--fig:end-->
 
 <div class="qlang-split" data-lang="en"></div>
@@ -1127,7 +1127,7 @@ L'acqua è riscaldata in una bombola. Durante il riscaldamento, un cubo di ghiac
 t / s
 $\vartheta$ / $^\circ$C
 Fig. 3. Temperatura $\vartheta$ in caldaia a funzione del tempo di riscaldamento t.
-Il potere di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
+La potenza di riscaldamento del cottura è di 900 W. Per la specificità di calore dell'acqua
 il valore $c = 4{,}2\ \text{kJ kg}^{-1}\,\text{K}^{-1}$ può essere utilizzato, e per il specific heat of fusion (o
 enthalpy of fusion) of ice $h = 335\ \text{kJ kg}^{-1}$.
 Qual era la massa del cubo di ghiaccio quando è stato gettato in acqua?
@@ -1148,7 +1148,7 @@ per mEis la massa del cubo di ghiaccio e per mW la massa altrettanto sconosciuta
 Inizialmente nel cottura.
 Dal grafico, una temperatura di acqua di $\vartheta' = 68{,}5\ ^\circ\text{C}$ può essere letta fuori per il tempo $t' = 160\ \text{s}$.
 Comparando questa temperatura con la continuazione della curva di riscaldamento senza l'aggiunta del
-I. di calore (cfr. Fig. 4), a temperature difference between the two curves of $\Delta\vartheta \approx$
+I. di calore (cfr. Fig. 4), a differenza di temperatura tra le due curve di $\Delta\vartheta \approx$
 $76{,}5\ ^\circ\text{C} - 68{,}5\ ^\circ\text{C} = 9{,}0\ \text{K}$ può essere visto. L'energia rilasciata come l'acqua si raffreddore a questa temperatura
 è usato per fondere il cubo di ghiaccio e per riscaldare il risultante
 Meltwater up to the temperature $\vartheta'$. Pertanto:
@@ -1164,7 +1164,7 @@ Per determinare la massa ancora sconosciuta di mW dell'acqua, il comportamento d
 54° IPhO 2024 - 2° Round Exam - Soluzione - 01.12.2023
 10 / 27
 a temperature ridotte possono essere esaminate. All'inizio del riscaldamento, solo poco calore viene dato fuori al
-La temperatura del sistema di calore è di circa 40 °C. In a small time $\delta t$ the water warms by a temperature $\delta\vartheta$, for which:
+La temperatura del sistema di riscaldamento è di circa 40 °C. In un breve lasso di tempo $\delta t$ l'acqua si riscalda di una temperatura $\delta\vartheta$, per cui:
 PHeat $\delta t$ = c mW $\delta\vartheta$ .
 (5.2)
 Usando i valori dati e la slope $\delta\vartheta/\delta t \approx 0{,}50\ \text{K s}^{-1}$ read off from the graph,
@@ -1584,7 +1584,7 @@ Corretta risposta: C
 Schema di marcatura - circuiti oscillatori LC (problema di scelta multipla)
 Punti
 6
-Stating the relationship between oscillation period, inductance and capacitance
+Enunciare la relazione tra periodo di oscillazione, induttanza e capacità
 0.5
 Riconoscendo che le capacità si aggiungono
 1.0
@@ -1888,7 +1888,7 @@ n2
 .
 (7.2)
 Per due intensità massime consecutive, il decrease associato
-$\Delta d$ of the water-layer thickness must therefore satisfy
+$\Delta d$ dello spessore dello strato d'acqua deve quindi soddisfare
 $\Delta d$ =
 $\lambda$
 2 n
@@ -2363,8 +2363,8 @@ La forza deve essere applicata durante il sollevamento, poiché il cilindro non 
 Questo può essere riconosciuto nella curva di forza come un approximate linearly
 segmento crescente nella gamma da circa 4 cm a 12 cm.
 Quando il primo cilindro è stato sollevato dall'acqua, la curva della forza corre circa orizzontalmente.
-Il lieve aumento è dovuto alla portata finita della canna di connessione che poi emerge dall'acqua.
-A circa 28 cm la curva torna a transition into a region approximately linearly rising, which is
+Il lieve aumento è dovuto alla portata finita dell'asta di connessione che poi emerge dall'acqua.
+A circa 28 cm, la curva torna a transitare in una regione che aumenta in modo approssimativamente lineare, la quale è
 a causa del sollevamento di un secondo cilindro fuori dall'acqua. Entrambi
 La lunghezza e la differenza totale di forza che si verificano in questa regione corrispondono a
 che conferma la densità e le dimensioni identiche
@@ -2415,7 +2415,7 @@ $V_W = \dfrac{\pi d^2}{4} h_4 \approx 887\ \text{cm}^3 = 0{,}89\ \text{L}$ .
 Densità $\rho$ del materiale cilindrico
 Per la forza di pulling necessaria appena prima che il cilindro superiore emerga dall'acqua (F1),
 e la forza di pulling direttamente dopo che l'ultimo cilindro è sollevato sopra la superficie dell'acqua
-(F3), the following hold, with the total volume V of the initially submerged body, according to
+(F3), la seguente relazione vale, con il volume totale V del corpo inizialmente sommerso, secondo
 Principio di Archimede:
 F1 = $(\rho -\rho W$) V g
 e
@@ -2463,7 +2463,7 @@ b R2
 b + $\pi \rho W$ R2 g $\approx2,0$ cm .
 (8.8)
 Lunghezza l dei cilindri
-The force differences F2 $-F1$ and F3 $-F2$ correspond exactly to the buoyant force on one of
+Le differenze di forza F2 $-F1$ e F3 $-F2$ corrispondono esattamente alla forza di galleggiamento su uno di
 I cilindri che scompaiono quando vengono sollevati dall'acqua. Dal momento che il raggio dei cilindri è ora
 Con queste differenze di forza, la lunghezza dei cilindri può essere determinata direttamente.
 Abbiamo
@@ -3097,7 +3097,7 @@ mB + mLast
 $\approx 0{,}12\ \text{m s}^{-2}$ .
 (9.5)
 Man mano che l'altezza aumenta, la pressione dell'aria fuori e dentro il palloncino diminuisce,
-e con esso, per (9.2), la densità dell'aria. This density must be used instead of the density $\rho0$ in (9.4),
+e con esso, per (9.2), la densità dell'aria. Questa densità deve essere utilizzata al posto della densità $\rho0$ in (9.4),
 Quindi la forza che fa salire il pallone diminuisce.
 A un'altezza h la forza di azione ascendente è uguale a zero. Il pallone, rallentato
 L'aria, finalmente, raggiunge questo livello.
@@ -3122,7 +3122,7 @@ TB
 
 .
 (9.6)
-Solving for the exponential expression and taking the logarithm rende la ricerca di altezza
+Risolvendo l'espressione esponenziale e prendendo il logaritmo, si rende la ricerca dell'altezza
 h =
 h0
 ln 0,988 ln
@@ -3136,13 +3136,13 @@ TB
  $\approx470$ m .
 (9.7)
 La pressione dell'aria p a questa altezza corrisponde a circa il 94% della pressione dell'aria p0 al suolo.
-AUsing a linear dependence of the air pressure on the height è in questo caso anche
+Utilizzando una dipendenza lineare della pressione dell'aria dall'altezza, è in questo caso anche
 approssimazione accettabile, che porta ad un'altezza di circa 460 m.
 9.c)
 Calcoli e spiegazioni
 Per secondo, senza ri-reating, il pallone perde $\Delta F$ = 10 N di forza di buoyance a causa della
 raffreddamento dell'aria nel pallone. Questo corrisponde a un cambiamento di temperatura $\Delta T$ dell'aria nel
-balloon, which is obtained by considering the difference of the buoyancy forces:
+pallone, che si ottiene considerando la differenza delle forze di galleggiamento:
 $\Delta F$ = $\rho0$ p VB T0 g
 p0
 
@@ -3166,7 +3166,7 @@ $\approx 3{,}1\cdot10^{-4}\cdot T_B \approx 0{,}11\ \text{K}$ .
 Questa perdita di temperatura deve essere compensata riscaldando con il bruciatore. Sotto
 la supposizione che tutto il propano può essere bruciato e che tutta l'energia rilasciata da
 la combustione è usata per riscaldare l'aria nel pallone,
-time t for which the fuel supply of mass mPropan is sufficient for heating can be estimated using the following
+Il tempo t per il quale la fornitura di combustibile di massa mPropan è sufficiente per il riscaldamento può essere stimato utilizzando quanto segue
 energia:
 C. C. Air
 $\Delta T$
@@ -3655,10 +3655,10 @@ q $q'$
 r 2 $-q E'$
 e esprimere le quantità $m'$, $q'$ e $E'$ in termini delle quantità indicate.
 (4,0 p.)
-The force equation describes the motion of an effective particle of mass $m'$ and charge
+L'equazione della forza descrive il moto di una particella effettiva di massa $m'$ e carica
 q in a potential U(r) prodotto dalla carica $q'$ e dal campo elettrico $E'$.
 Il potenziale è qui l'energia potenziale della particella efficace divisa per la sua carica.
-10.b) Sketch the behavior of the potential U(r) as a function of the distance r and state
+10.b) Disegna lo schema del comportamento del potenziale U(r) in funzione della distanza r e indica lo stato
 a quale distanza si trova il minimo del potenziale. (4,0 p.)
 10.c) Determina la distanza massima delle particelle durante il loro movimento e esprima
 In termini di quantità indicate. (4,0 p.)
@@ -3781,12 +3781,12 @@ Stating the effective quantities $m'$, $q'$, $E'$ (10.4)
 10.b)
 Stating the potential (10.5)
 1
-Sketching the behavior of the potential (asymptotics, recognisable minimum)
+Abbozzo del comportamento del potenziale (asintotiche, minimo riconoscibile)
 2
 Determinare la posizione del minimo del potenziale (da potenziale o forza)
 1
 10.c)
-Stating the quadratic equation for determining the minimum and maximum distance (10.7)
+Enunciazione dell'equazione quadratica per determinare la distanza minima e massima (10.7)
 1
 Usando la condizione iniziale r0 o U0
 1

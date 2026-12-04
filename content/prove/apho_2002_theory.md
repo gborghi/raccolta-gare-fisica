@@ -176,7 +176,7 @@ $$x(t) = \frac{a}{b}\left(e^{bt} - 1\right) + x(0)\, e^{bt}.$$
 
 **(la pistola del binario)**
 
-Un giovane a P e una giovane donna a Q erano profondamente innamorati. Questi due posti sono separati da uno stretto di larghezza $w = 1000$ m. Dopo aver imparato la teoria della pistola ferroviaria in classe, il giovane non poteva aspettare di costruire un tale dispositivo per lanciarsi attraverso lo stretto. Costruì una rampa di angolo $\theta$ regolabile su cui pose in parallelo due binari metallici (la lunghezza di ciascun binario è $D = 35.0$ m), separati da $L = 2.00$ m. He managed to connect a $2424$ V DC power supply to the ends of the rails. Una barra di conduttore può scivolare liberamente sulle rotaie metalliche in modo che possa attaccarla in modo sicuro mentre scivola.
+Un giovane a P e una giovane donna a Q erano profondamente innamorati. Questi due posti sono separati da uno stretto di larghezza $w = 1000$ m. Dopo aver appreso in classe la teoria della pistola ferroviaria, il giovane non vedeva l'ora di costruire un dispositivo del genere per lanciarsi attraverso lo stretto. Costruì una rampa dall'angolo $\theta$ regolabile, sulla quale pose in parallelo due binari metallici (la lunghezza di ciascun binario è $D = 35.0$ m), separati da $L = 2.00$ m. Riuscì a collegare una sorgente di alimentazione in corrente continua da $2424$ V agli estremi dei binari. Una barra conduttrice può scorrere liberamente sui binari metallici, così da poterla agganciare in modo sicuro mentre scorre.
 
 Un ingegnere qualificato, spinto da tutti questi sforzi, progettò un sistema che potesse produrre un campo magnetico T $B = 10.0$ che potesse essere diretto perpendicolare al piano delle rotaie. La massa del giovane è $70$ kg. La massa della barra conduttrice è $10$ kg e la sua resistenza è $R = 1.0\ \Omega$.
 
@@ -190,7 +190,7 @@ Indicare, utilizzando i passaggi elencati di seguito, se è possibile farlo in t
 
 ![[APhO_2002_theory_Q2_p2_f1.png]]
 
-**(a)** Derive an expression for the acceleration of the young man parallel to the rail. **[3 punti]**
+**(a)** Ricava un'espressione per l'accelerazione del giovane uomo parallela al binario. **[3 punti]**
 
 **(b)** Ottenere un'espressione in termini di $\theta$ per il tempo trascorso
 - i. sui binari, $t_s$ e

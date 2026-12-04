@@ -2722,7 +2722,7 @@ c) Qual è il valore della forza prodotta dal motore?
 d) Qual è il raggio minimo della curva per evitare che si scivoli? 
 Data: Massa del veicolo: 2 kg Coefficienti di rottura: μ statico = 0,2 
  
-Costante elastica della sorgente: K= 500 N/m μ dinamico = 0,1 
+Costante elastica della molla: K= 500 N/m μ dinamico = 0,1 
  
 Accelerazione della gravità: g= 9,8 m/s2 Altura della scala: 60 cm
 
@@ -21440,7 +21440,7 @@ La sua posizione di equilibrio è proporzionale alla sua.
 spostamento con segno negativo; quindi il movimento del pendolo assomiglia al movimento 
 La sintesi è semplice (vedi figura). 
  
-Per le piccole amplitudini la lunghezza dell'arco s sul percorso del pendolo si assomiglia alla
+Per le piccole ampiezze la lunghezza dell'arco s sul percorso del pendolo si assomiglia alla
 Distanza d e periodo possono essere calcolati a partire dall'espressione: 
 g
 l

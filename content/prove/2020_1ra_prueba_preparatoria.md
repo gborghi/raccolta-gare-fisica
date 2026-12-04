@@ -978,7 +978,7 @@ No se puede calcular
 <div class="qlang-split" data-lang="it"></div>
 
 Il problema 2: una persona di 1,80 m di altezza e 100 kg di massa si lascia cadere nel canale di un fiume da
-una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di una sorgente di 35 m di
+una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di una molla di 35 m di
 lunghezza naturale e costante elastica $k = 500$ N/m. L'altra estremità della molla è saldamente legata a la
 piattaforma. Scommettere che il riscaldo con l'aria e supponendo $g = 10\ \text{m/s}^2$
 
@@ -997,7 +997,7 @@ b) Determina la velocità massima raggiunta dal uomo in caduta. (3 punti)
 La velocità massima raggiunge quando passa attraverso la posizione di equilibrio. Come le forze che agiscono
 Le energie meccaniche del sistema sono conservate. In posizione iniziale, con
 L'uomo sulla piattaforma: l'energia cinetica iniziale è 0 J, l'energia potenziale della molla è 0 J, poiché
-La sorgente non è estesa, e l'energia potenziale gravitazionale è 0 J, per il sistema di coordinate.
+La molla non è estesa, e l'energia potenziale gravitazionale è 0 J, per il sistema di coordinate.
 - E' stato scelto. Quindi l'energia meccanica del sistema è $E = 0$ J.
 Nella posizione di equilibrio l'energia del sistema è:
 

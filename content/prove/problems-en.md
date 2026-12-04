@@ -312,7 +312,7 @@ it. In questo momento Zhomart si è interessato alla domanda: quanti diversi tri
 parallelo agli assi, si può creare con l'aiuto delle stelle nel cielo.
 Input
 Nella prima riga della linea di input viene dato N  il numero di stelle nel cielo (3 $\leq N \leq300000$).
-Each of the next N lines contains integer X and Y (|X, Y | $\leq109$) –– coordinates of the appropriate star.
+Ciascuna delle successive N righe contiene gli interi X e Y (|X, Y| $\leq109$) – le coordinate della stella corrispondente.
 Prodotto
 Stampa un numero  la risposta alla domanda.
 Esempi

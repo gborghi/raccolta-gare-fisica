@@ -561,7 +561,7 @@ Un gruppo di studenti di biologia in escursione sulle spiagge di Goa ha raccolto
 ![[INJSO2017-Question_p5_f4.png]]
 <!--fig:end-->
 
-While they were putting the animals in the jar with sea water, they noticed that one of the animal's 1/3$^\text{rd}$ body part was missing. L' animale ferito (con solo 2/3 $^\text{rd}$ del suo corpo) è stato portato in laboratorio e è stato permesso di crescere in laboratorio in condizioni adeguate. Per loro sorpresa la parte del corpo del animale che era stata persa si era rigenerata. Quale animale sarebbe stato raccolto?
+Mentre mettevano gli animali nel barattolo con l'acqua di mare, notarono che mancava una delle parti del corpo dell'animale, 1/3$^\text{rd}$. L'animale ferito (con solo 2/3 $^\text{rd}$ del suo corpo) fu portato in laboratorio e gli fu permesso di crescere in laboratorio in condizioni adeguate. Con loro sorpresa, la parte del corpo dell'animale che era andata perduta si era rigenerata. Quale animale sarebbe stato raccolto?
 
 - a) Planaria
 - b) Granchio di ermitto
@@ -601,7 +601,7 @@ A buoy, of height 2 m, is floating in the sea. A wave of amplitude 0.5 m and wav
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una boia, alta 2 metri, galleggia nel mare. Una onda di amplitudine di 0,5 m e lunghezza d'onda $\lambda \gg$ della base della boia, passa la boia. L'inclinazione massima della boia (da verticale) sarà praticamente
+Una boia, alta 2 metri, galleggia nel mare. Una onda di ampiezza di 0,5 m e lunghezza d'onda $\lambda \gg$ della base della boia, passa la boia. L'inclinazione massima della boia (da verticale) sarà praticamente
 
 - (a) Dipende solo dall'ampiezza.
 - (b) Dipende solo dalla frequenza.

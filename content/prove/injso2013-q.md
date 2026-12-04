@@ -2234,7 +2234,7 @@ Una palla da 2,00 kg e una palla da 1,00 kg si colpiscono tra loro. I dati relat
 # Prima di colpire # 15.00 # 0.00 # 0.00 # 5.00
 # Dopo una collisione # # 12.00 # 9.00 # 3.00 # -4.00
 
-Qui $p_x$ e $p_y$ sono rispettivamente $x$ e $y$ componenti di impulso lineare. L'angolo tra le palle dopo la collisione è:
+Qui $p_x$ e $p_y$ sono rispettivamente $x$ e $y$ componenti di quantità di moto lineare. L'angolo tra le palle dopo la collisione è:
 
 - (a) $150°$
 - (b) $120°$
@@ -2748,7 +2748,7 @@ The correct option is
 
 Le voci naturali degli uomini, delle donne e dei bambini sono diverse e si possono distinguere. Uno studente fa tre ipotesi
 
-I. Le amplitudini dei suoni emessi da loro sono diverse.
+I. Le ampiezze dei suoni emessi da loro sono diverse.
 II. Le corde vocali sono di diverse dimensioni.
 III. Il Le corde vocali vibrano con diverse frequenze.
 

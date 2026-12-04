@@ -183,7 +183,7 @@ A monochromatic light wave of amplitude $a$ is incident normally on a Polaroid s
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un'onda di luce monocromatica di amplitudine $a$ si verifica normalmente su un foglio Polaroid ad un angolo $\theta$ rispetto al piano di polarizzazione. Qual è l'ampiezza dell'onda trasmessa? L'intensità di un raggio di luce non polarizzato che si verifica normalmente sul foglio Polaroid è $I$. Qual è l'intensità della luce trasmessa?
+Un'onda di luce monocromatica di ampiezza $a$ si verifica normalmente su un foglio Polaroid ad un angolo $\theta$ rispetto al piano di polarizzazione. Qual è l'ampiezza dell'onda trasmessa? L'intensità di un raggio di luce non polarizzato che si verifica normalmente sul foglio Polaroid è $I$. Qual è l'intensità della luce trasmessa?
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Superposition Principle (metodo)|Superposition Principle]], [[Physical Modeling (metodo)|Physical Modeling]]

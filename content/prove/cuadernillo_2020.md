@@ -9418,7 +9418,7 @@ Aristobulo della Valle, Missioni.
 Una pietra di 15 kg scende scivolando su una collina nevosa, partendo dal punto A con una
 velocità di 10 m/s. Non c'è friczione sulla collina tra i punti A e B, ma si, sul
 terreno piatto alla base, tra B e il muro. Dopo essere entrata nella regione aspra, la
-La pietra percorre 100 metri e colpisce una sorgente molto lunga e leggera, la cui costante forza 
+La pietra percorre 100 metri e colpisce una molla molto lunga e leggera, la cui costante forza 
 es de 2 N/ m. I coefficienti di attrito cinetico e statico tra la pietra e il suolo 
 I valori orizzontali sono di 0,20 e 0,80, rispettivamente. 
 
@@ -9699,7 +9699,7 @@ PT46. Istituto privato industriale Luis A. - Hoorgo
 Città autonoma di Buenos Aires. 
  
 Si lancia una scatola di 400 g che si trovava a riposo su un piano inclinato di 30°.
-usando una sorgente di costante k=750 N.m-1. Si comprime il molle di 15 cm e si rilascia la
+usando una molla di costante k=750 N.m-1. Si comprime il molle di 15 cm e si rilascia la
 scatola, che si trova a 45 cm di altezza dal suolo quando la molla è
 compressa come mostrato nella figura. La casella descrive il loop ABCDEF, come si
 si vede nella Figura 1. Il raggio di rotta circolare BCDEB è di 50 cm e in quella
@@ -13095,7 +13095,7 @@ Per la pista si possono lanciare palline di diverse masse. In questo caso viene 
 Datos 
 d = 400 cm, μd = 0,6, k = 500 N/m   
  
-a) Sapendo che la compressione della sorgente al punto E è di 20 cm. Qual è la 
+a) Sapendo che la compressione della molla al punto E è di 20 cm. Qual è la 
 altezza del punto A? 
 b) Qual è l'altezza del punto B se passa attraverso il punto a una velocità di 20 m/s? 
 c) Dove si fermerà la palla? Quante volte si rimbalza contro il 
@@ -14537,7 +14537,7 @@ Città di San Giovanni.
  
 Il sistema della figura, parte del riposo con una certa accelerazione, disprezza la massa di
 la corda e il raggio nella polla; tuttavia, il blocco 1 si muove per una 
-superficie a frizione, con coefficiente dinamico di μd= 0,16 , le masse dei blocchi 
+superficie a attrito, con coefficiente dinamico di μd= 0,16 , le masse dei blocchi 
 sono: m1 = 80 kg e m2 = 20 kg . Si chiede:
 a) Accelerazione del sistema 
 b) La tensione della corda 
@@ -14752,7 +14752,7 @@ Figura 1.
  
 a) Scrivere le espressioni del vettore di forza magnetica in AB, BC e CD in funzione di 
 angolo θ 
-b) Momentum o torque generato dalla forza Peso sul conducente in funzione del 
+b) Quantità di moto o coppia generata dalla forza peso agente sul conducente in funzione del
 angolo θ 
 c) Espressione del momento o della torsione generata dalla forza magnetica sul
 conduttore quando esso forma un angolo θ con la verticale 
@@ -19601,11 +19601,11 @@ Dovremo misurare le masse che impiccheremo dalla primavera e il periodo di oscil
 - Le stesse. 
  
 Obiettivo dell'esperienza 
-Determinare la costante elastica della sorgente con il metodo dinamico. 
+Determinare la costante elastica della molla con il metodo dinamico. 
  
 Elementi disponibili 
 Per realizzare questa esperienza si dispone di: 
-Una sorgente
+Una molla
 Un supporto costituito da un piccolo tiratore in legno con un chiodo alla punta. 
 Portate di filo 
 Le taglie di massa nota. Massa di una scaglia = 7,6 g ± 0,1 g 
@@ -19621,7 +19621,7 @@ Dovresti mettere libri pesanti o qualsiasi altro elemento.
 - Non si muove. Se è necessario alzare il bastone
 Sostenere, puoi mettere libri o qualsiasi altro elemento 
 Sotto il suo stesso. Guarda la foto. 
-2. Poi appendi il spring con il filo
+2. Poi appendi la molla con il filo
 - Portafogli. Una volta raggiunto il equilibrio,
 Appendi in porta un' arandale di provviste
 e tirando giù l'estremità inferiore, si spostano
@@ -19629,7 +19629,7 @@ e tirando giù l'estremità inferiore, si spostano
  
 OAF 2020- 119 
 una larghezza molto piccola verticalmente verso il basso. Quando lo rilascerete noterete che 
-La massa accanto alla sorgente oscilla verticalmente (fare attenzione che la massa oscilla sempre verticalmente)
+La massa accanto alla molla oscilla verticalmente (fare attenzione che la massa oscilla sempre verticalmente)
 L'oscillazione sia in questo senso, se si fa cerchi o movimenti pendolari dovete
 ricominciare da capo) 
 3. Misura con precisione il periodo di oscillazione della massa accoppiata alla molla. Si 
@@ -19649,7 +19649,7 @@ che oscilla.
 8. Realizza il regolamento lineare e calcola la pendenza della retta. 
 9. Determina, mediante tale pendenza, la costante elastica della molla. 
 10. Determina l'incertezza corrispondente a tale costante elastica. 
-11. Esprime il risultato della misurazione della costante elastica della sorgente in modo che 
+11. Esprime il risultato della misurazione della costante elastica della molla in modo che 
 - Sì, è giusto.
 
 
@@ -22984,7 +22984,7 @@ g
  
 Il periodo , quindi, non dipende dalla larghezza di oscillazione ma si da la lunghezza del 
 La struttura di un'attività di controllo è molto più elevata.
-amplitudini, per una stessa lunghezza di filo. 
+ampiezze, per una stessa lunghezza di filo. 
  
 Materiali 
 - Filo o corda
@@ -26216,7 +26216,7 @@ oscillare. Registra questo movimento fino a quando non si sono verificati almeno
 trasferimenti di energia dal primo al secondo pendolo. 
 5) Aprire il video con un lettore o con il programma Tracker, che ti faciliterà la
 - Si fa delle misure. In primo luogo, dovrà trovare un metodo che le permetta di
-misurare le amplitudini del pendolo all'asse x, secondo la scala dello schermo. Per 
+misurare le ampiezze del pendolo all'asse x, secondo la scala dello schermo. Per 
 Per esempio, conoscere la lunghezza d (reale e sullo schermo) e la posizione iniziale del 
 il pendolo sull'asse x (ampiezza iniziale) che osserva sullo schermo, è possibile ottenere il 
 Il valore reale di quest'ultima attraverso le proporzioni. 
@@ -27769,7 +27769,7 @@ allungamento e quando si rilascia la massa viene mostrata una forza
 recuperatore elastico che oscilla la massa con 
 un semplice movimento armonico. 
 Separando la massa dalla sua posizione di equilibrio una certa distanza A e rilasciandola
-La massa oscilla con un semplice movimento armonico di amplitudine A, il periodo 
+La massa oscilla con un semplice movimento armonico di ampiezza A, il periodo 
 T di questo movimento dipende dalla massa m e dalla costante elastica k, essendo 
 indipendentemente dalla larghezza del movimento: 
 𝑇= 2. 𝜋√𝑚

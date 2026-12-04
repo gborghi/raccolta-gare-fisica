@@ -981,7 +981,7 @@ $\pi$
 Per ogni termine cosino si deve dare il
 
 (i)
-Amplitude
+Ampiezza
 
 (iii)
 fase

@@ -9740,7 +9740,7 @@ Aguilar, Tucumán.
 Il disegno mostra lo schema di una montagna alta 180m, coperta da 
 la neve, dove si può sciare. Lo sciatore Paulo, con il suo sci insieme 
 Hanno una massa di 70 kg, si trova sulla cima C della montagna e da lì si
-scivola lungo la versante CDE con scarsa frizione, fino a raggiungere una superficie.
+scivola lungo la versante CDE con scarsa attrito, fino a raggiungere una superficie.
 La superficie di freno è piatta, che permette di frenare per il suo alto coefficiente di attrito tra quella superficie e 
 quella dello sci. Nella parte piana Paulo percorre 200m prima di fermarsi, nel 
 punto F. Con questi dati è richiesto di rispondere: 
@@ -20482,7 +20482,7 @@ di superficie in nessun punto della
 sistema? 
 d) Scrivere l'equazione oraria dell'oggetto. 
 Dati: massa della sfera M = 1kg; costante di 
-equilibrio della sorgente K = 100N/m; lunghezza naturale della sorgente L0 = 1,2m; 
+equilibrio della molla K = 100N/m; lunghezza naturale della molla L0 = 1,2m; 
 Lunghezza del tratto l = 1 m; radio r = 1 m. 
 Aiuto: Ricorda che per angoli piccoli si devono rispettare le seguenti condizioni 
 Approximativi: Senθ = θ; Cosθ = 1  θ2/2
@@ -24013,7 +24013,7 @@ La forza agisce sempre orientata verso quella posizione di equilibrio, il corpo.
 produce un movimento ripetitivo verso l'alto e verso il basso (in questa esperienza). Questo .
 tipo di movimento è conosciuto come periodico. 
 Nel caso della risorsa fornita, se si appende un peso, esso acquista una posizione 
-di equilibrio. E' come se la tirassimo fuori da quella posizione, dandoci una certa amplitudine.
+di equilibrio. E' come se la tirassimo fuori da quella posizione, dandoci una certa ampiezza.
 La sua temperatura è moderata e si rilascia produce un movimento periodico. Se si considera che la
 amplitude si mantiene in un intervallo di tempo, siamo in presenza di un 
 Movimento armonico semplice (M.A.S.). 
@@ -31107,7 +31107,7 @@ diminuisce fino a zero (il microfono è situato su un nodo),
 La frequenza di un'aumento di frequenza è di nuovo elevata fino a raggiungere un nuovo massimo (il microfono si trova
 sul prossimo antinodo), e così via. 
 È più semplice registrare le frequenze di risonanza sperimentalmente.
-fz corrispondenti agli antinodi (oscillazioni di maggiore amplitudine). 
+fz corrispondenti agli antinodi (oscillazioni di maggiore ampiezza). 
 Questa operazione deve essere effettuata con attenzione per evitare di saltare la frequenza.
 Il primo punto è il seguente: 
 
@@ -31124,7 +31124,7 @@ Il segnale proveniente dal microfono (signale stazionario) si collega all'altro 
 dell'oscilloscopio. Si regola la guadagno di entrambi i canali dell'oscilloscopio fino a 
 che possono essere viste sullo schermo le onde di eccitazione e di stazionarietà. Si la 
 Se il segnale proveniente dal microfono è molto basso, la frequenza può aumentare.
-amplitudine dell'onda di eccitazione. 
+ampiezza dell'onda di eccitazione. 
 Consigni: 
 1) Confezionare una tabella che relaziona i valori di frequenza 
 risonante ottenuto con il numero di antinodo corrispondente. 

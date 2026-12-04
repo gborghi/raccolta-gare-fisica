@@ -1891,7 +1891,7 @@ durante el descenso?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Box Sliding Down Inclined Plane Friction**
+**Frizione della scatola che scivola lungo un piano inclinato**
 
 PT6. Due maggio, missioni. Blu. 
 Miguel, un bambino di circa sei anni, ha scoperto che la gravità gli permette di scivolare.
@@ -2470,7 +2470,7 @@ d) La energía en el punto más alto del plano y la energía al volver a su posi
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Block on Inclined Plane Friction Energy**
+**Energia dell'attrito del blocco su piano inclinato**
 
 PT11. San Fernando della Valle di Catamarca. Blu. 
 Simon Stevin (1548 - 1620), fu un matematico di origine 
@@ -3173,7 +3173,7 @@ Masa del pistón = 14,5 Kg.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Piston Pulled by Dog Friction and Work**
+**Pistone tirato dall'attrito e dal lavoro del cane**
 
 PT19. Città di Buenos Aires. Verde. 
 Un cane da lavoro. 
@@ -3319,7 +3319,7 @@ AD = 1m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Laser Refraction Through Quarter Cylinder Mirror**
+**Rifrazione laser attraverso uno specchio a cilindro di quarto**
 
 PT20. Città di Buenos Aires. Verde. 
 Più veloce di un fulmine? 
@@ -5293,7 +5293,7 @@ sobre una de las placas o si va a salir entre las mismas. [2]
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Electron deflection between parallel plates**
+**Deviazione degli elettroni tra piastre parallele**
 
 PT31. Quilmes, Buenos Aires. Blu. 
 Due piastre di metallo parallele di lunghezza di 12,0 cm sono separate.
@@ -6220,7 +6220,7 @@ f- Velocidad de A y B luego del choque.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Pendulum rod hits block and spring**
+**L'asta del pendolo colpisce il blocco e la molla**
 
 PT41. Calluffo, La Pampa. Blu. 
 Una barra di peso dispregiata può girare intorno a O . La lunghezza di questo è di 
@@ -6229,7 +6229,7 @@ inizialmente si trovano a riposo.
 
   
 Quando la lasciano libera colpisce elasticamente un corpo B di massa 400 grs. che 
-può scivolare su una superficie orizzontale senza rottura fino a colpire una primavera 
+può scivolare su una superficie orizzontale senza rottura fino a colpire una molla 
 producendo una compressione di 10 cm. 
  
  
@@ -6323,7 +6323,7 @@ c) Declino di tensione a ogni resistenza.
 d) Potenza dissipata a ogni resistenza. 
 2- Se L=25 mH e C=50 Micro Faradio ω =400 rad/seg 
 a) Impedanza del circuito. 
-b) Corrente in ogni resistenza, bobina e capacitore.
+b) Corrente in ogni resistenza, bobina e condensatore.
 
 **Topic:** [[Circuits]]
 **Metodi:** [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]], [[Equivalent Circuit Reduction (metodo)|Equivalent Circuit Reduction]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -7128,7 +7128,7 @@ R= 0,5 m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Block on incline into spring loop**
+**Blocco in salita verso un anello a molla**
 
 PT48. Aguilar, Tucumán. Blu. 
 Un corpo solido, di grande densità, è fermo al punto A. 
@@ -7150,7 +7150,7 @@ Calcolare:
 6. Spazio e cd 
 7. Lavorato di rasatura nel tratto DE 
 8. Costante elastica della molla K 
-Per l'elasticità della primavera, il corpo viene spinto indietro, per questo scopo.
+Per l'elasticità della molla, il corpo viene spinto indietro, per questo scopo.
 Calcolare: 
 9. e cd La velocità con cui il corpo passa di nuovo attraverso il punto D. 
 Se, tornando, passando per D, il corpo percorre una distanza (lizza) di 0,3 m, fino a F,
@@ -8934,7 +8934,7 @@ el valor del coeficiente de roce cinético? Justifica tu respuesta.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Measuring Static and Kinetic Friction**
+**Misurazione dell'attrito statico e cinetico**
 
 PT68. Città di Santiago del Estero. Blu. 
 Uno studente vuole determinare il coefficiente di attrito statico e cinetico tra una
@@ -9130,7 +9130,7 @@ Datos: M= 1.5 kg; m=0.05 kg; L=1.2m
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Ballistic Pendulum Momentum and Forces**
+**Momento e forze nel pendolo balistico**
 
 PT70. Città di Buenos Aires. Verde. 
 Un pendolo balistico è costituito da un duro bastone di massa disprezzabile e
@@ -11591,7 +11591,7 @@ trineo-hombre, y calcule la velocidad y energía cinética final del mismo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Sled Down Hill Friction Energy Ice**
+**Slittino giù per la collina energia di attrito ghiaccio**
 
 PT82. - Buona erba, Tucumán. Blu. 
 Perdi in montagna. 
@@ -13390,12 +13390,12 @@ del plano si se da la misma tensión a la cuerda que la empuja hacia arriba?
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Mass on Inclined Plane Friction Rope**
+**Massa su piano inclinato con fune a attrito**
 
 PT91. Città di San Luis. Blu. 
 Una massa di 4 kg si trova in un piano inclinato che
 fa un angolo di 30 gradi con l'orizzontale. Il coefficiente 
-di frizione statica (quando è fermo) tra la massa e 
+di attrito statica (quando è fermo) tra la massa e 
 Il piano è di 0,64, e il coefficiente di attrito cinetico.
 (quando è in movimento) tra massa e piano è 
 de 0,28. Vedi la figura. 
@@ -14004,7 +14004,7 @@ e) Determinar la distancia recorrida por la cuña una vez que el bloque llego al
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Block on Sliding Wedge Friction Force**
+**Forza di attrito del cuneo scorrevole sul blocco**
 
 PT98. Città di Buenos Aires. Blu. 
 Si ha un blocco di 0,5 kg su una superficie inclinata di un cuoio di 1 kg di
@@ -16715,7 +16715,7 @@ Calcular:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring-Launched Body Multi-Friction Looping**
+**Loop a Multi-Frizione con Corpo Azionato a Molla**
 
 PT109. Monteros, Tucumán. Blu. 
 Il corpo di massa m = 10 kg, compresse un'uscita di 1 metro, e rilasciandolo, segue il
@@ -17470,7 +17470,7 @@ Ancho  c= 30 cm
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Electrolyte Magnetic Force Spring Compression**
+**Compressione a molla della forza magnetica degli elettroliti**
 
 PT113. Città di Salta. Blu. 
 Gli olimpici visitano un laboratorio di magnetismo. 
@@ -17480,9 +17480,9 @@ elettrolitico di massa
 che si trova in un recinto metallico di massa 
  
 e di orientamento verso il sud. 
-Le quattro estremità inferiori sono situate in piccole sorgenti che
+Le quattro estremità inferiori sono situate in piccole molle che
 La struttura è stata costruita in modo da permettere al recipiente di essere utilizzato come supporto per il recinto, servendo di legame tra il recipiente e la superficie dove
-Questo è alloggiato. L'altezza della primavera è 
+Questo è alloggiato. L'altezza della molla è 
 . 
 Applicando una differenza di potenziale 
 Le pareti opposte (vedi figura) si
@@ -17516,7 +17516,7 @@ Indicando la natura di ciascuna. Realizzare il diagramma delle forze corrisponde
 voltage applicato (∆V), che coinvolge tutti i parametri fisici associati ai 
 I fenomeni che si presentano nel fatto sotto osservazione. 
 6-Ricoltare il rapporto funzionale ottenuto dal punto 1 al punto 5.
-i valori di conduzione e di costanza delle sorgenti che supportano l'area. 
+i valori di conduzione e di costanza delle molle che supportano l'area. 
  
  
 Figura 4 Il percorso di Cliff è all'esterno di quello della nave. Entrambi, tuttavia, 
@@ -18413,7 +18413,7 @@ Problemas Experimentales
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Bouncing Ball Impulse and Momentum**
+**Impulso e quantità di moto della palla che rimbalza**
 
 PT123. Navarro, Buenos Aires. Blu. 
 Una palla di massa di 50 g che cade da un'altezza h1 = 1,5 m, rimbalza sul pavimento e
@@ -19521,7 +19521,7 @@ realización de  la experiencia.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring Calibration Hooke Law Experiment**
+**Esperimento sulla legge di Hooke per la calibrazione delle molle**
 
 PE5. San Fernando della Valle di Catamarca. Blu e verde. 
 Calibrazione di una sorgente 
@@ -21187,7 +21187,7 @@ transforma en calor, calcule el cambio de temperatura del globo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Falling Balloon Air Friction Energy Loss**
+**Perdita di energia per attrito con l'aria del pallone in caduta**
 
 PE13. Città di Santa Fe. Verde. 
 1. Obiettivo: Determinazione pratica dell'energia persa da rottura durante il periodo di
@@ -22652,7 +22652,7 @@ Capacitore la tensione è ritardata rispetto al corrente per un quarto di ciclo.
 In base a quanto precede possiamo scrivere le impedanze di:
 elementi: 
 • Resistenza: Z = R e φR = 0° 
-• Capacitore: Z = 1ωC e φC = −90° (Reazione capacitiva e denominata come Xc) 
+• Condensatore: Z = 1ωC e φC = −90° (Reazione capacitiva e denominata come Xc) 
  
 Altre volte abbiamo un'interconnessione (serie o 
 parallelo) di due in un circuito e si desidera calcolare il 
@@ -23214,7 +23214,7 @@ Questo pone un ruolo di carbonio nell'area in cui si prevede che si produrrà l'
 Sulla base dei dati ottenuti, compila la tabella seguente. 
  
  
-Posizione della sorgente 
+Posizione della molla 
  
 Posizione 1 
 Posizione 2 
@@ -24120,7 +24120,7 @@ la determinación del coeficiente de roce estático.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Static Friction Coefficient Measurement**
+**Misurazione del coefficiente di attrito statico**
 
 PE27. Città di Santiago del Estero. Blu. 
 Tema: Coefficiente di rottura statica. 
@@ -25405,7 +25405,7 @@ tubo. Se si considera una forza di attrito proporzionale alla velocità dell'acq
 - Si ' , si ' .
 x = A0 e −γ t.cosωt (3) 
 dove γ è il cosiddetto coefficiente di ammortizzazione. Il risultato (3) rappresenta un 
-oscillazione armonica con frequenza angolare ω = 2π /T e amplitudine A esponenzialmente 
+oscillazione armonica con frequenza angolare ω = 2π /T e ampiezza A esponenzialmente 
 (Figura 4)
  
  
@@ -25460,7 +25460,7 @@ sarà la posizione iniziale del livello dell'acqua, A0, in tutte le misure succe
 Per misurare, devi imparare a fare il punto di questo marchio.
 Soffiando dall'altra parte fino a raggiungere un livello un po' più alto, coprendo il tubo.
 con il dito e lasciando entrare un po' di aria fino a quando il livello raggiunge il marchio. 
-2.a) Misura le amplitudini A1, A2 e A3 dopo una, due e tre oscillazioni complete, 
+2.a) Misura le ampiezze A1, A2 e A3 dopo una, due e tre oscillazioni complete, 
 rispettivamente, cioè in 
 t1 = T, t2 = 2T e t3 = 3T (il periodo T per questo volume d'acqua è stato già misurato 
 precedentemente). 
@@ -25725,7 +25725,7 @@ de cada caso, cual le resulta más preciso?.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring Constant Measurement Hooke**
+**Misurazione della costante elastica di Hooke**
 
 PE33. Eduardo Castex, La Pampa. Blu. 
 Parte I
@@ -25833,7 +25833,7 @@ Da questa legge si può chiarire la costante K per il suo calcolo e la sua const
 Parte I del test, tenendo come dati la massa m e il periodo T misurati con 
 Sbalzo e cronometro rispettivamente. 
 Punto uno. Armarsi il dispositivo di pendolo Elastico con una massa m1. 
-Separare la massa dalla posizione verticale e misurare 2 amplitudini e poi togliere il periodo T 
+Separare la massa dalla posizione verticale e misurare 2 ampiezze e poi togliere il periodo T 
 media per calcolare con la formula il valore di K. Ripetiamo il procedimento con 
 altre masse m2 e m3. 
 Arrangere la tabella seguente 
@@ -26070,7 +26070,7 @@ Redactar un informe escrito con letra clara que contenga:
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Spring Oscillation Period and Constant**
+**Periodo e costante dell'oscillazione elastica**
 
 PE34. Città di San Luis. Blu. 
 Obiettivi 
@@ -28807,11 +28807,11 @@ Materiali: - supporto
 - cronometro 
 Sviluppo. 1  La legge dell'isocronismo. Costruimmo un pendolo lungo un metro. 
 Abbiamo allontanato il pendolo circa 10 cm dalla sua posizione di equilibrio. L'ampiezza raggiunta
-Chiamiamo amplitudine I. 
+Chiamiamo ampiezza I. 
 Lasciamo andare il pendolo lasciandolo oscillare. Prendiamo il tempo impiegato per raggiungere i 10
 oscillazioni doppie. Prendiamo questo tempo e calcoliamo il periodo.
 corrispondente. 
-Ripetiamo le letture di tempo per le amplitudini corrispondenti alle separazioni.
+Ripetiamo le letture di tempo per le ampiezze corrispondenti alle separazioni.
 di 6 cm e 3 cm, rivolgendo i risultati nel quadro. 
  
 Tempo 10 

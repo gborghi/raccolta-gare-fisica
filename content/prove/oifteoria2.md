@@ -198,7 +198,7 @@ La forza che agisce nell'anello dopo la liberazione. (05)
 d)
 L'equatoria di movimento dell'anello.
 e)
-Frequenza di oscillazione e amplitudine del movimento. (05)
+Frequenza di oscillazione e ampiezza del movimento. (05)
 4
 
 Valutamento teorico II Selezione finale 2015

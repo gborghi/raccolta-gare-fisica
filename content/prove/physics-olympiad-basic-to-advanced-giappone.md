@@ -1675,7 +1675,7 @@ Relazione Einstein Smoluchowski.
 
 (6) Sfruttando la teoria cinetica, si stima la velocità media delle molecole d'acqua a $T = 300\,\text{K}$ (massa della molecola d'acqua $m_w = 3.0 \times 10^{-26}\,\text{kg}$).
 
-(7) Estimare il momento trasferito alla particella di Brownian per ogni collisione con una molecola d'acqua. Si stima quindi il spostamento di radice-media quadrata dopo il tempo $t$.
+(7) Estimare la quantità di moto trasferito alla particella di Brownian per ogni collisione con una molecola d'acqua. Si stima quindi il spostamento di radice-media quadrata dopo il tempo $t$.
 
 **V** Via libera media per le particelle di Brownian.
 

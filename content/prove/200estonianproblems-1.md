@@ -725,7 +725,7 @@ A pendulum made from a string and a weight is swinging so that at the amplitude 
 
 **P18 Pendolo**
 
-Un pendolo fatto di una corda e di un peso si oscilla in modo tale che, nella posizione di amplitudine, l'angolo tra la corda e la direzione verticale sia $\alpha = 60°$. Quante volte le tensioni massime e minime differiscono nella corda durante lo swing?
+Un pendolo fatto di una corda e di un peso si oscilla in modo tale che, nella posizione di ampiezza, l'angolo tra la corda e la direzione verticale sia $\alpha = 60°$. Quante volte le tensioni massime e minime differiscono nella corda durante lo swing?
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -1285,7 +1285,7 @@ A thread of length $l$ is fixed to a point $O$ and a small ball is hanging at th
 
 **P34 Pendolo a due parti**
 
-Un filo di lunghezza $l$ è fissato a un punto $O$ e un piccolo pallone è appeso alla fine del filo. La palla viene portata sul lato e rilasciata in posizione 1 senza forza aggiuntiva. Quando la palla raggiunge la posizione 2, il filo incontra una canna al punto $A$, la canna è perpendicolare al piano del disegno. Nella stessa verticale il punto $A$ è a una lunghezza $l/2$ dal punto $O$. Trova per quale valore $\alpha$ è la tensione del filo $T = 0$ (posizione 3). Non tenere conto della resistenza all'aria o della frizione.
+Un filo di lunghezza $l$ è fissato a un punto $O$ e un piccolo pallone è appeso alla fine del filo. La palla viene portata sul lato e rilasciata in posizione 1 senza forza aggiuntiva. Quando la palla raggiunge la posizione 2, il filo incontra una canna al punto $A$, la canna è perpendicolare al piano del disegno. Nella stessa verticale il punto $A$ è a una lunghezza $l/2$ dal punto $O$. Trova per quale valore $\alpha$ è la tensione del filo $T = 0$ (posizione 3). Non tenere conto della resistenza all'aria o dell'attrito.
 
 <!--fig:start-->
 ![[_attachments/200EstonianProblems-1/200EstonianProblems-1_p12_f9.png]]
@@ -1775,13 +1775,13 @@ b) The box was dropped from a height $h \approx h_m$ found in the section a). Fo
 
 <div class="qlang-split" data-lang="it"></div>
 
-**P48 Primavera**
+**P48 Molla**
 
 In una scatola c'è un peso fissato a una molla. Sia la scatola sia il peso hanno massa $m$. La massa della molla è trascurabilmente piccola e la sua rigidità è $k$. La scatola viene lasciata cadere liberamente da un'altezza $h$, in modo che durante la caduta il peso si trovi in uno stato di equilibrio. Colpendo una superficie morbida, la scatola rimane ferma per un istante. La scatola è abbastanza alta perché il peso non urti contro di essa. Per nessun istante la molla è completamente compressa.
 
 a) Qual è la più piccola altezza di caduta $h_m$ per il salto di nuovo della scatola?
 
-b) La scatola è stata scartata da un'altezza $h \approx h_m$ riportata nella sezione a). For what time $t$ will the box be on the ground before starting to rise up?
+b) La scatola è stata lasciata cadere da un'altezza $h \approx h_m$ indicata nella sezione a). Per quanto tempo $t$ la scatola resterà a terra prima di iniziare a sollevarsi?
 
 **Topic:** [[Oscillations & Waves]], [[Conservation of Energy]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]]

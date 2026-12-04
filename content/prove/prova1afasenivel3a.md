@@ -1103,7 +1103,7 @@ e) 900
 <div class="qlang-split" data-lang="it"></div>
 
 13. Nel 1824, il giovane ingegnere francese Nicolas L. Sadi Carnot ha pubblicato un piccolo libro intitolato
-riflessioni sul potere mottivo del fuoco, in cui descrive e analisa una macchina ideale e immaginaria,
+riflessioni sul potenza motrice del fuoco, in cui descrive e analisa una macchina ideale e immaginaria,
 Opposizione della macchina termico di J. Il progetto di ricerca, che ha portato a un'azione di ricerca, ha portato a un'azione di ricerca e di ricerca.
 Carnot" e di fondamentale importanza per la seconda legge della termodinamica. Sadi Carnot nel suo sviluppo
 Il modello ipotetico, che non ha tenuto conto delle difficoltà tecniche reali, idealizza un ciclo termodinamico

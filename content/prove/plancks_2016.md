@@ -430,7 +430,7 @@ Mostra che i momenti della funzione di resistenza $m_k = \int_0^\infty E^k S(E)\
 
 Indicare il significato fisico di $m_1$ e dimostrare che può essere espresso come $m_1 = \tfrac{1}{2}\langle E_0 | [F, [H, F]] | E_0 \rangle$, che rappresenta la regola della somma ponderata dell'energia.
 
-Supponiamo che il nostro sistema sia costituito da nucleoni $A$ che interagiscono attraverso forze indipendenti da impulso. Considerare l'applicazione sul sistema di una perturbazione della forma $F = \sum_{i=1}^{A} f(\vec{Q}_i)$, dove $\vec{Q}_i$ è l'operatore di posizione associato al nucleone $i$. Prove che in questo caso
+Supponiamo che il nostro sistema sia costituito da nucleoni $A$ che interagiscono attraverso forze indipendenti da quantità di moto. Considerare l'applicazione sul sistema di una perturbazione della forma $F = \sum_{i=1}^{A} f(\vec{Q}_i)$, dove $\vec{Q}_i$ è l'operatore di posizione associato al nucleone $i$. Prove che in questo caso
 
 $$m_1 = \frac{\hbar^2}{2m}\left\langle E_0 \left| \sum_{i=1}^{A} \left( \nabla f(\vec{Q}_i) \right)^2 \right| E_0 \right\rangle.$$
 
@@ -444,7 +444,7 @@ in cui $Q_{z,p}$ è la componente $z$ dell'operatore di posizione per i protoni,
 
 $$\sigma(E) = \frac{4\pi^2 e^2}{\hbar c}\, E\, S(E)$$
 
-Se supponiamo, come sopra, che i nucleoni interagiscano attraverso forze indipendenti di impulso determinano la sezione trasversale totale $\sigma_D = \int_0^\infty \sigma(E)\,dE$ per questo processo.
+Se supponiamo, come sopra, che i nucleoni interagiscano attraverso forze indipendenti di quantità di moto determinano la sezione trasversale totale $\sigma_D = \int_0^\infty \sigma(E)\,dE$ per questo processo.
 
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/10jMwM-LT8wNGkwsyxRMRgxWzC0gRNn4R/view)
 **Topic:** [[Modern-Quantum Physics]], [[Nuclear & Particle Physics]]
@@ -493,7 +493,7 @@ Considera il movimento di una particella con massa $m$ in un campo centrale dete
 
 $$H = \frac{\vec{P}^2}{2m} - \frac{\alpha}{Q_r}$$
 
-dove $\vec{P}$ è l'operatore di impulso e $Q_r = \sqrt{\vec{Q}^2}$. Per questo potenziale, all'interno della dinamica classica, una quantità conservata aggiuntiva è il vettore Runge-Lenz. Motivare perché nella meccanica quantistica la definizione appropriata per l'operatore Runge-Lenz è
+dove $\vec{P}$ è l'operatore di quantità di moto e $Q_r = \sqrt{\vec{Q}^2}$. Per questo potenziale, all'interno della dinamica classica, una quantità conservata aggiuntiva è il vettore Runge-Lenz. Motivare perché nella meccanica quantistica la definizione appropriata per l'operatore Runge-Lenz è
 
 $$\vec{M} = \frac{1}{2m}\left( \vec{P} \times \vec{L} - \vec{L} \times \vec{P} \right) - \alpha\,\frac{\vec{Q}}{Q_r},$$
 

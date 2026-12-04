@@ -647,7 +647,7 @@ stretta da una forza F. Un movimento improvviso provoca la formazione di un ragg
 Lo loop si muove lungo la corda in un piano orizzontale a una velocità trasversale di v.
 
 (i) Calcolare la velocità v del ciclo in termini di variabili date.
-- Determinare l'energia, l'impulso e l'impulso angolare del circuito.
+- Determinare l'energia, la quantità di moto e la quantità di moto angolare del circuito.
 
 T2
 $\theta$

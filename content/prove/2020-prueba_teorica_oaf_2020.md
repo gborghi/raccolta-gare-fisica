@@ -403,7 +403,7 @@ L'altezza delle lastre è $h = 20\,\text{cm}$.
 
 <!--fig:start-->
 ![[_attachments/2020 prueba_teorica_oaf_2020/2020 prueba_teorica_oaf_2020_p9_f6.png]]
-*Fig. 1  charged ball between parallel plates*
+*Fig. 1 sfera carica tra piastre parallele*
 <!--fig:end-->
 
 **Topic:** [[Electrostatics]], [[Oscillations & Waves]]

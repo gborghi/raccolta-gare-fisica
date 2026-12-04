@@ -2715,7 +2715,7 @@ The pair(s) of elements which has/have equal number of electrons in the outer mo
 
 <div class="qlang-split" data-lang="it"></div>
 
-La coppia di elementi che ha/hanno uguale numero di elettroni nella più estera conchiglia è/sono
+La coppia di elementi che ha/hanno uguale numero di elettroni nella più estera guscio è/sono
 
 - (a) Na, Sr
 - (b) Se, Te

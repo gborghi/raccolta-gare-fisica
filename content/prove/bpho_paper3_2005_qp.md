@@ -80,7 +80,7 @@ In questa domanda vi viene chiesto di fare stime e ipotesi motivate. Queste devo
 
 **(iv)** Una massa stazionaria di $0.5\ \text{kg}$ viene colpita da un martello $2\ \text{kg}$ in movimento a una velocità $1.3\ \text{m s}^{-1}$. Se la collisione è perfettamente elastica, calcola la velocità successiva della massa. Poiché la durezza del martello non entra nel calcolo, si potrebbe usare un martello di gomma per guidare un chiodo. Commento.
 
-**b)** Table 1 shows the timetable of a passenger boat on the river Rhine.
+**b)** La Tabella 1 mostra l'orario di un traghetto passeggeri sul Reno.
 
 ♬ Time Town ♬ Time Town posizione lungo il fiume / km ♬
 |------|------|------|------|---------------------------|
@@ -93,7 +93,7 @@ Ottenere una stima numerica della velocità del flusso del Reno e della velocit�
 
 **d)** La distanza dal centro della Terra ai poli è $21\ \text{km}$ inferiore al raggio dell'equatore. Un pendolo di un secondo viene portato dall'equatore (al livello del mare) al Polo Nord. Fai una stima approssimativa del suo cambiamento di periodo. Per i suoi calcoli, potete presumere che la Terra abbia una densità costante.
 
-**e)** When a perfect monatomic gas expands adiabatically (no heat interchange with its surroundings), the pressure and volume of the gas are related by:
+**e)** Quando un gas monoatomico perfetto si espande adiabaticamente (senza scambio di calore con l'ambiente circostante), la pressione e il volume del gas sono legati dalla relazione:
 
 $$P_1 V_1^\gamma = P_2 V_2^\gamma,$$
 
@@ -104,7 +104,7 @@ Un pallone di elio a pressione atmosferica può salire rapidamente ad una altezz
 - Calcolare il rapporto tra il volume iniziale e il volume finale del palloncino.
 - se la temperatura iniziale del gas è stata $300\ \text{K}$, quale sarà la sua nuova temperatura?
 
-**f)** During the 1998 International Olympiad in Iceland, competitors and leaders were surprised to see a cone of snow in the sea on the North West horizon. Questa era la montagna di Snaefell, che è alta circa $2000\ \text{m}$. However, only the top $800\ \text{m}$ of the mountain could be seen. La montagna è a circa $120\ \text{km}$ da Reykjavik. Usa questi valori per stimare il raggio della Terra.
+**f)** Durante l'Olimpiade Internazionale del 1998 in Islanda, i concorrenti e i capi squadra rimasero sorpresi nel vedere un cono di neve nel mare all'orizzonte nord-occidentale. Questa era la montagna di Snaefell, che è alta circa $2000\ \text{m}$. Tuttavia, si poteva vedere solo la cima $800\ \text{m}$ della montagna. La montagna dista circa $120\ \text{km}$ da Reykjavik. Usa questi valori per stimare il raggio della Terra.
 
 **g)**
 
@@ -166,7 +166,7 @@ Nella Olimpiada Internazionale di Fisica del 2004 in Corea, una dimostrazione ha
 
 **b)** Si consideri una scatola cubica laterale $l$ e di volume $V$, contenente $n$ molecole di massa $m$ che si muovono tutte in direzioni casuali a velocità costante $v$. Tutte le collisioni devono essere presunte perfettamente elastiche e il volume totale delle molecole è molto inferiore a $V$.
 
-(i) Qual è il cambiamento di impulso quando una molecola, muovendosi in direzione arbitraria, colpisce una faccia della scatola con velocità $u$ normale alla faccia?
+(i) Qual è il cambiamento di quantità di moto quando una molecola, muovendosi in direzione arbitraria, colpisce una faccia della scatola con velocità $u$ normale alla faccia?
 (ii) Calcolare il tempo medio impiegato per attraversare la scatola.
 (iii) In tal modo o in altro modo, dimostrare che la pressione $p$ nella casella è correlata a $v$, $m$, $n$ e $V$ da
 
@@ -300,7 +300,7 @@ $$\frac{dI_x}{dx} = -\alpha I_x + k.$$
 (i) Utilizzare questa equazione per trovare una relazione esplicita tra $x$ e $I_x$. (Le unità di intensità sono $\text{W m}^{-2}$.)
 (ii) Trovare un'espressione per l'intensità $I_m$ quando $x$ è molto grande, e un'espressione per $x$ in termini di $I_{0.5}$, dove $I_{0.5} = 0.5\, I_m$.
 
-**b)** La figura 4.2 mostra un osservatore che guarda una nuvola luminosa attorno a una stella centrale, sotto forma di una conchiglia sferica tra i raggi $R_b$ e $R_g$. La sua distanza dalla stella è molto maggiore del raggio della nuvola. Lo spessore della nuvola è molto inferiore al raggio della nuvola. Nella posizione mostrata, lo spessore della nuvola nella linea di visione è la somma delle lunghezze di due segmenti di accordi attraverso la conchiglia. La stella forma l'origine di un sistema di coordinate cartesiane con l'asse $x$ parallelo alla linea di vista e l'asse $y$ perpendicolare ad essa.
+**b)** La figura 4.2 mostra un osservatore che guarda una nuvola luminosa attorno a una stella centrale, sotto forma di un guscio sferico tra i raggi $R_b$ e $R_g$. La sua distanza dalla stella è molto maggiore del raggio della nuvola. Lo spessore della nuvola è molto inferiore al raggio della nuvola. Nella posizione mostrata, lo spessore della nuvola nella linea di visione è la somma delle lunghezze di due segmenti di accordi attraverso il guscio. La stella forma l'origine di un sistema di coordinate cartesiane con l'asse $x$ parallelo alla linea di vista e l'asse $y$ perpendicolare ad essa.
 
 (i) Trovare espressioni (s) che danno la lunghezza totale del percorso attraverso il nuvo in termini di $y$ e degli altri parametri pertinenti.
 (ii) Trovare quindi un'espressione che fornisca la variazione dell'intensità $I_x$ con $y$.

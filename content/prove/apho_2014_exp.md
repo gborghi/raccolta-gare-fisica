@@ -349,7 +349,7 @@ Per la piattaforma in alluminio per la piattaforma in alluminio per la piattafor
 # La scala digitale #
 ♬ (O) ♬ Misurando il contenitore per l'acqua ♬
  (P)  Misurando il nastro 
-♬ (Q) ♬ Regola ♬
+♬ (Q) ♬ Righello ♬
 # Vernier Caliper #
  Occhiali di sicurezza  occhiali laser 
  Container di plastica da 4 litri  per la smaltimento dell'acqua 

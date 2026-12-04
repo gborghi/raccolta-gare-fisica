@@ -757,7 +757,7 @@ b. Disegna un diagramma che mostra tutte le forze che agiscono su Molly durante 
 cintura di trasporto. Indicare sul diagramma le dimensioni relative delle forze verticali
 direzione. 2 punti)
 
-Impulso, $I$, è il cambiamento di impulso, $\Delta p$, di un oggetto causato da una forza, $F$, ed è uguale alla
+Impulso, $I$, è il cambiamento di quantità di moto, $\Delta p$, di un oggetto causato da una forza, $F$, ed è uguale alla
 forza media moltiplicata per il tempo, $\Delta t$, su cui agisce. Di conseguenza $I = \Delta p = F\cdot\Delta t$.
 
 c. Scrivi un'espressione per il cambiamento di impulso di Molly nell'orizzontale e

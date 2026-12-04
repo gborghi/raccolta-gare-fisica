@@ -58,7 +58,7 @@ Questo problema è composto da tre parti indipendenti.
 
 ### 1A (3,5 punti)
 
-Il corpo è un cubo al centro del quale è scavata una cavità sferica di raggio $R$. All’interno della cavità, sul fondo, si trova una palla immobile le cui dimensioni geometriche sono trascurabili. Determinare la velocità orizzontale minima (per tutti i possibili rapporti di massa tra cubo e palla) che deve essere imposta alla palla affinché il corpo cubico possa saltare via dalla superficie del tavolo nel movimento successivo. La frizione nel sistema è completamente assente. A quale valore del rapporto di massa $M/m$ si ottiene tale velocità minima?
+Il corpo è un cubo al centro del quale è scavata una cavità sferica di raggio $R$. All’interno della cavità, sul fondo, si trova una palla immobile le cui dimensioni geometriche sono trascurabili. Determinare la velocità orizzontale minima (per tutti i possibili rapporti di massa tra cubo e palla) che deve essere imposta alla palla affinché il corpo cubico possa saltare via dalla superficie del tavolo nel movimento successivo. L'attrito nel sistema è completamente assente. A quale valore del rapporto di massa $M/m$ si ottiene tale velocità minima?
 
 ![[IZhO-2011-Theory_eng_f_p2_f1.png]]
 

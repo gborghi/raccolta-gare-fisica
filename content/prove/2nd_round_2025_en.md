@@ -1014,7 +1014,7 @@ i. (1 pt) I cavi di controllo possono sopportare una tensione massima di 600 kN.
 
 ii. (1 pt) Descrivere la variazione $\delta F_N$ nella forza normale (del cavo sul cilindro) causata da un piccolo cambiamento $\delta\varphi$ dell'angolo spazzato dal cavo. Supponiamo che il cavo abbia una tensione $T_\text{Load}$ e utilizziamo le semplificazioni appropriate.
 
-iii. (3 punti) Sulla base del risultato precedente, come dipende la variazione della tensione per angolo $\frac{dT_\text{Load}}{d\varphi}(\varphi)$ dalla tensione e dalla frizione? Indicare quale $T_\text{Load}(\varphi)$ deve essere quando $\varphi = 0$. Questa è ora un'equazione differenziale. Non devi risolverlo.
+iii. (3 punti) Sulla base del risultato precedente, come dipende la variazione della tensione per angolo $\frac{dT_\text{Load}}{d\varphi}(\varphi)$ dalla tensione e dalla attrito? Indicare quale $T_\text{Load}(\varphi)$ deve essere quando $\varphi = 0$. Questa è ora un'equazione differenziale. Non devi risolverlo.
 
 $$T_\text{Load} = T_\text{Hold}\cdot e^{\mu\varphi} \quad (B.1)$$
 

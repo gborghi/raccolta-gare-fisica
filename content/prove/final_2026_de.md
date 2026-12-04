@@ -583,7 +583,7 @@ La misura massima $L$ è stata effettuata.
 Abbildung 1: Aufbau von Bobs Versuch. Fass befindet sich oben beim Primo (leggi a) Fass auf dem Weg (Sciglia sul cammino)
 nach unten (a destra)
 Forza che agisce sul barile prima di frenare: $F_\text{parallel} = mg \sin\alpha$
-Forza che agisce sul barile durante il frenaggio: $F_\text{tot} = F_\text{spring} - F_\text{parallel} = Dx - mg \sin\alpha$
+Forza che agisce sul barile durante la frenata: $F_\text{tot} = F_\text{spring} - F_\text{parallel} = Dx - mg \sin\alpha$
 in cui $x = L - l$
 Espressione delle energie e utilizzo della conservazione dell'energia: $E_\text{before} = E_\text{while} \implies mg \sin\alpha\, l = \frac{1}{2}Dx^2 - mg \sin\alpha\, x$
 Se si inserisce $l = L - x$ si trova l'equazione quadrata: $\frac{1}{2}Dx^2 - mg \sin\alpha\, L = 0$
@@ -592,7 +592,7 @@ Soluzione per $l$: $l = L - x = L\left(1 - \sqrt{\frac{2mg \sin\alpha}{DL}}\righ
 ii. Il sigillo è stato trasmesso a una forza $F$. Berechne die Kraft, die durch das Abbremsen des
 Fasses auf das Seil wirkt, und definiere eine untere Grenze für $F$ in Abhängigkeit von zuvor
 Variabili di cui al paragrafo 1.
-Forza di molla: $F_\text{spring} = Dx$ con $x$ da prima.
+Forza della molla: $F_\text{spring} = Dx$ con $x$ da prima.
 Risultato (Punti solo se $>$!): $F > F_\text{spring} = \sqrt{2mg \sin\alpha\, DL}$
 iii. Da Bob sich nach diesem Experiment qualcosa per la fisica dietro questo esperimento
 Non è un problema che non si può trovare. - Non è vero.

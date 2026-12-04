@@ -54,7 +54,7 @@ Una particella subatomica appena scoperta, il mesone S, ha una massa $M$. Quando
 **a.** In un quadro di riferimento in cui il mesone S è a riposo, determinare
 
    i. l'energia cinetica,
-   ii. l'impulso; e
+   ii. la quantità di moto; e
 iii. la velocità
 
 di ogni particella di mesone P in termini di $M$, $\alpha$, velocità di luce $c$ e di eventuali costanti numeriche.

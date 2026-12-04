@@ -1648,7 +1648,7 @@ Um piano é afinado com um instrumento de sopro que produz uma nota Lá pura. Um
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un pianoforte è affine con un soprano che produce una nota pura. Un microfono rileva il segnale sonoro e lo registra su uno strumento elettronico. Il grafico seguente rappresenta il segnale sonoro (in unità arbitrarie) registrato dal microfono in funzione del tempo (in $10^{-3}$ s), con scala temporale da 0 a 2,8 ms e amplitudine da −10 a +10 ua.
+Un pianoforte è affine con un soprano che produce una nota pura. Un microfono rileva il segnale sonoro e lo registra su uno strumento elettronico. Il grafico seguente rappresenta il segnale sonoro (in unità arbitrarie) registrato dal microfono in funzione del tempo (in $10^{-3}$ s), con scala temporale da 0 a 2,8 ms e ampiezza da −10 a +10 ua.
 
 **27)** Qual è l'alternativa seguente che rappresenta meglio la frequenza e il periodo di oscillazione dell'onda sonora emessa dall'apparecchio di sintonia:
 

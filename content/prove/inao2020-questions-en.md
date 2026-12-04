@@ -251,7 +251,7 @@ Un cannone estremamente potente è posizionato orizzontalmente al polo nord (a l
 
 (a) (3 punti) Qual è il periodo di orbita di questa palla di cannone?
 
-(b) (10 marks) Plot the trajectory of the cannonball (latitude ($\phi$) vs. L'indicazione di un'area di longitudine ($\lambda$) su un grafico regolare indicato nella scheda delle risposte. La trama dovrebbe corrispondere a una orbita completa.
+(b) (10 punti) Traccia sulla carta la traiettoria della palla di cannone (latitudine ($\phi$) rispetto a L'indicazione di un'area di longitudine ($\lambda$) su un grafico regolare indicato nella scheda delle risposte. La traccia dovrebbe corrispondere a un'orbita completa.
 
 (c) (7 punti) Il secondo grafico della scheda di risposta è una parte di un grande grafico di proiezione polare che ha archi concentrici intorno al centro come latitudini e linee radiali come lungitudini. Defini la scala appropriata e mostra il percorso della pallina di cannone su questo grafico dal momento in cui viene sparata fino al momento in cui attraversa l'equatore.
 

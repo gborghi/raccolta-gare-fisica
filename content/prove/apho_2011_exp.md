@@ -210,7 +210,7 @@ in cui $I$ è la corrente nel ciclo e $B_r$ è la componente radial (in direzion
 
 **b. (0,6 punti)** Trova $B_r$ in termini di $r$ e $\dfrac{d}{dz}\Phi_{\mathrm{B}}$, dove $z$ è la coordinata lungo l'asse perpendicolare al piano dell'anello.
 
-**c. (0,5 punti)** Indicare che $\langle F \rangle = \alpha\, \dfrac{L}{(R^2 + \omega^2 L^2)} \cdot \dfrac{d(\epsilon_{rms})^2}{dz}$, dove $\langle F \rangle$ è il valore medio temporale di $F$, $\epsilon^{rms}(z)$ è il RMS (raggine-media-quadrato, cioè amplitudine divisa da $\sqrt{2}$) del FEM su un ciclo ad altezza $z$. Trova la costante $\alpha$ (se non trovi $\alpha$, nelle parti successive, prendi la magnitudine di $\alpha$ per essere 1).
+**c. (0,5 punti)** Indicare che $\langle F \rangle = \alpha\, \dfrac{L}{(R^2 + \omega^2 L^2)} \cdot \dfrac{d(\epsilon_{rms})^2}{dz}$, dove $\langle F \rangle$ è il valore medio temporale di $F$, $\epsilon^{rms}(z)$ è il RMS (raggine-media-quadrato, cioè ampiezza divisa da $\sqrt{2}$) del FEM su un ciclo ad altezza $z$. Trova la costante $\alpha$ (se non trovi $\alpha$, nelle parti successive, prendi la magnitudine di $\alpha$ per essere 1).
 
 *Signore:* potresti trovare utili le seguenti identità:
 $$\sin(\alpha + \beta) = \sin\alpha\cos\beta + \cos\alpha\sin\beta$$

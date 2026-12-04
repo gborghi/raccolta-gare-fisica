@@ -489,7 +489,7 @@ c) Elabore un informe del trabajo realizado, incorporando las posibles represent
 3. Rosario, Santa Fe (esperimento).
 
 Si desidera determinare il peso specifico di un detergente. Per farlo sono disponibili solo i seguenti elementi:
-- una sorgente
+- una molla
 - un'espressione
 - pesanti
 - carta millimetrica
@@ -3524,7 +3524,7 @@ Se aplica una fuerza de 1 Newton, para desplazar 10 cm. de la posicion de equili
 
 <div class="qlang-split" data-lang="it"></div>
 
-**53. Formosa - Massa a primavera oscilante**
+**53. Formosa - Massa a molla oscilante**
 
 53. - È bellissimo.
 

@@ -343,3 +343,4 @@ Determinare le costanti $A_2, B_2$ e $\gamma_2$.
 > $$\int\frac{dx}{ax+b} = \frac{1}{a}\ln|ax+b|,$$
 > $$\int x^n\,dx = \frac{x^{n+1}}{n+1},\ \text{dove } n \text{ è un numero intero},$$
 > $$(1+x)^{\gamma} \approx 1 + \gamma x + \frac{\gamma(\gamma-1)}{2}x^2,\ \text{per } x \ll 1 \text{ e qualsiasi valore di } \gamma.$$
+$$(1+x)^{\gamma}\approx1+\gammax+\frac{\gamma(\gamma-1)}{2}x^2,\\text{for}x\ll1\text{andany}\gamma.$$

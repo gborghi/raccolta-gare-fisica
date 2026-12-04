@@ -210,7 +210,7 @@ A conical pendulum with 2 identical bobs on a massless rod (length $L$) makes an
 
 > **Ricordo: la domanda 5 è annullata.**
 
-Un pendolo conico con 2 bobine identiche su una barra senza massa (lenghezza $L$) fa un angolo di $\theta$ con la verticale. Un bob è montato a $L/2$ del filo, mentre l'altro è montato all'estremità della canna. Il periodo del movimento di rotazione è:
+Un pendolo conico con 2 bobine identiche su una barra senza massa (lenghezza $L$) fa un angolo di $\theta$ con la verticale. Un bob è montato a $L/2$ del filo, mentre l'altro è montato all'estremità dell'asta. Il periodo del movimento di rotazione è:
 
 - **(A)** $\pi\sqrt{2L\sin\theta/g}$
 - **(B)** $\pi\sqrt{3L\cos\theta/g}$
@@ -819,7 +819,7 @@ If the potential energy of the spring at the equilibrium position is zero, what 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un piccolo blocco (massa $0.2\ \text{kg}$) è attaccato a una molla senza massa e subisce un semplice movimento armonico su una superficie liscia (amplitudine $A = 0.1\ \text{m}$, frequenza angolare $\omega = 0.5\ \text{radian/s}$). Il spostamento della particella nel tempo $t$ dalla sua posizione di equilibrio è descritto da:
+Un piccolo blocco (massa $0.2\ \text{kg}$) è attaccato a una molla senza massa e subisce un semplice movimento armonico su una superficie liscia (ampiezza $A = 0.1\ \text{m}$, frequenza angolare $\omega = 0.5\ \text{radian/s}$). Il spostamento della particella nel tempo $t$ dalla sua posizione di equilibrio è descritto da:
 
 $$x(t) = A\cos\omega t,$$
 
@@ -1145,7 +1145,7 @@ Una sfera solida (radio $R$, massa $m$ e densità uniforme) ruota senza scivolar
 
 (a) Trova l'energia potenziale della sfera in termini di $m$, $g$, $R$ e $\theta$, dove $g$ è l'accelerazione dovuta alla gravità.
 
-b) Trova l'energia totale dell'oscillatore di sfera. Esprimere la risposta sotto forma di trasformazione energetica in un semplice sistema armonico di mass-spring, cioè, Energia totale
+b) Trova l'energia totale dell'oscillatore di sfera. Esprimere la risposta sotto forma di trasformazione energetica in un semplice sistema armonico massa-molla, cioè, Energia totale
 
 $$E = \frac{1}{2}mv_x^2 + \frac{1}{2}kx^2,$$
 
@@ -1256,7 +1256,7 @@ Hint: You may ignore higher order terms.
 
 Considerate un razzo nello spazio (le forze gravitazionali sono insignificanti). I prodotti di combustione vengono espulsi a velocità costante $v_e$ rispetto al razzo (massa iniziale totale $m_i$).
 
-(a) Considerando solo la conservazione del momento, derivare l'equazione del cambiamento di velocità del razzo $\Delta v$ in termini di $v_e$, cambiamento totale di massa $\Delta m$ del razzo e $m_i$.
+(a) Considerando solo la conservazione della quantità di moto, derivare l'equazione del cambiamento di velocità del razzo $\Delta v$ in termini di $v_e$, cambiamento totale di massa $\Delta m$ del razzo e $m_i$.
 
 Potresti ignorare i termini di ordine superiore.
 

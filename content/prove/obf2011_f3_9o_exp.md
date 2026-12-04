@@ -55,7 +55,7 @@ Faça três medidas de diâmetro em posições diferentes. Use dois algarismos s
 
 **PARTICO I  Proprietà e dimensioni della busta**
 
-Il kit di prova è composto da: 1  Compass; 2  Magnet in un supporto in plastica; 3  Regola di 15 cm; 4  Trasferitore 180°.
+Il kit di prova è composto da: 1  Compass; 2  Magnet in un supporto in plastica; 3  Righello di 15 cm; 4  Trasferitore 180°.
 
 a) **Relazione tra l'angolo della ago della compassa e la scala stampata sulla compassa.**
 
@@ -75,7 +75,7 @@ Fai tre misure di diametro in posizioni diverse. Utilizzare due numeri significa
 
 <!--fig:start-->
 ![[_attachments/OBF2011_F3_9o_exp/OBF2011_F3_9o_exp_p2_f1.png]]
-*Kit components: compass, magnet N/S views, ruler, protractor*
+*Componenti del kit: bussola, viste N/S del magnete, riga, goniometro*
 <!--fig:end-->
 
 **Topic:** [[Magnetism]], [[Order-of-Magnitude Estimation]]

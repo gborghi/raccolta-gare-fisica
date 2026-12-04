@@ -109,7 +109,7 @@ h
 L
 Figura 1: Impostazione
 della caratteristica dell'acqua.
-1.2 Air cushion track and friction against a wall
+1.2 Binario a cuscino d'aria e attrito contro un muro
 Un altro punto saliente dell'esposizione è il tracciato dell'aria cuscina, su
 che un piccolo, piatto cuboide di massa m si muove senza attrito, come illustrato nella figura adiacente. Il tracciato dell'aria cuscina è limitato su due lati da pareti fisse a distanza b
 - È strano.
@@ -145,11 +145,11 @@ Per la soluzione, supponiamo che il cuboide non ruota durante il movimento.
 
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_2Rd_Aufgaben_print/49_IPhO_2018_2Rd_Aufgaben_print_p3_f1.png]]
-*Setup of the water feature*
+*Configurazione della fontana*
 <!--fig:end-->
 <!--fig:start-->
 ![[_attachments/49_IPhO_2018_2Rd_Aufgaben_print/49_IPhO_2018_2Rd_Aufgaben_print_p3_f2.png]]
-*Top view of the air-cushion track at the start*
+*Vista dall'alto della pista a cuscino d'aria all'inizio*
 <!--fig:end-->
 
 **Topic:** [[Newtonian Mechanics]], [[Fluid Mechanics]]
@@ -282,7 +282,7 @@ spiegazione della dimensione degli atomi e delle linee spettrali nell'atomo di i
 modello atomico.
 L'ipotesi di base del modello atomico di Bohr è che gli elettroni di un atomo si muovono senza perdita di energia in orbite circolari intorno al nucleo atomico. Solo quelle orbite circolari sono permesse per le quali
 il momento angolare orbitale è un multiple intero della costante di Planck ridotta $\hbar = \dfrac{h}{2\pi}$
-con $h \approx 6{,}626 \cdot 10^{-34}$ Js. Questa condizione può essere espressa attraverso il momentum $p$ dell'elettrone lungo il
+con $h \approx 6{,}626 \cdot 10^{-34}$ Js. Questa condizione può essere espressa attraverso il momento $p$ dell'elettrone lungo il
 Circolare e radius $r$ by
 
 $$p = \frac{\hbar n}{r}\ ,$$
@@ -304,10 +304,10 @@ Per spiegare questo corrente, considerate un anello di raggio r contenente un nu
 di massa m. Supponiamo che gli elettroni possano muoversi solo lungo l'anello
 e sono quindi limitati al movimento unidimensional.
 2.a) Calcolare i livelli di energia $E_n$ con $n \in \mathbb{Z}$ degli elettroni che sono possibili secondo la quantizzazione di un forno
-under the influence of a magnetic field of flux density $B$ oriented perpendicular to the motion. Show that for $B \neq 0$ the energy levels $E_n$ and $E_{-n}$ are different. - 4 punti
+Sotto l'azione di un campo magnetico di densità di flusso $B$ orientato perpendicolarmente al moto. Dimostrare che per $B \neq 0$ i livelli energetici $E_n$ e $E_{-n}$ sono diversi. - 4 punti
 1In molte descrizioni del modello atomico di Bohr sono considerati solo valori positivi per n. I valori negativi
-account for the two possible senses of revolution of the electron, and the inclusion of the value n = 0 permette anche
-lo stato quantomeccanically possible with vanishing orbital angular momentum.
+tenere conto dei due possibili sensi di rivoluzione dell'elettrone, e l'inclusione del valore n = 0 consente anche
+lo stato quantomeccanicamente possibile con momento angolare orbitale nullo.
 2cf. e.g. Canuto & Kelly (1972). Atomo di idrogeno in un campo magnetico intenso. Astrophysics and Space Science, 17
 277-291.
 3Per gli elettroni in campi magnetici forti questa è un'ipotesi appropriata, poiché il loro spin si allinea nel campo magnetico.
@@ -317,7 +317,7 @@ Quando la forza del campo magnetico è aumentata, i possibili livelli di energia
 Gli elettroni cambiano. Per alcuni valori $\Delta B$ del cambiamento della densità del flusso magnetico, tuttavia, lo spettro è stato
 di livelli di energia è mappato su se stesso.
 2.b) Determina il più piccolo valore non-zero di $\Delta B$ per il quale il spettro di livelli di energia rimane invariato. (3 punti)
-2.c) Give an expression for the current $I_n$ in the ring produced by an electron in the $n$-th
+2.c) Fornisci un'espressione per la corrente $I_n$ nell'anello prodotto da un elettrone nel $n$-esimo
 Il livello quantistico. - 2 punti
 Gli elettroni sono fermioni. Secondo il principio di Pauli, ogni stato quantistico può quindi essere occupato da
 un elettrone. A temperature molto basse gli elettroni nell'anello occupano il
@@ -328,11 +328,11 @@ e schizzi qualitativamente il comportamento di $I(B)$. La densità del flusso ma
 range of a few $\Delta B$ around $B = 0$. (8 p.)
 2.e) Calcolare il massimo corrente $I_\text{max}$ prodotto da questo effetto in un anello di alluminio con un radius di $r = 300\ \text{nm}$ e una densità di elettroni lungo l'anello di $\lambda = 2{,}0 \cdot 10^9\ \text{m}^{-1}$.
 La quantità $\lambda$ dà il numero di elettroni per lunghezza di anello. Compare il valore del massimo corrente con l'estimo $I_\text{max} = \dfrac{e\, v_F}{2 \pi r}$. Qui $v_F$ è il cosiddetto
-Fermi velocity of an electron, which is obtained by setting the kinetic energy
+Velocità di Fermi di un elettrone, ottenuta ponendo l'energia cinetica
 di l'elettrone pari alla energia Fermi $E_F = 11{,}64\ \text{eV}$ di alluminio. (3 punti)
 A temperature più elevate gli elettroni occupano non solo i livelli di energia più bassi, ma anche
 Stati di energia superiore. L'effetto investigato allora scompare.
-2.f) Per il ring from the last part of the problem, approximate the temperature above which the effect
+2.f) Per il ring, dalla parte finale del problema, approssima la temperatura al di sopra della quale l'effetto
 non più occorre. (3 punti)
 2.2 L'effetto quantum Hall
 Con l'aiuto della quantizzazione di Bohr, l'effetto Hall quantum può anche essere spiegato su un sistema modello.
@@ -352,7 +352,7 @@ di questa condizione di quantizzazione.
 6 / 7
 2.h) Sotto l'influenza del campo magnetico, gli elettroni del piano si muovono in orbite circolari,
 le cosiddette orbite del ciclotrone. Usare la condizione di quantizzazione di Bohr e determinare il raggio $r_n$ delle orbite di ciclotrone quantizzate e i loro livelli di energia $E_n$. (3 punti)
-Now consider an additional, weak electric field of constant field strength $E$ applied in the
+Ora si consideri un ulteriore debole campo elettrico di intensità di campo costante $E$ applicato nel
 - Pianificare.
 2. (i) Sosteni, senza prendere in considerazione gli effetti quantistici, che le orbite degli elettroni sotto il ciclotrone
 l'influenza dei campi elettrici e magnetici eseguono un movimento di deriva perpendicolare ai campi elettrici e magnetici con una velocità di deriva di magnitudo $v_D = \dfrac{E}{B}$.
@@ -452,7 +452,7 @@ con aria e determinare quindi il coefficiente di espansione del volume termico d
 - Presione dell'aria.
 Gli esperimenti sono destinati a essere fatti a casa. Non dovresti quindi ricorrere alla completa attrezzatura della collezione della scuola, ma ideare una configurazione sperimentale appropriata da solo.
 Oltre all'aria, puoi usare i seguenti materiali per gli esperimenti: termometri,
-vari vascelli, tubi, materiale di plug per la sigillazione dei tubi, ruoli, regola di ripiegamento
+vari vascelli, tubi, materiale di plug per la sigillazione dei tubi, ruoli, metro pieghevole
 o jointed measuring stick, adesive tape, warm and cold water, nonché altri tipici oggetti domestici. Per favore, utilizzate solo i materiali specificati. In caso contrario, una deduzione di punti può essere
 - il risultato.
 Nota generale sul problema sperimentale

@@ -547,7 +547,7 @@ Figura 1: Impostazione dell'esperimento di Bob. Il barile è in cima vicino alla
 - Sì, certo.
 Forza che agisce sul barile prima di frenare: $F_\text{parallel} = mg \sin\alpha$
 0.25
-Forza che agisce sul barile durante il frenaggio: $F_\text{tot} = F_\text{spring} - F_\text{parallel} = Dx - mg \sin\alpha$
+Forza che agisce sul barile durante la frenata: $F_\text{tot} = F_\text{spring} - F_\text{parallel} = Dx - mg \sin\alpha$
 in cui $x = L - l$
 0.5
 Espressione delle energie e utilizzo della conservazione dell'energia: $E_\text{before} = E_\text{while} \implies mg \sin\alpha\, l = \frac{1}{2}Dx^2 - mg \sin\alpha\, x$
@@ -562,7 +562,7 @@ ii. La corda si rompe con una forza di $F$. Calcolare la forza esercitata sulla 
 di un barile e definire un limite inferiore per $F$ a seconda delle variabili sopra indicate.
 0.5
 Soluzione
-Forza di molla: $F_\text{spring} = Dx$ con $x$ da prima.
+Forza della molla: $F_\text{spring} = Dx$ con $x$ da prima.
 0.25
 Risultato (Punti solo se $>$!): $F > F_\text{spring} = \sqrt{2mg \sin\alpha\, DL}$
 0.25

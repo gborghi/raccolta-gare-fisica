@@ -172,9 +172,9 @@ Se due bolle di sapone con radii R1 e R2 sono accuratamente
 connected with a thin drinking straw, l'aria scorre da
 Una delle bolle all'altra e una singola
 la forma di una bolla di raggio R3.
-b) Considerare il caso R1 < R2 e state which of the
+b) Considerare il caso R1 < R2 e stabilire quali di i
 contratti di soap bubbles. Determinazione
-radius R3 of the resulting soap bubble when the air pressure
+raggio R3 della bolla di sapone risultante quando la pressione dell'aria
 è molto maggiore della pressione prodotta da una pelle a bolla di sapone.
 In un esperimento, a pressione dell'aria
 1,0 $\cdot$ 105 N m-2 i seguenti valori per il radii delle bolle di sapone sono stati determinati, each with an error of $\pm$ 0.1 cm.

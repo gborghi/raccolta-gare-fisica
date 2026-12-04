@@ -596,7 +596,7 @@ Although a photon does not have a mass, it carries a momentum $p$ along its prop
 
 <div class="qlang-split" data-lang="it"></div>
 
-Anche se un fotone non ha massa, porta un momento $p$ lungo la sua direzione di propagazione, che è correlato alla sua energia $E$ da $p = E/c$ dove $c$ è la velocità della luce. Una vela solare è un metodo proposto per la propulsione della nave spaziale, che colpisce la luce solare per esercitare pressione per spingere la vela. Supponiamo che la superficie della vela sia $A$ e che ci siano $n$ fotoni per unità di superficie al secondo per la luce solare. Qual è la forza massima risultante sulla sonda dalla luce solare? Suggerimento: supponiamo che la vela sia uno specchio perfetto per riflettere completamente la luce, cioè 100% riflessione della luce.
+Anche se un fotone non ha massa, porta una quantità di moto $p$ lungo la sua direzione di propagazione, che è correlato alla sua energia $E$ da $p = E/c$ dove $c$ è la velocità della luce. Una vela solare è un metodo proposto per la propulsione della nave spaziale, che colpisce la luce solare per esercitare pressione per spingere la vela. Supponiamo che la superficie della vela sia $A$ e che ci siano $n$ fotoni per unità di superficie al secondo per la luce solare. Qual è la forza massima risultante sulla sonda dalla luce solare? Suggerimento: supponiamo che la vela sia uno specchio perfetto per riflettere completamente la luce, cioè 100% riflessione della luce.
 
 - **(A)** $E/\sqrt{A}$
 - **(B)** $2E/\sqrt{A}$
@@ -676,7 +676,7 @@ You are given a large collection of identical heavy balls and lightweight rods. 
 
 <div class="qlang-split" data-lang="it"></div>
 
-Vi viene data una grande collezione di palle pesanti e bastone leggere identiche. Quando due palle sono posizionate alle estremità di una canna e interagiscono attraverso la loro attrazione gravitazionale reciproca (come mostrato a sinistra), la forza compressiva della canna è $F$. Successivamente, quattro palle e quattro bastone vengono posizionate ai vertici e ai bordi di un quadrato (come mostrato a destra). Qual è la forza di compressione di ciascuna canna in quest'ultimo caso?
+Vi viene data una grande collezione di palle pesanti e aste leggere identiche. Quando due palle sono posizionate alle estremità di un'asta e interagiscono attraverso la loro attrazione gravitazionale reciproca (come mostrato a sinistra), la forza compressiva dell'asta è $F$. Successivamente, quattro palle e quattro aste vengono posizionate ai vertici e ai bordi di un quadrato (come mostrato a destra). Qual è la forza di compressione di ciascuna asta in quest'ultimo caso?
 
 ![[_attachments/HKPhO_2022/HKPhO_2022_p14_f1.png]]
 

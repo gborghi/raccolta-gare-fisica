@@ -131,9 +131,9 @@ dove $c$ è la velocità della luce.
 
 A. (0,5 punti) La dinamica lineare del loop corrente è zero.
 
-B. (0,5 pts) Quando la corrente totale del circuito cambia da $I$ a zero, i portatori di carica rallentano, causando correnti indotte nel materiale conduttore del filo. A causa di queste correnti indotte, la carica puntologica $Q$ non riceverà un impulso netto.
+B. (0,5 pts) Quando la corrente totale del circuito cambia da $I$ a zero, i portatori di carica rallentano, causando correnti indotte nel materiale conduttore del filo. A causa di queste correnti indotte, la carica puntologica $Q$ non riceverà una quantità di moto netto.
 
-C. (0,5 pts) Le cariche superficiali sul filo, indotte dalla presenza della carica esterna, sperimenteranno una forza elettrica quando la corrente cambia da $I$ a zero. In questo modo, il ciclo otterrà lo stesso impulso che si trova nella parte (f).
+C. (0,5 pts) Le cariche superficiali sul filo, indotte dalla presenza della carica esterna, sperimenteranno una forza elettrica quando la corrente cambia da $I$ a zero. In questo modo, il ciclo otterrà lo stesso quantità di moto che si trova nella parte (f).
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1wxiOZRCwnQ1oFR7D3FWnKr5G326R3iPv/view)
 
@@ -233,13 +233,13 @@ Vorremmo capire perché questa configurazione supporta due forme di movimento di
 1. La frizione è sempre cinetica. Questo è noto come modalità di scivolamento puro.
 2. Friczione cinetica e statica alternano. Questo è noto come modalità stick-slip. Il movimento di scivolamento è la fonte del grido che si verifica comunemente.
 
-**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente la frizione cinetica. Supponiamo $0 < v_0 < u$. L'allungamento della sorgente **** $x$ oscilla come funzione di $t$.
+**a. (1 pt.)** Considerate il caso in cui al momento iniziale $t = 0$ la scatola scivola sul pavimento con velocità $v_0$ e la tensione della molla bilancia esattamente la frizione cinetica. Supponiamo $0 < v_0 < u$. L'allungamento della molla **** $x$ oscilla come funzione di $t$.
 
 &nbsp;&nbsp;&nbsp;&nbsp;**a1. (0,6 punti)** Trova il periodo $T_0$ e l'ampiezza $A$ di queste oscillazioni.
 
 Il valore di un'impresa è pari a quello di un'impresa. (0,4 punti)  Segnare un grafico qualitativo dell'allungamento della molla $x(t)$ per $0 < t < 3T_0$.
 
-**b. (1.2 pts.)** Ora, considera il caso in cui alla $t = 0$ la scatola è a riposo, mentre l'allungamento iniziale della primavera $x$ è lo stesso della parte (a). Segnare un grafico qualitativo della velocità $v(t)$ della scatola rispetto al pavimento per $0 < t < 3T_0$, dove $T_0$ è il (nuovo) periodo delle oscillazioni $v(t)$. Il movimento a destra corrisponde a un segno positivo di $v$. Indicare sulla tua grafica la linea orizzontale $v = u$.
+**b. (1.2 pts.)** Ora, considera il caso in cui alla $t = 0$ la scatola è a riposo, mentre l'allungamento iniziale della molla $x$ è lo stesso della parte (a). Segnare un grafico qualitativo della velocità $v(t)$ della scatola rispetto al pavimento per $0 < t < 3T_0$, dove $T_0$ è il (nuovo) periodo delle oscillazioni $v(t)$. Il movimento a destra corrisponde a un segno positivo di $v$. Indicare sulla tua grafica la linea orizzontale $v = u$.
 
 **c. (0,5 pts.)** Per le condizioni iniziali di cui alla parte (b), si trova il valore medio temporale $\bar{x}$ dell'allungamento della molla dopo un tempo sufficientemente lungo.
 
@@ -250,7 +250,7 @@ Il valore di un'impresa è pari a quello di un'impresa. (0,4 punti)  Segnare un 
 
 Generalmente, il movimento di stick-slip si ferma ad alte velocità di guida $u$. Ora parleremo di uno dei possibili meccanismi che hanno causato questo effetto.
 
-**e. (2,4 pts.)** Supponiamo che durante ogni periodo $T$, una piccola quantità di energia venga dissipata in calore in primavera, tramite un meccanismo aggiuntivo. Il valore $\eta = |\Delta A/A|$ deve essere la perdita di amplitudine frazionaria per periodo dovuta alla dissipazione in movimento di scivolamento puro. Per $\eta \ll 1$, trovare la velocità di guida critica $u_c$ al di sopra della quale il scivolamento periodico diventa impossibile. *I risultati della parte (e) non sono necessari per la parte II.*
+**e. (2,4 pts.)** Supponiamo che durante ogni periodo $T$, una piccola quantità di energia venga dissipata in calore in primavera, tramite un meccanismo aggiuntivo. Il valore $\eta = |\Delta A/A|$ deve essere la perdita di ampiezza frazionaria per periodo dovuta alla dissipazione in movimento di scivolamento puro. Per $\eta \ll 1$, trovare la velocità di guida critica $u_c$ al di sopra della quale il scivolamento periodico diventa impossibile. *I risultati della parte (e) non sono necessari per la parte II.*
 
 ### Parte II: Applicazione alla porta a craccaggio (2,5 punti)
 

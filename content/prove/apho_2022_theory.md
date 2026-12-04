@@ -71,7 +71,7 @@ Here $\mu_0$ is the magnetic permeability of free space. Obtain the numerical va
 
 <div class="qlang-split" data-lang="it"></div>
 
-**The Stern-Gerlach Experiment**
+**L'esperimento di Stern-Gerlach**
 
 L'esperimento di Stern-Gerlach fu eseguito nel 1922 e alla fine portò alla determinazione del momento magnetico dell'elettrone. In questo esperimento, un raggio di atomi d'argento di massa $m = 1.80 \times 10^{-25}$ kg emerge da un forno tenuto a temperatura $T = 1.20 \times 10^3$ K (vedi figura 1). Supponiamo che, quando escono dal forno, tutti gli atomi abbiano lo stesso impulso lungo la direzione del fascio (direzione $z$). Ignora la gravità.
 
@@ -99,7 +99,7 @@ Questa parte riguarda la configurazione per creare il campo magnetico inomogeneo
 
 **C.2** (0.5pt) Considera un cerchio con il suo centro $C$ sull'asse $x$ $(x_c, 0)$ e con raggio uguale alla distanza $AC$ (vedi figura 2). Ottenere la direzione del campo magnetico nei punti circonferenziali $R$ (sulla spina $x$) e a $P_0$ ($CP_0$ è parallelo all'asse $y$).
 
-**C.3** (0.5pt) Now a small slice of the high magnetic permeability medium between the circles with radii $AC$ and $AD$ is removed and replaced with air at very low pressure (see Fig. 2). Si può dimostrare dalle considerazioni di continuità che il campo magnetico in questa regione di gap è dato dalla stessa espressione come se il mezzo magnetico non fosse stato rimosso. (Sappiamo che è vero e non è necessario che lo proviate). Indicare quindi l'espressione del campo magnetico al punto $(x, 0)$ nella regione di spazio aereo.
+**C.3** (0,5 pt) Ora una piccola fetta del mezzo a elevata permeabilità magnetica compresa tra i cerchi di raggi $AC$ e $AD$ viene rimossa e sostituita con aria a pressione molto bassa (vedi Fig. 2). Dalle considerazioni di continuità si può dimostrare che il campo magnetico in questa regione dello spazio interstiziale è dato dalla stessa espressione come se il mezzo magnetico non fosse stato rimosso. (Sappiamo che è vero e non è necessario che lo dimostriate). Indicare quindi l'espressione del campo magnetico nel punto $(x, 0)$ nella regione dello spazio occupata dall'aria.
 
 **D.1** (0.5pt) **La Forza:** Come accennato in precedenza gli atomi d'argento viaggiano nel piano $(x, 0, z)$ con le loro velocità parallele all'asse $z$ e dati da $\vec{v} = v_z \hat{k}$. Ricordiamo anche che il dipolo magnetico dell'atomo d'argento è $\vec{\mu}_s = \pm \mu_s \hat{\imath}$. Ottenere l'espressione per la grandezza della forza $F_x$ che agisce su un atomo d'argento lungo la direzione $x$ in termini di $\mu_s$, $I_0$, $a$, $\mu$ e coordinate pertinenti.
 
@@ -428,7 +428,7 @@ dell'onda luminosa. Qui $y$ rappresenta la separazione tra la carica positiva fi
 
 > *Amitabh Virmani (CMI, Chennai) e A. C. Biyani (in pensione, Govt. Nagarjuna P.G. College of Science, Raipur) sono stati gli autori principali di questo problema. Si ringraziano per i loro contributi il Comitato Accademico, l'Academic Development Group e il Comitato Internazionale.*
 >
-> *Riferimento: Philosophical Mag. "On the transmission of light through an atmosphere … and the origin of the blue of the sky", Vol. 47, pg 375-384, 1899.*
+> *Riferimento: Philosophical Mag. "Sulla trasmissione della luce attraverso un'atmosfera … e sull'origine del colore blu del cielo", vol. 47, pp. 375-384, 1899.*
 
 **A.1** (0.5pt) Scrivi l'equazione del moto per $y$. Si assuma che il contributo al modulo dell'accelerazione dovuto al campo elettrico sia $E(t)\,q/m$.
 

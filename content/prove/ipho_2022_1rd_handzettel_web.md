@@ -139,7 +139,7 @@ Gli iceberg tabulari hanno una sommità relativamente piatta e bordi ripidi. - S
 formate dalla rottura da piante di ghiaccio e possono essere molto grandi.
 Come con altri iceberg, in un iceberg tabulare galleggiante la più grande parte del ghiaccio
 non è sopra, ma sotto l'acqua.
-In the following, considerate un iceberg tabular di
+Di seguito, si consideri un iceberg tabulare di
 altezza H, lunghezza L e larghezza B. Per la densità di uso di ghiaccio e acqua di mare
 i valori approssimativi $\rho Eis$ = 0,9 $\cdot$ 103 kg m-3 e $\rho Wasser$ = 1,0 $\cdot$ 103 kg m-3.
 a) Determina quale frazione dell'altezza H dell'iceberg si trova al di sotto del
@@ -148,7 +148,7 @@ Quando si rompe da un ripiano di ghiaccio, gli iceberg tabulari possono essere r
 forma in cui la larghezza B è inferiore alla altezza H. Cercare un iceberg
 può puntare sul suo lato.
 b) Show that for a narrow tabular iceberg it is energetically more favourable to tip
-- E' il mio amico. Determine for which ratio of width to height the
+- È il mio amico. Determina per quale rapporto tra larghezza e altezza il
 La maggior parte dell'energia viene rilasciata con il tipping over. Supponiamo che l
 > H.
 L'energia rilasciata può portare ad alte onde, che possono anche diventare pericolose per le navi.

@@ -654,7 +654,7 @@ Sotto il peso della tavola, la sfera inizia a rotolare senza scivolare sul pavim
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Laser Power.** Considera una conchiglia sferica di spessore $\delta = 0.5$mm e di raggio $R = 5$cm fatta di materiale ohmico con resistività $\rho = 10^{-3} \Omega$m. Una sorgente laser sferica con una frequenza sintonizzata di $f_0 = 3 \times 10^{12}$Hz e intensità $I_0 = 10^5$ W/m$^2$ è collocata al centro della conchiglia e accesa. Lavorando nel limite $\tfrac{r}{r_0} \ll \delta \ll R$, si approssimano le potenze medie iniziali dissipate dalla conchiglia. - Non si tratta di induzione.
+**Laser Power.** Considera un guscio sferico di spessore $\delta = 0.5$mm e di raggio $R = 5$cm fatta di materiale ohmico con resistività $\rho = 10^{-3} \Omega$m. Una sorgente laser sferica con una frequenza sintonizzata di $f_0 = 3 \times 10^{12}$Hz e intensità $I_0 = 10^5$ W/m$^2$ è collocata al centro del guscio e accesa. Lavorando nel limite $\tfrac{r}{r_0} \ll \delta \ll R$, si approssimano le potenze medie iniziali dissipate dal guscio. - Non si tratta di induzione.
 
 **Fonte:** [Testo (PDF) — p.8](https://drive.google.com/file/d/1AzC04XO3yuIJfwh29MHplPFZRakVGyoT/view)
 **Topic:** [[Electromagnetism]], [[Electromagnetic Induction]]

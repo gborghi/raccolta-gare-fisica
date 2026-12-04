@@ -200,7 +200,7 @@ L'esempio classico del principio di equivalenza nel libro di testo afferma che n
 
 Considera un gas diatomico costituito da molecole di due atomi identici, ciascuna di massa $m$, a una temperatura $T$. Supponiamo che una quantità di energia appena superiore all'energia di legame del gas sia stata iniettata nel sistema in modo che il legame si spezzi delicatamente senza fornire alcuna energia cinetica aggiuntiva agli atomi. Prima della rottura del legame ogni molecola viaggiava a una velocità rms di $\sqrt{\dfrac{3kT}{2m}}$. Dopo la rottura del legame gli atomi viaggiano a circa la stessa velocità quindi la velocità rms è la stessa ma la massa della specie è dimezzata, quindi la temperatura è anche dimezzata. Qual è il difetto di questa discussione?
 
-**Capacitore di capacità**
+**Condensatore di capacità**
 
 Considerate un blocco rettangolare di conduttore in un forte campo elettrico uniforme perpendicolare a una delle facce del conduttore. Il conduttore deve avere un spessore $d$; le due facce finiscono con densità di carica superficiale $\epsilon_0 E d$ di cariche opposte, dove $E$ è la resistenza del campo elettrico. La forza attraente delle cariche opposte dall'altra parte del conduttore si annulla con la forza sulle cariche dal campo $E$ e quindi il blocco non subisce alcuna tensione di trazione. In alternativa, osservate che il campo elettrico è assente all'interno del conduttore e eseguite un'analisi virtuale del lavoro; invece, sembra che ci sia una forza di trazione sul blocco! Qual è la forza reale sul blocco, e come si possono conciliare questi approcci?
 

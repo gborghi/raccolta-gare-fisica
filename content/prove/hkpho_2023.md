@@ -694,7 +694,7 @@ Consider a mass $m$ which is hanging vertically by a spring with spring constant
 
 <div class="qlang-split" data-lang="it"></div>
 
-Si consideri una massa $m$ che è appesa verticalmente da una molla con costante molla $k$ sotto gravità costante. Il sistema di massa di molla subisce una semplice oscillazione armonica con amplitudine $A$. La maggiore grandezza della forza netta che agisce sulla massa durante l'oscillazione è
+Si consideri una massa $m$ che è appesa verticalmente da una molla con costante molla $k$ sotto gravità costante. Il sistema di massa di molla subisce una semplice oscillazione armonica con ampiezza $A$. La maggiore grandezza della forza netta che agisce sulla massa durante l'oscillazione è
 
 - **(A)** $kA - mg$
 - **(B)** $kA$
@@ -745,7 +745,7 @@ Una forza costante $F = 800\ \text{N}$ applicata orizzontalmente a un blocco di 
 
 <!--fig:start-->
 ![[HKPhO_2023_p6_f1.png]]
-*A block of mass $m$ pushed up an incline of angle $\theta$ by a horizontal force $F$, accelerating from $v_1$ to $v_2$ over distance $d$; the surface has kinetic friction coefficient $\mu_k$.*
+*Un blocco di massa $m$ viene spinto lungo un piano inclinato di angolo $\theta$ da una forza orizzontale $F$, accelerando da $v_1$ a $v_2$ su una distanza $d$; la superficie ha un coefficiente di attrito cinetico $\mu_k$.*
 <!--fig:end-->
 
 - **(A)** $-642\ \text{J}$
@@ -1015,7 +1015,7 @@ A small block X with mass $m$ initially at height $h$ starts to slide down a ram
 
 **Problemi aperti (15 punti ciascuno)  Problema 1.** [15 punti]
 
-Un piccolo blocco X con massa $m$ inizialmente a altezza $h$ inizia a scivolare in basso una rampa dal riposo. Colpisce con un piccolo blocco Y stazionario su una superficie orizzontale, che ha una massa di $km$ per un certo numero $k > 0$, come mostrato nella figura. Supponiamo che tutte le collisioni siano perfettamente elastiche e che la frizione possa essere trascurata in questo problema.
+Un piccolo blocco X con massa $m$ inizialmente a altezza $h$ inizia a scivolare in basso una rampa dal riposo. Colpisce con un piccolo blocco Y stazionario su una superficie orizzontale, che ha una massa di $km$ per un certo numero $k > 0$, come mostrato nella figura. Supponiamo che tutte le collisioni siano perfettamente elastiche e che l'attrito possa essere trascurata in questo problema.
 
 <!--fig:start-->
 ![[HKPhO_2023_p7_f2.png]]

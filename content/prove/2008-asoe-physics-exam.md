@@ -683,7 +683,7 @@ c. Plot an appropriate graph on the graph paper provided and find the velocity o
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un'onda con lunghezza d'onda $\lambda$, periodo $T$ e amplitudine $A$ viaggia nella direzione positiva $x$.
+Un'onda con lunghezza d'onda $\lambda$, periodo $T$ e ampiezza $A$ viaggia nella direzione positiva $x$.
 
 a. Segna l'onda in tempo $t = 0$ con la marcatura di eventuali quantità rilevanti sugli assi. Sulla stessa linea di riferimento, disegnare anche l'onda a $t = \tfrac{1}{2}T$. Assicurati di etichettare quale onda si verifica a che ora. *(2 marchi) *
 

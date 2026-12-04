@@ -812,7 +812,7 @@ Ora studieremo la dinamica dettagliata di una bolla sferica composta da un misto
 
 **B.2** *(1.0pt) * Un serbatoio d'acqua sotto pressione esterna $p_\infty^- = 101\ \mathrm{kPa}$, contenente un nucleo di raggio $R_0 = 10^{-5}\ \mathrm{m}$ inizialmente in equilibrio, è stato esposto al vuoto, in modo che il sistema abbia improvvisamente $p_\infty = 0$. Calcolare il valore terminale (asinttico) della velocità di crescita $R'$, nonché il tempo in cui raggiunge questo valore terminale.
 
-**B.3** *(1.0pt)* A water tank under the external pressure $p_\infty^- = 1.600\ \mathrm{kPa}$, containing a gas bubble of radius $R_0 = 10^{-5}\ \mathrm{m}$ initially in equilibrium, was suddenly exposed to the atmospheric pressure $p_\infty = 101\ \mathrm{kPa}$. Calcola il raggio minimo della bolla prima che rimbalzi.
+**B.3** *(1,0 pt)* Un serbatoio d'acqua sottoposto alla pressione esterna $p_\infty^- = 1.600\ \mathrm{kPa}$, contenente una bolla di gas di raggio $R_0 = 10^{-5}\ \mathrm{m}$ inizialmente in equilibrio, è stato improvvisamente esposto alla pressione atmosferica $p_\infty = 101\ \mathrm{kPa}$. Calcola il raggio minimo della bolla prima che rimbalzi.
 
 **B.4** *(0.5pt)* If there is no gas other than water vapour present in a bubble, the bubble completely collapses in finite time. Determinare l'esponente caratteristico $\alpha$ in
 $$R(t) \sim (T - t)^\alpha,$$

@@ -218,7 +218,7 @@ Prendiamo un modello semplificato della formazione di nuvole. L'aria calda che e
 
 $$p = p_0 \left( \frac{T_0 - \Gamma z}{T_0} \right)^{\alpha} \quad (1)$$
 
-Qui $p_0$ e $T_0$ sono rispettivamente la pressione e la temperatura al livello del mare ($z = 0$), $\Gamma$ è il tasso di scadenza (magnitude of the change in temperature $T$ with height $z$ above the earth's surface, i.e. $\Gamma > 0$). [Marchi: 14]
+Qui $p_0$ e $T_0$ sono rispettivamente la pressione e la temperatura al livello del mare ($z = 0$), $\Gamma$ è il tasso di scadenza (magnitudo della variazione di temperatura $T$ con l'altezza $z$ sopra la superficie terrestre, cioè $\Gamma > 0$). [Marchi: 14]
 
 (a) Ottenere un'espressione per il tasso di mancato tempo $\Gamma$ in termini di $\gamma$, $R$, $g$ e $m_a$. Qui $\gamma$ è il rapporto tra calore specifico a pressione costante e calore specifico a volume costante; $R$, la costante del gas; e $m_a$, la relativa massa molare. [4]
 

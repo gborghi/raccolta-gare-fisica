@@ -170,7 +170,7 @@ $\sin\theta = \tfrac{1}{4}$. Un percorso che circonda la montagna è fatto per c
 il fondo della montagna e il punto B sulla superficie della montagna, dove la cima della montagna (punto P), il punto A e il punto B sono situati in una certa retta
 - La linea. La lunghezza del segmento AB è $h = \dfrac{H}{\sqrt{15}}$. Il percorso è realizzato con un filo con
 lunghezza minima che circonda la montagna. Una particella che può muoversi liberamente senza
-La frizione lungo il percorso del filo viene sparata dal punto A e si muove verso B. Declare il tuo
+L'attrito lungo il percorso del filo viene sparata dal punto A e si muove verso B. Declare il tuo
 risposta in H e accelerazione della gravità $g$.
 a. Determinare la velocità iniziale minima della particella al punto A, che è $v$ in modo che
 può raggiungere il punto B.

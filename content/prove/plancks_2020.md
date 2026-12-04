@@ -210,7 +210,7 @@ Steve and Frank are faced with a choice. If they assume $T = T'$ then they obtai
 
 *In this story some parts are missing! Vi viene chiesto di compilare i vuoti etichettati in rosso. Questi spazi vuoti numerati potrebbero essere un'equazione, un'espressione o uno sketch. Niente trucchi! Very straightforward!*
 
-**(a)** (10 points) Suppose that two experimenters, Frank and Steve, are carrying out identical measurements using light on board two liners that are crossing the Atlantic in calm weather. Frank ha il suo laboratorio sul ponte di un'altra nave e Steve ha il suo laboratorio sul ponte dell'altra. Il trasbordatore con Frank a bordo si sta muovendo a 50 km/h e il trasbordatore con Steve a bordo si sta muovendo a 25 km/h nella stessa direzione. Entrambi i laboratori hanno grandi finestre, così Frank può guardare nel laboratorio di Steve dal suo laboratorio e viceversa per il periodo in cui i rivestimenti sono fianco a fianco, con il più veloce superando il più lento:
+**(a)** (10 punti) Supponiamo che due sperimentatori, Frank e Steve, stiano effettuando misurazioni identiche utilizzando la luce a bordo di due transatlantici che attraversano l'Atlantico con tempo calmo. Frank ha il suo laboratorio sul ponte di un'altra nave e Steve ha il suo laboratorio sul ponte dell'altra. Il transatlantico con Frank a bordo si sta muovendo a 50 km/h e il transatlantico con Steve a bordo si sta muovendo a 25 km/h nella stessa direzione. Entrambi i laboratori hanno grandi finestre, così Frank può guardare nel laboratorio di Steve dal proprio laboratorio e viceversa per il periodo in cui le navi sono affiancate, con quella più veloce che supera quella più lenta:
 
 <!--fig:start-->
 ![[PLANCKS_2020_p3_f1.png]]
@@ -226,13 +226,13 @@ Entrambi gli esperimentatori hanno ciascun equipaggiamento identico:
 
 Una fonte di luce invia un impulso di luce verticalmente verso l'alto per essere poi riflessa verticalmente verso il basso da uno specchio. Un rilevatore altamente preciso misura il tempo del viaggio verso l'alto e verso il basso del polso.
 
-Both Frank and Steve carry out the same experiment each in their own lab and calculate the speed of light $C$ by measuring the time of flight $T$ of the pulse:
+Sia Frank che Steve conducono lo stesso esperimento, ciascuno nel proprio laboratorio, e calcolano la velocità della luce $C$ misurando il tempo di volo $T$ dell'impulso:
 
 > **[Blank 1]** *(equazione/espressione da compilare) *  relativa a $C$, $H$ e $T$.
 
 Parlano al telefono e scoprono che ognuno ha scoperto che i loro due risultati per la velocità della luce $C$ sono esattamente gli stessi. Non sono sorpresi da questo perché, sebbene un laboratorio si muovesse a 25 km/h rispetto all'altro, nessuno dei due si stava accelerando. In particolare, questi esperimentatori ricordano dalle loro lezioni di fisica universitaria che:
 
-*The 'laws' of physics are the same for all experimenters in non-accelerating motion.*
+*Le 'leggi' della fisica sono le stesse per tutti gli sperimentatori in moto non accelerato.*
 
 Ora eseguono un secondo esperimento, regolare ogni rilevatore in modo che possa misurare il tempo di volo del polso nell'altro laboratorio. Il liner di Frank sta superando quello di Steve e Frank vede Steve e il suo laboratorio e le sue attrezzature spostarsi a destra:
 
@@ -240,7 +240,7 @@ Frank vede il polso di luce nell'attrezzatura di Steve iniziare il suo viaggio v
 
 <!--fig:start-->
 ![[PLANCKS_2020_p3_f3.png]]
-*As seen by Frank, the pulse in Steve's moving lab follows an angled (zig-zag) path. (Diagram exaggerated, but the principle is OK.)*
+*Come osservato da Frank, l'impulso nel laboratorio mobile di Steve segue un percorso angolato a zigzag. (Il diagramma è esagerato, ma il principio è corretto.)*
 <!--fig:end-->
 
 Steve vede Frank e il suo laboratorio muoversi a destra mentre il liner di Frank si ritrova. Quando confrontano le note, sia Steve che Frank scoprono di aver osservato lo stesso fenomeno di percorso angolato.
@@ -681,11 +681,11 @@ One implication of this is that the period of the motion, $T$, is given as $T = 
 *Figura 5: Domino a) stato ad alta energia e b) stato a bassa energia. In a) il domino si estende a $x \in [-2d, 0]$, $y \in [0, 2l]$ con centro di massa a $(-d, l)$; in b) si estende a $x \in [0, 2l]$, $y \in [0, 2d]$ con centro di massa a $(l, d)$.*
 <!--fig:end-->
 
-**(b)** (4 punti) La figura 6 mostra un semplice pendolo, in cui un bobino di massa $m$ è sospeso da una canna leggera, inestensibile e stretta. Il bob è spostato da un angolo $\theta$ e si muove sotto l'influenza della gravità con l'accelerazione dovuta alla gravità $g$.
+**(b)** (4 punti) La figura 6 mostra un semplice pendolo, in cui un bobino di massa $m$ è sospeso da un'asta leggera, inestensibile e stretta. Il bob è spostato da un angolo $\theta$ e si muove sotto l'influenza della gravità con l'accelerazione dovuta alla gravità $g$.
 
 <!--fig:start-->
 ![[PLANCKS_2020_p8_f2.png]]
-*Figura 6: Il semplice pendolo. Una bobina di massa $m$ su una canna di lunghezza $l$ spostata da un angolo $\theta$ verso il basso, con peso $mg$ che agisce verso il basso.*
+*Figura 6: Il semplice pendolo. Una bobina di massa $m$ su un'asta di lunghezza $l$ spostata da un angolo $\theta$ verso il basso, con peso $mg$ che agisce verso il basso.*
 <!--fig:end-->
 
 L'equazione di movimento quando il bob è spostato dall'angolo $\theta$ è facilmente derivata e si scopre che è:

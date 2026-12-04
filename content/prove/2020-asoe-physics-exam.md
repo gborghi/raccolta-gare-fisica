@@ -356,7 +356,7 @@ su di esso come mostrato. Trish spinge il carrello, accelerandolo a sinistra, co
 - che fa accelerare la scatola? Ignora la resistenza dell'aria.
 
 - **A.** Forza applicata
-- **B.** Forza di frizione
+- **B.** Forza di attrito
 - **C.** Forza gravitazionale
 - **D.** Forza normale
 E.
@@ -407,7 +407,7 @@ che fa muovere la scatola a velocità costante? Ignora la resistenza dell'aria.
 A.
 Forza applicata
 B.
-Forza di frizione
+Forza di attrito
 C.
 Forza gravitazionale
 D.

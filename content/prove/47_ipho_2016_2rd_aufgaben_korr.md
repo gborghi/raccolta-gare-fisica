@@ -328,7 +328,7 @@ si verifica un pattern di interferenza con regioni alternate luminose e scure.
 3. (a) Spiegare come questo pattern di interferenza viene prodotto e derivare un'espressione che
 Riporta in relazione la lunghezza d'onda $\lambda$ della luce emessa dal laser con gli ordini di diffrazione osservabili nel pattern di interferenza.
 come pure ad altre quantità misurabili o note. (7 punti)
-3.b) Usando il ruler e la relazione derivata, determinare sperimentalmente il
+3.b) Usando il righello e la relazione derivata, determinare sperimentalmente il
 lunghezza d'onda della luce laser utilizzata. Compare the determined wavelength either
 con la lunghezza d'onda specificata dal produttore o con il valore da essere
 L'aspettato dal colore della luce. (14 pag.)

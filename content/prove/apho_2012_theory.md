@@ -343,7 +343,7 @@ where $\hat{i}\,'$ and $\hat{j}\,'$ and this state of polarization are depicted 
 
 The tip of the electric field vector traces an ellipse as time elapses. Here $e$ represents the ellipticity and is given by
 
-$$\tan e = \frac{\text{Semi-minor axis of the ellipse}}{\text{Semi-major axis of the ellipse}}$$
+$$\tan e = \frac{\text{semiasse minore dell'ellisse}}{\text{semiasse maggiore dell'ellisse}}$$
 
 Linear polarization (Eqs. (1)) and circular polarization (Eq. (2)) are special cases of elliptical polarization (Eq. (3)). The two parameters $\gamma\ (\in [0, \pi])$ and $e\ (\in [-\pi/4, \pi/4])$ completely describe the state of polarization.
 
@@ -455,7 +455,7 @@ dove $\hat{i}\,'$ e $\hat{j}\,'$ e questo stato di polarizzazione sono riportati
 
 La punta del vettore del campo elettrico traccia un'ellisse nel tempo. Qui $e$ rappresenta l'ellitticità ed è data da
 
-$$\tan e = \frac{\text{Semi-minor axis of the ellipse}}{\text{Semi-major axis of the ellipse}}$$
+$$\tan e = \frac{\text{semiasse minore dell'ellisse}}{\text{semiasse maggiore dell'ellisse}}$$
 
 Polarizzazione lineare (Eq. 1) e polarizzazione circolare (Eq. 2) sono casi speciali di polarizzazione ellittica (Eq. (3)). I due parametri $\gamma\ (\in [0, \pi])$ e $e\ (\in [-\pi/4, \pi/4])$ descrivono completamente lo stato di polarizzazione.
 

@@ -764,13 +764,13 @@ P
 S
 S
 When a spring is stretched it will exert a restoring force. This force is proportional to the extension $\Delta x$ of
-the spring, which is the extra length of the stretched spring, so $F_\text{spring} = -k\Delta x$.
+the spring, which is the extra length of the stretched spring, so $F_\text{molla} = -k\Delta x$.
 The work done by a constant force F which moves an object a
 distance $\Delta s$ is $W = F\Delta s$. As shown in the diagram to the right,
 the work done to stretch a spring by a short distance $\Delta s$ is the area
 of the grey rectangle. Hence, the work done to stretch a spring to
 an extension of $\Delta x$ is the area of the triangle filled with diagonal
-lines, $W_\text{spring} = \tfrac{1}{2}k(\Delta x)^2$.
+lines, $W_\text{molla} = \tfrac{1}{2}k(\Delta x)^2$.
 Force
 Extension
 $\Delta x$
@@ -849,13 +849,13 @@ P
 S
 S
 Quando una molla è allungata eserciterà una forza di ripristino. Questa forza è proporzionale all'estensione $\Delta x$ di
-la molla, che è la lunghezza extra della molla estesa, quindi $F_\text{spring} = -k\Delta x$.
+la molla, che è la lunghezza extra della molla estesa, quindi $F_\text{molla} = -k\Delta x$.
 Il lavoro svolto da una forza costante F che muove un oggetto a
 Distanza $\Delta s$ è $W = F\Delta s$. Come mostrato nel diagramma a destra,
 il lavoro svolto per estendere una molla a breve distanza $\Delta s$ è la superficie
 del rettangolo grigio. Il lavoro svolto per estendere una molla a
 un'estensione di $\Delta x$ è l'area del triangolo riempita di diagonali
-linee, $W_\text{spring} = \tfrac{1}{2}k(\Delta x)^2$.
+linee, $W_\text{molla} = \tfrac{1}{2}k(\Delta x)^2$.
 Forza
 Estensione
 $\Delta x$

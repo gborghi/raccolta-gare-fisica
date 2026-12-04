@@ -17315,7 +17315,7 @@ b) quanto velocemente si muove l'insieme dopo l'accoppiamento?
  
 Supponiamo che l'estremità delle vie abbia un sistema di
 frenatura costituita da un ammortizzatore 
-per un elemento che si comporta come un spring di 
+per un elemento che si comporta come una molla di 
 K costante come si può vedere nella figura 2. Si 
 K=700N/cm e il gruppo di vagoni raggiungerà il fine 
 di rotaia con velocità V0 = 6m/s. 

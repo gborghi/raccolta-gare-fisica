@@ -642,7 +642,7 @@ Tuttavia, questo non è rilevante per i seguenti problemi.
 L'accuratezza della misurazione è, tuttavia, influenzata anche da ciò che è situato lungo il percorso della luce.
 8.b) Vuoi misurare la lunghezza di un acquario a sottili pareti pieno di acqua.
 Spiega qualitativamente perché una misurazione attraverso l'acquario dà valori diversi
-che una misurazione con un ruler. (punto 2.0)
+che una misurazione con un righello. (punto 2.0)
 Questo effetto può essere utilizzato per determinare l'indice di refraczione di un materiale trasparente con un rangefinder laser.
 Nell'esperimento sketched adjacent, un rangefinder laser a montaggio fisso è usato per misurare la distanza verso il fondo di un cilindro di vetro.
 partialmente riempito di un liquido. I valori di distanza visualizzati dal laser rangefinder per vari volumi di liquidi sono mostrati nella tabella seguente. Il diametro interno del cilindro di vetro è $8{,}00\ \text{cm}$.

@@ -218,7 +218,7 @@ air) is moving with velocity $v$
 in a frame of reference rotating with angular velocity $\Omega$, it
 feels a fictitious force called the
 Coriolis force given by $F_C/m =
-2v\Omega\sin\varphi$, where the angle $\varphi$ and the directions
+2v\Omega\sin\varphi$, dove l'angolo $\varphi$ and the directions
 are indicated in the figure below.
 
 
@@ -264,7 +264,7 @@ aria) si muove con velocità $v$
 in un quadro di riferimento che ruota con velocità angolare $\Omega$,
 sente una forza fittizia chiamata
 Forza di Coriolis data da $F_C/m =
-2v\Omega\sin\varphi$, where the angle $\varphi$ e le indicazioni
+2v\Omega\sin\varphi$, dove l'angolo $\varphi$ e le indicazioni
 sono indicati nella figura seguente.
 
 

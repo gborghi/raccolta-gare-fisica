@@ -19621,7 +19621,7 @@ Dovresti mettere libri pesanti o qualsiasi altro elemento.
 - Non si muove. Se è necessario alzare il bastone
 Sostenere, puoi mettere libri o qualsiasi altro elemento 
 Sotto il suo stesso. Guarda la foto. 
-2. Poi appendi il spring con il filo
+2. Poi appendi la molla con il filo
 - Portafogli. Una volta raggiunto il equilibrio,
 Appendi in porta un' arandale di provviste
 e tirando giù l'estremità inferiore, si spostano

@@ -303,7 +303,7 @@ Una semplice soluzione di sapone e bolla può essere fatta con acqua, liquido e 
 Potresti anche usare un'altra soluzione di soap bubble. In ogni caso,
 State la ricetta che avete usato.
 Oltre alla soluzione di soap-bubble, puoi usare i seguenti materiali per sperimentare:
-una scala di cucina, un stopwatch, una catena, un ruler, un rod, un thread, un wire, una canna da bere e
+una scala di cucina, un stopwatch, una catena, un righello, un'asta, un filo, un filo metallico, una canna da bere e
 altri tipici oggetti domestici.
 Bubble di sapone
 Con una canna da bere precedentemente immersa nella soluzione di bolle di sapone, le bolle di sapone possono essere facilmente prodotte. Su una superficie umida, forme di bolle di sapone emisferiche.

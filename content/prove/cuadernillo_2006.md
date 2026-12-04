@@ -11513,7 +11513,7 @@ c) Cuál será la variación de longitud en el resorte.
 
 <div class="qlang-split" data-lang="it"></div>
 
-**Due blocchi in pista, looping e spring**
+**Due blocchi in pista, looping e molla**
 
 82. Città di Buenos Aires. Verde. 
  

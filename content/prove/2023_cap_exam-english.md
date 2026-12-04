@@ -768,7 +768,7 @@ Un ione segue un percorso circolare in un campo magnetico uniforme. Quale singol
 
 The number of field lines crossing a given area is given by the electric flux. For a closed surface (like a cube or sphere) the total electric flux is given by Gauss's law:
 
-$$\text{Electric flux through a closed surface} = Q/\epsilon_0 \quad (1)$$
+$$\text{flusso elettrico attraverso una superficie chiusa} = Q/\epsilon_0 \quad (1)$$
 
 where $Q$ is the net charge inside the closed surface. A point charge $Q = 24q$ is placed somewhere inside a cube. The electric flux through the bottom surface of the cube is measured to be $\phi = \dfrac{3.98q}{\epsilon_0}$. What is the approximate location of the charge?
 
@@ -789,7 +789,7 @@ where $Q$ is the net charge inside the closed surface. A point charge $Q = 24q$ 
 
 Il numero di linee di campo che attraversano una determinata area è dato dal flusso elettrico. Per una superficie chiusa (come un cubo o una sfera) il flusso elettrico totale è dato dalla legge di Gauss:
 
-$$\text{Electric flux through a closed surface} = Q/\epsilon_0 \quad (1)$$
+$$\text{flusso elettrico attraverso una superficie chiusa} = Q/\epsilon_0 \quad (1)$$
 
 dove $Q$ è la carica netta all'interno della superficie chiusa. Una carica puntologica $Q = 24q$ è collocata da qualche parte all'interno di un cubo. Il flusso elettrico attraverso la superficie inferiore del cubo è misurato a $\phi = \dfrac{3.98q}{\epsilon_0}$. Qual è la posizione approssimativa della carica?
 

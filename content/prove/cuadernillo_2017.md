@@ -9332,7 +9332,7 @@ Posate, Missioni.
 Un carrello di 6 kg, situato a 5 m dal suolo, si scarica, arrivando al tratto A stesso 
 si abbassa la velocità dal momento che il tratto AB 
 di 2,5 m ha una rugosità di 0,20, 
-sapendo che la costante della primavera è di
+sapendo che la costante della molla è di
 5200 N/m. 
 a) Indicare quali energie si producono in 
 ogni stadio 1-2-3-4. 
@@ -9341,7 +9341,7 @@ c) Calcolare la velocità al punto 2.
 d) Indicare il lavoro svolto in 
 il tratto AB. 
 e) Calcolare quanto si comprime il 
-Primavera colpendo il carrello con il stesso.
+molla quando il carrello urta contro di esso.
 
 
 
@@ -10034,7 +10034,7 @@ a) Determinare il peso della campana
 b) Calcolare la lunghezza del cavo durante la notte. 
 (c) Supponiamo che ora il cavo di acciaio dal quale si appende la
 La campana è sostituita da una primavera. L'intervallo di
-Primavera quando si sopporta solo la campana è di 80 cm e 
+La molla, quando sostiene solo la campana, è di 80 cm e 
 quando si esercita una forza aggiuntiva di 100 N è di 90 cm. 
 Determina la costante elastica della primavera
 d) Qual è la lunghezza originale della sorgente (cioè quando non si
@@ -17346,7 +17346,7 @@ e) Quanto tempo ci vorrebbe per fermare i vagoni? Suppone che ci sia un arresto 
  
 In realtà sono presenti simultaneamente.
 sia la stazione di resorsione che il pistone come mostrato nella 
-figura 4. Come si trova presente la primavera, una volta 
+Figura 4. Come si presenta la molla, una volta 
 che i carri siano collegati al sistema di frenata di questo tipo 
 Oscilla. Come si trova presente il pistone con 
 L'olio, l'oscillazione sarà ammortizzata a causa della forza.
@@ -20060,7 +20060,7 @@ conosciuti: la massa della pietra 30 grammi e l'altezza del cartello, 4 m.
  
 Il concorrente "pendono" la pietra nella primavera A mentre è sostenuta verticalmente, e ,
 Quando la massa è in equilibrio, misura un allungamento di 1 cm. Ripeti la frase.
-prova con la primavera B e l'allungamento è di 2 cm. 
+Prova con la molla B e l'allungamento risulta 2 cm. 
  
 a) Quale delle sorgenti dovrebbe essere più compressa per spingere la pietra? 
 b) È vero che in questo caso la primavera più morbida richiede il doppio di
@@ -21958,7 +21958,7 @@ inizia ad accelerare, poi arriva a B dove inizia a descrivere un movimento.
 circolare su un orizzonte di radio R=0.25m, passando per il suo punto massimo ((C) e 
 completando il suo giro in B per continuare il suo movimento su una piattaforma 
 orizzontale senza macchi (tramo B-D). In questo tratto, la m1 colpisce plasticamente
-con una massa m2=25kg inizialmente a riposo, e continua fino alla primavera di k=300N/m 
+con una massa m2=25 kg inizialmente a riposo, e prosegue fino alla molla con k=300 N/m 
 e lo=0,1m situato al punto D. 
  
  
@@ -24454,7 +24454,7 @@ frequenza del sistema (f). La relazione con il periodo è la seguente:
 OAF 2017 - 137 
 PARTE B: Misura della frequenza di oscillazione del sistema massa-risorsa. 
 Procedura 
-1. Appartano la massa attaccata alla primavera a una piccola distanza verso il basso dal suo
+1. Allontanare la massa collegata alla molla di una breve distanza verso il basso rispetto al suo
 posizione di equilibrio, poi rilasciarla e verificare che oscilla.
 Verticalmente. Elimina eventuali vibrazioni del DFE o movimenti non
 Desiderate. Ripetete questo passo fino a quando il movimento del sistema massa-risorsa
@@ -24789,7 +24789,7 @@ Universale di Bunsen.
 d) Marchio con un pezzo di cinta sulla scala del
 centimetro, la parte inferiore della sorgente. 
 e) Colpisce il portace pesante (precedentemente pesante) al
-Primavera. Vede figura 1. 
+molla. Vedi figura 1. 
 f) Metti diverse masse nel portapesanti e osserva 
 con attenzione la parte inferiore di questo. El 
 L'allungamento in ogni caso è la differenza tra le due.
@@ -26931,7 +26931,7 @@ Quando una stazione di resorgenza è sottoposta a carichi crescenti, subisce def
 che, entro il limite elastico del materiale, siano proporzionali ai carichi applicati. 
 Possiamo esprimere questo comportamento con la seguente relazione:
 𝑃= 𝑘 ∆𝑙 
-Dove ∆l=l−l0 è la deformazione della primavera o l'allungamento della sua estremità, dal suo 
+Dove ∆𝑙= 𝑙−𝑙0 è la deformazione della molla o l'allungamento della sua estremità, a partire dalla sua 
 posizione di equilibrio, e k è una costante di proporzionalità chiamata costante 
 - Elastico. 
 La costante elastica della primavera dipende dalle caratteristiche geometriche della primavera e 
@@ -26950,7 +26950,7 @@ Materiale di laboratorio
 Sviluppo sperimentale 
 1.- Si sospende la parte di supporto e si verifica l'estensione 
 - di equilibrio (senza corpo sospeso). 
-2.- Ora aggiungiamo il piatto (precedentemente pesante) alla primavera,
+2.- Ora annessiamo il disco (precedentemente pesato) alla molla,
 Considerandolo il primo corpo, di massa m1. Il suo peso
 La sua estensione verso la risorsa si avvicinerà a una nuova lunghezza di equilibrio. 
 3.- Continuare ad aggregare masse, verificando ogni carico 
@@ -28799,7 +28799,7 @@ che comincia a oscillare.
 e registrarlo sulla tabella. 
 6. Calcolare il periodo di oscillazione e 
 registrarlo sulla tabella. 
-7. Togliere il pesce e tagliare due spirale dalla primavera. 
+7. Rimuovere il peso e tagliare 2 spire della molla. 
 Misurare
 la 
 nuovo 
@@ -28809,7 +28809,7 @@ L2.
 Registratela sulla tabella. 
 8. Ripetere i passi 3 a 6 per determinare il 
 il periodo di una oscillazione completa e registrarla nella tabella. 
-9. Ripetere i passi 7 e 8 per nuove lunghezze della primavera. 
+9. Ripetere i passaggi 7 e 8 per nuove lunghezze della molla. 
 
  
 156 - OAF 2017 

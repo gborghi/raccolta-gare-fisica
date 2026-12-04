@@ -22,16 +22,11 @@ tags:
 Question 1
 A large container ship is coming in to port and must be pushed by a tugboat. While the tug
 and the container ship being pushed are speeding up to cruising speed,
-(A) the amount of force with which the tug pushes against the container ship is equal to the
-amount of force with which the container ship pushes back against the tug.
-(B) the amount of force with which the tug pushes against the container ship is smaller than
-the amount of force with which the container ship pushes back against the tug.
-(C) the amount of force with which the tug pushes against the container ship is greater than
-the amount of force with which the container ship pushes back against the tug.
-(D) the tug’s engine is running so the tug pushes against the container ship, but the container
-ship’s engine is not running so it can’t push back against the tug.
-(E) neither the tug nor the container ship exert any force on the other. The container ship is
-pushed forward simply because it is in the way of the tug.
+- **A.** the amount of force with which the tug pushes against the container ship is equal to the amount of force with which the container ship pushes back against the tug.
+- **B.** the amount of force with which the tug pushes against the container ship is smaller than the amount of force with which the container ship pushes back against the tug.
+- **C.** the amount of force with which the tug pushes against the container ship is greater than the amount of force with which the container ship pushes back against the tug.
+- **D.** the tug’s engine is running so the tug pushes against the container ship, but the container ship’s engine is not running so it can’t push back against the tug.
+- **E.** neither the tug nor the container ship exert any force on the other. The container ship is pushed forward simply because it is in the way of the tug.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -45,16 +40,9 @@ pushed forward simply because it is in the way of the tug.
 Domanda 1
 Una grande nave container sta arrivando al porto e deve essere spinta da un rimorchiatore. Mentre il remucchio
 e la nave contenitore che viene spinta si sta accelerando alla velocità di crociera,
-(A) la forza con cui il rimorchio spinge contro la nave contenitore è pari alla forza di
-la forza con cui la nave container spinge contro il rimorchio.
-b) la forza con cui il rimorchio spinge contro la nave contenitore è inferiore a
-la forza con cui la nave container spinge contro il rimorchio.
-C) la forza con cui il remucchio spinge contro la nave contenitore è superiore a
-la forza con cui la nave container spinge contro il rimorchio.
-(D) il motore dei remolchi è in funzione, quindi il remolco spinge contro la nave contenitore, ma il contenitore
-Il motore della nave non funziona, quindi non può respingere il rimorchio.
-(E) né il rimorchio né la nave contenitore esercitano alcuna forza sull'altro. La nave container è
-Il sistema di trasporto è stato spinto in avanti semplicemente perché si trovava in mezzo al remucchio.
+- **A.** la forza con cui il rimorchio spinge contro la nave contenitore è pari alla forza di la forza con cui la nave container spinge contro il rimorchio. b) la forza con cui il rimorchio spinge contro la nave contenitore è inferiore a la forza con cui la nave container spinge contro il rimorchio. C) la forza con cui il remucchio spinge contro la nave contenitore è superiore a la forza con cui la nave container spinge contro il rimorchio.
+- **D.** il motore dei remolchi è in funzione, quindi il remolco spinge contro la nave contenitore, ma il contenitore Il motore della nave non funziona, quindi non può respingere il rimorchio.
+- **E.** né il rimorchio né la nave contenitore esercitano alcuna forza sull'altro. La nave container è Il sistema di trasporto è stato spinto in avanti semplicemente perché si trovava in mezzo al remucchio.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -73,16 +61,11 @@ Il sistema di trasporto è stato spinto in avanti semplicemente perché si trova
 Question 2
 A large container ship is coming in to port and must be pushed by a tugboat. After the tug and
 the container ship being pushed have reached a constant cruising speed,
-(A) the amount of force with which the tug pushes against the container ship is equal to the
-amount of force with which the container ship pushes back against the tug.
-(B) the amount of force with which the tug pushes against the container ship is smaller than
-the amount of force with which the container ship pushes back against the tug.
-(C) the amount of force with which the tug pushes against the container ship is greater than
-the amount of force with which the container ship pushes back against the tug.
-(D) the tug’s engine is running so the tug pushes against the container ship, but the container
-ship’s engine is not running so it can’t push back against the tug.
-(E) neither the tug nor the container ship exert any force on the other. The container ship is
-pushed forward simply because it is in the way of the tug.
+- **A.** the amount of force with which the tug pushes against the container ship is equal to the amount of force with which the container ship pushes back against the tug.
+- **B.** the amount of force with which the tug pushes against the container ship is smaller than the amount of force with which the container ship pushes back against the tug.
+- **C.** the amount of force with which the tug pushes against the container ship is greater than the amount of force with which the container ship pushes back against the tug.
+- **D.** the tug’s engine is running so the tug pushes against the container ship, but the container ship’s engine is not running so it can’t push back against the tug.
+- **E.** neither the tug nor the container ship exert any force on the other. The container ship is pushed forward simply because it is in the way of the tug.
 
 If $y = mx + b$ then a plot of $y$ versus $x$ is a straight line with slope $m$. For the next two questions,
 consider the equation
@@ -100,16 +83,9 @@ $$l + l_0 = \frac{2n-1}{4}\,\frac{v_s}{f} .$$
 Domanda 2
 Una grande nave container sta arrivando al porto e deve essere spinta da un rimorchiatore. Dopo il traino e
 il container che viene spinto ha raggiunto una velocità di crociera costante,
-(A) la forza con cui il rimorchio spinge contro la nave contenitore è pari alla forza di
-la forza con cui la nave container spinge contro il rimorchio.
-b) la forza con cui il rimorchio spinge contro la nave contenitore è inferiore a
-la forza con cui la nave container spinge contro il rimorchio.
-C) la forza con cui il remucchio spinge contro la nave contenitore è superiore a
-la forza con cui la nave container spinge contro il rimorchio.
-(D) il motore dei remolchi è in funzione, quindi il remolco spinge contro la nave contenitore, ma il contenitore
-Il motore della nave non funziona, quindi non può respingere il rimorchio.
-(E) né il rimorchio né la nave contenitore esercitano alcuna forza sull'altro. La nave container è
-Il sistema di trasporto è stato spinto in avanti semplicemente perché si trovava in mezzo al remucchio.
+- **A.** la forza con cui il rimorchio spinge contro la nave contenitore è pari alla forza di la forza con cui la nave container spinge contro il rimorchio. b) la forza con cui il rimorchio spinge contro la nave contenitore è inferiore a la forza con cui la nave container spinge contro il rimorchio. C) la forza con cui il remucchio spinge contro la nave contenitore è superiore a la forza con cui la nave container spinge contro il rimorchio.
+- **D.** il motore dei remolchi è in funzione, quindi il remolco spinge contro la nave contenitore, ma il contenitore Il motore della nave non funziona, quindi non può respingere il rimorchio.
+- **E.** né il rimorchio né la nave contenitore esercitano alcuna forza sull'altro. La nave container è Il sistema di trasporto è stato spinto in avanti semplicemente perché si trovava in mezzo al remucchio.
 
 Se $y = mx + b$, allora un tratto di $y$ contro $x$ è una linea retta con pendenza $m$. Per le prossime due domande,
 Considerare l'equazione
@@ -371,23 +347,9 @@ Since the plot was unlabeled the teacher has to ask the class if anyone thinks i
 out whose assignment it came from. Even though they won’t get many marks for an unlabeled
 plot five students claim it as their work, making the following statements. To whom does it
 belong?
-(A) I plotted the number of birds on the island versus time over many years. The number was
-constant for the first few years but then decreased greatly over a single year because of a
-disease. After that the number increased more slowly until eventually it was greater than
-it had originally been.
-- **B.** I plotted the height of a swing above the ground against horizontal distance.
-- **C.** I plotted the volume of water in a jug as I poured out a glass of water, then stopped
-pouring, then poured another and so on until I had poured four glasses and then filled up
-the jug from the tap so it had enough water for another four glasses.
-(D) I added different masses of compound A to some of compound B so the total initial mass
-was fixed and measured how much of A was left after they reacted. I plotted the amount
-of A left against the amount of A I added. When I only added a little A there wasn’t
-much left at the end, but as I added more the amount left first increased and then
-decreased before increasing again.
-(E) I plotted the temperature of my water and ice mixture versus time. First I had room
-temperature water, then I added ice and stirred until the mixture reached $0\ ^\circ\text{C}$. It stayed
-at $0\ ^\circ\text{C}$ until the ice had all melted and then slowly increased back up to room
-temperature.
+- **A.** I plotted the number of birds on the island versus time over many years. The number was constant for the first few years but then decreased greatly over a single year because of a disease. After that the number increased more slowly until eventually it was greater than it had originally been. - **B.** I plotted the height of a swing above the ground against horizontal distance. - **C.** I plotted the volume of water in a jug as I poured out a glass of water, then stopped pouring, then poured another and so on until I had poured four glasses and then filled up the jug from the tap so it had enough water for another four glasses.
+- **D.** I added different masses of compound A to some of compound B so the total initial mass was fixed and measured how much of A was left after they reacted. I plotted the amount of A left against the amount of A I added. When I only added a little A there wasn’t much left at the end, but as I added more the amount left first increased and then decreased before increasing again.
+- **E.** I plotted the temperature of my water and ice mixture versus time. First I had room temperature water, then I added ice and stirred until the mixture reached $0\ ^\circ\text{C}$. It stayed at $0\ ^\circ\text{C}$ until the ice had all melted and then slowly increased back up to room temperature.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -405,23 +367,9 @@ Poiché il complotto non è stato etichettato l'insegnante deve chiedere alla cl
 - E' stato il mio primo lavoro. Anche se non otterranno molti voti per un non etichettato
 Cinque studenti lo rivendicano come loro lavoro, facendo le seguenti dichiarazioni. A chi è successo ?
 - Che cosa?
-(A) Ho tracciato il numero di uccelli sull'isola rispetto al tempo per molti anni. Il numero era
-La crescita dei prezzi è stata costante per i primi anni, ma è diminuita notevolmente in un solo anno a causa di un aumento del tasso di cambio.
-- Malattia. Dopo questo il numero è aumentato più lentamente fino a quando alla fine è stato superiore a
-Era stato originariamente.
-- **B.** Ho tracciato l'altezza di uno swing sopra il terreno contro la distanza orizzontale.
-- **C.** Ho tracciato il volume di acqua in un vaso mentre versò un bicchiere d'acqua, poi mi sono fermata
-versando, poi versando un altro e così via fino a quando non avevo versato quattro bicchieri e poi riempito
-la ciotola del rubinetto, così che avesse abbastanza acqua per altri quattro bicchieri.
-(D) Ho aggiunto diverse masse di composto A a alcune di composto B così la massa iniziale totale
-La quantità di A rimasta dopo la reazione è stata fissata e misurata. Ho tracciato l'importo
-di A sinistra rispetto all'importo di A I aggiunto. Quando ho aggiunto solo un piccolo A non c'era
-E' stato molto meno alla fine, ma quando ho aggiunto di più, la quantità rimasta è aumentata prima e poi
-diminuito prima di aumentare di nuovo.
-(E) Ho tracciato la temperatura della mia miscela di acqua e ghiaccio rispetto al tempo. Prima avevo spazio.
-l'acqua a temperatura, poi aggiungo ghiaccio e mescolato fino a quando la miscela raggiunge $0\ ^\circ\text{C}$. E' rimasto .
-a $0\ ^\circ\text{C}$ fino a quando il ghiaccio non si era sciolto e poi lentamente aumentato fino alla stanza
-temperatura.
+- **A.** Ho tracciato il numero di uccelli sull'isola rispetto al tempo per molti anni. Il numero era La crescita dei prezzi è stata costante per i primi anni, ma è diminuita notevolmente in un solo anno a causa di un aumento del tasso di cambio. - Malattia. Dopo questo il numero è aumentato più lentamente fino a quando alla fine è stato superiore a Era stato originariamente. - **B.** Ho tracciato l'altezza di uno swing sopra il terreno contro la distanza orizzontale. - **C.** Ho tracciato il volume di acqua in un vaso mentre versò un bicchiere d'acqua, poi mi sono fermata versando, poi versando un altro e così via fino a quando non avevo versato quattro bicchieri e poi riempito la ciotola del rubinetto, così che avesse abbastanza acqua per altri quattro bicchieri.
+- **D.** Ho aggiunto diverse masse di composto A a alcune di composto B così la massa iniziale totale La quantità di A rimasta dopo la reazione è stata fissata e misurata. Ho tracciato l'importo di A sinistra rispetto all'importo di A I aggiunto. Quando ho aggiunto solo un piccolo A non c'era E' stato molto meno alla fine, ma quando ho aggiunto di più, la quantità rimasta è aumentata prima e poi diminuito prima di aumentare di nuovo.
+- **E.** Ho tracciato la temperatura della mia miscela di acqua e ghiaccio rispetto al tempo. Prima avevo spazio. l'acqua a temperatura, poi aggiungo ghiaccio e mescolato fino a quando la miscela raggiunge $0\ ^\circ\text{C}$. E' rimasto . a $0\ ^\circ\text{C}$ fino a quando il ghiaccio non si era sciolto e poi lentamente aumentato fino alla stanza temperatura.
 
 **Topic:** [[Thermodynamics]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]]
@@ -450,22 +398,11 @@ After complaining to her physicist mother, and making her mother observe one of 
 tosses, Delightra is told that it is completely implausible for Gladell to be cheating in this
 manner, as the coin rotates once for each coin-length it moves upwards. Which of the following
 is the best explanation of why?
-(A) Although Gladell can flip the coin to the same height each time and accurately judge this
-height, quantum mechanics tells us that there will be some inherent uncertainty in the
-coin’s and her hand’s position, and the sum of these is greater than a coin length so the
-coin may flip an extra time.
-(B) Even if Gladell tries to flick the coin exactly the same way each time, the small differences
-in the initial vertical velocity mean that the height of the toss isn’t accurate to within a
-coin length, so it might flip an extra time before she catches it.
-(C) Because the coin rotates once per coin length, the chaotic eddy currents in the air slow
-the coin’s spin, so although Gladell can get the position right to within a coin length, the
-coin may have flipped an extra time.
-(D) Although Gladell can flick the coin to the same height within a coin length each time, she
-cannot measure that constant height to within a coin length and so she can’t calculate
-where to put her hand.
-(E) Even if Gladell flicks the coin to the same height within a coin length each time, she will
-give it some slight horizontal velocity, so the time for which the coin is in the air changes
-and it might flip an extra time before she catches it.
+- **A.** Although Gladell can flip the coin to the same height each time and accurately judge this height, quantum mechanics tells us that there will be some inherent uncertainty in the coin’s and her hand’s position, and the sum of these is greater than a coin length so the coin may flip an extra time.
+- **B.** Even if Gladell tries to flick the coin exactly the same way each time, the small differences in the initial vertical velocity mean that the height of the toss isn’t accurate to within a coin length, so it might flip an extra time before she catches it.
+- **C.** Because the coin rotates once per coin length, the chaotic eddy currents in the air slow the coin’s spin, so although Gladell can get the position right to within a coin length, the coin may have flipped an extra time.
+- **D.** Although Gladell can flick the coin to the same height within a coin length each time, she cannot measure that constant height to within a coin length and so she can’t calculate where to put her hand.
+- **E.** Even if Gladell flicks the coin to the same height within a coin length each time, she will give it some slight horizontal velocity, so the time for which the coin is in the air changes and it might flip an extra time before she catches it.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -489,22 +426,11 @@ Dopo aver lamentato la sua madre fisica, e aver fatto osservare una delle monete
 Delightra ha detto che è completamente improbabile che Gladell stia tradendo in questo
 La moneta ruota una volta per ogni lunghezza, si muove verso l'alto. Qual è di seguito indicato:
 e' la migliore spiegazione del perché?
-(A) Anche se Gladell può girare la moneta alla stessa altezza ogni volta e giudicare con precisione questo
-L'altezza, la meccanica quantistica ci dice che ci sarà una certa incertezza intrinseca nel
-Le monete e la posizione della mano, e la somma di questi è maggiore di una lunghezza di moneta così la
-La moneta potrebbe essere spinta un'altra volta.
-(B) Anche se Gladell cerca di girare la moneta esattamente nello stesso modo ogni volta, le piccole differenze
-In questo caso, la velocità verticale iniziale significa che l'altezza del lancio non è accurata a
-lunghezza della moneta, quindi potrebbe girare un tempo in piu' prima che la catturi.
-(C) Poiché la moneta ruota una volta per ogni lunghezza, le correnti caotiche nell'aria rallentano
-la moneta gira, quindi anche se Gladell può ottenere la posizione destra entro una lunghezza della moneta, la
-La moneta potrebbe aver fatto un tempo in più.
-(D) Anche se Gladell può spostare la moneta alla stessa altezza all'interno di una lunghezza di moneta ogni volta, lei
-non può misurare quella altezza costante entro una lunghezza di moneta e quindi non può calcolare
-Dove metterla la mano.
-(E) Anche se Gladell lancia la moneta alla stessa altezza all'interno di una moneta lunghezza ogni volta,
-dare una leggera velocità orizzontale, così il tempo per il quale la moneta è in aria cambia
-E potrebbe cambiare un po' di tempo prima che la catturi.
+- **A.** Anche se Gladell può girare la moneta alla stessa altezza ogni volta e giudicare con precisione questo L'altezza, la meccanica quantistica ci dice che ci sarà una certa incertezza intrinseca nel Le monete e la posizione della mano, e la somma di questi è maggiore di una lunghezza di moneta così la La moneta potrebbe essere spinta un'altra volta.
+- **B.** Anche se Gladell cerca di girare la moneta esattamente nello stesso modo ogni volta, le piccole differenze In questo caso, la velocità verticale iniziale significa che l'altezza del lancio non è accurata a lunghezza della moneta, quindi potrebbe girare un tempo in piu' prima che la catturi.
+- **C.** Poiché la moneta ruota una volta per ogni lunghezza, le correnti caotiche nell'aria rallentano la moneta gira, quindi anche se Gladell può ottenere la posizione destra entro una lunghezza della moneta, la La moneta potrebbe aver fatto un tempo in più.
+- **D.** Anche se Gladell può spostare la moneta alla stessa altezza all'interno di una lunghezza di moneta ogni volta, lei non può misurare quella altezza costante entro una lunghezza di moneta e quindi non può calcolare Dove metterla la mano.
+- **E.** Anche se Gladell lancia la moneta alla stessa altezza all'interno di una moneta lunghezza ogni volta, dare una leggera velocità orizzontale, così il tempo per il quale la moneta è in aria cambia E potrebbe cambiare un po' di tempo prima che la catturi.
 
 **Topic:** [[Newtonian Mechanics]], [[Oscillations & Waves]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Physical Modeling (metodo)|Physical Modeling]]

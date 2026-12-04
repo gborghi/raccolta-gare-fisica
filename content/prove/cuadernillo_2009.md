@@ -7149,7 +7149,7 @@ Calcolare:
 5. Velocità in C
 6. Spazio e cd 
 7. Lavorato di rasatura nel tratto DE 
-8. Costante elastica della primavera K 
+8. Costante elastica della molla K 
 Per l'elasticità della primavera, il corpo viene spinto indietro, per questo scopo.
 Calcolare: 
 9. e cd La velocità con cui il corpo passa di nuovo attraverso il punto D. 
@@ -16729,7 +16729,7 @@ looping è abbastanza pulita da disprezzare il ruggine.
 Il tratto FG ha μFG = 0,075. 
 Calcolare: 
 1. Velocità totale al punto D. 
-2. K della primavera. 
+2. K della molla. 
 3. Velocità al punto superiore del looping. 
 4. Energia meccanica al punto superiore del looping. 
 5. F massima compressione applicata alla stazione di resorgenza. 
@@ -17533,7 +17533,7 @@ Massa di sostanza elettrolitica-Ms=10kg
 Massa del recinto metallico-m= 5 kg 
 g = 10 m/sec2 
 Campo magnetico terrestre Bt=3,46 X 10-5 T 
-Altezza dell'inizio della primavera: io= 5 cm 
+Altezza iniziale della molla: yo = 5 cm 
 Lunghezza del recinto b=60 cm 
 Altezza verticale della sostanza elettrolitica a=20 cm 
 Larghezza c= 30 cm
@@ -19534,8 +19534,8 @@ Lista dei materiali:
 • Supporto universale 
 • Regolamento 
 Procedura: 
-1-Sospendere la primavera e successivamente aggiungere masse (Figura 1). 
-2-Ricorda l'allungamento (e) della primavera rispetto alla sua lunghezza originale,
+1-Sospendi la molla e aggiungi successivamente delle masse (figura 1). 
+2-Annotare l'allungamento (y) della molla rispetto alla sua lunghezza originale, man mano che si
 si aggiungono le masse (m). Per effettuare le misure di lunghezza è necessario 
 aspettare che il sistema massa-risorsa sia in equilibrio. 
 3- Con i dati di massa (in g) e di lunghezza (in cm ), costruire il grafico di 
@@ -26074,7 +26074,7 @@ Redactar un informe escrito con letra clara que contenga:
 
 PE34. Città di San Luis. Blu. 
 Obiettivi 
-1. Studi sulla dipendenza del periodo di oscillazione della primavera dalla massa. 
+1. Studio della dipendenza del periodo di oscillazione della molla dalla massa. 
 2. Determinazione della costante di forza di una resorte 
 Materiali 
 Un supporto

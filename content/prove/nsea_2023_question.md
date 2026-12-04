@@ -1921,10 +1921,10 @@ La formazione degli elementi di picco di ferro $^{56}_{26}$Fe, $^{56}_{28}$Ni e 
 
 The Seebeck coefficient of a material characterizes the voltage built up when a small temperature gradient is set up across it. It is defined by the relation $S = dV/dT$. Only the relative Seebeck coefficients of materials may be determined since, connecting a voltmeter introduces other voltages. The relative Seebeck coefficients of some elemental materials in $\mu\text{V/K}$ are:
 
-(A) Aluminium: 3.5
-(B) Carbon: 3
-(C) Sodium: $-5$
-(D) Platinum: 0
+- **A.** Aluminium: 3.5
+- **B.** Carbon: 3
+- **C.** Sodium: $-5$
+- **D.** Platinum: 0
 
 The absolute Seebeck coefficient of Platinum is $-5\,\mu\text{V/K}$ at room temperature. The combination of two metals which will give maximum voltage difference when used to make a thermocouple is
 
@@ -1946,10 +1946,10 @@ The absolute Seebeck coefficient of Platinum is $-5\,\mu\text{V/K}$ at room temp
 
 Il coefficiente Seebeck di un materiale caratterizza la tensione generata quando un piccolo gradiente di temperatura viene impostato su di esso. È definito con la relazione $S = dV/dT$. Solo i coefficienti relativi di Seebeck dei materiali possono essere determinati poiché, collegando un voltmeter, si introducono altre tensioni. I coefficienti relativi di Seebeck di alcuni materiali elementari in $\mu\text{V/K}$ sono:
 
-(A) Aluminio: 3,5
-(B) Carbonio: 3
-(C) Sodio: $-5$
-(D) Platino: 0
+- **A.** Aluminio: 3,5
+- **B.** Carbonio: 3
+- **C.** Sodio: $-5$
+- **D.** Platino: 0
 
 Il coefficiente di Seebeck assoluto del platino è $-5\,\mu\text{V/K}$ a temperatura ambiente. La combinazione di due metalli che, quando utilizzati per la realizzazione di un termopare, danno la differenza massima di tensione è
 

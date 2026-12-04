@@ -24,19 +24,11 @@ A girl throws a teddy bear straight up. Consider the motion of the bear only
 after it has left the girl’s hand but before it touches the ground, and assume that
 forces exerted by the air are negligible. For these conditions, the force(s)
 acting on the bear is (are):
-(A) a downward force of gravity along with a steadily decreasing
-upward force.
-(B) a steadily decreasing upward force from the moment it leaves the
-girl’s hand until it reaches its highest point; on the way down there
-is a steadily increasing downward force of gravity as the bear gets
-closer to the earth.
-
-(C) an almost constant downward force of gravity along with an upward force that steadily
-decreases until the bear reaches its highest point; on the way down there is only a
-constant downward force of gravity.
-(D) an almost constant downward force of gravity only.
-(E) none of the above. The bear falls back to the ground because of its natural tendency to
-rest on the surface of the earth.
+- **A.** a downward force of gravity along with a steadily decreasing upward force.
+- **B.** a steadily decreasing upward force from the moment it leaves the girl’s hand until it reaches its highest point; on the way down there is a steadily increasing downward force of gravity as the bear gets closer to the earth.
+- **C.** an almost constant downward force of gravity along with an upward force that steadily decreases until the bear reaches its highest point; on the way down there is only a constant downward force of gravity.
+- **D.** an almost constant downward force of gravity only.
+- **E.** none of the above. The bear falls back to the ground because of its natural tendency to rest on the surface of the earth.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -52,19 +44,10 @@ Una ragazza lancia un orso da peluche dritto in su. Considerate solo il moviment
 dopo aver lasciato la mano della ragazza, ma prima di toccare il terreno, e supponiamo che
 Le forze esercitate dall'aria sono trascurabili. Per queste condizioni, la forza
 agiscono sull'orso è (sono):
-(A) una forza gravitazionale in discesa con una forza gravitazionale in continua diminuzione
-forza verso l'alto.
-(B) una forza ascendente che diminuisce costantemente dal momento in cui lascia il
-La mano della ragazza finché non raggiunge il punto più alto;
-è una forza di gravità che aumenta costantemente verso il basso mentre l'orso si
-più vicino alla terra.
-
-(C) una forza gravitazionale in discesa quasi costante insieme ad una forza ascendente che
-diminuisce fino a quando l'orso raggiunge il suo punto più alto; sulla strada verso il basso c'è solo un
-forza di gravità costante verso il basso.
-D) una forza gravitazionale in discesa quasi costante.
-(E) nessuna delle disposizioni di cui sopra. L'orso cade di nuovo a terra a causa della sua naturale tendenza a
-riposo sulla superficie della terra.
+- **A.** una forza gravitazionale in discesa con una forza gravitazionale in continua diminuzione forza verso l'alto.
+- **B.** una forza ascendente che diminuisce costantemente dal momento in cui lascia il La mano della ragazza finché non raggiunge il punto più alto; è una forza di gravità che aumenta costantemente verso il basso mentre l'orso si più vicino alla terra.
+- **C.** una forza gravitazionale in discesa quasi costante insieme ad una forza ascendente che diminuisce fino a quando l'orso raggiunge il suo punto più alto; sulla strada verso il basso c'è solo un forza di gravità costante verso il basso. D) una forza gravitazionale in discesa quasi costante.
+- **E.** nessuna delle disposizioni di cui sopra. L'orso cade di nuovo a terra a causa della sua naturale tendenza a riposo sulla superficie della terra.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -85,18 +68,11 @@ A school bus breaks down and receives a push back to the garage from a small com
 shown in the diagram.
 
 While the car, still pushing the bus, is speeding up to get up to cruising speed:
-(A) the amount of force with which the car pushes against the bus is equal to that with
-which the bus pushes back against the car.
-(B) the amount of force with which the car pushes against the bus is smaller than that with
-which the bus pushes back against the car.
-(C) the amount of force with which the car pushes against the bus is greater than that with
-which the bus pushes back against the car.
-(D) the car’s engine is running so the car pushes against the bus, but the bus’s engine is not
-running so the bus can’t push back against the car. The bus is pushed forward simply
-because it is in the way of the car.
-(E) neither the car nor the bus exert any force on the other. The bus is pushed forward
- simply because it is in the way of the car.
-Australian Science Olympiads
+- **A.** the amount of force with which the car pushes against the bus is equal to that with which the bus pushes back against the car.
+- **B.** the amount of force with which the car pushes against the bus is smaller than that with which the bus pushes back against the car.
+- **C.** the amount of force with which the car pushes against the bus is greater than that with which the bus pushes back against the car.
+- **D.** the car’s engine is running so the car pushes against the bus, but the bus’s engine is not running so the bus can’t push back against the car. The bus is pushed forward simply because it is in the way of the car.
+- **E.** neither the car nor the bus exert any force on the other. The bus is pushed forward simply because it is in the way of the car. Australian Science Olympiads
 
 2007 Physics National Qualifying Examination
 
@@ -116,18 +92,10 @@ Un autobus scolastico si rompe e riceve un respiro al garage da una piccola auto
 il diagramma.
 
 Mentre l'auto, che spinge ancora l'autobus, si sta accelerando per raggiungere la velocità di crociera:
-(A) la forza con cui l'auto spinge contro l'autobus è pari a quella con cui
-che l'autobus spinge indietro contro l'auto.
-b) la forza con cui l'auto spinge contro l'autobus è inferiore a quella con cui
-che l'autobus spinge indietro contro l'auto.
-(C) la forza con cui l'auto spinge contro l'autobus è superiore a quella con cui
-che l'autobus spinge indietro contro l'auto.
-(D) il motore dell'automobile è in funzione, quindi l'automobile spinge contro l'autobus, ma il motore dell'autobus non è
-Correrà così che l'autobus non possa spingere contro l'auto. L'autobus viene spinto avanti semplicemente
-Perche' sta in mezzo alla macchina.
-(E) né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L' autobus è spinto in avanti .
-semplicemente perché è in mezzo all'auto.
-Olimpiadi scientifici australiani
+- **A.** la forza con cui l'auto spinge contro l'autobus è pari a quella con cui che l'autobus spinge indietro contro l'auto. b) la forza con cui l'auto spinge contro l'autobus è inferiore a quella con cui che l'autobus spinge indietro contro l'auto.
+- **C.** la forza con cui l'auto spinge contro l'autobus è superiore a quella con cui che l'autobus spinge indietro contro l'auto.
+- **D.** il motore dell'automobile è in funzione, quindi l'automobile spinge contro l'autobus, ma il motore dell'autobus non è Correrà così che l'autobus non possa spingere contro l'auto. L'autobus viene spinto avanti semplicemente Perche' sta in mezzo alla macchina.
+- **E.** né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L' autobus è spinto in avanti . semplicemente perché è in mezzo all'auto. Olimpiadi scientifici australiani
 
 2007 Fisica esame nazionale di qualifica
 
@@ -152,17 +120,11 @@ A school bus breaks down and receives a push back to the garage from a small com
 shown in the diagram.
 
 After the car reaches the constant cruising speed at which the driver wishes to push the bus;
-(A) the amount of force with which the car pushes against the bus is equal to that with
-which the bus pushes back against the car.
-(B) the amount of force with which the car pushes against the bus is less than that with
-which the bus pushes back against the car.
-(C) the amount of force with which the car pushes against the bus is greater than that with
-which the bus pushes back against the car.
-(D) the car’s engine is running so the car pushes against the bus, but the bus’s engine is not
-running so the bus can’t push back against the car. The bus is pushed forward simply
-because it is in the way of the car.
-(E) neither the car nor the bus exert any force on the other. The bus is pushed forward
-simply because it is in the way of the car.
+- **A.** the amount of force with which the car pushes against the bus is equal to that with which the bus pushes back against the car.
+- **B.** the amount of force with which the car pushes against the bus is less than that with which the bus pushes back against the car.
+- **C.** the amount of force with which the car pushes against the bus is greater than that with which the bus pushes back against the car.
+- **D.** the car’s engine is running so the car pushes against the bus, but the bus’s engine is not running so the bus can’t push back against the car. The bus is pushed forward simply because it is in the way of the car.
+- **E.** neither the car nor the bus exert any force on the other. The bus is pushed forward simply because it is in the way of the car.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -178,17 +140,10 @@ Un autobus scolastico si rompe e riceve un respiro al garage da una piccola auto
 il diagramma.
 
 Dopo che l'auto raggiunge la velocità di crociera costante a cui il conducente desidera spingere l'autobus;
-(A) la forza con cui l'auto spinge contro l'autobus è pari a quella con cui
-che l'autobus spinge indietro contro l'auto.
-b) la forza con cui l'auto spinge contro l'autobus è inferiore a quella con cui
-che l'autobus spinge indietro contro l'auto.
-(C) la forza con cui l'auto spinge contro l'autobus è superiore a quella con cui
-che l'autobus spinge indietro contro l'auto.
-(D) il motore dell'automobile è in funzione, quindi l'automobile spinge contro l'autobus, ma il motore dell'autobus non è
-Correrà così che l'autobus non possa spingere contro l'auto. L'autobus viene spinto avanti semplicemente
-Perche' sta in mezzo alla macchina.
-(E) né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L' autobus è spinto in avanti
-semplicemente perché è in mezzo all'auto.
+- **A.** la forza con cui l'auto spinge contro l'autobus è pari a quella con cui che l'autobus spinge indietro contro l'auto. b) la forza con cui l'auto spinge contro l'autobus è inferiore a quella con cui che l'autobus spinge indietro contro l'auto.
+- **C.** la forza con cui l'auto spinge contro l'autobus è superiore a quella con cui che l'autobus spinge indietro contro l'auto.
+- **D.** il motore dell'automobile è in funzione, quindi l'automobile spinge contro l'autobus, ma il motore dell'autobus non è Correrà così che l'autobus non possa spingere contro l'auto. L'autobus viene spinto avanti semplicemente Perche' sta in mezzo alla macchina.
+- **E.** né l'auto né l'autobus esercitano alcuna forza l'uno sull'altro. L' autobus è spinto in avanti semplicemente perché è in mezzo all'auto.
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Physical Modeling (metodo)|Physical Modeling]]

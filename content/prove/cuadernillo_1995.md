@@ -977,7 +977,7 @@ Nella pista della figura ci sono 2 blocchi, che possono muoversi con scarsa rott
 a) Considerare quale altezza deve essere abbassata per far passare il blocco A attraverso il punto E con la minima velocità, senza cadere dal binario.
 b) Dopo aver attraversato E a questa velocità, si trova con il blocco B che era in riposo, e si accolgono per dirigere insieme verso la sorgente di costante elastica di K=1800 N.m. Determinare:
 - A che velocità si muoveranno dopo l'attacco?
-- Che lunghezza si comprimerà la primavera. (Figura. Dati: m1=8kg; m2=4kg; CE=1m; coef m=0,4; x=1m; g=9,8 m/s$^2$)
+- Quanto si comprimerà la molla. (figura. Dati: m1=8 kg; m2=4 kg; CE=1 m; coeff m=0,4; x=1 m; g=9,8 m/s$^2$)
 
 
 <!--fig:start-->
@@ -4896,7 +4896,7 @@ Un recipiente con 400m$^3$ de agua se encuentra sobre una balanza de resorte. ¿
 
 **Local 94 - Castelar (contenitore con acqua, bilancia di scarico)**
 
-Un recipiente con 400 m $^3$ di acqua si trova su una bilancia di primavera. Qual è la lettura sulla bilancia quando si immerge un pezzo di ferro di 62,4 g, sospeso da un filo? (Il peso del recipiente è di 100 g)
+Un recipiente contenente 400 m$^3$ di acqua si trova su una bilancia a molla. Quale sarà la lettura sulla bilancia quando si immerge un pezzo di ferro di 62,4 g, sospeso a un filo? (Il peso del recipiente è di 100 g)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]]

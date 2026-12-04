@@ -176,7 +176,7 @@ Globi has decided to fly to the moon. He would like to visit the extraterrestria
 
 **Domanda 1.4 (MC)**
 
-Globi ha deciso di volare sulla luna. Vorrebbe visitare gli extraterrestri che dovrebbero vivere sulla luna. Poiché naturalmente non vuole venire senza nulla, ha deciso di portare con sé una ruota di formaggio svizzero. Poiché vuole dividerla in modo equo, porta anche una scala di primavera con sé. La scala è calibrata sulla Terra e la costante gravitazionale sulla Luna è circa sei volte più piccola di quella terrestre. Cosa scopre quando pesa la ruota del formaggio sulla luna?
+Globi ha deciso di volare sulla Luna. Vorrebbe far visita agli extraterrestri che si suppone vivano sulla Luna. Poiché naturalmente non vuole presentarsi a mani vuote, ha deciso di portare con sé una ruota di formaggio svizzero. Visto che vuole dividerla in modo equo, porta con sé anche una bilancia a molla. La bilancia è tarata sulla Terra, e la costante gravitazionale sulla Luna è circa sei volte inferiore a quella sulla Terra. Cosa scopre quando pesa la ruota di formaggio sulla Luna?
 
 - **A** Niente. Le scale mostrano lo stesso peso della terra.
 Le scale mostrano circa sei volte il peso terrestre.

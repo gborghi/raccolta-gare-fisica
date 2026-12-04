@@ -906,7 +906,7 @@ A wooden block (mass 1 kg) is connected to 2 massless springs (Spring 1 with spr
 
 <div class="qlang-split" data-lang="it"></div>
 
-Un blocco di legno (massa 1 kg) è collegato a 2 sorgenti senza massa (sorgente 1 con costante sorgente $k_1 = 5$ N/m; e sorgente 2 con costante sorgente $k_2 = 4$ N/m), e oscilla su una tavola orizzontale senza attrito con piccola amplitudine. Nella posizione di equilibrio (tempo $t = 0$ secondo), il blocco si sta muovendo a 2 m/s verso la primavera 2. Il tempo che il blocco impiega quando la primavera 1 ha la massima compressione è:
+Un blocco di legno (massa 1 kg) è collegato a 2 molle prive di massa (Molla 1 con costante elastica $k_1 = 5$ N/m; e Molla 2 con costante elastica $k_2 = 4$ N/m) e oscilla su un tavolo orizzontale privo di attrito con piccola ampiezza. Nella posizione di equilibrio (tempo $t = 0$ secondi), il blocco si muove a 2 m/s verso la Molla 2. Il tempo che impiegherà il blocco quando la Molla 1 sarà compressa al massimo è:
 
 ![[HKPhO_2016_p13_f1.png]]
 

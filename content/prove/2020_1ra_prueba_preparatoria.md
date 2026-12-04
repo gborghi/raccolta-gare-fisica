@@ -808,7 +808,7 @@ b)
 $v_m = 26{,}833$ m/s
 3
 c)
-La massima estensione della primavera è di 49 m.
+La massima estensione della molla è di 49 m.
 2
 d)
 Si bagna
@@ -979,7 +979,7 @@ No se puede calcular
 
 Il problema 2: una persona di 1,80 m di altezza e 100 kg di massa si lascia cadere nel canale di un fiume da
 una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di una sorgente di 35 m di
-lunghezza naturale e costante elastico $k = 500$ N/m. L'altra estremità della primavera è saldamente legata alla
+lunghezza naturale e costante elastica $k = 500$ N/m. L'altra estremità della molla è saldamente legata a la
 piattaforma. Scommettere che il riscaldo con l'aria e supponendo $g = 10\ \text{m/s}^2$
 
 a) Calcolare a che distanza di piattaforma si trova la posizione di equilibrio statico dell'uomo. (3 punti)
@@ -996,7 +996,7 @@ b) Determina la velocità massima raggiunta dal uomo in caduta. (3 punti)
 
 La velocità massima raggiunge quando passa attraverso la posizione di equilibrio. Come le forze che agiscono
 Le energie meccaniche del sistema sono conservate. In posizione iniziale, con
-L'uomo sulla piattaforma, l'energia cinetica iniziale è 0 J, l'energia potenziale della primavera è 0 J, perché
+L'uomo sulla piattaforma: l'energia cinetica iniziale è 0 J, l'energia potenziale della molla è 0 J, poiché
 La sorgente non è estesa, e l'energia potenziale gravitazionale è 0 J, per il sistema di coordinate.
 - E' stato scelto. Quindi l'energia meccanica del sistema è $E = 0$ J.
 Nella posizione di equilibrio l'energia del sistema è:
@@ -1007,18 +1007,18 @@ Sgomberando otteniamo $v_m = 26{,}833$ m/s
 
 c) Calcolare il massimo allungamento della molla. (3 punti)
 
-Il massimo stretto della primavera si verifica quando la velocità della persona è di 0 m/s. In quella posizione
+L'uomo sulla piattaforma: l'energia cinetica iniziale è 0 J, l'energia potenziale della molla è 0 J, poiché
 l'espressione dell'energia meccanica è
 
 $$E = \frac{1}{2} k\,(x_m - l_0)^2 - m\,g\,x_m = 0\ \text{J}$$
 
-Le soluzioni all'equazione sono $x_{m1} = 25$ m e $x_{m2} = 49$ m. Come a 25 m la primavera (o corda elastica)
+Le soluzioni dell'equazione sono $x_{m1} = 25$ m e $x_{m2} = 49$ m. Poiché a 25 m la molla (o la corda elastica)
 non era ancora arrivata alla sua lunghezza naturale non è una soluzione valida per noi. Il
-il massimo estensione della primavera è di 49 m.
+La massima estensione della molla è di 49 m.
 
 d) Determina se l'uomo si bagna facendo tutti i calcoli necessari. (1 punti)
 
-Poiché la persona è alta 1,80 m, la primavera legata ai piedi ha un'estensione finale di 49
+Poiché l'altezza della persona è di 1,80 m, la molla legata ai suoi piedi ha una deformazione finale di 49.
 Il lancio è di 50 m. L'individuo si bagnerà perché si
 si immergerà circa 80 cm.
 

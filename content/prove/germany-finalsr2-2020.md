@@ -312,19 +312,15 @@ material in order of reduce the reflections made at certain wavelength ranges.
 Consider a lens made from a material of refractive index 1.40. This should be given a thinnest possible layer of
 transparent material with index 1.24, to minimize reflections at normal incidence of light with a wavelength of
 500 nm.
-(A) Determine how thick this layer should be in order to determine the intensity of the reflected
-light minimize.
-When light is perpendicular to a transition from a medium with a refractive index $n_A$ to one with a refractive
-index $n_B$, a portion of the incident light intensity is reflected. Since the reflected components are very small
-under the present conditions, it is sufficient to only consider simple reflections.
-The portion of light reflected,
-$$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
-(B) Compare the intensity of the on the coated lens at the specified wavelength total reflected
-light with the intensity of the light that passes through an uncoated Lens is reflected. To do
-this, calculate the ratio of these intensities.
-Despite the coating described, the intensity of the reflected light is low, however not zero.
-(C) State and explain how the coating would need to be changed to make it clear to achieve a
-better anti-reflection effect at the wavelength in question.
+- **A.** Determine how thick this layer should be in order to determine the intensity of the reflected
+  light minimize.
+  When light is perpendicular to a transition from a medium with a refractive index $n_A$ to one with a refractive
+  index $n_B$, a portion of the incident light intensity is reflected. Since the reflected components are very small
+  under the present conditions, it is sufficient to only consider simple reflections.
+  The portion of light reflected,
+  $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
+- **B.** Compare the intensity of the on the coated lens at the specified wavelength total reflected light with the intensity of the light that passes through an uncoated Lens is reflected. To do this, calculate the ratio of these intensities. Despite the coating described, the intensity of the reflected light is low, however not zero.
+- **C.** State and explain how the coating would need to be changed to make it clear to achieve a better anti-reflection effect at the wavelength in question.
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Snell's Law (metodo)|Snell's Law]]
@@ -336,12 +332,9 @@ better anti-reflection effect at the wavelength in question.
 <div class="qlang-split" data-lang="it"></div>
 
 Problema 8. Nella produzione delle lenti ottiche, spesso si applica loro uno strato molto sottile di materiale trasparente al fine di ridurre i riflessi che si verificano in determinati intervalli di lunghezze d'onda. Si consideri una lente realizzata con un materiale avente indice di rifrazione 1,40. A questa si dovrebbe applicare lo strato più sottile possibile di materiale trasparente con indice 1,24, per minimizzare i riflessi all'incidenza normale di luce avente lunghezza d'onda di 500 nm.
-(A) Determina quanto dovrebbe essere spessa questa strato per determinare l'intensità del riflesso
-Minimizzazione della luce. Quando la luce è perpendicolare a una transizione da un mezzo con indice di rifrazione $n_A$ a uno con indice di rifrazione $n_B$, una parte dell'intensità della luce incidente viene riflessa. Poiché le componenti riflesse sono molto piccole nelle condizioni attuali, è sufficiente considerare solo le riflessioni semplici. La parte di luce riflessa, $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
-(B) Confrontare l'intensità della riflessione totale sulla lente rivestita alla lunghezza d'onda specificata
-Viene riflessa la luce la cui intensità è pari a quella della luce che passa attraverso una lente non rivestita. A tal fine, calcolare il rapporto tra queste intensità. Nonostante il rivestimento descritto, l'intensità della luce riflessa è bassa, ma non nulla.
-(C) Indica e spiega in che modo sarebbe necessario modificare il rivestimento per rendere chiaro che si deve raggiungere una
-Migliore effetto antiriflesso alla lunghezza d'onda in questione.
+- **A.** Determina quanto dovrebbe essere spessa questa strato per determinare l'intensità del riflesso Minimizzazione della luce. Quando la luce è perpendicolare a una transizione da un mezzo con indice di rifrazione $n_A$ a uno con indice di rifrazione $n_B$, una parte dell'intensità della luce incidente viene riflessa. Poiché le componenti riflesse sono molto piccole nelle condizioni attuali, è sufficiente considerare solo le riflessioni semplici. La parte di luce riflessa, $$R_{A\to B} = \left(\frac{n_B - n_A}{n_B + n_A}\right)^2$$
+- **B.** Confrontare l'intensità della riflessione totale sulla lente rivestita alla lunghezza d'onda specificata Viene riflessa la luce la cui intensità è pari a quella della luce che passa attraverso una lente non rivestita. A tal fine, calcolare il rapporto tra queste intensità. Nonostante il rivestimento descritto, l'intensità della luce riflessa è bassa, ma non nulla.
+- **C.** Indica e spiega in che modo sarebbe necessario modificare il rivestimento per rendere chiaro che si deve raggiungere una Migliore effetto antiriflesso alla lunghezza d'onda in questione.
 
 **Topic:** [[Wave Optics]], [[Geometric Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Superposition Principle (metodo)|Superposition Principle]], [[Snell's Law (metodo)|Snell's Law]]

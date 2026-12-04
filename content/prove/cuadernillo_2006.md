@@ -210,7 +210,7 @@ detenerse?
 3. Due maggio, missioni. Blu. 
  
 Alle estremità di una resorte furono attaccate due viglie, le cui masse sono M e m. - Sotto l'azione.
-di due forze uguali F che agiscono sulle viglie come si vede nella figura. 1, la primavera è stata
+di due forze uguali F che agiscono sulle travi come si vede nella fig. 1, la molla è stata
 compressa. Le viglie sono su una superficie orizzontale 
 N
 F
@@ -10285,7 +10285,7 @@ c) Se il blocco 1 si ferma completamente durante l'impatto (può essere consider
 La velocità del corpo 2 istantaneamente dopo la collisione. 
 
  
-d) Calcolare quanto il blocco 2 si comprima alla primavera se sale senza rottura una altezza 
+d) Calcolare di quanto comprime la molla il blocco 2 se sale senza attrito di una certa altezza 
 h = 3 m rispetto al suolo. (Sendo K = 60 N/m) 
 f) La risorsa si decomprime di nuovo e dà sufficiente energia al blocco 2 per
 Torna alla sua posizione iniziale. Ma questa volta colpisce il blocco 1 il blocco 2 non si.
@@ -12818,9 +12818,9 @@ Calcolare:
 si trasforma in acqua sulla pendice, sotto lo scioglimento? 
 6) A che velocità arriva al piano? Giustificare. 
 7) Qual è la distanza orizzontale percorsa prima di comprimere la resorsione? 
-8) Che lavoro di rasatura si fa nel percorso di compressione della primavera? 
-9) Calcolare la costante elastica della primavera. 
-10) A che velocità sono spinti, bambino e scivolano per la primavera, quando si decomprime 
+8) Quale lavoro di attrito viene compiuto nel tratto in cui la molla viene compressa? 
+9) Calcolare la costante elastica della molla. 
+10) Con quale velocità il bambino e la slitta vengono spinti dalla molla quando questa si sgonfia? 
 - Questo?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -16613,7 +16613,7 @@ Determinare la costante elasticità della scorta consegnata con i materiali forn
 Procedura sperimentale 
  
 1. 
-Colpisci la primavera come indicato nella figura 1 (senza noci) e contrassegnalo con 
+Sospenda la molla come indicato nella figura 1 (senza le dadi) e segni con 
 la fascia adesiva di carta la parte inferiore del rimorchio per prenderla come 
 riferimento. 
 2. 
@@ -21112,7 +21112,7 @@ F
  
 (1) 
  
-dove L0 è la lunghezza per la primavera senza estendere. 
+dove L0 è la lunghezza della molla a riposo. 
  
 Se la massa della primavera è sospesa e viene allontanata dall'equilibrio, essa inizia a
 oscillare. Se la massa sospesa è M e la molla ha una costante elastica k, il suo periodo di 
@@ -24436,7 +24436,7 @@ di questa equazione mx = -m. v / vx
   
  
 dove v e vx sono le rispettive velocità acquisite da m e mx dopo l'espansione del 
-la primavera inizialmente compressa tra le due. 
+molla inizialmente compressa tra le due. 
 2. 
  
 3. L'idea dell'esperienza 

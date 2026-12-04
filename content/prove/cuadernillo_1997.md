@@ -1523,7 +1523,7 @@ posición A.
 Una stagione di lunghezza sufficientemente lunga viene sospesa da un supporto elevato e viene
 appesa all'altra estremità una sirena di massa M = 0,2 kg., suonando.
 A causa di questo carico la molla si estende 2 m raggiungendo la posizione di equilibrio A.
-Con una forza verticale verso il basso la primavera viene estesa 2 m di più e poi lasciata in
+A causa di questo carico, la molla si allunga di 2 m, raggiungendo la posizione di equilibrio A.
 libertà oscillante senza rottura all'interno del suo rango elastico.
 La posizione A corrisponde a un punto dell'asse principale di uno specchio convexo, di radio di 
 R = 1 m (consideralo aplanetico), situato a 10 m dalla sua vertica, in cui si
@@ -1533,7 +1533,7 @@ s = 15000 Hz. quando era quieta.
 Usando g = 10 m/sec.2 e prendendo la velocità del suono in aria in queste condizioni
 Vs = 330 m/sec.
 Calcolo:
-1°) La k della primavera.
+1°) La k della molla.
 2°) L'energia cinetica massima della massa oscillante.
 3°) Frequenza di oscillazione.
 4°) Energia cinetica a 0,25 seg. di aver passato la sirena per A in senso ascendente.
@@ -4708,7 +4708,7 @@ Identifique la solución de acuerdo con la tabla :
 55. Casteller, buoni giorni. Blu.
 Un corpo di metallo unito a una resorte costante k=50g→/cm produce un abbreviamento di 8 
 cm. quando immersi in olio ( ρ = 0,9 g→/cm3). Immergendo tale corpo in una soluzione
-un'espressione sconosciuta produce un ridimensionamento della primavera di 11 cm.
+Sconosciuta produce una contrazione della molla di 11 cm.
 Identifica la soluzione secondo la tabella:
 - GASOLINA: ρ = 0,7 g→/cm3
 -Glicerina: ρ = 1,24 g→/cm3
@@ -5449,7 +5449,7 @@ Il coefficiente dinamico di rottura tra i blocchi M1 e M2 e il pavimento è μ.
 Alla fine del tratto di lunghezza X si trova una sorgente, la cui costante proporzionalità 
 es k.
 Qual è la variazione di lunghezza della sorgente, in funzione di L, , M1, M2, μ, X e k, quando M1 
-Cade, colpisce M2, si attacca e (grazie a un clavico che porta M1) insieme arrivano alla primavera.
+Qual è la variazione di lunghezza della molla in funzione di L, , M1, M2, µ, X e k, quando M1
 Clarificazione:
 a) La massa del chiodo può essere disprezzata.
 b) La superficie con arrugginimento arriva esattamente fino all'inizio della primavera.
@@ -7991,7 +7991,7 @@ proiettore di 20 gr. ad un'altezza massima di 20 m. quando si spara verticalment
 Scommetto tutte le forze di resistenza:
 A) Determina il valore della costante di primavera.
 B) Calcolare la velocità del proiettile quando passa attraverso la posizione di equilibrio 
-di primavera (dove x=0)
+della molla (in cui x=0)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -8340,7 +8340,7 @@ a = 2 m/s2.
 
 118. Giunini, menzogna. - Verdi.
 Pesando un pesce in un ascensore.
-Una persona pesa un pesce con una bilancia di primavera attaccata al soffitto di un ascensore, come se 
+Una persona pesa un pesce con una bilancia a molla fissata al soffitto di un montacarichi, come se 
 mostra nella figura.
 
 Se il pesce è pesato in 40 N, calcolare:

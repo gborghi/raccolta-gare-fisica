@@ -1335,13 +1335,13 @@ Calcolare il numero di gocce che il goccia ha lanciato se il recinto ha tardato 
 volume di ciascuna di esse. 
  
 Una volta che il dispositivo è stato attivato, invia un segnale elettrico ad un altro dispositivo che accende un'altra.
-la primavera che era compressa 0,30 m e spinge il recinto a una distanza di 10 m in 4 secondi. 
+Molla che era compressa di 0,30 m e spinge il vano per una distanza di 10 m in 4 secondi. 
  
 d-Calcolare l'accelerazione che il dispositivo ha dato al recinto se l'acqua si alza di 2 cm. sopra .
 La linea di massima è quella di un'ottica di calcolo. 
  
 e- Se supponiamo che ci sia una forza di rottura (μ = 0.1) di cui al
-Primavera per raggiungere i 10 m senza velocità? 
+Molla che era compressa di 0,30 m e spinge il vano per una distanza di 10 m in 4 secondi. 
  
 Supponiamo che il laser abbia un volume e una massa scarsa rispetto alla massa totale coinvolta. 
 Ma non si tratta di un'impresa che non è stata fatta.
@@ -2994,7 +2994,7 @@ Per la prova di salto si utilizza una piattaforma di massa sconsiderata con quat
 mostra la figura. 
  
  
-Una ginnasta di 60 kg. si ferma al centro della piattaforma. Se ogni primavera ha una costante di 
+Una ginnasta di 60 kg si mette in piedi al centro della piattaforma. Se ciascuna molla ha una costante di 
 3000 N/m. 
  
 iv) 
@@ -14000,7 +14000,7 @@ PT83. San Michele di Tucumán. Blu.
 A una stagione di lunghezza sufficientemente lunga, viene sospeso da un supporto elevato e appeso.
 alla sua estremità una sirena di massa M = 0,2 kg. - Suona. 
 A causa di questo carico la molla si estende 2 m raggiungendo la posizione di equilibrio A. 
-Con una forza verticale verso il basso la primavera viene estesa 2 metri di più e poi lasciata libera.
+A causa di questo carico, la molla si allunga di 2 m raggiungendo la posizione di equilibrio A.
 oscillante senza rughe all'interno del suo raggio elastico. 
 La posizione A corrisponde a un punto dell'asse principale di uno specchio convexo, di radius di curvatura 
 R = 1 m, situato a 10 da quel vertice, in cui si riflettono le oscillazioni della sirena. 
@@ -14009,7 +14009,7 @@ Al punto A l'orecchio di un osservatore sente il suono della sirena la cui frequ
 Usando g = 10 m / sec2 e prendendo la velocità del suono in aria in quelle condizioni 
 Vs = 330 m/sec. 
 Calcolare: 
-1) La K della primavera. 
+1) La K della molla. 
 2) L'energia cinetica massima della massa oscillante. 
 3) Frequenza di oscillazione. 
 4) Energia cinetica a 0,25 seg. di aver passato la sirena per A in senso ascendente. 
@@ -20394,7 +20394,7 @@ Parte 2
 Il periodo T della primavera è il tempo che occorre per l' oggetto sospeso di passare dalla stessa posizione 
 e con la stessa velocità. Questo periodo dipende dalla massa, e questa è l'equazione corrispondente: 
   
- m = α. T2 m è la massa appesa della primavera in chilogrammi 
+ m = α. T2       m è la massa appesa alla molla, espressa in chilogrammi 
                  
 e T il periodo in secondi. I sistemi di controllo sono stati utilizzati per la gestione dei sistemi di controllo.
  

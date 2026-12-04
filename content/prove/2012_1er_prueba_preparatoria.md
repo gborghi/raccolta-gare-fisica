@@ -238,9 +238,9 @@ e) Supponiamo che la massa $M$ abbia raggiunto il punto $C$. Quanto vale il lavo
 
 f) Calcolare il vettore velocità al punto $C$.
 
-g) Quanto compressa la massa $M$ alla primavera?
+g) Di quanto la massa $M$ comprime la molla?
 
-h) Quanto raggiunge la massa $M$ dopo aver lasciato la primavera?
+g) Di quanto la massa $M$ comprime la molla?
 
 **Dati:**
 

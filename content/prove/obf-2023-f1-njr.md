@@ -372,15 +372,11 @@ With respect to the concepts of displacement and distance, for a reticle motion,
 
 Três forças atuam sobre um corpo em equilíbrio estático (ver figura). Sejam $F_1$, $F_2$ e $F_3$ as magnitudes das forças atuantes sobre o corpo. A relação entre as forças e os ângulos mostrados na figura é:
 
-(A) $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
-
-(B) $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
-
-(C) $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
-
-(D) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
-
-(E) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
+- **A.** $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
+- **B.** $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
+- **C.** $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
+- **D.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
+- **E.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p3_f2.png]]
@@ -398,15 +394,11 @@ Três forças atuam sobre um corpo em equilíbrio estático (ver figura). Sejam 
 
 Tre forze agiscono su un corpo in equilibrio statico (vedi figura). Se $F_1$, $F_2$ e $F_3$ sono le magnitudini delle forze attive sul corpo. Il rapporto tra le forze e gli angoli mostrati nella figura è:
 
-(A) $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
-
-(B) $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
-
-(C) $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
-
-(D) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
-
-(E) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
+- **A.** $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
+- **B.** $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
+- **C.** $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
+- **D.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
+- **E.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p3_f2.png]]
@@ -423,15 +415,11 @@ Tre forze agiscono su un corpo in equilibrio statico (vedi figura). Se $F_1$, $F
 
 Three forces act on a body in static equilibrium (see figure). The magnitude of the forces acting on the body shall be $F_1$, $F_2$ and $F_3$. The relationship between forces and angles shown in the figure is:
 
-(A) $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
-
-(B) $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
-
-(C) $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
-
-(D) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
-
-(E) $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
+- **A.** $\dfrac{F_1}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_3}{\sin\theta_{12}}$
+- **B.** $\dfrac{F_1}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{23}} = \dfrac{F_3}{\sin\theta_{12}}$
+- **C.** $\dfrac{F_3}{\sin\theta_{23}} = \dfrac{F_2}{\sin\theta_{31}} = \dfrac{F_2}{\sin\theta_{12}}$
+- **D.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_2}{\cos\theta_{31}} = \dfrac{F_1}{\cos\theta_{12}}$
+- **E.** $\dfrac{F_3}{\cos\theta_{23}} = \dfrac{F_1}{\cos\theta_{31}} = \dfrac{F_2}{\cos\theta_{12}}$
 
 <!--fig:start-->
 ![[_attachments/OBF-2023-F1-NJr/OBF-2023-F1-NJr_p3_f2.png]]

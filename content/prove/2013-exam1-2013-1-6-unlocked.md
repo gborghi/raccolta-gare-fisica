@@ -771,11 +771,11 @@ x (m)
 y (m)
 The system evolves through internal forces only. Which of the following could be the state after some time has
 passed?
-(A)
-(B)
-(C)
-(D)
-(E)
+- **A.**
+- **B.**
+- **C.**
+- **D.**
+- **E.**
 
 The following information applies to questions 19, 20, and 21.
 A simple pendulum experiment is constructed from a point mass $m$ attached to a pivot by a massless rod of length
@@ -809,11 +809,11 @@ x (m)
 y (m)
 Il sistema si evolve solo attraverso le forze interne. Qual è lo stato dopo un certo tempo che ha
 - Passato?
-(A)
-(B)
-(C)
-(D)
-(E)
+- **A.**
+- **B.**
+- **C.**
+- **D.**
+- **E.**
 
 Le seguenti informazioni si applicano alle domande 19, 20 e 21.
 Un semplice esperimento di pendolo viene costruito da una massa puntaria $m$ attaccata a un pivot da una barra senza massa di lunghezza
@@ -1073,7 +1073,7 @@ Il peso dell'uomo.
 
 <div class="qlang-split" data-lang="it"></div>
 
-23. Determinare la costante di primavera $k$.
+23. Determinare la costante elastica $k$.
 - **A.** $k = \dfrac{mg}{h}$
 - **B.** $k = \dfrac{2mg}{h}$
 - **C.** $k = \dfrac{mg}{H}$

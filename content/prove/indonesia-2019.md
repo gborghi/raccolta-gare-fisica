@@ -264,7 +264,7 @@ small value of x, $\cos x \approx 1 - x^2/2$),
 6. (12 punti)
 Un piccolo oggetto di massa m è legato al soffitto di una stanza con una corda la cui lunghezza è
 - Non è così. La stanza ha massa M e ha altezza H e si trova sopra una sorgente con
-costante di primavera k. Il sistema è in equilibrio. a t = 0 la corda viene tagliata in modo che la massa
+costante elastica k. Il sistema è in equilibrio. All'istante t = 0 la corda viene recisa in modo che la massa
 m cadere con accelerazione g rispetto al suolo. Supponiamo che il valore di M sia molto grande.
 Determina il tempo necessario per raggiungere la superficie della stanza. (Signore: per un
 valore di x, $\cos x \approx 1 - x^2/2$),

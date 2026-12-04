@@ -75,7 +75,7 @@ Now consider a case where both springs are identical except in its length. In th
 
 Un modo in cui l'energia meccanica viene persa durante la collisione tra due oggetti solidi è attraverso onde acustiche che si propagano all'interno di entrambi gli oggetti. Anche se la situazione reale è piuttosto complessa, in questo problema è modellato in modo semplice. Prima di tutto trattare ogni bastone solido come una molla con lunghezza non allungata $L_l$ e $L_r$. La durata della molla è quindi $K_l$ e $K_r$. La densità di massa (massa per lunghezza unitaria) della molla è data da $\rho_l$ e $\rho_r$. Gli indici $l$ e $r$ rappresentano le sorgenti sinistra e destra.
 
-La molla sinistra si muove con velocità $+v_0/2$, mentre la molla destra si muove nella direzione opposta con velocità $-v_0/2$. Ogni primavera è inizialmente rilassante. A $t = 0$, le sorgenti si schiantano a $x = 0$. Il spostamento di ciascun punto sulle sorgenti è descritto con una funzione $y(x, t)$ in modo che $x + y(x, t)$ rappresenti la posizione di detto punto al tempo $t$; questo punto era a $x$ quando $t = 0$.
+La molla di sinistra si muove con velocità $+v_0/2$, mentre la molla di destra si muove in direzione opposta con velocità $-v_0/2$. Inizialmente, ciascuna molla è a riposo. Al tempo $t = 0$, le molle collidono in $x = 0$. Lo spostamento di ciascun punto sulle molle è descritto da una funzione $y(x, t)$, in modo che $x + y(x, t)$ rappresenti la posizione di detto punto al tempo $t$; tale punto si trovava in $x$ quando $t = 0$.
 
 1. Deriva l'equazione delle onde sulle sorgenti e segnala la velocità dell'onda.
 
@@ -87,9 +87,9 @@ La soluzione generale dell'equazione d'onda è data da $g(x, t) = \psi(ct - x) +
 
 A $t = 0$, un'onda acustica inizia a propagarsi in entrambe le sorgenti lontano dal punto di collisione $x = 0$. La dinamica del sistema viene analizzata utilizzando il diagramma spazio-tempo come mostrato nella figura. 1. L'asse orizzontale rappresenta il tempo e l'asse verticale la posizione dei punti sulla molla. Ogni linea del diagramma rappresenta un fronte d'onda acustica che emerge ogni volta che un fronte d'onda arriva al confine.
 
-Ad esempio, la linea AB rappresenta un fronte d'onda che emerge dalla collisione al punto A ($x = 0$). Le onde che si propagano nelle sorgenti sinistra e destra sono indicate con le funzioni $f_l(c_l t + x)$ e $f_r(c_r t - x)$, dove $c_l$ e $c_r$ sono la velocità di propagazione delle onde nella sorgente sinistra e destra, rispettivamente. Il diagramma spazio-tempo indica che $L_l/c_l > L_r/c_r$ in questo problema. Quando il fronte d'onda di $f_r(c_r t - x)$ arriva al punto B, emerge una nuova onda riflessa, $g_r(c_r t + x)$. Lo stesso evento si verifica anche nella primavera sinistra al punto C.
+Ad esempio, la linea AB rappresenta un fronte d'onda che emerge dalla collisione nel punto A ($x = 0$). Le onde che si propagano nelle molle sinistra e destra sono descritte dalle funzioni $f_l(c_l t + x)$ e $f_r(c_r t - x)$, dove $c_l$ e $c_r$ sono rispettivamente la velocità di propagazione dell'onda nella molla sinistra e nella molla destra. Il diagramma spazio-tempo indica che in questo problema si ha $L_l/c_l > L_r/c_r$. Quando il fronte d'onda di $f_r(c_r t - x)$ raggiunge il punto B, emerge una nuova onda riflessa, $g_r(c_r t + x)$. Lo stesso evento si verifica anche nella molla sinistra, nel punto C.
 
-Ora, nella primavera destra, quando il fronte d'onda di $g_r(c_r t + x)$ arriva alla fine della primavera ($x = 0$, al punto D del diagramma), viene generata una nuova onda riflessa $h_r(c_r t - x)$. Questo fenomeno si verifica sempre quando un fronte d'onda arriva al confine; si genera una nuova onda riflessa o nuove onde riflesse e trasmesse.
+Ora, di nuovo nella molla corretta, quando il fronte d'onda di $g_r(c_r t + x)$ raggiunge l'estremità della molla ($x = 0$, nel punto D nel diagramma), si genera un nuovo onda riflessa $h_r(c_r t - x)$. Questo fenomeno si verifica sempre quando un fronte d'onda raggiunge il confine; si genera una nuova onda riflessa oppure nuove onde riflesse e trasmesse.
 
 4. Scrivere la funzione d'onda $y(x, t)$ nelle regioni I, II, III, IV, V, VI e VII in termini di $y_0$, $f_r$, $f_l$, $g_r$, $h_r$ e $h_l$.
 
@@ -159,7 +159,7 @@ Ora consideriamo un caso in cui entrambe le sorgenti sono identiche tranne che n
 *Figura 1: *
 <!--fig:end-->
 
-2. Per questa parte viene inserita un'altra massa $m$ all'altra estremità della molla. Dopo che il fronte d'onda iniziale della collisione di massa $M$ con la molla raggiunge questa massa, quanto tempo ci vorrebbe per lasciare la molla? Calcolare anche la velocità della massa $m$ quando essa esce dalla molla. Supponiamo che le onde della primavera viaggiino più velocemente della velocità iniziale di massa $M$, ma che la primavera sia abbastanza lunga da far sì che quando la massa $m$ lascia la primavera, le onde riflesse da $m$ non siano ancora tornate a $M$.
+2. Per questa parte, un'altra massa $m$ viene collocata all'altra estremità della molla. Dopo che il fronte d'onda iniziale, generato dall'urto tra la massa $M$ e la molla, raggiunge questa massa, quanto tempo ci vorrebbe perché questa massa lasci la molla? Calcola inoltre la velocità della massa $m$ quando lascia la molla. Si assuma che le onde nella molla si propaghino più velocemente della velocità iniziale della massa $M$, ma che la molla sia abbastanza lunga affinché, quando la massa $m$ lascia la molla, le onde riflesse provenienti da $m$ non siano ancora tornate a $M$.
 
 **Fonte:** [Testo (PDF) — p.1](https://drive.google.com/file/d/1WNfZX0xewuQymfTTkuFmfoeJHWfMXX1i/view)
 **Topic:** [[Oscillations & Waves]], [[Conservation of Momentum]]

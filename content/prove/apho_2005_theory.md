@@ -55,9 +55,9 @@ How many cycles of this maneuver does it take for the child to build up the ampl
 
 <div class="qlang-split" data-lang="it"></div>
 
-### 1A. cilindro di primavera con pistone massiccio
+### 1A. Cilindro a molla con pistone massiccio
 
-Considera le molli $n = 2$ di gas di elio ideale a pressione $P_0$, volume $V_0$ e temperatura $T_0 = 300\ \text{K}$ inseriti in un contenitore cilindrico verticale (vedere figura 1.1). Un pistone orizzontale mobile senza attrito di massa $m = 10\ \text{kg}$ (assumiamo $g = 9.8\ \text{m/s}^2$) e sezione trasversale $A = 500\ \text{cm}^2$ comprime il gas lasciando vuoto la parte superiore del contenitore. C'è una molla verticale attaccata al pistone e alla parete superiore del contenitore. Non si deve considerare le perdite di gas attraverso il loro contatto superficiale e si devono trascurare le specifiche capacità termiche del contenitore, del pistone e della molla. Inizialmente il sistema è in equilibrio e la molla non è allungata. Lascia perdere la massa della primavera.
+Si considerino $n = 2$ moli di gas elio ideale a pressione $P_0$, volume $V_0$ e temperatura $T_0 = 300\ \text{K}$, poste in un contenitore cilindrico verticale (vedi Figura 1.1). Un pistone orizzontale mobile, privo di attrito, di massa $m = 10\ \text{kg}$ (si assuma $g = 9.8\ \text{m/s}^2$) e con area della sezione trasversale $A = 500\ \text{cm}^2$, comprime il gas, lasciando vuota la sezione superiore del contenitore. Una molla verticale è fissata al pistone e alla parete superiore del contenitore. Si trascuri qualsiasi perdita di gas attraverso il contatto superficiale tra i componenti, e si trascurino le capacità termiche specifiche del contenitore, del pistone e della molla. Inizialmente il sistema è in equilibrio e la molla non è deformata. Si trascuri la massa della molla.
 
 **a.** Calcolare la frequenza $f$ di piccola oscillazione del pistone, quando è leggermente spostato dalla posizione di equilibrio. (2 punti)
 
@@ -70,7 +70,7 @@ $$\sqrt{\frac{4 g V_0}{5 A}}$$
 
 (3 punti)
 
-Lascia che la costante di primavera $k = mgA/V_0$. Tutti i processi del gas sono adiabatici. Costante del gas $R = 8.314\ \text{J K}^{-1}\text{mol}^{-1}$. Per il gas monoatomo (elio) si utilizza la costante di Laplace $\gamma = 5/3$.
+Sia la costante elastica $k = mgA/V_0$. Tutti i processi nel gas sono adiabatici. Costante del gas $R = 8.314\ \text{J K}^{-1}\text{mol}^{-1}$. Per il gas monoatomico (elio), utilizzare la costante di Laplace $\gamma = 5/3$.
 
 ### 1B. L'oscillazione parametrica (5 punti)
 

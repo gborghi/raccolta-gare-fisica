@@ -2223,7 +2223,7 @@ En la base de un plano inclinado a 60 grados hay un resorte de $K = 4000$(N/m) y
 
 31. San Nicolas, Buenos Aires.
 
-Alla base di un piano inclinato a 60 gradi c'è una sorgente di $K = 4000$(N/m) e lunghezza 1.2(M). La forza di rottura tra un corpo e il piano inclinato è di 2(N). L'altezza del piano inclinato è di 18 m. Calcolare la compressione che deve essere esercitata sulla primavera per raggiungere il pozzo che si trova a 10 mm) dalla base del piano inclinato. (Figura)
+Alla base di un piano inclinato di 60 gradi c'è una molla di $K = 4000$(N/m) e lunghezza 1.2(M). La forza di attrito tra un corpo e il piano inclinato è di 2(N). L'altezza del piano inclinato è di 18(M). Calcolare la compressione da applicare alla molla per raggiungere la fossa che si trova a 10(M) dalla base del piano inclinato. (figura)
 
 **Topic:** [[Conservation of Energy]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Hooke's Law (metodo)|Hooke's Law]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]

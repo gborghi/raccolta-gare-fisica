@@ -434,7 +434,7 @@ Four identical springs, with spring constant $k$, are mounted on 3 rigid and ver
 
 <div class="qlang-split" data-lang="it"></div>
 
-Quattro molla identiche, con costante molla $k$, sono montate su 3 lastre sottili rigide e verticali, come segue nella loro situazione di equilibrio. Ora, comprimiamo l'intero assemblaggio nel suo complesso nella direzione perpendicolare alle placche. Qual è l'effettiva costante di primavera nel suo insieme? Supponiamo che sia la massa delle sorgenti che delle piastre possa essere trascurata e il spostamento sia piccolo.
+Quattro molle identiche, con costante elastica $k$, sono montate su 3 piastre sottili, rigide e verticali, come segue nella loro configurazione di equilibrio. Ora comprimiamo l'intero insieme nel suo complesso, nella direzione perpendicolare alle piastre. Qual è la costante elastica efficace dell'insieme nel suo complesso? Si assuma che le masse sia delle molle sia delle piastre possano essere trascurate e che lo spostamento sia piccolo.
 
 ![[_attachments/HKPhO_2022/HKPhO_2022_p8_f1.png]]
 

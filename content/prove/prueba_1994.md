@@ -291,7 +291,7 @@ ejercida por el resorte; $k$: constante elástica del resorte;
 $\Delta l$: estensione della molla).
 
 Considera un bilancio di primavera in città
-di Córdoba ($31^\circ$ di latitudine sud); la lunghezza della primavera,
+de Córdoba ($31^\circ$ di latitudine sud); la longitudine della molla,
 Quando non c'è nessun corpo posto nel suo piatto, è
 $L_0$ e il valore della costante elastica è $k=9{,}79\ \text{N/m}$.
 

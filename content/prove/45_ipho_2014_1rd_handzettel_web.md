@@ -177,7 +177,7 @@ La middle plate di
 Mass m can move between
 I due fissati esterni
 - Non è così. È rotto da due identici, isolati
-le sorgenti di primavera costante k. Le sorgenti sono
+molle di costante elastica k. Le molle sono
 Non sono stressati quando il disco è nel mezzo.
 a) State the maximum distance x by which the middle plate
 è deflected quando il veicolo in movimento

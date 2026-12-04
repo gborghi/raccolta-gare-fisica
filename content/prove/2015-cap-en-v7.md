@@ -1192,7 +1192,7 @@ An astronaut on a spacewalk loses her grip on a circular garter spring (pictured
 
 **Problema 2**
 
-Un astronauta in una passeggiata spaziale perde la presa su una sorgente a giunta circolare (foto qui sotto). Guardando la molla, si accorge che ruota attorno al suo asse di simmetria di rotazione a una velocità di 300 giri al minuto. La circonferenza della molla di giunta rotante è dell'1% più lunga di quella della molla di giunta in riposo. Calcolare la costante di molla della molla se il raggio di rotolamento della molla di giunta è $R = 20$ cm e la sua massa è di 1 kg. (Stiamo cercando la costante di primavera della primavera se fosse stata tagliata aperta e allungata lungo una linea retta.)
+Un'astronauta durante una attività extraveicolare perde la presa su una molla a spirale circolare (raffigurata qui sotto). Guardando la molla, nota che questa ruota attorno al proprio asse di simmetria rotazionale a una velocità di 300 giri al minuto. La circonferenza della molla a spirale in rotazione è superiore del 1% rispetto a quella della molla a spirale quando è ferma. Calcola la costante elastica della molla sapendo che il raggio della molla a spirale in rotazione è di $R = 20$ cm e che la sua massa è di 1 kg. (Si cerca la costante elastica della molla nel caso in cui venisse tagliata e allungata lungo una linea retta.)
 
 <!--fig:start-->
 ![[_attachments/2015 CAP-en-v7/2015 CAP-en-v7_p7_f16.png]]

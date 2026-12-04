@@ -21,15 +21,11 @@ tags:
 
 A ball is attached to a cylinder by a string and is given an initial speed $V_1$ at time $t_1$. The ball moves along a frictionless surface and the cylinder is fixed and cannot rotate. What is the speed of the ball at a later time $t_2$?
 
-(A) $V_2 = \dfrac{L_1}{L_2} V_1$
-
-(B) $V_2 = \dfrac{L_1+R}{L_2+R} V_1$
-
-(C) $V_2 = \dfrac{L_1^2+R^2}{L_2^2+R^2} V_1$
-
-(D) $V_2 = \sqrt{\dfrac{L_1^2+R^2}{L_2^2+R^2}}\, V_1$
-
-(E) $V_2 = V_1$
+- **A.** $V_2 = \dfrac{L_1}{L_2} V_1$
+- **B.** $V_2 = \dfrac{L_1+R}{L_2+R} V_1$
+- **C.** $V_2 = \dfrac{L_1^2+R^2}{L_2^2+R^2} V_1$
+- **D.** $V_2 = \sqrt{\dfrac{L_1^2+R^2}{L_2^2+R^2}}\, V_1$
+- **E.** $V_2 = V_1$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p2_f1.png]]
@@ -47,15 +43,11 @@ A ball is attached to a cylinder by a string and is given an initial speed $V_1$
 
 Una palla è attaccata a un cilindro con una corda e riceve una velocità iniziale $V_1$ al tempo $t_1$. La palla si muove lungo una superficie senza attrito e il cilindro è fisso e non può ruotare. Qual è la velocità della palla in un momento successivo $t_2$?
 
-(A) $V_2 = \dfrac{L_1}{L_2} V_1$
-
-(B) $V_2 = \dfrac{L_1+R}{L_2+R} V_1$
-
-(C) $V_2 = \dfrac{L_1^2+R^2}{L_2^2+R^2} V_1$
-
-(D) $V_2 = \sqrt{\dfrac{L_1^2+R^2}{L_2^2+R^2}}\, V_1$
-
-(E) $V_2 = V_1$
+- **A.** $V_2 = \dfrac{L_1}{L_2} V_1$
+- **B.** $V_2 = \dfrac{L_1+R}{L_2+R} V_1$
+- **C.** $V_2 = \dfrac{L_1^2+R^2}{L_2^2+R^2} V_1$
+- **D.** $V_2 = \sqrt{\dfrac{L_1^2+R^2}{L_2^2+R^2}}\, V_1$
+- **E.** $V_2 = V_1$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p2_f1.png]]
@@ -78,15 +70,11 @@ Una palla è attaccata a un cilindro con una corda e riceve una velocità inizia
 
 In the previous question, at $t = t_1$, at what rate does the string wind around the cylinder (i.e. at what speed does $L_1$ get shorter)?
 
-(A) $\dfrac{L_1}{R} V_1$
-
-(B) $\dfrac{L_1+R}{R} V_1$
-
-(C) $\dfrac{R}{L_1} V_1$
-
-(D) $\dfrac{R^2}{L_1^2} V_1$
-
-(E) $\dfrac{L_1^2}{R^2} V_1$
+- **A.** $\dfrac{L_1}{R} V_1$
+- **B.** $\dfrac{L_1+R}{R} V_1$
+- **C.** $\dfrac{R}{L_1} V_1$
+- **D.** $\dfrac{R^2}{L_1^2} V_1$
+- **E.** $\dfrac{L_1^2}{R^2} V_1$
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -99,15 +87,11 @@ In the previous question, at $t = t_1$, at what rate does the string wind around
 
 Nella domanda precedente, a $t = t_1$, a che velocità il filo si gira intorno al cilindro (cioè a che velocità $L_1$ si riduce)?
 
-(A) $\dfrac{L_1}{R} V_1$
-
-(B) $\dfrac{L_1+R}{R} V_1$
-
-(C) $\dfrac{R}{L_1} V_1$
-
-(D) $\dfrac{R^2}{L_1^2} V_1$
-
-(E) $\dfrac{L_1^2}{R^2} V_1$
+- **A.** $\dfrac{L_1}{R} V_1$
+- **B.** $\dfrac{L_1+R}{R} V_1$
+- **C.** $\dfrac{R}{L_1} V_1$
+- **D.** $\dfrac{R^2}{L_1^2} V_1$
+- **E.** $\dfrac{L_1^2}{R^2} V_1$
 
 **Topic:** [[Newtonian Mechanics]], [[Rotational Dynamics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -125,13 +109,10 @@ Nella domanda precedente, a $t = t_1$, a che velocità il filo si gira intorno a
 
 Three planets, each with same mass, orbit in different orbits around the same star. Which statement is true about the total energy of the three orbits? Assume that $m_{\text{planets}} \ll M_{\text{star}}$.
 
-(A) $E_1 < E_2 < E_3$
-
-(B) $E_2 < E_1 < E_3$
-
-(C) $E_3 < E_2 < E_1$
-
-(D) $E_3 < E_1 < E_2$
+- **A.** $E_1 < E_2 < E_3$
+- **B.** $E_2 < E_1 < E_3$
+- **C.** $E_3 < E_2 < E_1$
+- **D.** $E_3 < E_1 < E_2$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f2.png]]
@@ -149,13 +130,10 @@ Three planets, each with same mass, orbit in different orbits around the same st
 
 Tre pianeti, ognuno della stessa massa, orbitano in orbite diverse attorno alla stessa stella. Quale affermazione è vera sull'energia totale delle tre orbite? Supponiamo che $m_{\text{planets}} \ll M_{\text{star}}$.
 
-(A) $E_1 < E_2 < E_3$
-
-(B) $E_2 < E_1 < E_3$
-
-(C) $E_3 < E_2 < E_1$
-
-(D) $E_3 < E_1 < E_2$
+- **A.** $E_1 < E_2 < E_3$
+- **B.** $E_2 < E_1 < E_3$
+- **C.** $E_3 < E_2 < E_1$
+- **D.** $E_3 < E_1 < E_2$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f2.png]]
@@ -178,15 +156,11 @@ Tre pianeti, ognuno della stessa massa, orbitano in orbite diverse attorno alla 
 
 Charged particles with mass $m$ and charge $Q$ are injected with speed $v$ into a region with a constant magnetic field. The particles are injected in a direction perpendicular to the magnetic field lines and are found to move in circular orbits with period $T$. If the experiment is repeated for particles with mass $2m$, charge $Q/4$, while the magnetic field strength is tripled, what is the orbital period of the particles in the new experiment?
 
-(A) $8T/3$
-
-(B) $3T/2$
-
-(C) $4T/3$
-
-(D) $2T$
-
-(E) $T/3$
+- **A.** $8T/3$
+- **B.** $3T/2$
+- **C.** $4T/3$
+- **D.** $2T$
+- **E.** $T/3$
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -199,15 +173,11 @@ Charged particles with mass $m$ and charge $Q$ are injected with speed $v$ into 
 
 Le particelle cariche di massa $m$ e di carica $Q$ vengono iniettate a velocità $v$ in una regione con un campo magnetico costante. Le particelle sono iniettate in una direzione perpendicolare alle linee del campo magnetico e si ritrovano a muoversi in orbite circolari con periodo $T$. Se l'esperimento è ripetuto per le particelle con massa $2m$, carica $Q/4$, mentre la forza del campo magnetico è triplicata, qual è il periodo orbitale delle particelle nel nuovo esperimento?
 
-(A) $8T/3$
-
-(B) $3T/2$
-
-(C) $4T/3$
-
-(D) $2T$
-
-(E) $T/3$
+- **A.** $8T/3$
+- **B.** $3T/2$
+- **C.** $4T/3$
+- **D.** $2T$
+- **E.** $T/3$
 
 **Topic:** [[Magnetism]], [[Electromagnetism]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -225,15 +195,11 @@ Le particelle cariche di massa $m$ e di carica $Q$ vengono iniettate a velocità
 
 In the cube shown below, each edge is a wire with resistance $R$. What is the equivalent resistance between points $A$ and $B$?
 
-(A) $R$
-
-(B) $\dfrac{1}{3}R$
-
-(C) $\dfrac{2}{3}R$
-
-(D) $\dfrac{1}{2}R$
-
-(E) $\dfrac{5}{6}R$
+- **A.** $R$
+- **B.** $\dfrac{1}{3}R$
+- **C.** $\dfrac{2}{3}R$
+- **D.** $\dfrac{1}{2}R$
+- **E.** $\dfrac{5}{6}R$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f3.png]]
@@ -251,15 +217,11 @@ In the cube shown below, each edge is a wire with resistance $R$. What is the eq
 
 Nel cubo mostrato di seguito, ogni bordo è un filo con resistenza $R$. Qual è la resistenza equivalente tra i punti $A$ e $B$?
 
-(A) $R$
-
-(B) $\dfrac{1}{3}R$
-
-(C) $\dfrac{2}{3}R$
-
-(D) $\dfrac{1}{2}R$
-
-(E) $\dfrac{5}{6}R$
+- **A.** $R$
+- **B.** $\dfrac{1}{3}R$
+- **C.** $\dfrac{2}{3}R$
+- **D.** $\dfrac{1}{2}R$
+- **E.** $\dfrac{5}{6}R$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f3.png]]
@@ -282,15 +244,11 @@ Nel cubo mostrato di seguito, ogni bordo è un filo con resistenza $R$. Qual è 
 
 Consider the arrangement of springs shown below. All springs shown have a spring constant $k$. The first layer contains 1 spring, the next 2 springs, the next 4, and so on, with the $n$th layer containing $2^{n-1}$ springs. What is the value of the spring constant of the entire assembly in the limit where the number of layers $n$ goes to infinity ($n \to \infty$)?
 
-(A) $k/2$
-
-(B) $k/3$
-
-(C) $2k$
-
-(D) $3k$
-
-(E) $4k$
+- **A.** $k/2$
+- **B.** $k/3$
+- **C.** $2k$
+- **D.** $3k$
+- **E.** $4k$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f4.png]]
@@ -308,15 +266,11 @@ Consider the arrangement of springs shown below. All springs shown have a spring
 
 Considerate l'organizzazione delle sorgenti mostrata qui sotto. Tutte le sorgenti mostrate hanno una costante sorgente $k$. Il primo strato contiene 1 molla, le prossime 2 molle, le prossime 4 e così via, con il $n$th strato contenente $2^{n-1}$ molle. Qual è il valore della costante di molla di tutto l'assemblaggio nel limite in cui il numero di strati $n$ va all'infinito ($n \to \infty$)?
 
-(A) $k/2$
-
-(B) $k/3$
-
-(C) $2k$
-
-(D) $3k$
-
-(E) $4k$
+- **A.** $k/2$
+- **B.** $k/3$
+- **C.** $2k$
+- **D.** $3k$
+- **E.** $4k$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f4.png]]
@@ -339,13 +293,10 @@ Considerate l'organizzazione delle sorgenti mostrata qui sotto. Tutte le sorgent
 
 Knowing that Toronto's coordinates are $43.6532^\circ\text{N}$, $79.3832^\circ\text{W}$, what is the ratio of the solar power through a horizontal surface at noon on the shortest day of the year to the solar power through the same horizontal surface at noon on the longest day of the year? (The tilt of the Earth is about $23.4^\circ$)
 
-(A) 0.21
-
-(B) 0.33
-
-(C) 0.42
-
-(D) 0.62
+- **A.** 0.21
+- **B.** 0.33
+- **C.** 0.42
+- **D.** 0.62
 
 **Topic:** [[Astrophysics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -358,13 +309,10 @@ Knowing that Toronto's coordinates are $43.6532^\circ\text{N}$, $79.3832^\circ\t
 
 Sapendo che le coordinate di Toronto sono $43.6532^\circ\text{N}$, $79.3832^\circ\text{W}$, qual è il rapporto tra l'energia solare attraverso una superficie orizzontale al mezzogiorno nel giorno più breve dell'anno e l'energia solare attraverso la stessa superficie orizzontale al mezzogiorno nel giorno più lungo dell'anno? (L'inclinazione della Terra è di circa $23.4^\circ$)
 
-(A) 0.21
-
-(B) 0.33
-
-(C) 0.42
-
-(D) 0.62
+- **A.** 0.21
+- **B.** 0.33
+- **C.** 0.42
+- **D.** 0.62
 
 **Topic:** [[Astrophysics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -382,15 +330,11 @@ Sapendo che le coordinate di Toronto sono $43.6532^\circ\text{N}$, $79.3832^\cir
 
 Two rods of the length $l_1$ and $l_2$ are held between two rigid walls $l_1 + l_2$ apart. Let $\alpha_1, E_1, A_1$ and $\alpha_2, E_2, A_2$ be the thermal coefficient of expansion, Young modulus, and the area of each rod respectively. Which of the following conditions guarantees that the joint between the rods will move left if the temperature of the system is increased? (Assume that both rods preserve their cylindrical shapes)
 
-(A) $\alpha_1 l_1 > \alpha_2 l_2$
-
-(B) $E_1 \alpha_1 l_1 > E_2 \alpha_2 l_2$
-
-(C) $\dfrac{E_1 \alpha_1 l_1}{A_1} > \dfrac{E_2 \alpha_2 l_2}{A_2}$
-
-(D) $\dfrac{E_1 \alpha_1}{A_1} > \dfrac{E_2 \alpha_2}{A_2}$
-
-(E) $\dfrac{E_1}{l_1 A_1} > \dfrac{E_2}{l_2 A_2}$
+- **A.** $\alpha_1 l_1 > \alpha_2 l_2$
+- **B.** $E_1 \alpha_1 l_1 > E_2 \alpha_2 l_2$
+- **C.** $\dfrac{E_1 \alpha_1 l_1}{A_1} > \dfrac{E_2 \alpha_2 l_2}{A_2}$
+- **D.** $\dfrac{E_1 \alpha_1}{A_1} > \dfrac{E_2 \alpha_2}{A_2}$
+- **E.** $\dfrac{E_1}{l_1 A_1} > \dfrac{E_2}{l_2 A_2}$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f5.png]]
@@ -408,11 +352,11 @@ Two rods of the length $l_1$ and $l_2$ are held between two rigid walls $l_1 + l
 
 Due aste di lunghezza $l_1$ e $l_2$ sono tenute tra due pareti rigide distanti $l_1 + l_2$. Siano $\alpha_1, E_1, A_1$ e $\alpha_2, E_2, A_2$ il coefficiente di espansione termica, il modulo di Young e l'area di ciascuna asta rispettivamente. Quale delle seguenti condizioni garantisce che il giunto tra le aste si sposti verso sinistra se la temperatura del sistema aumenta? (Si assuma che entrambe le aste mantengano la loro forma cilindrica)
 
-(A) $\alpha_1 l_1 > \alpha_2 l_2$
-(B) $E_1 \alpha_1 l_1 > E_2 \alpha_2 l_2$
-(C) $\dfrac{E_1 \alpha_1 l_1}{A_1} > \dfrac{E_2 \alpha_2 l_2}{A_2}$
-(D) $\dfrac{E_1 \alpha_1}{A_1} > \dfrac{E_2 \alpha_2}{A_2}$
-(E) $\dfrac{E_1}{l_1 A_1} > \dfrac{E_2}{l_2 A_2}$
+- **A.** $\alpha_1 l_1 > \alpha_2 l_2$
+- **B.** $E_1 \alpha_1 l_1 > E_2 \alpha_2 l_2$
+- **C.** $\dfrac{E_1 \alpha_1 l_1}{A_1} > \dfrac{E_2 \alpha_2 l_2}{A_2}$
+- **D.** $\dfrac{E_1 \alpha_1}{A_1} > \dfrac{E_2 \alpha_2}{A_2}$
+- **E.** $\dfrac{E_1}{l_1 A_1} > \dfrac{E_2}{l_2 A_2}$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p3_f5.png]]
@@ -429,15 +373,11 @@ Due aste di lunghezza $l_1$ e $l_2$ sono tenute tra due pareti rigide distanti $
 
 A positive charge $q$ is placed in front of two semi-infinite conducting walls as shown below. The walls are grounded. Which arrow best represents the direction of the force on the charge $q$, if $d_1 < d_2$?
 
-(A) $F_1$
-
-(B) $F_2$
-
-(C) $F_3$
-
-(D) $F_4$
-
-(E) $F_5$
+- **A.** $F_1$
+- **B.** $F_2$
+- **C.** $F_3$
+- **D.** $F_4$
+- **E.** $F_5$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p4_f6.png]]
@@ -455,15 +395,11 @@ A positive charge $q$ is placed in front of two semi-infinite conducting walls a
 
 Una carica positiva $q$ viene posta davanti a due muri di conduttore semipermanenti come mostrato di seguito. Le pareti sono a terra. Quale freccia rappresenta meglio la direzione della forza sulla carica $q$, se $d_1 < d_2$?
 
-(A) $F_1$
-
-(B) $F_2$
-
-(C) $F_3$
-
-(D) $F_4$
-
-(E) $F_5$
+- **A.** $F_1$
+- **B.** $F_2$
+- **C.** $F_3$
+- **D.** $F_4$
+- **E.** $F_5$
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p4_f6.png]]
@@ -486,15 +422,11 @@ Una carica positiva $q$ viene posta davanti a due muri di conduttore semipermane
 
 A person is knitting a sweater using a spherical ball of yarn with an initial radius of 15 cm (at $t = 0$). The radius of the ball of yarn is 10 cm after 5 hours ($t = 5\text{ h}$) of knitting. What is the radius of the ball of yarn at time $t = 7\text{ h}$, assuming that the person is knitting at a constant rate?
 
-(A) 8 cm
-
-(B) 7.07 cm
-
-(C) 6.16 cm
-
-(D) 3.68 cm
-
-(E) 0 cm (the yarn would run out)
+- **A.** 8 cm
+- **B.** 7.07 cm
+- **C.** 6.16 cm
+- **D.** 3.68 cm
+- **E.** 0 cm (the yarn would run out)
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -507,15 +439,11 @@ A person is knitting a sweater using a spherical ball of yarn with an initial ra
 
 Una persona sta tricotando un maglione con una sfera di fila con un raggio iniziale di 15 cm (a $t = 0$). Il raggio della sfera di fila è di 10 cm dopo 5 ore ($t = 5\text{ h}$) di magliatura. Qual è il raggio della sfera di filato a tempo $t = 7\text{ h}$, se si suppone che la persona stia intrecciando a velocità costante?
 
-(A) 8 cm
-
-(B) 7.07 cm
-
-(C) 6.16 cm
-
-(D) 3.68 cm
-
-(E) 0 cm (il filato si esaurirebbe)
+- **A.** 8 cm
+- **B.** 7.07 cm
+- **C.** 6.16 cm
+- **D.** 3.68 cm
+- **E.** 0 cm (il filato si esaurirebbe)
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -622,15 +550,11 @@ Qual è la figura seguente che rappresenta meglio il diagramma $P$–$V$ dell'ar
 
 As shown in the figure below, two balls of radii $R_1 = 2\text{ cm}$ and $R_2 \gg R_1$, and with masses $m_2 \gg m_1$ fall from a height $h = 1\text{ m}$. Ignoring friction, assuming that all impacts are perfectly elastic and that the initial distance between the balls is small, which of the choices below is closest to the maximum height of ball 2 after one bounce?
 
-(A) 1 m
-
-(B) 2 m
-
-(C) 3 m
-
-(D) 4 m
-
-(E) 9 m
+- **A.** 1 m
+- **B.** 2 m
+- **C.** 3 m
+- **D.** 4 m
+- **E.** 9 m
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p5_f12.png]]
@@ -648,15 +572,11 @@ As shown in the figure below, two balls of radii $R_1 = 2\text{ cm}$ and $R_2 \g
 
 Come mostrato nella figura seguente, due sfere di radii $R_1 = 2\text{ cm}$ e $R_2 \gg R_1$, e con masse $m_2 \gg m_1$ cadono da un'altezza $h = 1\text{ m}$. Ignorando l'attrito, supponendo che tutti gli impatti siano perfettamente elastici e che la distanza iniziale tra le palle sia piccola, quale delle scelte di seguito è più vicino all'altezza massima della palla 2 dopo un salto?
 
-(A) 1 m
-
-(B) 2 m
-
-(C) 3 m
-
-(D) 4 m
-
-(E) 9 m
+- **A.** 1 m
+- **B.** 2 m
+- **C.** 3 m
+- **D.** 4 m
+- **E.** 9 m
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p5_f12.png]]
@@ -679,15 +599,11 @@ Come mostrato nella figura seguente, due sfere di radii $R_1 = 2\text{ cm}$ e $R
 
 A ball is dropped from the top of a building with no initial speed. After 1 s, a second ball is thrown downward with an initial vertical speed of 26 m/s. What is the minimum height of the building if the second ball hits the ground earlier than the first ball?
 
-(A) 0.45 m
-
-(B) 4.91 m
-
-(C) 6.93 m
-
-(D) 8.33 m
-
-(E) 12.65 m
+- **A.** 0.45 m
+- **B.** 4.91 m
+- **C.** 6.93 m
+- **D.** 8.33 m
+- **E.** 12.65 m
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -700,15 +616,11 @@ A ball is dropped from the top of a building with no initial speed. After 1 s, a
 
 Una palla viene lanciata dalla cima di un edificio senza velocità iniziale. Dopo 1 s, una seconda palla viene lanciata verso il basso con una velocità verticale iniziale di 26 m/s. Qual è l'altezza minima dell'edificio se la seconda palla colpisce il terreno prima della prima?
 
-(A) 0.45 m
-
-(B) 4.91 m
-
-(C) 6.93 m
-
-(D) 8.33 m
-
-(E) 12.65 m
+- **A.** 0.45 m
+- **B.** 4.91 m
+- **C.** 6.93 m
+- **D.** 8.33 m
+- **E.** 12.65 m
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Free-Body Diagram (metodo)|Free-Body Diagram]]
@@ -726,15 +638,11 @@ Una palla viene lanciata dalla cima di un edificio senza velocità iniziale. Dop
 
 A current of 12 mA passes through a red LED diode with a forward voltage of 3 V. Which of the following is a good estimate for the number of photons per second this LED produces?
 
-(A) $1 \times 10^{12}$
-
-(B) $3 \times 10^{14}$
-
-(C) $1 \times 10^{17}$
-
-(D) $3 \times 10^{19}$
-
-(E) $1 \times 10^{22}$
+- **A.** $1 \times 10^{12}$
+- **B.** $3 \times 10^{14}$
+- **C.** $1 \times 10^{17}$
+- **D.** $3 \times 10^{19}$
+- **E.** $1 \times 10^{22}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Electromagnetism]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -747,15 +655,11 @@ A current of 12 mA passes through a red LED diode with a forward voltage of 3 V.
 
 Una corrente di 12 mA passa attraverso un diodo LED rosso con una tensione anteriore di 3 V. Quale delle seguenti è una buona stima del numero di fotoni al secondo che questo LED produce?
 
-(A) $1 \times 10^{12}$
-
-(B) $3 \times 10^{14}$
-
-(C) $1 \times 10^{17}$
-
-(D) $3 \times 10^{19}$
-
-(E) $1 \times 10^{22}$
+- **A.** $1 \times 10^{12}$
+- **B.** $3 \times 10^{14}$
+- **C.** $1 \times 10^{17}$
+- **D.** $3 \times 10^{19}$
+- **E.** $1 \times 10^{22}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Electromagnetism]]
 **Metodi:** [[Photon Energy Relation (metodo)|Photon Energy Relation]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -838,11 +742,9 @@ Una palla viene lanciata verso l'alto. Quale dei seguenti diagrammi del corpo li
 
 While the ball in the previous question is still going upwards, the magnitude of the net force acting on the ball in the previous problem is:
 
-(A) Increasing
-
-(B) Decreasing
-
-(C) Remains constant with the height of the ball
+- **A.** Increasing
+- **B.** Decreasing
+- **C.** Remains constant with the height of the ball
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -877,13 +779,10 @@ B) Diminuzione
 
 Relative to an inertial frame at the centre of the Earth, approximately how fast is a person in Vancouver (latitude $49.3^\circ\text{ N}$) moving due to the Earth's rotation around its axis?
 
-(A) 700 m/s
-
-(B) 300 m/s
-
-(C) 450 m/s
-
-(D) 400 m/s
+- **A.** 700 m/s
+- **B.** 300 m/s
+- **C.** 450 m/s
+- **D.** 400 m/s
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -896,13 +795,10 @@ Relative to an inertial frame at the centre of the Earth, approximately how fast
 
 Relativamente a un quadro inerziale al centro della Terra, quanto veloce si muove una persona a Vancouver (latitudine $49.3^\circ\text{ N}$) a causa della rotazione della Terra intorno al suo asse?
 
-(A) 700 m/s
-
-(B) 300 m/s
-
-(C) 450 m/s
-
-(D) 400 m/s
+- **A.** 700 m/s
+- **B.** 300 m/s
+- **C.** 450 m/s
+- **D.** 400 m/s
 
 **Topic:** [[Newtonian Mechanics]], [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -920,11 +816,9 @@ Relativamente a un quadro inerziale al centro della Terra, quanto veloce si muov
 
 Which is more likely: that a single throw of a die will result in '1', or that three throws of a die will each result in an odd number?
 
-(A) Single die throw resulting in '1' is more likely
-
-(B) Three throws each resulting in an odd number is more likely
-
-(C) These two events have the same probability
+- **A.** Single die throw resulting in '1' is more likely
+- **B.** Three throws each resulting in an odd number is more likely
+- **C.** These two events have the same probability
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -937,11 +831,9 @@ Which is more likely: that a single throw of a die will result in '1', or that t
 
 Che cosa è più probabile: che un solo lancio di un dado comporterà un '1', o che tre lanci di un dado comporteranno ciascuno un numero impar?
 
-(A) È più probabile che un lancio di un solo dado con il risultato di "1"
-
-(B) Tre lanci che producono un numero imparato sono più probabili
-
-(C) Questi due eventi hanno la stessa probabilità
+- **A.** È più probabile che un lancio di un solo dado con il risultato di "1"
+- **B.** Tre lanci che producono un numero imparato sono più probabili
+- **C.** Questi due eventi hanno la stessa probabilità
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Statistical Averaging (metodo)|Statistical Averaging]], [[Order-of-Magnitude Estimation (metodo)|Order-of-Magnitude Estimation]]
@@ -959,15 +851,11 @@ Che cosa è più probabile: che un solo lancio di un dado comporterà un '1', o 
 
 Collision of cosmic-rays entering the upper atmosphere of the Earth produce large numbers of particles called muons. These muons move vertically through the atmosphere at very high speed (comparable to the speed of light, $c$), forming a beam of flux $I$. Because muons decay into other particles, the flux changes with time according to the exponential decay law $I = I_0 e^{-t/\tau}$, where $\tau = 2.2\,\mu\text{s}$ is the average lifetime in the rest frame of the muon, $I_0$ is the muon flux at time $t = 0$, and $t$ is measured in the rest frame of the muon. If we place a detector at a height of 10 km above the ground, we detect a muon flux of $I_0 = 1000\text{ part/(s·m}^2)$. If we place the same detector on the ground, we detect a muon flux of $I_g = 49\text{ part/(s·m}^2)$. Assuming that the muons in the beam are all moving at the same relativistic speed, what is that speed?
 
-(A) $v = 0.81\,c$
-
-(B) $v = 0.85\,c$
-
-(C) $v = 0.90\,c$
-
-(D) $v = 0.98\,c$
-
-(E) $v = c$
+- **A.** $v = 0.81\,c$
+- **B.** $v = 0.85\,c$
+- **C.** $v = 0.90\,c$
+- **D.** $v = 0.98\,c$
+- **E.** $v = c$
 
 **Topic:** [[Special Relativity]], [[Modern-Quantum Physics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]]
@@ -980,15 +868,11 @@ Collision of cosmic-rays entering the upper atmosphere of the Earth produce larg
 
 La collisione dei raggi cosmici che entrano nell'atmosfera superiore della Terra produce un gran numero di particelle chiamate muoni. Questi muoni si muovono verticalmente attraverso l'atmosfera a velocità molto elevata (comparabile alla velocità della luce, $c$), formando un fascio di flusso $I$. Poiché i muoni si decompongono in altre particelle, il flusso cambia con il tempo secondo la legge di decomposizione esponenziale $I = I_0 e^{-t/\tau}$, dove $\tau = 2.2\,\mu\text{s}$ è la durata media del muone nel frame di riposo, $I_0$ è il flusso di muone nel tempo $t = 0$, e $t$ è misurato nel frame di riposo del muone. Se posizioniamo un rilevatore ad un'altezza di 10 km sopra il suolo, rilevamo un flusso di muoni di $I_0 = 1000\text{ part/(s·m}^2)$. Se posizioniamo lo stesso rilevatore a terra, rilevamo un flusso di muoni di $I_g = 49\text{ part/(s·m}^2)$. Supponendo che i muoni del raggio si muovano tutti alla stessa velocità relativistica, qual è quella velocità?
 
-(A) $v = 0.81\,c$
-
-(B) $v = 0.85\,c$
-
-(C) $v = 0.90\,c$
-
-(D) $v = 0.98\,c$
-
-(E) $v = c$
+- **A.** $v = 0.81\,c$
+- **B.** $v = 0.85\,c$
+- **C.** $v = 0.90\,c$
+- **D.** $v = 0.98\,c$
+- **E.** $v = c$
 
 **Topic:** [[Special Relativity]], [[Modern-Quantum Physics]]
 **Metodi:** [[Lorentz Transformation (metodo)|Lorentz Transformation]], [[Radioactive Decay Law (metodo)|Radioactive Decay Law]], [[Relativistic Energy-Momentum (metodo)|Relativistic Energy-Momentum]]
@@ -1006,15 +890,11 @@ La collisione dei raggi cosmici che entrano nell'atmosfera superiore della Terra
 
 You want to launch a projectile from a cannon into deep space from the Moon, and are able to launch at different angles with respect to the ground. At what angle would you need the lowest velocity to make the projectile escape Moon's gravity? (Neglect the rotational speed of the moon.)
 
-(A) $\theta = 0^\circ$
-
-(B) $\theta = 45^\circ$
-
-(C) $\theta = 60^\circ$
-
-(D) $\theta = 90^\circ$
-
-(E) Minimum velocity does not depend on $\theta$
+- **A.** $\theta = 0^\circ$
+- **B.** $\theta = 45^\circ$
+- **C.** $\theta = 60^\circ$
+- **D.** $\theta = 90^\circ$
+- **E.** Minimum velocity does not depend on $\theta$
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -1027,15 +907,11 @@ You want to launch a projectile from a cannon into deep space from the Moon, and
 
 Vuoi lanciare un proiettile da un cannone nello spazio profondo dalla Luna, e sei in grado di lanciare da angoli diversi rispetto al suolo. A quale angolo avresti bisogno della velocità più bassa per far scappare il proiettile dalla gravità della Luna? (Non si deve considerare la velocità di rotazione della luna.)
 
-(A) $\theta = 0^\circ$
-
-(B) $\theta = 45^\circ$
-
-(C) $\theta = 60^\circ$
-
-(D) $\theta = 90^\circ$
-
-(E) La velocità minima non dipende da $\theta$
+- **A.** $\theta = 0^\circ$
+- **B.** $\theta = 45^\circ$
+- **C.** $\theta = 60^\circ$
+- **D.** $\theta = 90^\circ$
+- **E.** La velocità minima non dipende da $\theta$
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]]
@@ -1053,15 +929,11 @@ Vuoi lanciare un proiettile da un cannone nello spazio profondo dalla Luna, e se
 
 Given the circuit below, which light bulb do you have to unplug so that $V_{23} = 1\text{ V}$ (i.e. $V_2 - V_3 = 1\text{ V}$)? The four light bulbs are identical.
 
-(A) Light bulb 1
-
-(B) Light bulb 2
-
-(C) Light bulb 3
-
-(D) Light bulb 4
-
-(E) None of the above
+- **A.** Light bulb 1
+- **B.** Light bulb 2
+- **C.** Light bulb 3
+- **D.** Light bulb 4
+- **E.** None of the above
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p6_f17.png]]
@@ -1079,11 +951,9 @@ Given the circuit below, which light bulb do you have to unplug so that $V_{23} 
 
 Dato il circuito di seguito, quale lampadina deve essere distaccata in modo che $V_{23} = 1\text{ V}$ (cioè $V_2 - V_3 = 1\text{ V}$)? Le quattro lampadine sono identiche.
 
-(A) lampadina 1
-
-(B) lampadina 2
-
-(C) lampadina 3
+- **A.** lampadina 1
+- **B.** lampadina 2
+- **C.** lampadina 3
 
 D) lampadina 4
 
@@ -1110,15 +980,11 @@ D) lampadina 4
 
 A pulsar is a highly magnetized, rotating neutron star (or white dwarf), with high density and short, regular rotating period. You have just discovered a new pulsar that spins around its axis 20 times per second. Assuming that the object is spherical, what is its minimum density?
 
-(A) $\rho = 5.6 \times 10^{13}\text{ kg/m}^3$
-
-(B) $\rho = 7.4 \times 10^{8}\text{ kg/m}^3$
-
-(C) $\rho = 6.1 \times 10^{10}\text{ kg/m}^3$
-
-(D) $\rho = 2.2 \times 10^{8}\text{ kg/m}^3$
-
-(E) $\rho = 1.7 \times 10^{13}\text{ kg/m}^3$
+- **A.** $\rho = 5.6 \times 10^{13}\text{ kg/m}^3$
+- **B.** $\rho = 7.4 \times 10^{8}\text{ kg/m}^3$
+- **C.** $\rho = 6.1 \times 10^{10}\text{ kg/m}^3$
+- **D.** $\rho = 2.2 \times 10^{8}\text{ kg/m}^3$
+- **E.** $\rho = 1.7 \times 10^{13}\text{ kg/m}^3$
 
 **Topic:** [[Astrophysics]], [[Rotational Dynamics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1131,15 +997,11 @@ A pulsar is a highly magnetized, rotating neutron star (or white dwarf), with hi
 
 Un pulsare è una stella di neutroni altamente magnetizzata e rotante (o nana bianca), con alta densità e breve periodo di rotazione regolare. Avete appena scoperto un nuovo pulsar che ruota attorno al suo asse 20 volte al secondo. Supponendo che l'oggetto sia sferico, qual è la sua densità minima?
 
-(A) $\rho = 5.6 \times 10^{13}\text{ kg/m}^3$
-
-(B) $\rho = 7.4 \times 10^{8}\text{ kg/m}^3$
-
-(C) $\rho = 6.1 \times 10^{10}\text{ kg/m}^3$
-
-(D) $\rho = 2.2 \times 10^{8}\text{ kg/m}^3$
-
-(E) $\rho = 1.7 \times 10^{13}\text{ kg/m}^3$
+- **A.** $\rho = 5.6 \times 10^{13}\text{ kg/m}^3$
+- **B.** $\rho = 7.4 \times 10^{8}\text{ kg/m}^3$
+- **C.** $\rho = 6.1 \times 10^{10}\text{ kg/m}^3$
+- **D.** $\rho = 2.2 \times 10^{8}\text{ kg/m}^3$
+- **E.** $\rho = 1.7 \times 10^{13}\text{ kg/m}^3$
 
 **Topic:** [[Astrophysics]], [[Rotational Dynamics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Torque & Angular Momentum Analysis (metodo)|Torque & Angular Momentum Analysis]]
@@ -1157,15 +1019,11 @@ Un pulsare è una stella di neutroni altamente magnetizzata e rotante (o nana bi
 
 A radioactive substance decays, and an emitted particle passes through a uniform magnetic field pointing into the page, as shown. Which labeling is correct?
 
-(A) 1=alpha; 2=beta; 3=gamma
-
-(B) 1=alpha; 3=beta; 2=gamma
-
-(C) 2=alpha; 1=beta; 3=gamma
-
-(D) 2=alpha; 3=beta; 1=gamma
-
-(E) 3=alpha; 1=beta; 2=gamma
+- **A.** 1=alpha; 2=beta; 3=gamma
+- **B.** 1=alpha; 3=beta; 2=gamma
+- **C.** 2=alpha; 1=beta; 3=gamma
+- **D.** 2=alpha; 3=beta; 1=gamma
+- **E.** 3=alpha; 1=beta; 2=gamma
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p6_f18.png]]
@@ -1183,15 +1041,11 @@ A radioactive substance decays, and an emitted particle passes through a uniform
 
 Una sostanza radioattiva si decompone e una particella emessa passa attraverso un campo magnetico uniforme che punta nella pagina, come mostrato. Quale etichettatura è corretta?
 
-(A) 1 = alfa; 2 = beta; 3 = gamma
-
-(B) 1 = alfa; 3 = beta; 2 = gamma
-
-(C) 2 = alfa; 1 = beta; 3 = gamma
-
-(D) 2 = alfa; 3 = beta; 1 = gamma
-
-(E) 3 = alfa; 1 = beta; 2 = gamma
+- **A.** 1 = alfa; 2 = beta; 3 = gamma
+- **B.** 1 = alfa; 3 = beta; 2 = gamma
+- **C.** 2 = alfa; 1 = beta; 3 = gamma
+- **D.** 2 = alfa; 3 = beta; 1 = gamma
+- **E.** 3 = alfa; 1 = beta; 2 = gamma
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p6_f18.png]]
@@ -1214,11 +1068,9 @@ Una sostanza radioattiva si decompone e una particella emessa passa attraverso u
 
 If you push with force $F$ on either the heavy box ($m_1$) or the light box ($m_2$), in which of these two cases is the contact force between the two boxes smaller? Ignore friction.
 
-(A) case A
-
-(B) case B
-
-(C) same in both cases
+- **A.** case A
+- **B.** case B
+- **C.** same in both cases
 
 <!--fig:start-->
 ![[_attachments/2018 cap-2018-v6_protected/2018 cap-2018-v6_protected_p7_f19.png]]

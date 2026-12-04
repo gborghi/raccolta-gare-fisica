@@ -518,7 +518,7 @@ Problema 4 Pendole doppio spruzzatura (problema MC)
 (cfr.
 (idea: gruppo problematico della fisica olimpica - Thomas Hellerl)
 In both spring pendulums shown in the figure, a body of mass $m$
-oscilla senza frattura. Le costanti di primavera $D_1$ e $D_2$ delle due sorgenti di Hookean sono tuttavia diverse. Pertanto i corpi oscillate dopo un dislocazione con diverse frequenze
+Oscilla senza attrito. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke, tuttavia, sono diverse. Pertanto, dopo uno spostamento, i corpi oscillano con frequenze diverse.
 $f_1$ e $f_2$.
 $m$
 $D_1$
@@ -541,17 +541,17 @@ Calcoli e spiegazioni
 Le frequenze naturali degli oscillatori superiori sono date da
 $$f_i = \frac{1}{2\pi} \cdot \sqrt{\frac{D_i}{m}} .$$
 (4.1)
-Per le costanti di primavera $D_i$ si segue quindi che
+Per le costanti elastiche $D_i$, ne consegue quindi che
 $$D_i = 4 \pi^2 m f_i^2 .$$
 (4.2)
-Le singole costanti di primavera $D_1$ e $D_2$ del sistema inferiore si aggiungono alla nuova costante di primavera $D$ a causa della seguente considerazione.
+Le costanti elastiche individuali $D_1$ e $D_2$ del sistema inferiore si sommano per dare la nuova costante elastica $D$, in virtù della seguente considerazione.
 $m$
 $D_1$
 $D_2$
 $x$
 $\vec{F}_1$
 $\vec{F}_2$
-All'equilibrio, ogni primavera tira con la forza $F_0$. Dopo un spostamento da $x$ dalla posizione di equilibrio, la primavera sinistra esercita la forza di magnitudine $F_1 = F_0 + D_1 x$ e la primavera destra la forza di magnitudine
+In condizioni di equilibrio, ciascuna molla esercita una trazione con la forza $F_0$. A seguito di uno spostamento di $x$ rispetto alla posizione di equilibrio, la molla di sinistra esercita una forza di intensità $F_1 = F_0 + D_1 x$ e la molla di destra una forza di intensità
 $F_2 = F_0 - D_2 x$ on $m$. We obtain for the total force acting on the oscillating mass $m$.
 $$F(x) = -F_1 + F_2 = -(F_0 + D_1 x) + (F_0 - D_2 x) = -(D_1 + D_2) x$$
 (4.3)

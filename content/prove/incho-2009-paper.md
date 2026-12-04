@@ -114,13 +114,10 @@ The ratio of energy of an electron in the ground state Be$^{3+}$ ion to that of 
 
 H atom is
 
-(A) 16
-
-(B) 4
-
-(C) 1
-
-(D) 8
+- **A.** 16
+- **B.** 4
+- **C.** 1
+- **D.** 8
 
 (1 mark)
 
@@ -173,13 +170,10 @@ six different photon energies.
 a)
 The principal quantum number of the excited state is
 
-(A) 6
-
-(B) 5
-
-(C) 4
-
-(D) 3
+- **A.** 6
+- **B.** 5
+- **C.** 4
+- **D.** 3
 
 (0.5 mark)
 

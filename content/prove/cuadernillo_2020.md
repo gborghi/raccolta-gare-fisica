@@ -2927,8 +2927,8 @@ necesarios.
 Problema 2
 Una persona, alta 1,80 m e di massa di 100 kg, si lascia cadere nel canale di un fiume.
 da una piattaforma a 50 metri di altezza. I suoi piedi sono legati all'estremità di un
-la primavera di 35 m di lunghezza naturale e costante elastica k = 500 N/m. L'altra estremità del 
-la primavera è saldamente legata alla piattaforma. Scommettere il ruggine con l'aria e 
+molla di 35 m di lunghezza naturale e costante elastica k = 500 N/m. L'altra estremità del 
+La molla è saldamente legata alla piattaforma. Trascurando l'attrito con l'aria e 
 supponendo che g = 10 m/s2. 
 a) Calcolare la distanza da piattaforma 
 è la posizione di equilibrio statico di 
@@ -2936,7 +2936,7 @@ a) Calcolare la distanza da piattaforma
 b) Determina la velocità massima che 
 colpisce l'uomo nel cadere. 
 (c) Calcolare la massima estensione del 
-Primavera. 
+molla. 
 d) Determina se l'uomo si bagna
 Facendo tutti i calcoli che sono.
 necessaria.
@@ -6636,7 +6636,7 @@ Città di Santa Fe.
  
 Uno sciatore inizialmente a riposo si lascia cadere sulla pista di pattinaggio. Alla base c'è 
 una porzione del tracciato con rottura per tutto il tratto d poi colpisce e compresse
-la primavera (considerata ideale) e viene espulso di nuovo verso la pista, questo movimento 
+la molla (considerata ideale) e viene espulso di nuovo verso la pista, questo movimento 
 si ripete fino a quando lo sciatore si ferma. 
  
 a) Determinare l'espressione per la
@@ -6652,7 +6652,7 @@ che
 Distanza
 x 
 se 
-comprime la primavera la prima volta 
+Premi la molla la prima volta 
 che lo sciatore colpisca su di lui. 
 d) Trovare l'espressione che permette 
 
@@ -7853,7 +7853,7 @@ Sospeso da una bilancia e immerso in acqua, come mostrato in
 è a 5,00 cm sotto la superficie dell'acqua. 
 a) Quali sono le forze che agiscono sulle parti superiori e
 inferiore al blocco? (Considera P0 = 101,30 kPa.) 
-b) Qual è la lettura del bilancio di primavera? 
+b) Qual è la lettura della bilancia a molla? 
 c) Dimostra che la forza di galleggiamento è uguale alla differenza tra le
 Forze sulle parti superiori e inferiori del blocco.
 
@@ -9130,7 +9130,7 @@ PT40. Renault Technical Institute
 Città di Córdoba. 
  
 Sono presenti due sorgenti identiche e un oggetto di 150 g, disposti come mostrato nella figura. 
-Si comprimono 4 cm alla primavera sinistra e si spinge l'oggetto verso l'altra primavera. 
+Se si comprime di 4 cm la molla di sinistra e si spinge l'oggetto verso l'altra molla. 
 Tra i due si trova una superficie a 3 m di lunghezza, dove il coefficiente 
 di rottura tra il pavimento e l'oggetto è di 0,8. 
  
@@ -9700,7 +9700,7 @@ Città autonoma di Buenos Aires.
  
 Si lancia una scatola di 400 g che si trovava a riposo su un piano inclinato di 30°.
 usando una sorgente di costante k=750 N.m-1. Si comprime il molle di 15 cm e si rilascia la
-cassa, che si trova a 45 cm di altezza sul suolo quando la primavera è
+scatola, che si trova a 45 cm di altezza dal suolo quando la molla è
 compressa come mostrato nella figura. La casella descrive il loop ABCDEF, come si
 si vede nella Figura 1. Il raggio di rotta circolare BCDEB è di 50 cm e in quella
 
@@ -19632,7 +19632,7 @@ una larghezza molto piccola verticalmente verso il basso. Quando lo rilascerete 
 La massa accanto alla sorgente oscilla verticalmente (fare attenzione che la massa oscilla sempre verticalmente)
 L'oscillazione sia in questo senso, se si fa cerchi o movimenti pendolari dovete
 ricominciare da capo) 
-3. Misura con precisione il periodo di oscillazione della massa vicino alla primavera. Se 
+3. Misura con precisione il periodo di oscillazione della massa accoppiata alla molla. Si 
 definisce il periodo nel quale la massa appesa alla primavera è stata effettuata.
 un percorso completo di andata e ritorno. Suggerimento: misurare 10 oscillazioni per poi
 determinare il periodo in quanto il tempo è molto breve. Ripeti per la stessa 
@@ -19647,7 +19647,7 @@ funzione della massa oscillante, per trovare una relazione lineare tra le due
 7. In un grafico cartesiano rappresenta il quadrato del periodo in funzione della massa 
 che oscilla. 
 8. Realizza il regolamento lineare e calcola la pendenza della retta. 
-9. Determina con tale pendenza la costante elastica della primavera. 
+9. Determina, mediante tale pendenza, la costante elastica della molla. 
 10. Determina l'incertezza corrispondente a tale costante elastica. 
 11. Esprime il risultato della misurazione della costante elastica della sorgente in modo che 
 - Sì, è giusto.

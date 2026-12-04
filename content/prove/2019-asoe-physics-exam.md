@@ -441,7 +441,7 @@ c⃝Australian Science Innovations 2019 ABN 81731558309
 Domanda 7
 Ali ha passato troppo tempo a decidere cosa fare, e prende solo un paio di misure. Misura
 la massa del peso deve essere $(100\pm5$) g e il tratto, s, quando viene appeso alla molla
-$(5.0\pm0.5$) cm. Sulla base di questi dati, la costante di primavera è:
+$(5.0\pm0.5$) cm. Sulla base di questi dati, la costante elastica è:
 - **A.** $(20.0\pm0.2$) N/m
 - **B.** $(20\pm3$) N/m
 - **C.** $(20\pm6$) N/m

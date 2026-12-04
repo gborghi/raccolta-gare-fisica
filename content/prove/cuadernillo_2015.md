@@ -3526,7 +3526,7 @@ a) La velocità del blocco al punto A.
 b) La lunghezza massima di compressione della sorgente R1. 
  
 c) La velocità del blocco in cima alla loma dopo che ha rimbalzato in
-R1 di primavera. 
+Loma de altura h1 = 1,20 m, con una velocità di 4 m/s in direzione verso una molla R1 
  
 d) La velocità del blocco al punto B e al punto C. 
  
@@ -7254,9 +7254,9 @@ compressione di 0,5 m, per questo tramo μ = 0,3. Calcolare:
 si trasforma in acqua sulla pendice, sotto lo scioglimento? 
 6) A che velocità arriva al piano? Giustificare. 
 7) Qual è la distanza orizzontale percorsa prima di comprimere la scorsa? 
-8) Che lavoro di rasatura si fa nel percorso di compressione della primavera? 
-9) Calcolare la costante elastica della primavera. 
-10) A che velocità sono spinti, bambino e scivolano per la primavera, quando si 
+8) Quale lavoro di attrito viene compiuto nel tratto in cui la molla viene compressa? 
+9) Calcolare la costante elastica della molla. 
+10) Con quale velocità la molla spinge il bambino e la slitta, quando si 
 - Questo si scongiura?
 
 **Topic:** [[Newtonian Mechanics]], [[Conservation of Energy]]
@@ -7434,14 +7434,14 @@ velocità di 10 m/s. Non c'è friczione sulla collina tra
 i punti A e B, ma se sul terreno piatto in 
 base, tra B e il muro. Dopo aver entrato in
 Regio aspra, la pietra percorre 100 m e si scontrerà con
-una primavera molto lunga e leggera la cui costante di
+una molla molto lunga e leggera la cui costante di
 la forza è di 2 N/m. i coefficienti di attrito 
 Cinetica e statica tra la pietra e il suolo 
 I valori orizzontali sono di 0,20 e 0,80, rispettivamente. 
  
 a) Quanto veloce è la pietra quando arriva al punto B? 
-b) A che distanza la pietra comprima la primavera? 
-c) La pietra si muoverà dopo essere stata fermata dalla primavera? 
+b) Di quanto comprimerà la molla la pietra? 
+c) La pietra si muoverà dopo essere stata fermata dalla molla? 
  
  
  
@@ -7938,7 +7938,7 @@ d) Calcolare il vettore di accelerazione totale al punto C.
 e) Supponiamo che la massa M sia arrivata al punto D.
 forza di ruggine sulla massa M? 
 f) Calcolare il vettore di velocità al punto D. 
-g) Quanto compressa la massa M alla primavera 2? 
+g) Di quanto la massa M comprime la molla 2? 
 h) Quanto raggiunge la massa M dopo aver lasciato la primavera? 
  
 Datati: 
@@ -7950,8 +7950,8 @@ H =0,5 m
 μ = 0,2 (coefficiente di ruggine dinamico) 
 d = 1 m  
 g = 9,8 m/s2 (accelerazione della gravità) 
-k 1= 500 N/m. (constante elastica della primavera) 
-k 2= 350 N/m. (constante elastica della primavera)
+k 1= 500 N/m. (costante elastica della molla) 
+k 2= 350 N/m. (costante elastica della molla)
 
 
 
@@ -9918,12 +9918,12 @@ Quilmes, Buenos Aires.
 Una barra di massa uniforme di 12 kg e 10 m piove in
 una delle sue estremità col suolo. L'altra estremità è
 si trova attaccato ad un fascio superiore fisso mediante un 
-la primavera che si trova a 30 cm di distanza rispetto al suo 
+molla che si trova allungata di 30 cm rispetto al suo 
 posizione di equilibrio. Inoltre, a 3⁄4 delle sue
 L'albero è legato al suolo con un
 Cable a tensione di 200 N. Guardando il diagramma,
 determinare: 
-a) La costante di primavera. 
+a) La costante della molla. 
 b) La forza orizzontale e verticale che fa il pivote 
 sulla barra.
 
@@ -13340,7 +13340,7 @@ Un piano inclinato ha una altezza di 2 m e forma un angolo di 30° con il piano 
 Dall'estremità superiore si scatta un blocco di 1 Kg di massa. Il coefficiente di 
 il rottura tra il piano inclinato e il blocco è di 0,173. Alla fine del piano il blocco
 continua a muoversi su una superficie orizzontale senza rottura, fino a quando non si
-si ferma compresso 10 cm la primavera mostrata nella figura, che è soggetta a una
+lo trattiene comprimendo di 10 cm la molla mostrata nella figura, che è fissata a una
 - Il muro. 
  
 
@@ -25302,9 +25302,9 @@ La costante elastica della primavera dipende dalle caratteristiche geometriche d
 di materiale del materiale. 
  
 Procedura 
-1- Suspendere la primavera come mostrato in figura 1. Poi
+1- Sospendi la molla come mostrato nella figura 1. Poi
 aggiungere successivamente masse (m) al portafoglio. 
-2- Notare l'allungamento AL della primavera rispetto alla sua lunghezza 
+2- Indichi l'allungamento AL della molla rispetto alla sua lunghezza 
 La maggior parte delle parti di questo gruppo sono di tipo di massa (ni). Per
 La misurazione della lunghezza deve essere effettuata fino a quando il
 Il sistema massa-risorsa è in equilibrio. 
@@ -28115,7 +28115,7 @@ In questo esperimento conteranno:
 Si chiede:
 1. Misurare la posizione di equilibrio della sorgente per le diverse masse, qual è la 
 costante elastica della primavera? 
-2. Per effettuare una misurazione dinamica per la primavera utilizzando il sensore di movimento. 
+2. Eseguire una misurazione dinamica della molla utilizzando il sensore di movimento. 
 Scrivere su una tabella i valori di amplitudine massima dell'oscillazione e del tempo 
 corrispondente. 
 3. Realizzare un grafico in foglio di larghezza millimetrica in base al tempo. 
@@ -29585,7 +29585,7 @@ oscillazioni. Cambiamo la massa M più volte e ripetiamo il processo. La
 espressione che relaziona il periodo di oscillazioni con la costante elastica del 
 La primavera è: 
 T2 = 4π2 · M / K 
-3. Se si tiene conto della massa della primavera (m), il tempo di oscillazione risponde alla
+3. Se si tiene in considerazione la massa della molla (m), il tempo di oscillazione corrisponde a una
 seguente espressione: T2 = 4π2 · (M + fm) / K dove f è una certa frazione. 
 Determina il valore di K e il valore di f regolare una retta, utilizzando il 
 meno cinque masse diverse. 
@@ -30097,7 +30097,7 @@ La misurazione del lunghezza della primavera in questione è effettuata con una 
  
  
  
-Consigna 1: È noto che per lavorare con una primavera, è sempre necessario conoscere 
+Istruzione 1: È noto che, per lavorare con una molla, è sempre necessario conoscere 
 la sua costante elasticità. La densità relativa viene calcolata da 
 Come segue, presentate il diagramma di corpo libero per il caso in cui l'oggetto si
 trova immerso, e poi, utilizzando le equazioni che ritiene necessarie,
@@ -30105,7 +30105,7 @@ dimostrare perché non è necessario conoscere la costante di elasticità, né i
 volume del corpo da utilizzare. 
  
 Rispettare le variabili assegnate al grafico della pagina precedente: 
-L0 = allungamento naturale della primavera. 
+L0 = Allungamento naturale della molla. 
 L1 = allungamento con il corpo sospeso in aria. 
 L1 = Elungamento con il corpo sospeso in liquido 1. 
 L2 = Elungamento con il corpo sospeso in liquido 2. 

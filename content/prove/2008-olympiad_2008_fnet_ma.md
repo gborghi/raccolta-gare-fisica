@@ -690,8 +690,8 @@ amplitude of the resulting oscillation?
 
 <div class="qlang-split" data-lang="it"></div>
 
-13. Una massa è fissata al muro da una molla di costante $k$. Quando la primavera sarà alla sua lunghezza naturale,
-la massa è data una certa velocità iniziale, con conseguente oscillazione di amplitudine $A$. Se la primavera
+13. Una massa è collegata al muro tramite una molla di costante $k$. Quando la molla è alla sua lunghezza naturale,
+alla massa viene impartita una certa velocità iniziale, il che dà origine a oscillazioni di ampiezza $A$. Se la molla
 La massa viene sostituita da una molla di costante $2k$, e la velocità iniziale è la stessa, qual è la velocità iniziale
 l'ampiezza dell'oscillazione risultante?
 - **A.** $\frac{1}{2}A$

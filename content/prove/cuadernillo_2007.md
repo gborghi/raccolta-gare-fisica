@@ -1434,7 +1434,7 @@ c) El periodo del movimiento.
 La figura mostra due posizioni di un disco, di massa m 
 = 50 g, unito a una scarsa massa di resorte e 
 collegati a un lungo asse verticale fisso al pavimento. L'altezza 
-l'inizio della primavera è y0 = 5 cm. In (a) la
+la posizione iniziale della molla è y0 = 5 cm. Nella posizione (a) la
 La massa viene abbassata da un'altezza H0 = 30 cm. En la (b) 
 La primavera dopo aver toccato il pavimento si comprime fino a 
 raggiungere una lunghezza finale e = 3 cm. L'insieme resterà oscillante tra queste posizioni.
@@ -4311,7 +4311,7 @@ Se desprecia el rozamiento con el aire
 
 37. Città di Buenos Aires. Verde. 
 Un blocco di massa di 30 kg viene lasciato cadere da un'altezza di 2 metri sul piatto di una
-Scala di primavera. La massa del piatto della bilancia è di 10 Kg e la costante elastica della primavera
+bilancia a molla. La massa del piatto della bilancia è di 10 kg e la costante elastica della molla
 es 20 KN/m. 
 A) Calcolare la compressione della scorsezza al ricevere il peso del piatto. 
 B) Calcolare la velocità del blocco immediatamente prima di colpire il piatto. 
@@ -9297,9 +9297,9 @@ No se tiene en cuenta la masa del juguete ni las fricciones.
 67. Mendoza. Blu. 
 Anna è una bambina del pianeta Azul, dove l'accelerazione della gravità ha un valore di
 5m/s2, si trova a giocare con le sue amiche sul suo pato elastico. (vedi figura). Il suo peso
-Compressa la primavera del pato a 0,20 m, una delle sue amiche sale con lei e la primavera si
+Comprime la molla dell'anatra di 0,20 m; una delle sue amichettine sale con lei e la molla si
 
-Si comprime a causa di questo 0,30m di più e poi scende bruscamente. Mentre la primavera si estende Ana
+Si comprime di altri 0,30 m a causa di questo e poi scende bruscamente. Quando la molla si allunga, Ana
 E' andata in saluto. Scopri quanto è alta Anna rispetto alla sua posizione iniziale e
 Qual è la velocità di decollo del giocattolo. 
  
@@ -20203,12 +20203,12 @@ Primavera.
  
 Procedura 
 Passo 1: appendere una presa del supporto. Unisce con una cinta adesiva un supporto per carta
-(Clip) all'estremità libera della primavera. Stia con un abbraccio una regola di 1 metro in posizione
+Passo 1: appendi una molla al supporto. Fissa un fermapaperi con del nastro adesivo.
 Verticale, vicino alla primavera. Si noti la posizione della parte inferiore del supporto per carta, in 
 Relazione con la scala della regola. Metti un pezzo di nastri adesivi sulla regola con il suo bordo
 inferiore in quella posizione. 
  
-Passo 2: appendere diverse masse dall'estremità della primavera. Metti gli occhi sul livello della parte
+Passo 2: appendi diverse masse all'estremità della molla. Posiziona i tuoi occhi all'altezza della parte.
 il tenitore di carta inferiore e osserva la sua posizione ogni volta. L'allungamento in ogni 
 caso è la differenza tra le posizioni del supporto quando si colloca una carica nella sorgente e 
 quando non c'è alcun carico in esso. Nota nella prima sezione della tabella A i dati di massa 
@@ -20954,7 +20954,7 @@ Per raggiungere questo obiettivo, utilizza gli elementi forniti come segue.
  
 1) Colpisce verticalmente la molla sul supporto in legno 
 
-2) Metti diversi oggetti (torchi) all'estremità libera della primavera e misura il
+2) Posiziona diversi oggetti (dadi) sull'estremità libera della molla e misura il
 L'allungamento (con regola) prodotto dalle diverse masse. A questo punto si
 raccomanda di iniziare con la massa maggiore e di aggiungere le noci di una in una
 - Un sacco che si fornisce. Tutte le masse sono a loro misura. 

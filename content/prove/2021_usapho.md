@@ -61,7 +61,7 @@ dove $\omega = \sqrt{k/m}$ e $r = \mu/\mu_0$. Questa espressione si applica finc
 
 c. Trova l'ora $t_0$ quando la casella si ferma per la prima volta.
 
-d. Per quali valori di $r$ la primavera sarà sempre almeno la stessa lunghezza di riposo?
+d. Per quali valori di $r$ la molla sarà sempre lunga almeno quanto la sua lunghezza a riposo?
 
 e. Dopo che la scatola si ferma, per quanto tempo rimarrà in riposo prima di iniziare a muoversi di nuovo?
 

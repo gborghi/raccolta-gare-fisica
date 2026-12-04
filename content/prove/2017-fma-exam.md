@@ -1619,7 +1619,7 @@ A spring has a length of 1.0 meter when there is no tension on it. The spring is
 
 <div class="qlang-split" data-lang="it"></div>
 
-Una sorgente ha una lunghezza di 1,0 metro quando non c'è tensione su di essa. La sorgente viene quindi allungata tra due punti a 10 metri di distanza. Un impulso d'onda viaggia tra i due punti finali in primavera in un tempo di 1,0 secondi. La sorgente è ora estesa tra due punti che si trovano a 20 metri di distanza. Il nuovo tempo necessario per un impulso d'onda per viaggiare tra le estremità della primavera è il più vicino a
+Una molla ha una lunghezza di 1,0 metro quando non è sottoposta a tensione. La molla viene poi tesa tra due punti distanti 10 metri. Un impulso d'onda percorre la molla tra i due punti estremi in 1,0 secondo. Ora la molla è tesa tra due punti distanti 20 metri. Il nuovo tempo necessario affinché un impulso d'onda percorra la molla tra le sue estremità è più vicino a
 
 - **A.** 0,5 secondi
 - **B.** 0,7 secondi

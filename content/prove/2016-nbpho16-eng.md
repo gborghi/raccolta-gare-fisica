@@ -707,7 +707,7 @@ simple harmonic oscillation? Why/why not?
 
 3. Oscillazioni (7 punti)  Lasse Frantti.
 i) (2 punti) Una palla di acciaio (massa $m = 1$ kg) è attaccata ad una molla verticale ideale. Questo causa la
-la primavera per allungarsi di $x = 5$ cm. La palla è allora
+la molla si allunga di $x = 5$ cm. La sfera è poi
 pulled down by $s = 10$ cm from its equilibrium
 puntare e rilasciare, che porta ad una oscillazione.
 Qual è la lunghezza di un pendolo di massa puntaria per avere le stesse piccole oscillazioni

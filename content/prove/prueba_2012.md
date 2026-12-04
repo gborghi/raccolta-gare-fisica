@@ -226,9 +226,9 @@ contro la primavera?
 j) Qual è l'energia cinetica della massa $M_2$ immediatamente prima di
 Colpire la primavera?
 
-k) Quanto la massa $M_2$ si comprime alla primavera?
+k) Di quanto la massa $M_2$ comprime la molla?
 
-L) Quanto si arriva a $M_2$ dopo averla sparta dalla primavera?
+k) Quanto comprime la massa $M_2$ la molla?
 
 Studiare il secondo colpo fra massa $M_1$ e massa $M_2$ e i suoi risultati:
 
@@ -781,12 +781,12 @@ direzioni di movimento.
 
 Quando non circola corrente attraverso la bobina, il magnete viene attratto verso il connettore C
 - La primavera. In questa situazione (caldazione accesa), la lunghezza del
-la primavera è un 1% più grande della sua lunghezza naturale.
+La molla è il 1% più lunga della sua lunghezza naturale.
 
 Quando si circola corrente attraverso la bobina, il campo magnetico $B$ prodotto dalla bobina
 la bobina attira l'immagine, superando la resistenza imposta dalla primavera. Di questa
 modo in cui il circuito di riscaldamento si apre (caldazione spenta). Quando questo
-Se succede, la primavera si allunga di 1 cm rispetto alla sua lunghezza naturale.
+La molla è il 1% più lunga della sua lunghezza naturale.
 
 Figura 5 Schema chiave 2.
 

@@ -362,7 +362,7 @@ $$\text{IV.}\quad \vec{v}_A = \hat{\imath} + \hat{\jmath}, \qquad \vec{v}_B = \h
 
 Tutti i numeri di questa domanda sono in unità di m/s e $\hat{\imath}$ e $\hat{\jmath}$ sono due vettori perpendicolari di unità.
 
-Un oggetto costituito da due parti di masse sconosciute separate da una sorgente compressa senza massa si muove con una velocità iniziale costante $\hat{\imath}$. In un certo momento la primavera viene rilasciata per spingere le due parti a distanza. Ignorando l'attrito e la gravità, quale delle seguenti velocità è/è possibile in un certo momento dopo la liberazione della primavera?
+Un oggetto costituito da due parti di massa sconosciuta, separate da una molla compressa priva di massa, si muove con velocità iniziale costante $\hat{\imath}$. In un certo istante, la molla viene rilasciata per allontanare le due parti l'una dall'altra. Trascurando l'attrito e la gravità, quale/quali delle seguenti velocità sono possibili in un certo istante successivo al rilascio della molla?
 
 $$\text{I.}\quad \vec{v}_A = \hat{\imath} - \hat{\jmath}, \qquad \vec{v}_B = -\hat{\imath} + \hat{\jmath}$$
 $$\text{II.}\quad \vec{v}_A = \hat{\imath} + \hat{\jmath}, \qquad \vec{v}_B = \hat{\imath} - \hat{\jmath}$$

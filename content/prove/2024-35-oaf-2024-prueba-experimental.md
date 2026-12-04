@@ -106,7 +106,7 @@ $$M = \frac{k}{4\pi^2}T^2. \quad (2)$$
 
 Pertanto, se $k$ è conosciuto e se $T$ è misurato con un cronometro, è immediato determinare $M$.
 
-Los muelles reales tienen una masa $m$, no siempre despreciable frente a la masa $M$. Si potrebbe pensare che, poiché la massa della primavera oscilla anche, il periodo di oscillazione sarebbe dato dalla stessa espressione (1) sostituendo $M$ con $M+m$. Ma questa idea non è giusta. Per capire questo, basta pensare che ogni spira della primavera oscilla con una ampiezza diversa, dalla spira superiore che lo fa con la stessa ampiezza di $M$, alla spira inferiore che praticamente non si muove. Ciò suggerisce un contributo parziale di $m$ alla massa effettiva oscillante, cioè che
+Le molle reali hanno una massa $m$, non sempre trascurabile rispetto alla massa $M$. Si potrebbe pensare che, poiché anche la massa della molla oscilla, il periodo di oscillazione sarebbe dato dalla stessa espressione (1) sostituendo $M$ con $M+m$. Ma questa idea non è corretta. Per capirlo, basta pensare che ogni spira della molla oscilla con un'ampiezza diversa, dalla spira superiore, che oscilla con la stessa ampiezza di $M$, fino a quella inferiore, che praticamente non si muove. Ciò fa intuire un contributo parziale di $m$ alla massa oscillante effettiva, cioè che
 
 $$T = 2\pi\sqrt{\frac{M + \alpha m}{k}}, \quad (3)$$
 

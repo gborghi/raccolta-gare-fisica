@@ -1015,7 +1015,7 @@ Give your answers correct to 3 significant figures, in SI units.
 
 "Spider-Man Salva un Treno"
 
-Nel film *Spider-Man 2*, Spider-Man usa le sue reti di ragno per salvare un treno in fuga portandolo in fermo (vedi le figure). Il treno corre a 80 mph su una linea di ferro dritta. Ha sei carri e la massa di ogni carro è di 58.000 libbre. Spider-Man spara due identici fasci di ragni, un fascio da ogni mano, che si attacca saldamente agli edifici su entrambi i lati del treno. Con l'aiuto delle reti, il treno finisce per essere fermato in 50 secondi. Gli edifici sono così vicini al treno che le reti possono essere considerate parallele al treno. Supponiamo che ogni fascia di rete agisca come una molla di costante di primavera $k$, e che l'attrito sia trascurabile.
+Nel film *Spider-Man 2*, Spider-Man usa le sue ragnatele per salvare un treno in fuga fermandolo (vedi le figure). Il treno viaggia a 80 miglia all'ora su un tratto di binario rettilineo. Ha sei carrozze e la massa di ciascuna carrozza è di 58.000 libbre. Spider-Man spara due fasci identici di ragnatele, uno da ciascuna mano; i fasci si ancorano saldamente agli edifici su entrambi i lati del treno. Con l'aiuto delle ragnatele, alla fine il treno viene fermato in 50 s. Gli edifici sono così vicini al treno che le ragnatele possono essere considerate parallele ai binari. Si assuma che ciascun fascio di ragnatele si comporti come una molla di costante elastica $k$ e che l'attrito sia trascurabile.
 
 ![[HKPhO_2017_p21_f1.png]]
 

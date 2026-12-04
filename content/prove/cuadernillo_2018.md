@@ -4894,15 +4894,15 @@ PT14. CES N° 75 Giulio Cortázar1 - UEGP N° 16 José Manuel Estrada1 - CES N°
 Leggi di Newton
 Un corpo di 8 kg è appoggiato
 su un piano inclinato di 30° e sostenuto da un
-Primavera. Sapendo che la primavera è estesa a 0,03m
+molla. Sapendo che la molla è tesa di 0,03 m
 e senza considerare il rasare. 
  
 a) Confezionare il diagramma del corpo libero. 
 b) Calcolare PX e N. 
 c) Calcolare la forza e la costante di
-Primavera. 
+molla. 
  
-In un istante la primavera si taglia e la massa scivola per il piano inclinato. 
+Dopo un attimo, la molla si spezza e il corpo scivola lungo il piano inclinato. 
  
 d) Calcolare l'accelerazione che acquista.
 
@@ -5961,7 +5961,7 @@ I supporti sono scarsa rispetto al massa del blocco di ghiaccio.
 a) Se il blocco arriva a C con una velocità di 0,90 
 𝑚
 𝑠. Mostra che l'energia elastica
-stoccata nella primavera è di 670J. 
+L'energia immagazzinata nella molla è di 670 J. 
 b) Calcolare la velocità del blocco in A. 
 c) Descriva il movimento del blocco: 
 i. Da A a B, riferendosi alla prima legge di Newton. 
@@ -6662,7 +6662,7 @@ Città autonoma di Buenos Aires.
 Un pacchetto di 2 kg viene rilasciato su una pendenza di 53° a 4 m 
 di una fonte lunga, la cui costante forza è di 120 N/m e 
 è soggetto alla base dell'inclinazione. Il coefficiente di attrito 
-tra il pacco e l'anello vale 0,5. La massa della primavera
+Tra il pacco e la pendenza vale 0,5. La massa della molla
 è disprezzabile. 
  
 a) Che velocità ha il pacco appena prima di arrivare al 
@@ -13968,8 +13968,8 @@ b) Calcolare il vettore di accelerazione totale al punto B.
 c) Supponiamo che la massa M sia arrivata al punto D.
 forza di ruggine sulla massa M? 
 d) Qual è la velocità al punto D? 
-e) Quanto compressa la massa M alla primavera? 
-f) Quanto raggiunge la massa M dopo aver lasciato la primavera? 
+e) Di quanto comprime la massa M la molla? 
+f) Fino a che punto arriva la massa M dopo aver lasciato la molla? 
  
 Datos 
 M = 1 kg  
@@ -13978,7 +13978,7 @@ H = 5 m
 μ 2= 0,3 ((coefficiente di fratturazione dinamica) 
 d = 1,5m  
 g = 9,8 m/s2 (accelerazione della gravità) 
-k = 784 N/m. (constante elastica della primavera)
+k = 784 N/m. (costante elastica della molla)
 
 **Topic:** [[Conservation of Energy]], [[Newtonian Mechanics]]
 **Metodi:** [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Free-Body Diagram (metodo)|Free-Body Diagram]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -14579,7 +14579,7 @@ Il Palomar, Buenos Aires.
 Un blocco di massa m=1kg parte dal riposo e scivola una distanza d verso il basso 
 per un piano inclinato dove colpisce con una sorgente di costante elastica k=400N/m. El 
 Blocco scivola 20 cm prima di arrivare al riposo momentaneamente compresso il 
-Primavera. Non c'è lacerazione tra il blocco e il piano. L'inclinazione del piano è di 30°. 
+molla. Non c'è attrito tra il blocco e il piano. L'inclinazione del piano è di 30°. 
 a) Determina la distanza d. 
 b) Determina la velocità del blocco al momento in cui colpisce la sorgente. 
                                                                                 
@@ -15194,7 +15194,7 @@ Città autonoma di Buenos Aires.
 Un pacchetto di 2 kg viene rilasciato su una pendenza di 53° a 4 m da un 
 una resorte lunga, la cui costante di forza è di 120 N/m e è soggetta a 
 la base dell'inclinazione. Il coefficiente di attrito tra il pacchetto e la
-Pendenze vale 0,5. La massa della primavera è dispregiata. 
+Il pendolo vale 0,5. La massa della molla è trascurabile. 
 a) Che velocità ha il pacco appena prima di arrivare al 
 Primavera? b) Qual è la compressione massima della scorsa? c) Al 
 Ripostare il pacchetto verso l'alto, quanto si avvicina al suo 

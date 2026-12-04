@@ -6812,7 +6812,7 @@ Cassis, più motore con accessori, più pilota e navigatore totali
 che la sospensione è costituita da quattro (4) stelle di costante 
 k= 105 N/m e ognuno porta un quarto del peso. In quelle .
 Condizioni interessanti: 
-e1) Quanto viene compresso ogni primavera quando la macchina è in
+e1) Quanto si comprime ogni molla quando l'auto è in
 - Il riposo? 
 e2) Quanto si comprima la sorgente al momento di toccare la terra, 
 Dopo aver volato sul primo ponte? 
@@ -9915,7 +9915,7 @@ petrolio (densità petrolifera = δp)
 Si appoggia su una bilancia. Un 
 blocco di ferro di massa mh se 
 Sospende da un'escalazione di 
-primavera
+molla
 (dinamometro)
 y 
 se 
@@ -24789,7 +24789,7 @@ Verificare la legge di Hooke.
 Elementi 
  1 supporto universale con un'aria di noce con un aggancio metallico 
  1 regola 
- primavera 
+ molla 
  3 p.
  bilancia 
  
@@ -24809,7 +24809,7 @@ di peso possibile.
 La deformazione ha seguito un comportamento lineare. 
  Se possibile, determinare la pendenza della retta con il suo errore di
 Percentuale di risultato e errore relativo. 
- Questo valore è il cosiddetto constant di primavera? giustifica. 
+ Tale valore è la cosiddetta “costante della molla”? Motivi la risposta. 
  Di tutte le misure dirette effettuate, quale è il fattore che, di 
 fare questa esperienza di nuovo, Ud. Mi preoccuperò di misurare con 
 - E' un piccolo errore la prossima volta? giustifica. 

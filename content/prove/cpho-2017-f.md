@@ -44,7 +44,7 @@ of small oscillations of the system.
 
 Problema 1 (35 punti). Riferimento alla figura 1.1. Le palle a e b di massa ma e mb sono messe rispettivamente
 su una superficie liscia, isolata elettricamente, orizzontale e unita da una sorgente leggera di lunghezza naturale l0
-e costante di primavera k0.
+su una superficie orizzontale liscia e elettricamente isolante, e collegati da una molla leggera di lunghezza naturale l0
 b
 a
 l0

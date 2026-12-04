@@ -969,7 +969,7 @@ TOMAR g = 9,8 m/s2
 Un blocco di massa di 2 kg che si sposta su un piano inclinato 30° verso il basso, 
 colpisce con una sorgente di costante elastica 15 N/m. 
  
-La primavera subisce un abbreviamento massimo di 2 m. Se il coefficiente di rottura dinamica è compreso tra 
+La molla subisce una contrazione massima di 2 m. Se il coefficiente di attrito dinamico tra 
 il blocco e piano è 0,2, calcolare: 
 a) Qual è il modulo di velocità del blocco all'istante dello scontro? 
 b) Dopo aver colpito la sorgente, il blocco si sposta sul piano. Che distanza percorre?
@@ -5871,7 +5871,7 @@ explique en que cambia las cosas el hecho de que el hombre este sentado en la ba
 78. Cinque salti, Rio Nero. 
  
  
-Sul tetto di un ascensore è appeso un'onda di primavera. 
+Sul soffitto di un ascensore è appesa una bilancia a molla. 
  
 Un uomo di 80 kg salire in quell'ascensore. In quel preciso istante, quale forza esercita questa forza?
 sul pavimento dell'ascensore e qual è la tensione del cavo che lo tiene? Ora l'ascensore e quale è la
@@ -6428,7 +6428,7 @@ sperimenterà la primavera.
  
 c) Calcolare la forza che la spruzzata applica fino a fermare la sfera. 
 NOTA: Se determinate, in a), che la sfera non completerà il giro sul rollo, immaginate un'altra sfera di 
-Le caratteristiche sono uguali in EC, con velocità di 5 m/sec dirette verso la primavera, per rispondere 
+Stesse caratteristiche nel tratto CE, con velocità di 5 m/s in direzione della molla, per rispondere 
 le lettere b) e c).
 
 

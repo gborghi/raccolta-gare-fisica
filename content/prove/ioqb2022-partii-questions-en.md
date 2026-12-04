@@ -604,9 +604,9 @@ The researcher carried out different sets of experiments in which either gene A,
 
 Note: Points will be given only for every completely correct whorl.
 
-(A) Experiment 1: Mutation of class A genes and coupling of promoter for gene A to gene C.
-(B) Experiment 2: Mutation of class B genes.
-(C) Experiment 3: Mutation of class C genes and coupling of promoter for gene C to gene A.
+- **A.** Experiment 1: Mutation of class A genes and coupling of promoter for gene A to gene C.
+- **B.** Experiment 2: Mutation of class B genes.
+- **C.** Experiment 3: Mutation of class C genes and coupling of promoter for gene C to gene A.
 
 Options for genes: A/B/C.
 Options for Phenotypes: Sepals/Petals/Stamens/Carpels.

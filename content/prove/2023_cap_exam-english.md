@@ -393,13 +393,10 @@ A block accelerates uniformly along a straight line from A to C as shown above. 
 
 $$\text{A} \qquad \text{B} \qquad \text{C}$$
 
-(A) $\dfrac{2v_A v_C}{v_A + v_C}$
-
-(B) $\dfrac{v_A + v_C}{2}$
-
-(C) $\sqrt{\dfrac{v_A^2 + v_C^2}{2}}$
-
-(D) $\sqrt{v_A v_C}$
+- **A.** $\dfrac{2v_A v_C}{v_A + v_C}$
+- **B.** $\dfrac{v_A + v_C}{2}$
+- **C.** $\sqrt{\dfrac{v_A^2 + v_C^2}{2}}$
+- **D.** $\sqrt{v_A v_C}$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -414,13 +411,10 @@ Un blocco accelera uniformemente lungo una linea retta da A a C come mostrato so
 
 $$\text{A} \qquad \text{B} \qquad \text{C}$$
 
-(A) $\dfrac{2v_A v_C}{v_A + v_C}$
-
-(B) $\dfrac{v_A + v_C}{2}$
-
-(C) $\sqrt{\dfrac{v_A^2 + v_C^2}{2}}$
-
-(D) $\sqrt{v_A v_C}$
+- **A.** $\dfrac{2v_A v_C}{v_A + v_C}$
+- **B.** $\dfrac{v_A + v_C}{2}$
+- **C.** $\sqrt{\dfrac{v_A^2 + v_C^2}{2}}$
+- **D.** $\sqrt{v_A v_C}$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]]
@@ -663,13 +657,10 @@ La carica negativa è distribuita uniformemente su una canna di plastica semicir
 
 Suppose that a positron (charge $+e$, mass $m_e$) is fired at a non-relativistic velocity $v_0$ towards a proton (charge $+e$, mass $m_p$) at rest. What is the minimum separation between the two particles as they approach each other?
 
-(A) $\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}$
-
-(B) $\dfrac{e^2}{2\pi\epsilon_0 m_p v_0^2}$
-
-(C) $\left(\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}\right)^{1/2}$
-
-(D) $\dfrac{e^2}{2\pi\epsilon_0 v_0^2} \dfrac{m_e + m_p}{m_e m_p}$
+- **A.** $\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}$
+- **B.** $\dfrac{e^2}{2\pi\epsilon_0 m_p v_0^2}$
+- **C.** $\left(\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}\right)^{1/2}$
+- **D.** $\dfrac{e^2}{2\pi\epsilon_0 v_0^2} \dfrac{m_e + m_p}{m_e m_p}$
 
 **Topic:** [[Electrostatics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -682,13 +673,10 @@ Suppose that a positron (charge $+e$, mass $m_e$) is fired at a non-relativistic
 
 Supponiamo che un positrone (carica $+e$, massa $m_e$) sia sparato a una velocità non relativistica $v_0$ verso un protone (carica $+e$, massa $m_p$) in riposo. Qual è la separazione minima tra le due particelle quando si avvicinano?
 
-(A) $\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}$
-
-(B) $\dfrac{e^2}{2\pi\epsilon_0 m_p v_0^2}$
-
-(C) $\left(\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}\right)^{1/2}$
-
-(D) $\dfrac{e^2}{2\pi\epsilon_0 v_0^2} \dfrac{m_e + m_p}{m_e m_p}$
+- **A.** $\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}$
+- **B.** $\dfrac{e^2}{2\pi\epsilon_0 m_p v_0^2}$
+- **C.** $\left(\dfrac{e^2}{2\pi\epsilon_0 m_e v_0^2}\right)^{1/2}$
+- **D.** $\dfrac{e^2}{2\pi\epsilon_0 v_0^2} \dfrac{m_e + m_p}{m_e m_p}$
 
 **Topic:** [[Electrostatics]], [[Conservation of Energy]]
 **Metodi:** [[Conservation of Energy (metodo)|Conservation of Energy]], [[Energy Conservation Method (metodo)|Energy Conservation Method]], [[Coulomb's Law (metodo)|Coulomb's Law]]
@@ -1523,13 +1511,10 @@ Una delle due fessure dell'esperimento di Young viene dipinta in modo che trasme
 
 A double slit system is located in water ($n_w = 1.33$). What is the approximate spacing between two bright fringes? Assume that $R \gg d$ and that $\lambda$ is the wavelength in vacuum.
 
-(A) $\dfrac{\lambda d}{R n_w}$
-
-(B) $\dfrac{\lambda R n_w}{d}$
-
-(C) $\dfrac{\lambda R}{d n_w}$
-
-(D) $\dfrac{\lambda R}{d}$
+- **A.** $\dfrac{\lambda d}{R n_w}$
+- **B.** $\dfrac{\lambda R n_w}{d}$
+- **C.** $\dfrac{\lambda R}{d n_w}$
+- **D.** $\dfrac{\lambda R}{d}$
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]
@@ -1542,13 +1527,10 @@ A double slit system is located in water ($n_w = 1.33$). What is the approximate
 
 Un sistema a doppia fessura è situato in acqua ($n_w = 1.33$). Qual è l'approssimativo spaziamento tra due margini luminosi? Supponiamo che $R \gg d$ e $\lambda$ siano le lunghezze d'onda nel vuoto.
 
-(A) $\dfrac{\lambda d}{R n_w}$
-
-(B) $\dfrac{\lambda R n_w}{d}$
-
-(C) $\dfrac{\lambda R}{d n_w}$
-
-(D) $\dfrac{\lambda R}{d}$
+- **A.** $\dfrac{\lambda d}{R n_w}$
+- **B.** $\dfrac{\lambda R n_w}{d}$
+- **C.** $\dfrac{\lambda R}{d n_w}$
+- **D.** $\dfrac{\lambda R}{d}$
 
 **Topic:** [[Wave Optics]]
 **Metodi:** [[Interference & Diffraction Analysis (metodo)|Interference & Diffraction Analysis]], [[Snell's Law (metodo)|Snell's Law]]

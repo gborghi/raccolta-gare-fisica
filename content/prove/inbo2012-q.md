@@ -171,11 +171,9 @@ C2
  IV
 P
 36
-(A) Pyramid of biomass in a tree ecosystem: _______
-
-(B) Number pyramid of grassland ecosystem: _________
-
-(C) Pyramid of biomass in a pond: __________
+- **A.** Pyramid of biomass in a tree ecosystem: _______
+- **B.** Number pyramid of grassland ecosystem: _________
+- **C.** Pyramid of biomass in a pond: __________
 
 53. (2 points) Soda lime is a mixture of sodium hydroxide and calcium hydroxide
 and can be used to measure the rate of CO2 production by soil

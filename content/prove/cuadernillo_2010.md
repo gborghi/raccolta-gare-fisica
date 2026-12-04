@@ -3681,7 +3681,7 @@ e. ¿Cuántas calorías producirá el sistema hasta detenerse por completo?
 
 PT20. Due maggio, missioni. Blu. 
 Alla fine di una sorgente fu attaccata una viglia, la cui massa è M. - Sotto l'azione.
-della forza F che agisce sul vigno come si vede nella figura. 1, la primavera che 
+della forza F che agisce sulla trave come si vede nella fig. 1, la molla che 
 ha l'altra estremità fissa è stata compressa. Il vigno è sopra una superficie
 orizzontale 
  
@@ -4079,7 +4079,7 @@ que éste lo detiene.
 PT25. Città di Santiago del Estero. Blu. 
 Un blocco di 2 kg viene lasciato libero su un piano inclinato verso il basso senza
 a distanza di 4 m da una sorgente di costante k = 100N/m. El 
-la primavera è fissa lungo il piano inclinato, che forma un angolo di 30° con
+La molla è fissata lungo il piano inclinato, il quale forma un angolo di 30º con
 la linea orizzontale. 
 1. Trovare la compressione massima della sorgente, ammettere che manca di
 massa. 
@@ -18944,7 +18944,7 @@ Justifique su repuesta.
 PT138. San Fernando, Buenos Aires. Blu. 
 Blocco A di massa di 4,0 kg è su un tavolo orizzontale senza ruggine e si
 Si pone contro un'esposizione di massa disprezzabile con la costante elastica 
-650 N/ m. L'altra estremità della primavera è fissata al muro. Il blocco è spinto.
+650 N/m. L'altra estremità della molla è fissata al muro. Il blocco viene spinto
 verso il muro fino a quando la sorgente è stata compressa una distanza X, come si 
 mostra sopra. Il blocco si libera e segue il percorso che mostra. cadendo
 0,80 m verticale e raggiunge un obiettivo sul pavimento che è a distanza 
@@ -27214,12 +27214,12 @@ Procedura
 A) Determinare la costante di elasticità K della primavera 
 1- Pesare le piume 
 2- Appendere la resina del supporto e misurare la sua lunghezza 
-3- Appendere la piuma della primavera e misurare la sua nuova lunghezza 
-4- Calcolare l'estensione della primavera 
+3- Appendere il piombino alla molla e misurare la sua nuova lunghezza 
+4- Calcolare l'allungamento della molla 
 5- Sapendo che la forza elastica, secondo la legge di Hooke è 
 F= K ∆Y. Calcolare la costante, il suo errore e abbattere. 
 B) Verificare il principio di Archimede 
-1- Pesare la plastilina e metterla all' estremità della primavera 
+1- Pesare la plastilina e collocarla all'estremità della molla 
 
  
 OAF 2010 - 123
@@ -27229,7 +27229,7 @@ volume
 volume 
 4- Scoprire il volume della plastilina 
 5- Calcolare il peso del liquido smaltito 
-6- Misurare la nuova lunghezza della primavera 
+6- Misurare la nuova lunghezza della molla 
 7- Calcolare la nuova estensione 
 8- Calcolare la nuova forza elastica 
 9- Si chiama peso apparente il risultato di rimozione del peso del 
@@ -29806,7 +29806,7 @@ T2 (s2)
 Grafico T2 in funzione di m 
 1. Che conclusione può trarre riguardo a T2 e m, osservando il grafico? 
 2. Determina la pendenza. Cosa rappresenta graficamente? 
-3. Usando il valore della pendenza si ottiene la costante K della primavera 
+3. Utilizzando il valore della pendenza, si determini la costante K della molla. 
 4. Calcola K analiticamente per ogni misurazione e determina 
 5. Determina l'errore di K.
 
@@ -30739,7 +30739,7 @@ Elementi:
  
  1 supporto universale con un'aria di noce con un aggancio metallico 
  1 regola 
- primavera 
+ molla 
  3 p.
  Balance 
  filo 
@@ -30759,7 +30759,7 @@ Peso possibile.
 La deformazione ha seguito un comportamento lineare. 
  Se possibile, determinare la pendenza della retta con il suo errore di
 Percentuale di risultato e errore relativo. 
- Questo valore è il cosiddetto constante della primavera? giustifica. 
+ Tale valore è la cosiddetta “costante della molla”? Motivi la risposta. 
 
  
 OAF 2010 - 140

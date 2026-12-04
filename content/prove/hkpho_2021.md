@@ -1088,7 +1088,7 @@ Inside a rigid spherical shell of mass $M = 10\ \mathrm{kg}$, a rigid sphere of 
 
 <div class="qlang-split" data-lang="it"></div>
 
-All'interno di una rigida conchiglia sferica di massa $M = 10\ \mathrm{kg}$, una rigida sfera di massa $m = 2\ \mathrm{kg}$ è collegata da due sorgenti identiche della costante di primavera $k = 0.5\ \mathrm{N/m}$, come mostrato nella figura. Qual è la frequenza di risonanza quando si tiene e scuote la struttura lateralmente lungo la direzione della primavera?
+All'interno di un guscio sferico rigido di massa $M = 10\ \mathrm{kg}$, una sfera rigida di massa $m = 2\ \mathrm{kg}$ è collegata da due molle identiche aventi costante elastica $k = 0.5\ \mathrm{N/m}$, come mostrato nella figura. Qual è la frequenza di risonanza quando si tiene la struttura e la si scuote lateralmente lungo la direzione delle molle?
 
 ![[_attachments/HKPhO_2021/HKPhO_2021_p15_f2.png]]
 

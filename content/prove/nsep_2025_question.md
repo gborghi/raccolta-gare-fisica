@@ -3166,7 +3166,7 @@ Una sottile canna uniforme, di lunghezza $\ell = 0.200\ \text{m}$ e di massa tra
 
 Dichiarazione (1): la coppia della canna a causa della forza magnetica è di 0,1 Nm nel senso orario.
 
-Dichiarazione (2): In equilibrio l'energia immagazzinata nella primavera è di 0,039 J.
+Affermazione (2): In equilibrio, l'energia immagazzinata nella molla è 0,039 J.
 
 <!--fig:start-->
 **Quesito 44**

@@ -370,7 +370,7 @@ Find the value of $\lambda_4$.
 
 Il team di manutenzione della stazione spaziale ha bisogno del vostro aiuto, hanno avuto lamentele sui materassi dei locali. Essi vorrebbero che tu studiasse come le diverse combinazioni di molla influenzino la bobina dei materassi.*
 
-Questa domanda riguarda le oscillazioni di una singola particella, di massa $m$, che si muove su una tavola orizzontale liscia sotto l'influenza di due o più sorgenti perfette. Ogni primavera obbedisce alla legge di Hooke con rigidità $k$ e ha una lunghezza naturale $l_0$. In tutti i diagrammi, il sistema è in posizione di equilibrio.
+Questa domanda riguarda le oscillazioni di una singola particella di massa $m$, che si muove su un piano orizzontale liscio sotto l'azione di due o più molle perfette. Ogni molla obbedisce alla legge di Hooke con rigidità $k$ e ha lunghezza naturale $l_0$. In tutti i diagrammi, il sistema si trova nella sua posizione di equilibrio.
 
 Per il sistema che comprende solo una molla con movimento nella direzione $x$, come mostrato alla figura 1,
 
@@ -413,7 +413,7 @@ Trova il valore di $\lambda_2$.
 > $$l_1 = L\left(1 + X\cos\theta\right) + \mathcal{O}(X^2) \quad \text{and} \quad \cos\alpha = \cos\theta + X\left(1 - \cos^2\theta\right) + \mathcal{O}(X^2).$$
 > *Or*
 > $$l_2 = L\left(1 - X\cos\theta\right) + \mathcal{O}(X^2) \quad \text{and} \quad \cos\beta = \cos\theta + X\left(\cos^2\theta - 1\right) + \mathcal{O}(X^2).$$
-> Supponiamo di avere un sistema simmetrico di molla in modo tale che il movimento sia sempre lungo la direzione $x$ come mostrato nella figura 4. Due di queste sorgenti sono illustrate nelle figure 4 (a) e (b). Usando i risultati di cui sopra, mostrare che la grandezza della forza in ogni primavera è data, al primo ordine, da
+> Si supponga di avere un sistema simmetrico di molle tali che il moto avvenga sempre lungo la direzione $x$, come mostrato nella figura 4. Due di tali molle sono illustrate nelle figure 4(a) e (b). Utilizzando i risultati sopra, si dimostri che il modulo della forza in ciascuna molla è dato, al primo ordine, da
 > $$F_1 = F_2 = kx\cos\theta$$
 > e che la forza di tensione, $F_1$, e la forza di compressione, $F_2$, producono un componente combinato di primo ordine nella direzione $x$
 > $$-2kx\cos^2\theta.$$

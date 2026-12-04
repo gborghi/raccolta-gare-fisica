@@ -1218,7 +1218,7 @@ Small balls are fixed to both ends of a spring, the first ball's mass is $M$ and
 
 **P32 Due palle e una molla**
 
-Le piccole palle sono fissate alle entrambe estremità di una molla, la massa della prima palla è $M$ e la massa dell'altra è sconosciuta. L'intero sistema è fatto per ruotare in modo che la distanza della massa sconosciuta dal centro di rotazione sia uguale alla lunghezza iniziale della molla. Qual è il periodo di tale rotazione se la rigidità della molla è $k$? La massa della primavera è trascurabile rispetto alle masse delle palle.
+Due piccole sfere sono fissate alle due estremità di una molla; la massa della prima sfera è $M$ e la massa dell'altra è sconosciuta. L'intero sistema viene fatto ruotare in modo che la distanza della massa sconosciuta dal centro di rotazione sia uguale alla lunghezza iniziale della molla. Qual è il periodo di tale rotazione se la rigidità della molla è $k$? La massa della molla è trascurabile rispetto alle masse delle sfere.
 
 **Topic:** [[Oscillations & Waves]], [[Rotational Dynamics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]]
@@ -1777,7 +1777,7 @@ b) The box was dropped from a height $h \approx h_m$ found in the section a). Fo
 
 **P48 Primavera**
 
-In una scatola c'è un peso fissato a una molla. Sia la scatola che il peso hanno una massa $m$. La massa della molla è insignificante e la sua rigidità è $k$. La scatola viene abbassata liberamente da un'altezza $h$ in modo che durante la caduta il peso sia in stato di equilibrio. Collidendo con una superficie morbida, la scatola rimane ferma per un momento. La scatola è abbastanza alta per non colpirsi con il peso. Non per un momento la primavera è completamente premuta.
+In una scatola c'è un peso fissato a una molla. Sia la scatola sia il peso hanno massa $m$. La massa della molla è trascurabilmente piccola e la sua rigidità è $k$. La scatola viene lasciata cadere liberamente da un'altezza $h$, in modo che durante la caduta il peso si trovi in uno stato di equilibrio. Colpendo una superficie morbida, la scatola rimane ferma per un istante. La scatola è abbastanza alta perché il peso non urti contro di essa. Per nessun istante la molla è completamente compressa.
 
 a) Qual è la più piccola altezza di caduta $h_m$ per il salto di nuovo della scatola?
 

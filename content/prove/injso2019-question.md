@@ -1867,15 +1867,11 @@ $$q_{\text{water}} = \text{?}$$
 
 The molecular formula of a gaseous compound is to be determined. This compound is found to be composed of 85.7% by mass carbon and 14.3% by mass hydrogen. Its density is 2.28 g L$^{-1}$ at 300 K and 1 atm pressure. From the given data,
 
-(A) Calculate the number of moles of carbon atoms present in 100 g of compound. [2 MARKS]
-
-(B) Calculate the number of moles of hydrogen atoms present in 100 g of compound. [2 MARKS]
-
-(C) The empirical formula of the compound is: ________________ [1 MARK]
-
-(D) Moles/litre of the compound at NTP = _______________ [2 MARKS]
-
-(E) Empirical formula units = ________ [2 MARKS]
+- **A.** Calculate the number of moles of carbon atoms present in 100 g of compound. [2 MARKS]
+- **B.** Calculate the number of moles of hydrogen atoms present in 100 g of compound. [2 MARKS]
+- **C.** The empirical formula of the compound is: ________________ [1 MARK]
+- **D.** Moles/litre of the compound at NTP = _______________ [2 MARKS]
+- **E.** Empirical formula units = ________ [2 MARKS]
 
 (F) Molecular formula: ______________ [1.5 MARKS]
 

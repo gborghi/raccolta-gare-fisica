@@ -2602,10 +2602,10 @@ uno dei tratti della caduta.
 b) Calcolare la velocità che Pepe avrà al termine della
 prima fase. 
 c) Come Pepe arriva esattamente a spazzare l'acqua al punto più basso di
-il percorso, calcola l'energia che la primavera stocca in base a 
+la traiettoria, calcoli l'energia immagazzinata dalla molla in funzione di 
 l'energia iniziale in quel momento. 
 d) Calcolare la costante elastica della corda sapendo che l'energia
-l'elastica di una corda è metà della costante di primavera,
+La costante elastica di una molla è la metà della costante elastica della molla,
 moltiplicato per il quadrato della corda. È finita .
 definendo lo stretch come la differenza tra la lunghezza della
 quando la corda è allungata e quando non c'è. 
@@ -2616,7 +2616,7 @@ I segni delle loro considerazioni, segnando nel grafico il punto di
 velocità massima. 
 f) Realizzare un grafico qualitativo della velocità in base al tempo. 
 g) Se adesso prendiamo H=60 m , L=30 m M=50 kg e g=10 m/s2 calcoli
-la costante della primavera. 
+la costante della molla. 
 h) Pepe va con Pipo che ha doppio di massa che Pepe, Pipo vuole 
 Ma Pepe gli dice che non lo farebbe.
 violentemente con l'acqua, giustifica l'osservazione di Pepe. 
@@ -8100,7 +8100,7 @@ d. Una delle misure è stata mal fatta e ha dato un risultato errato.
 e. Indicare sul grafico quale è il limite di carico da cui il resortimento
 smette di comportarsi come si deve. 
 f. Che carico produrrà un allungamento di 30 mm? 
-g. Qual è la lunghezza della primavera con un carico di 4,5 N?
+g. Quale lunghezza avrà la molla con una forza applicata di 4,5 N?
 
 
 

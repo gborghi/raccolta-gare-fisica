@@ -559,7 +559,7 @@ Proposed by prof. univ. dr. Florea ULIU, University of Craiova.
 Nel compito 2, si analizzeranno le oscillazioni di un magnete cilindrico permanente di massa $m$ e
 momento di dipolo magnetico $p_m$. Il magnete è fissato ad una estremità di una molla con costante $k$. Il magnete
 può oscillarsi lungo un asse orizzontale, che ha lo stesso orientamento del momento magnetico. Lo farai.
-per indicare l'allungamento dell'oscillazione utilizzare la lettera $\xi$. L'altra estremità della primavera è fissata. Tutti
+Si utilizzi la lettera $\xi$ per indicare l'allungamento dell'oscillazione. L'altra estremità della molla è fissa. Tutti
 le forze di attrito sono trascurabili.
 2.A. Determinare l'espressione della frequenza angolare $\omega_0$ che corrisponde alle piccole oscillazioni
 di sistema di molla magnetica, in assenza di campi magnetici esterni.

@@ -7837,7 +7837,7 @@ che per macchia (μ3= 0,25)
 La velocità in D è il 90% di 
 la velocità in C. 
 Il corpo impatta finalmente.
-contro la primavera comprimendola 
+contro la molla, comprimendola 
 0,5 m, fino alla posizione E, 
 per questo tratto, μ4 = 0,3. 
  
@@ -7850,9 +7850,9 @@ Calcolare:
 5. Velocità in C
 6. Spazio e cd 
 7. Lavorato di rasatura nel tratto DE 
-8. Costante elastica della primavera K 
+8. Costante elastica della molla K 
  
-Per l'elasticità della primavera, il corpo viene spinto indietro, per questo scopo.
+A causa dell'elasticità della molla, il corpo viene spinto all'indietro; per questo effetto,
 Calcolare: 
 9. e cd La velocità con cui il corpo passa di nuovo attraverso il punto D. 
  
@@ -13940,7 +13940,7 @@ k
 15000
 
 . 
-5) Qual è la massima compressione della primavera? 
+5) Quale sarà la massima compressione della molla? 
  
 Supponiamo che la primavera non si torcia e obbedisca alla legge di Hook. Supponiamo inoltre che
 non vi è movimento relativo tra massa m e autito. 
@@ -16993,7 +16993,7 @@ Un sistema tipo ascendente e discendente, come quello mostrato nella figura, ha 
 kg a 2,5 m dal pivot e un filo a 3,75 m dall'altra parte del supporto che sostiene il
 sistema in equilibrio. 
 a) Calcolare la tensione del filo. 
-b) Poi un tiratore con rifle di primavera come mostrato nella figura di
+b) Poi un tiratore con fucile a molla come quello mostrato nella figura della
 Sinistra, cerca di colpirlo al corpo, ma il suo scorcio sbagliato lo fa tagliare il filo;
 Subito un uomo sostiene la tavola per evitare che il sistema crolla e
 che il tiratore possa fare un nuovo tentativo. Se un uomo fa una forza

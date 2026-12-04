@@ -99,7 +99,7 @@ a) [3 punti] Quante volte $(n)$ il blocco attraverserà la posizione non allunga
 
 b) [1 marchio] Determinare la distanza totale $D$ percorsa dal blocco prima di riposare.
 
-(c) [6 punti] Dividiamo una oscillazione completa del blocco, a partire da una condizione completamente estesa della primavera, in quattro sezioni distinte, che richiedono i seguenti tempi in ordine:
+(c) [6 punti] Dividiamo un'oscillazione completa del blocco, partendo da una condizione di molla completamente allungata, in quattro tratti distinti, che richiedono i seguenti tempi in ordine:
 (i) $t_1$: tempo necessario per il movimento del blocco dalla posizione completamente allungata alla posizione non allungata;
 (ii) $t_2$: tempo necessario per il blocco di spostarsi dalla posizione non allungata alla posizione completamente compressa,
 (iii) $t_3$: tempo necessario per il movimento del blocco da posizione completamente compressa a posizione non allungata;

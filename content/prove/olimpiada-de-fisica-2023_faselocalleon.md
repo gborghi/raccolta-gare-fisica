@@ -171,7 +171,7 @@ Recentemente, i leoniani Pablo Álvarez Fernández e Sara García Alonso sono st
 - **B.** Qual è l'energia cinetica di traslazione dell'EEA?
 - **C.** Se un tornello si allontana dall'EEA, quanto tempo ci vorrà per cadere sulla superficie terrestre?
 
-Gli astronauti si mantenono in forma anche nell'ISE, quindi devono controllare il loro peso. Poiché nello spazio esterno non c'è forza di gravità, Paul e Sara dovranno misurare la loro massa corporea con un BMMD, che è un sedile anatomico montato su una scaffale. L'astronauta si siede su di esso e si aggrappa con le harness. Il meccanismo corrispondente mette in moto il sedile e questo inizia a oscillare in modo ritmico grazie a una primavera interna.
+Anche sulla ISS gli astronauti si mantengono in forma e, a tal fine, devono controllare il proprio peso. Poiché nello spazio non c'è forza di gravità, Pablo e Sara dovranno misurare la propria massa corporea mediante un BMMD, che è una sella anatomica montata su un telaio. L'astronauta vi si siede e si assicura saldamente con delle cinghie. Il meccanismo corrispondente mette in moto la sella, la quale inizia a oscillare in modo ritmico grazie a una molla interna.
 
 Se, quando il sedile oscilla con l'astronauta, il periodo di oscillazione è il triplo del periodo che aveva quando oscillava solo con la sua massa,
 

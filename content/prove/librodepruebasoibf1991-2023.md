@@ -686,7 +686,7 @@ Usando i materiali disponibili (resor, massa, regola, supporto), determinare la 
 
 - **A.** Progettare il metodo sperimentale.
 - **B.** Fare le misurazioni con almeno 6 carichi diversi.
-- **C.** Ottenere $k$ e la massa effettiva della primavera con le sue incertezze.
+- **C.** Ottenere $k$ e la massa effettiva della molla con le relative incertezze.
 
 **Topic:** [[Oscillations & Waves]], [[Newtonian Mechanics]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Hooke's Law (metodo)|Hooke's Law]], [[Graph Linearization (metodo)|Graph Linearization]]

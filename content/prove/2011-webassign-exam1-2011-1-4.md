@@ -438,11 +438,11 @@ una estremità della primavera con una forza di 3,0 newtons. Bob sta tirando sul
 11. A large metal cylindrical cup floats in a rectangular tub half-filled with water. The tap is placed over the cup and
 turned on, releasing water at a constant rate. Eventually the cup sinks to the bottom and is completely submerged.
 Which of the following five graphs could represent the water level in the sink as a function of time?
-(A)
-(B)
-(C)
-(D)
-(E)
+- **A.**
+- **B.**
+- **C.**
+- **D.**
+- **E.**
 
 
 <!--fig:start-->
@@ -462,11 +462,11 @@ Which of the following five graphs could represent the water level in the sink a
 11. Una grande tazza cilindrica di metallo galleggia in una vasca rettangolare a metà piena di acqua. Il rubinetto è posto sopra la tazza e
 si accende, rilasciando acqua a una velocità costante. Alla fine la tazza si affonda al fondo e si immerge completamente.
 Quale dei cinque grafici seguenti potrebbe rappresentare il livello dell'acqua nel lavandino in funzione del tempo?
-(A)
-(B)
-(C)
-(D)
-(E)
+- **A.**
+- **B.**
+- **C.**
+- **D.**
+- **E.**
 
 
 <!--fig:start-->
@@ -605,11 +605,11 @@ Cilindro con superficie, filo angolo theta
 14. You have 5 different strings with weights tied at various point, all hanging from the ceiling, and reaching down to
 the floor. The string is released at the top, allowing the weights to fall. Which one will create a regular, uniform
 beating sound as the weights hit the floor?
-(A)
-(B)
-(C)
-(D)
-(E)
+- **A.**
+- **B.**
+- **C.**
+- **D.**
+- **E.**
 
 
 <!--fig:start-->
@@ -629,11 +629,11 @@ beating sound as the weights hit the floor?
 14. Avete 5 corde diverse con pesanti legati in vari punti, tutti appesi dal soffitto, e raggiungendo fino a
 - Il pavimento. La corda viene rilasciata in cima, permettendo ai pesi di cadere. Quale creerà una regolare, uniforme
 battendo il suono quando i pesi colpiscono il pavimento?
-(A)
-(B)
-(C)
-(D)
-(E)
+- **A.**
+- **B.**
+- **C.**
+- **D.**
+- **E.**
 
 
 <!--fig:start-->
@@ -684,7 +684,7 @@ Assume a massless rope.
 
 <div class="qlang-split" data-lang="it"></div>
 
-15. Un oscillatore di massa verticale è spostato a 2,0 cm dall'equilibrio. La massa di 100 g passa attraverso il punto di equilibrio con una velocità di 0,75 m/s. Qual è la costante di primavera della primavera?
+15. Un oscillatore massa-molla verticale viene spostato di 2,0 cm dalla posizione di equilibrio. La massa di 100 g passa per il punto di equilibrio con una velocità di 0,75 m/s. Qual è la costante elastica della molla?
 - **A.** 90 N/m
 - **B.** 100 N/m
 - **C.** 110 N/m

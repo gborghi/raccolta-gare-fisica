@@ -362,7 +362,7 @@ contro la primavera?
 j) Qual è l'energia cinetica della massa M2 immediatamente prima di 
 Colpire la primavera? 
  
-k) Quanto compressa la massa M2 alla primavera? 
+k) Di quanto comprime la massa M2 la molla? 
 
  
 OAF 2012 - 4
@@ -380,7 +380,7 @@ x
 y 
 0 
  
-L) Quanto si fa a M2 dopo aver aperto la primavera? 
+k) Di quanto comprime la molla la massa M2? 
  
  
 Studiare il secondo colpo tra massa M1 e massa M2 e i risultati: 
@@ -1319,14 +1319,14 @@ direzioni di movimento.
  
 Quando non circola corrente attraverso la bobina, il magnete è attratto verso il connettore C
 - La primavera. In questa situazione (caldo acceso), la lunghezza del caldo è di
-la primavera è un 1% più grande della sua lunghezza naturale. 
+La molla è il 1% più lunga della sua lunghezza naturale. 
 
  
 OAF 2012 - 12
 Quando si circola corrente attraverso la bobina, il campo magnetico B prodotto dalla bobina
 la bobina attira l'immagine, superando la resistenza imposta dalla primavera. Di questa .
 modo in cui il circuito di riscaldamento si apre (caldazione spenta). Quando questo
-Se succede, la primavera si allunga di 1 cm rispetto alla sua lunghezza naturale. 
+La molla è il 1% più lunga della sua lunghezza naturale. 
  
 Figura 5 Schema chiave 2. 
  
@@ -6318,7 +6318,7 @@ b) Quanto grande deve essere la forza esercitata per comprimere la resorsa?
  
 Si noti che per lanciare la pallottola, la molla deve essere compressa.
 (x = 0,10m) e essere in contatto con il proiettile; quando si lancia viene espulsa dal
-Primavera e appena percorrerà i 0,60m liberi, all'interno del canyon: 
+molla e appena percorrerà i 0,60 m liberi, all'interno della canna: 
  
 c) Qual è l'accelerazione media che acquista la pallottola? 
  
@@ -8786,7 +8786,7 @@ k=2000N/m.
 Inizialmente l'embolo si trova a 50 cm dalla parte sinistra del cilindro (20 
 Il gas è di 0 °C. 
 a) Calcolare la pressione del gas. 
-b) Calcolare la lunghezza iniziale della primavera (L0 della primavera). 
+b) Calcolare la lunghezza iniziale della molla (L0 della molla). 
 Il gas viene riscaldato, aumentando la sua temperatura, e l'imbolo si sposta 5 cm 
 - A destra. 
 c) Calcolare la pressione e il volume del gas
@@ -11432,7 +11432,7 @@ PT48. Scuola di istruzione tecnica n.o. 1 Generale Savio
 Navarro, Buenos Aires. 
  
 Un corpo di 5 kg è appoggiato su un piano inclinato 37° e è sostenuto su un
-la primavera come indicato nella figura. Sapendo che la primavera è estesa 4 cm
+molla come indicato nella figura. Sapendo che la molla è tesa di 4 cm
 (considerano scortese la ruggine) 
 a- Confezionare il diagramma di corpo libero per il corpo appoggiato al
 piano. 
@@ -19907,7 +19907,7 @@ Si mette il sistema di nuovo a riposo, si sostituiscono le placche con altre.
 più massicci di massa m in modo tale che in ogni momento la forza 
 L'elettrostatica tra le placche è scarsa rispetto al peso. Tra la targa
 La spirale più vicina al tetto è sotto tensione variabile.
-Vi=2V.sen(1000*t*1/s). Le spire della primavera non si toccano in modo tale da
+Vi=2V.sen(1000*t*1/s). Le spire della molla non si toccano tra loro in modo
 che il corrente deve passare attraverso ogni spirale. 
  
 g. Calcola il corrente che circola con modulo e fase.

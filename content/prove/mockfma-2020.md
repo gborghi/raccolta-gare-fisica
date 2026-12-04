@@ -344,9 +344,9 @@ rightward with a force of magnitude $F_B$, where $F_A > F_B$. What happens to th
 
 <div class="qlang-split" data-lang="it"></div>
 
-8. Alice e Bob detengono ognuno un'estremità di una costante di primavera $k$ e una massa molto piccola $\delta m$. Alice
+8. Alice e Bob tengono ciascuno un'estremità di una molla con costante elastica $k$ e massa molto piccola $\delta m$. Alice
 tira l'estremità sinistra della molla verso sinistra con una forza di magnitudo $F_A$, mentre Bob tira l'estremità destra
-verso destra con una forza di magnitudo $F_B$, dove $F_A > F_B$. Che succede alla primavera?
+verso destra con una forza di intensità $F_B$, dove $F_A > F_B$. Cosa succede alla molla?
 - **A.** È esteso di $\dfrac{F_A}{k}$; il suo centro di massa si muove verso sinistra con l'accelerazione $\dfrac{F_A - F_B}{\delta m}$.
 - **B.** È esteso di $\dfrac{F_B}{k}$; il suo centro di massa si muove verso sinistra con l'accelerazione $\dfrac{F_A - F_B}{\delta m}$.
 - **C.** È esteso di $\dfrac{F_A + F_B}{2k}$; il suo centro di massa non si muove.

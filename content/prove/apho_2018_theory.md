@@ -456,7 +456,7 @@ Uno strato monatomo in grafite è chiamato graphene e ha spessore monoatomo. La 
 
 > **Figura 5.** Un'illustrazione di un nanotubo di carbonio con 9 legami paralleli di carbonio. Nota: in questo problema, ci sono 27 legami paralleli di carbonio. (1) legame parallelo; (2) legame inclinato; (3) asse del tubo.
 
-Ora esaminiamo alcune proprietà meccaniche di un nanotubo di carbonio che ha 27 legami di carbonio-carbonio paralleli all'asse del tubo (per un'illustrazione, vedi Figura 5). Il legame tra due atomi di carbonio può essere descritto con il potenziale di Morse $V(x) = V_0\left(e^{-4x/a} - 2e^{-2x/a}\right)$. Qui $a = 0.142$ nm è la distanza di equilibrio tra due atomi di carbonio NN, $V_0 = 4.93$ eV è l'energia di legame e $x$ è il spostamento dell'atomo dalla posizione di equilibrio. Successivamente, approssimiamo il potenziale di Morse con un potenziale quadratico $V(x) = P + Qx^2$. Tutte le interazioni tra il vicino non più vicino sono trascurate. In questa approssimazione si può proporre che gli atomi di carbonio siano legati attraverso "prince" con la costante di primavera $k$. I cambiamenti di angolo tra le obbligazioni vengono trascurati.
+Ora esaminiamo alcune proprietà meccaniche di un nanotubo di carbonio che presenta 27 legami carbonio-carbonio paralleli all'asse del tubo (per un'illustrazione, si veda la Figura 5). Il legame tra due atomi di carbonio può essere descritto dal potenziale di Morse $V(x) = V_0\left(e^{-4x/a} - 2e^{-2x/a}\right)$. Qui $a = 0.142$ nm è la distanza di equilibrio tra due atomi di carbonio vicini più prossimi, $V_0 = 4.93$ eV è l'energia di legame, e $x$ è lo spostamento dell'atomo dalla posizione di equilibrio. D'ora in poi, approssimiamo il potenziale di Morse con un potenziale quadratico $V(x) = P + Qx^2$. Tutte le interazioni tra atomi non vicini più prossimi vengono trascurate. In questa approssimazione, si può ipotizzare che gli atomi di carbonio siano legati tramite "molle" con costante elastica $k$. Le variazioni degli angoli tra i legami vengono trascurate.
 
 **2.1** *(0.25pt) * Trova i coefficienti $P$ e $Q$ in termini di $a$ e $V_0$.
 
@@ -464,7 +464,7 @@ Ora esaminiamo alcune proprietà meccaniche di un nanotubo di carbonio che ha 27
 
 **2.3** *(0.5pt) * Calcolare il valore del modulo del nanotubo di carbonio Young.
 
-Per stimare la resistenza alla trazione, supponiamo che quando l'atomo di carbonio che collega la "primavera" ha l'estensione massima $x_{max}$ l'energia potenziale armonica sia uguale all'energia di legame.
+Per stimare la resistenza a trazione, si assume che, quando la "molla" che collega gli atomi di carbonio raggiunge la massima estensione $x_{max}$, l'energia potenziale armonica sia uguale all'energia di legame.
 
 **2.4** *(0.5pt) * Calcolare il valore della estensione massima $x_{max}$ della molla.
 

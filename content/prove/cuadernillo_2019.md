@@ -7533,9 +7533,9 @@ a) Determina la lunghezza della barra se dopo aver colpito con la spronta la mas
 Ritorna (cioè cambia direzione di movimento) fino a raggiungere un'altezza 
 massimo rispetto al orizzonte di 0,5 metri. 
 b) Determina la velocità di ritorno al momento in cui si inverte il movimento
-massa di 2 kg dopo aver colpito la primavera. 
+massa di 2 kg dopo che colpisce la molla. 
 c) Considera ora che la massa dopo aver colpito la primavera rimane immobile e che 
-la primavera si è compresa di 13 cm. Determina l'energia cinetica persa.
+La molla si è compressa di 13 cm. Determina l'energia cinetica persa.
 
 
 <!--fig:start-->
@@ -9538,7 +9538,7 @@ attaccato al muro. Una massa di
 20 g di plastilina viene lanciato con una 
 velocità orizzontale di 20 m/s 
 colpendo e restando unito al 
-blocco. La primavera si comprime a 4 cm 
+blocco. La molla si comprime di 4 cm 
 e inizia a fare un movimento.
 oscillatorio. 
 Suppongo che non ci sia un'arruzione.
@@ -27250,7 +27250,7 @@ Introduzione
 Uno dei movimenti più importanti osservati nella natura è il movimento.
 oscillatorio. Una particella oscilla quando si muove periodicamente rispetto alla
 posizione di equilibrio. Il movimento di un pendolo è oscillatorio. Un corpo nel
-L'estremità di una primavera estesa, una volta rilasciata, inizia a oscillare. Gli atomi di 
+L'estremità di una molla tesa, una volta rilasciata, inizia a oscillare. Gli atomi di 
 un solido vibrante con un movimento oscilante. Allo stesso modo, gli atomi di una
 molecole vibrante l'una rispetto all'altra. Gli elettroni in un'antenna radiante o 
 I recettori oscilano rapidamente. 
@@ -38017,14 +38017,14 @@ Determinare la costante di elasticità della primavera
 3- Appendere la piuma e misurare la sua nuova lunghezza 
 4- Ripetere con diversi piumetti e mettere insieme una tabella di valori. 
 5- Grafica F= f(x) 
-6- Trovare la costante K della primavera. 
+6- Trovare la costante K della molla. 
 B) 
 Verificazione del principio di Archimede 
-1- Pesare la plastilina e metterla all' estremità della primavera 
+1- Pesare la plastilina e collocarla all'estremità della molla 
 2- Mettete l'acqua fino ai 2/3 della prova, prendendo nota del volume 
-3- Immergere la plastilina ma non la primavera e misurare il nuovo livello dell'acqua. 
+3- Immergere la plastilina ma non la molla e misurare il nuovo livello dell'acqua. 
 4- Calcolare il peso del liquido dislocato 
-5- Misurare la nuova lunghezza della primavera e il peso apparente del corpo immerso. 
+5- Misurare la nuova lunghezza della molla e il peso apparente del corpo immerso. 
 6- Calcolare la spinta e confrontarla con il peso del liquido smaltito. 
 C) 
 Determinazione della densità di vari liquidi 

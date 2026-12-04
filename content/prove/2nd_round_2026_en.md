@@ -64,13 +64,10 @@ Calcola quanti litri di acqua cadono ogni anno nelle cascate del Reno.
 
 Three celestial objects approximated as point masses with the masses $m_1$, $m_2$ and $m_3$ are in a line at time $t_0$. The mass $m_2$ is in the centre. Between $m_1$ and $m_2$ and between $m_2$ and $m_3$ is a distance $r$, respectively. The initial velocities of $m_1$ and $m_3$ are opposite, perpendicular to the axis through the three centres of gravity, and have the same magnitude $v$. What is the maximum mass of $m_2$ so that a stable motion can be achieved?
 
-(A) $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
-
-(B) $\dfrac{Gc}{m_1 m_3 v^4}$
-
-(C) $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
-
-(D) None of the above answers are correct.
+- **A.** $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
+- **B.** $\dfrac{Gc}{m_1 m_3 v^4}$
+- **C.** $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
+- **D.** None of the above answers are correct.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -85,13 +82,10 @@ Three celestial objects approximated as point masses with the masses $m_1$, $m_2
 
 Tre oggetti celesti approssimati come masse puntine con le masse $m_1$, $m_2$ e $m_3$ sono in una linea temporale $t_0$. La massa $m_2$ è al centro. Tra $m_1$ e $m_2$ e tra $m_2$ e $m_3$ è una distanza $r$, rispettivamente. Le velocità iniziali di $m_1$ e $m_3$ sono opposte, perpendicolari all'asse attraverso i tre centri di gravità, e hanno la stessa magnitudine $v$. Qual è la massa massima di $m_2$ per ottenere un movimento stabile?
 
-(A) $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
-
-(B) $\dfrac{Gc}{m_1 m_3 v^4}$
-
-(C) $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
-
-(D) Nessuna delle risposte sopra esposte è corretta.
+- **A.** $\dfrac{2Gc}{(m_1+m_3)^2 v^4}$
+- **B.** $\dfrac{Gc}{m_1 m_3 v^4}$
+- **C.** $\dfrac{m_1 m_3(m_1+m_3)\, r^4}{(m_1+m_3)\, Gv}$
+- **D.** Nessuna delle risposte sopra esposte è corretta.
 
 **Topic:** [[Gravitation]], [[Newtonian Mechanics]]
 **Metodi:** [[Newton's Law of Gravitation (metodo)|Newton's Law of Gravitation]], [[Physical Modeling (metodo)|Physical Modeling]], [[Conservation of Energy (metodo)|Conservation of Energy]]
@@ -395,15 +389,11 @@ Guarda la scala di raggi qui sotto. Cosa mostra la scala quando il peso sul lato
 
 Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea level. On the ways up and down she averages a (horizontal) speed of $v_1$ and $v_2$ respectively. What can be said about the average speed $v$ of the whole trip?
 
-(A) $v = \dfrac{v_1 + v_2}{2}$
-
-(B) $v = \dfrac{v_1 + v_2}{2h}$
-
-(C) $v \leq \dfrac{v_1 + v_2}{2}$
-
-(D) $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
-
-(E) $v < \dfrac{v_1 + v_2}{2h}$
+- **A.** $v = \dfrac{v_1 + v_2}{2}$
+- **B.** $v = \dfrac{v_1 + v_2}{2h}$
+- **C.** $v \leq \dfrac{v_1 + v_2}{2}$
+- **D.** $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
+- **E.** $v < \dfrac{v_1 + v_2}{2h}$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -418,15 +408,11 @@ Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea lev
 
 Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea level. Per le rotte in su e in giù, ha una velocità media (orizzontale) rispettivamente di $v_1$ e $v_2$. Che cosa si può dire della velocità media $v$ di tutto il viaggio?
 
-(A) $v = \dfrac{v_1 + v_2}{2}$
-
-(B) $v = \dfrac{v_1 + v_2}{2h}$
-
-(C) $v \leq \dfrac{v_1 + v_2}{2}$
-
-(D) $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
-
-(E) $v < \dfrac{v_1 + v_2}{2h}$
+- **A.** $v = \dfrac{v_1 + v_2}{2}$
+- **B.** $v = \dfrac{v_1 + v_2}{2h}$
+- **C.** $v \leq \dfrac{v_1 + v_2}{2}$
+- **D.** $v > \dfrac{2v_1 v_2}{v_1 + v_2}$
+- **E.** $v < \dfrac{v_1 + v_2}{2h}$
 
 **Topic:** [[Newtonian Mechanics]]
 **Metodi:** [[Kinematic Equations (metodo)|Kinematic Equations]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -446,13 +432,10 @@ Alice goes up and down the Mont Blanc, rising $h = 4806\,\text{m}$ above sea lev
 
 When an electron in an excited atom makes a transition from a higher to a lower energy level, the atom emits light whose frequency is proportional to the energy difference between the two levels. Consider an atom with three energy states. Let the frequency of the light emitted during a transition from state $A$ to state $B$ be denoted by $f_{AB}$. What relationship holds among $f_{21}$, $f_{31}$ and $f_{32}$?
 
-(A) $f_{31} = f_{21} + f_{32}$
-
-(B) $2f_{31} = f_{32} + f_{21}$
-
-(C) $f_{31} = f_{32} - f_{21}$
-
-(D) $2f_{31} = f_{32} - f_{21}$
+- **A.** $f_{31} = f_{21} + f_{32}$
+- **B.** $2f_{31} = f_{32} + f_{21}$
+- **C.** $f_{31} = f_{32} - f_{21}$
+- **D.** $2f_{31} = f_{32} - f_{21}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Astrophysics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
@@ -467,13 +450,10 @@ When an electron in an excited atom makes a transition from a higher to a lower 
 
 Quando un elettrone in un atomo eccitato fa una transizione da un livello di energia più alto a un livello di energia più basso, l'atomo emette luce la cui frequenza è proporzionale alla differenza di energia tra i due livelli. Consideriamo un atomo con tre stati energetici. La frequenza della luce emessa durante la transizione dallo stato $A$ allo stato $B$ deve essere indicata da $f_{AB}$. Qual è la relazione tra $f_{21}$, $f_{31}$ e $f_{32}$?
 
-(A) $f_{31} = f_{21} + f_{32}$
-
-(B) $2f_{31} = f_{32} + f_{21}$
-
-(C) $f_{31} = f_{32} - f_{21}$
-
-(D) $2f_{31} = f_{32} - f_{21}$
+- **A.** $f_{31} = f_{21} + f_{32}$
+- **B.** $2f_{31} = f_{32} + f_{21}$
+- **C.** $f_{31} = f_{32} - f_{21}$
+- **D.** $2f_{31} = f_{32} - f_{21}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Astrophysics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Photon Energy Relation (metodo)|Photon Energy Relation]]
@@ -493,15 +473,11 @@ Quando un elettrone in un atomo eccitato fa una transizione da un livello di ene
 
 Why does the sky appear blue during the day?
 
-(A) Because nitrogen absorbs the other colours.
-
-(B) Because the sun emits blue light stronger than red light.
-
-(C) Because the water on earth makes the sky blue.
-
-(D) Because the ozone layer favours the transmission of blue light.
-
-(E) Because short-wavelength, visible light is scattered more strongly by the air molecules than long-wavelength light.
+- **A.** Because nitrogen absorbs the other colours.
+- **B.** Because the sun emits blue light stronger than red light.
+- **C.** Because the water on earth makes the sky blue.
+- **D.** Because the ozone layer favours the transmission of blue light.
+- **E.** Because short-wavelength, visible light is scattered more strongly by the air molecules than long-wavelength light.
 
 (F) Because violet is so strongly scattered that it is distributed in the sky and blue dominates.
 
@@ -648,13 +624,10 @@ The heat capacity for solids is predicted by the Dulong-Petit law to be independ
 
 $$U(T) = 3N\hbar\omega_E\left(\frac{1}{2} + \frac{1}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}\right) \quad (1)$$
 
-(A) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
-
-(B) $3Nk_B$
-
-(C) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
-
-(D) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
+- **A.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
+- **B.** $3Nk_B$
+- **C.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
+- **D.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -671,13 +644,10 @@ La capacità termica dei solidi è prevista dalla legge di Dulong-Petit come ind
 
 $$U(T) = 3N\hbar\omega_E\left(\frac{1}{2} + \frac{1}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}\right) \quad (1)$$
 
-(A) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
-
-(B) $3Nk_B$
-
-(C) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
-
-(D) $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
+- **A.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right) \exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)$
+- **B.** $3Nk_B$
+- **C.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\left[\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1\right]^2}$
+- **D.** $3Nk_B\left(\dfrac{\hbar\omega_E}{k_B T}\right)^2 \dfrac{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)}{\exp\!\left(\dfrac{\hbar\omega_E}{k_B T}\right)-1}$
 
 **Topic:** [[Modern-Quantum Physics]], [[Thermodynamics]]
 **Metodi:** [[Bohr Model & Quantization (metodo)|Bohr Model & Quantization]], [[Kinetic Theory of Gases (metodo)|Kinetic Theory of Gases]], [[Calculus-Integration (metodo)|Calculus-Integration]]
@@ -740,13 +710,10 @@ What force acts on the charge $Q$ when one of the charges $q$ is removed from th
 
 *(The configuration has $Q$ at the centre and five charges $q$ arranged symmetrically around it.)*
 
-(A) 0
-
-(B) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
-
-(C) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
-
-(D) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
+- **A.** 0
+- **B.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
+- **C.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
+- **D.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p6_f3.png]]
@@ -768,13 +735,10 @@ Qual è la forza che agisce sulla carica $Q$ quando una delle cariche $q$ viene 
 
 La configurazione ha $Q$ al centro e cinque cariche $q$ disposte simmetricamente intorno a essa.) *
 
-(A) 0
-
-(B) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
-
-(C) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
-
-(D) $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
+- **A.** 0
+- **B.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{Qq}{r^2}$
+- **C.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{2Qq}{r^2}$
+- **D.** $\dfrac{1}{4\pi\varepsilon_0}\dfrac{\sqrt{5}\,Qq}{r^2}$
 
 <!--fig:start-->
 ![[_attachments/2nd_round_2026_en/2nd_round_2026_en_p6_f3.png]]
@@ -901,15 +865,11 @@ F) II e III.
 
 A charged particle with mass $m$ and charge $q$ is located on a circular path with radius $r$ in a homogeneous magnetic field of strength $B$. How does the radius of the particle's circular path change if its kinetic energy is doubled in the direction of movement?
 
-(A) $r' = \dfrac{1}{2}\,r$
-
-(B) $r' = \dfrac{1}{\sqrt{2}}\,r$
-
-(C) $r' = r$
-
-(D) $r' = \sqrt{2}\,r$
-
-(E) $r' = 2r$
+- **A.** $r' = \dfrac{1}{2}\,r$
+- **B.** $r' = \dfrac{1}{\sqrt{2}}\,r$
+- **C.** $r' = r$
+- **D.** $r' = \sqrt{2}\,r$
+- **E.** $r' = 2r$
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -924,15 +884,11 @@ A charged particle with mass $m$ and charge $q$ is located on a circular path wi
 
 Una particella carica con massa $m$ e carica $q$ si trova su un percorso circolare con raggio $r$ in un campo magnetico omogeneo di forza $B$. Come cambia il raggio del percorso circolare della particella se la sua energia cinetica è raddoppiata nella direzione del movimento?
 
-(A) $r' = \dfrac{1}{2}\,r$
-
-(B) $r' = \dfrac{1}{\sqrt{2}}\,r$
-
-(C) $r' = r$
-
-(D) $r' = \sqrt{2}\,r$
-
-(E) $r' = 2r$
+- **A.** $r' = \dfrac{1}{2}\,r$
+- **B.** $r' = \dfrac{1}{\sqrt{2}}\,r$
+- **C.** $r' = r$
+- **D.** $r' = \sqrt{2}\,r$
+- **E.** $r' = 2r$
 
 **Topic:** [[Magnetism]], [[Newtonian Mechanics]]
 **Metodi:** [[Lorentz Force Analysis (metodo)|Lorentz Force Analysis]], [[Kinematic Equations (metodo)|Kinematic Equations]], [[Energy Conservation Method (metodo)|Energy Conservation Method]]
@@ -952,15 +908,11 @@ Una particella carica con massa $m$ e carica $q$ si trova su un percorso circola
 
 In the rope park, Emmy races from one tree to another on a zipline. The contact between the rope and the pulley creates a loud whirring sound with a frequency $f_\text{Emmy}$. An observer at the starting point of the zipline hears a frequency $f_0$ and an observer at the end point of the zipline hears a frequency $f_1$. How do the frequencies $f_\text{Emmy}$, $f_0$ and $f_1$ relate to each other?
 
-(A) $f_\text{Emmy} < f_0 < f_1$
-
-(B) $f_\text{Emmy} < f_1 < f_0$
-
-(C) $f_0 < f_\text{Emmy} < f_1$
-
-(D) $f_0 < f_1 < f_\text{Emmy}$
-
-(E) $f_1 < f_\text{Emmy} < f_0$
+- **A.** $f_\text{Emmy} < f_0 < f_1$
+- **B.** $f_\text{Emmy} < f_1 < f_0$
+- **C.** $f_0 < f_\text{Emmy} < f_1$
+- **D.** $f_0 < f_1 < f_\text{Emmy}$
+- **E.** $f_1 < f_\text{Emmy} < f_0$
 
 (F) $f_1 < f_0 < f_\text{Emmy}$
 
@@ -977,15 +929,11 @@ In the rope park, Emmy races from one tree to another on a zipline. The contact 
 
 Nel parco delle corde, Emmy corre da un albero all'altro su una zipline. Il contatto tra la corda e la polla crea un forte rumore di tormento con una frequenza $f_\text{Emmy}$. Un osservatore al punto di partenza della linea di ritiro sente una frequenza $f_0$ e un osservatore al punto finale della linea di ritiro sente una frequenza $f_1$. Come si relazionano le frequenze $f_\text{Emmy}$, $f_0$ e $f_1$?
 
-(A) $f_\text{Emmy} < f_0 < f_1$
-
-(B) $f_\text{Emmy} < f_1 < f_0$
-
-(C) $f_0 < f_\text{Emmy} < f_1$
-
-(D) $f_0 < f_1 < f_\text{Emmy}$
-
-(E) $f_1 < f_\text{Emmy} < f_0$
+- **A.** $f_\text{Emmy} < f_0 < f_1$
+- **B.** $f_\text{Emmy} < f_1 < f_0$
+- **C.** $f_0 < f_\text{Emmy} < f_1$
+- **D.** $f_0 < f_1 < f_\text{Emmy}$
+- **E.** $f_1 < f_\text{Emmy} < f_0$
 
 (F) $f_1 < f_0 < f_\text{Emmy}$
 
@@ -1007,13 +955,10 @@ Nel parco delle corde, Emmy corre da un albero all'altro su una zipline. Il cont
 
 Three consecutive resonant frequencies of an organ pipe have the values 1310 Hz, 1834 Hz and 2358 Hz. Is this organ pipe closed at one end or open at both ends?
 
-(A) Both ends open, because the frequency difference is a multiple of the fundamental frequency.
-
-(B) Both ends open, as the pipe has short distances between the resonances, typical for open pipes.
-
-(C) One end closed, because the frequency difference is not a multiple of the fundamental frequency.
-
-(D) One end closed, as the frequencies increase linearly, which does not occur with a pipe where both ends are open.
+- **A.** Both ends open, because the frequency difference is a multiple of the fundamental frequency.
+- **B.** Both ends open, as the pipe has short distances between the resonances, typical for open pipes.
+- **C.** One end closed, because the frequency difference is not a multiple of the fundamental frequency.
+- **D.** One end closed, as the frequencies increase linearly, which does not occur with a pipe where both ends are open.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Simple Harmonic Motion Analysis (metodo)|Simple Harmonic Motion Analysis]], [[Physical Modeling (metodo)|Physical Modeling]], [[Wave Equation (metodo)|Wave Equation]]
@@ -1028,11 +973,9 @@ Three consecutive resonant frequencies of an organ pipe have the values 1310 Hz,
 
 Le tre frequenze di risonanza consecutive di un tubo di organo hanno i valori 1310 Hz, 1834 Hz e 2358 Hz. Questa tubazione di organo è chiusa da una parte o aperta da entrambe le estremità?
 
-(A) Entrambe le estremità sono aperte, perché la differenza di frequenza è un multiple della frequenza fondamentale.
-
-(B) Entrambe le estremità sono aperte, poiché il tubo ha brevi distanze tra le risonanze, tipiche per i tubi aperti.
-
-(C) Una estremità chiusa, perché la differenza di frequenza non è un multiple della frequenza fondamentale.
+- **A.** Entrambe le estremità sono aperte, perché la differenza di frequenza è un multiple della frequenza fondamentale.
+- **B.** Entrambe le estremità sono aperte, poiché il tubo ha brevi distanze tra le risonanze, tipiche per i tubi aperti.
+- **C.** Una estremità chiusa, perché la differenza di frequenza non è un multiple della frequenza fondamentale.
 
 D) Una estremità chiusa, poiché le frequenze aumentano linealmente, cosa che non si verifica con un tubo con entrambe le estremità aperte.
 
@@ -1054,15 +997,11 @@ D) Una estremità chiusa, poiché le frequenze aumentano linealmente, cosa che n
 
 Given are an ideal string pendulum and a homogeneous rod rotatably attached at one end. Both have the same mass $m$ and the same length $L$ and are initially fixed in a horizontal position. Then both pendulum bobs are released simultaneously. Which of the two pendulum bobs reaches the lowest point first?
 
-(A) String pendulum — it has a smaller moment of inertia $I$.
-
-(B) String pendulum — it has a greater moment of inertia $I$.
-
-(C) Rod — it has a smaller moment of inertia $I$.
-
-(D) Rod — it has a greater moment of inertia $I$.
-
-(E) Both at the same time — the mass $m$ and length $L$ are irrelevant.
+- **A.** String pendulum — it has a smaller moment of inertia $I$.
+- **B.** String pendulum — it has a greater moment of inertia $I$.
+- **C.** Rod — it has a smaller moment of inertia $I$.
+- **D.** Rod — it has a greater moment of inertia $I$.
+- **E.** Both at the same time — the mass $m$ and length $L$ are irrelevant.
 
 (F) Too little information provided — the solution depends on the effective length $L$.
 
@@ -1079,15 +1018,11 @@ La domanda 1.22 (MC)
 
 Si tratta di un pendolo a corda ideale e di una canna omogenea collegata in modo rotabile ad una estremità. Entrambe hanno la stessa massa $m$ e la stessa lunghezza $L$ e sono inizialmente fissate in posizione orizzontale. Poi entrambi i bobini del pendolo vengono rilasciati contemporaneamente. Quale delle due bobine di pendolo raggiunge il punto più basso per primo?
 
-(A) Pendole a stringhe  ha un momento di inerzia più piccolo $I$.
-
-(B) Pendole di corda  ha un momento di inerzia maggiore $I$.
-
-(C) Rod  ha un momento di inerzia più piccolo $I$.
-
-(D) Rod  ha un maggiore momento di inerzia $I$.
-
-(E) Sia allo stesso tempo  la massa $m$ che la lunghezza $L$ sono irrilevanti.
+- **A.** Pendole a stringhe  ha un momento di inerzia più piccolo $I$.
+- **B.** Pendole di corda  ha un momento di inerzia maggiore $I$.
+- **C.** Rod  ha un momento di inerzia più piccolo $I$.
+- **D.** Rod  ha un maggiore momento di inerzia $I$.
+- **E.** Sia allo stesso tempo  la massa $m$ che la lunghezza $L$ sono irrilevanti.
 
 F) Troppe informazioni fornite  la soluzione dipende dalla lunghezza effettiva $L$.
 

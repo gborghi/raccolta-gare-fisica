@@ -202,16 +202,16 @@ Datos: Radio de la tierra= 6.400 km; $g=9.79$m/s$^2$
 
 **Problema 3: Una bilancia di scadenza**
 
-Una bilancia di primavera è un dispositivo simile a quello schematizzato nella figura. Se si sospende un corpo da esso, la molla si allontana e la forza che essa applica all'oggetto sospeso è direttamente proporzionale a tale allungamento ($F=k.\Delta L$, $F$: forza esercitata dalla molla; $k$: costante l'astica della molla; $\Delta L$: allungamento della molla). (Figura)
+Una bilancia a molla è un dispositivo simile a quello schematizzato nella figura. Se da essa si sospende un corpo, la molla si allunga e la forza che essa applica all'oggetto sospeso è direttamente proporzionale a tale allungamento ($F=k.\Delta L$, $F$: forza esercitata dalla molla; $k$: costante elastica della molla; $\Delta L$: allungamento della molla). (figura)
 
-Considerate una bilancia di primavera nella città di Cordoba ($31^\circ$ di latitudine sud), la lunghezza della primavera, quando non c'è alcun corpo posto sul suo piatto, è $L_0$ e il valore della costante el\'stica è $k=0,76$N/m.
+Si consideri una bilancia a molla nella città di Córdoba ($31^\circ$ di latitudine sud); la lunghezza della molla, quando sul piatto non è collocato alcun corpo, è $L_0$, e il valore della costante elastica è $k=0,76$ N/m.
 a) Se si appende dal piatto della bilancia un corpo di massa $M$ e si osserva che, una volta raggiunto l'equilibrio, la rettazione della molla è di 10 cm.
 Si chiede:
 a) Disegnare un diagramma vettoriale con tutte le forze che agiscono sul corpo.
 b) Determinare il valore di $M$ a partire dal bilanciamento, espresso in kg.
 c) Quale differenza c'è tra il valore del peso corporeo, dato dal bilanciatore, e il prodotto $Mg$? Che differenza c'è?
 Si mette ora sul piatto della bilancia un corpo di massa $M$ e una volta raggiunto l'equilibrio si osserva che l'estensione della molla è di 15s
-e) \u00bf\'Qual è il valore del tratto di primavera nella seconda prova?
+e) Qual è il valore dell'allungamento della molla nella seconda prova?
 f) Se la stessa bilancia fosse situata al Polo, in quale dei due test ($M$ o $M'$) l'estensione della molla sarebbe maggiore di quella di Cordoba.
 g) Localizza il (i) luogo (i) sulla Terra in cui il peso indicato dalla bilancia sia minimo (giustifica la tua risposta).
 g) Locare il (i) luogo (i) sulla Terra dove il peso indicato dalla bilancia coincide con la direzione definita dal raggio terrestre del luogo (giustificare la sua risposta).
@@ -3648,7 +3648,7 @@ c) \u00bfCu\'al ser\'ia la indicaci\'on de la balanza si se rompiera el cable de
 
 **67. Provincia di Terra del Fuoco, Verde**
 
-Un corpo appeso a una bilancia di primavera sospesa e a sua volta dal tetto di un ascensore.
+Un corpo pende da una bilancia a molla, a sua volta sospesa al soffitto di un ascensore.
 a) Se si ha un'accelerazione verso l'alto di 4 piedi/sec$^2$ e la bilancia indica 45 lb. Qual è il vero peso del corpo?
 b) In quali circostanze indicherebbe il bilanciamento di 35 lb?
 c) Quale sarebbe l'indicazione della bilancia se il cavo dell'ascensore fosse rotto?
@@ -4694,7 +4694,7 @@ Un cuerpo cuelga, por medio de un resorte, en la posici\'on de equilibrio A sume
 
 **88. Mar del Plata, Buenos Aires, Azul e Verde**
 
-Un corpo che si trova, attraverso una risorsa, in posizione di equilibrio A immerso ad un'altezza h in un liquido contenuto in un recipiente cilindrico di radio 2r. (Problema di bilancia di primavera con corpo immerso; vedere figura.) (figura)
+Un corpo pende, per mezzo di una molla, nella posizione di equilibrio A, immerso a un'altezza h in un liquido contenuto in un recipiente cilindrico di raggio 2r. (Problema della bilancia a molla con corpo immerso; vedi figura.) (figura)
 
 **Topic:** [[Fluid Mechanics]]
 **Metodi:** [[Hydrostatic Equilibrium (metodo)|Hydrostatic Equilibrium]], [[Hooke's Law (metodo)|Hooke's Law]]

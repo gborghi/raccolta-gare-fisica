@@ -273,7 +273,7 @@ $$\omega = \omega_0\sqrt{\frac{5 \pm 1}{2}}$$
 Problema 5 (Massa di primavera sul bordo)
 Una massa $m$ può scivolare liberamente lungo un bordo liscio di una ruota di raggio $R$ che ruota senza scivolare sul terreno. Il
 la ruota è senza massa, ad eccezione di una massa $m$ situata al centro. La massa è fissata ad una sorgente di lunghezza zero con
-la costante $k$ e l'altra estremità è fissata a un punto del bordo. Supponiamo che la primavera sia costretta a correre lungo
+costante $k$ e l'altra estremità è fissata a un punto sul bordo. Si assuma che la molla sia vincolata a scorrere lungo
 la gomma, e supponiamo che la massa possa passare liberamente sul punto in cui la molla è attaccata alla gomma. Per il
 in caso speciale in cui $g/R = k/m$, determinare la frequenza delle oscillazioni. (Fonte: Morin)
 Risposta: $\omega_1 = \sqrt{\frac{k}{m\phi}}$ e $\omega_2 = \sqrt{\frac{k}{m}\frac{1}{\phi}}$

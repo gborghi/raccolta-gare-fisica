@@ -2714,7 +2714,7 @@ Un veicolo radiocontrollato è posto davanti a una stazione di resorgenza, compr
 posizione di equilibrio, come mostra la figura, su una pista orizzontale con rasatura, per poi 
 liberarsi. Il motore del veicolo è fermo e le ruote non scivolano in nessun momento. 
 a) A che velocità viene espulso dalla primavera? 
-b) Dopo essere stato liberato dalla primavera, attraversa un tratto orizzontale di 1 m e trova un 
+b) Dopo essere stato rilasciato dalla molla, percorre una tratta orizzontale di 1 m e incontra un 
 - Scalone. Calcolare a che distanza cade. 
 A partire da D il veicolo imprime un'ulteriore forza attraverso il suo motore, consentendogli di avanzare.
 con velocità costante, e entra in una curva piana in forma circolare
@@ -6521,7 +6521,7 @@ k
 15000
 =
 . 
-5) Qual è la massima compressione della primavera? 
+5) Quale sarà la massima compressione della molla? 
 Supponiamo che la primavera non si torcia e obbedisca alla legge di Hook. Supponiamo che non ci sia nessun'altra cosa.
 movimento relativo tra la massa m e l'autito.
 
@@ -31571,7 +31571,7 @@ Regola
 - Le torce .
 Procedura: 
 - Mettere la regola in verticale. 
-- Mettere le estremità della primavera, senza alcun peso, dove la regola indica 0. 
+- Posizionare l'estremità della molla, senza alcun peso, nel punto in cui la riga indica 0. 
 - Colpire una noce dalla primavera e registrare l'allungamento della primavera in millimetri. 
 - raddoppiare il peso e riregistrare l'allungamento ottenuto. 
 - Quadruplicare il peso e registrare di nuovo l'allungamento. 

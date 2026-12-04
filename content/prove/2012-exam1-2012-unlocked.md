@@ -1133,7 +1133,7 @@ masses form a triangle with side length 2l. What is the spring constant k of the
 
 24. Le tre masse di punto m sono collegate tra loro da sorgenti identiche. Quando posizionato a riposo su una superficie orizzontale, il
 le masse formano un triangolo con lunghezza laterale l. Quando l'assemblaggio è girato intorno al suo centro a velocità angolare $\omega$, il
-le masse formano un triangolo con lunghezza laterale di 2 l. Qual è la costante di primavera k delle sorgenti?
+Le masse formano un triangolo con lato di lunghezza 2l. Qual è la costante elastica k delle molle?
 - **A.** $2m\omega^2$
 - **B.** $\dfrac{2}{\sqrt{3}}m\omega^2$
 - **C.** $\dfrac{2}{3}m\omega^2$

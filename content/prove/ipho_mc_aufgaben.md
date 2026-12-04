@@ -721,7 +721,7 @@ D $2{,}8\ \mathrm{Hz}$
 
 **Double spring pendulum**
 
-In each of the two spring pendulums shown, a body of mass $m$ oscillates frictionlessly. Le costanti di primavera $D_1$ e $D_2$ delle due sorgenti di Hookean sono diverse, in modo che i corpi oscillare a diverse frequenze:
+In ciascuno dei due pendoli a molla mostrati, un corpo di massa $m$ oscilla senza attrito. Le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse, cosicché i corpi oscillano con frequenze diverse:
 
 $$f_1 = 1{,}2\ \mathrm{Hz}, \qquad f_2 = 1{,}6\ \mathrm{Hz}$$
 

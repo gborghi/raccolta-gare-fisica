@@ -5927,7 +5927,7 @@ PT2. Laurea orientata Nro. 42 Ivonne Pierron
 Due maggio, missioni. 
  
 Alla fine di una sorgente fu attaccata una viglia, la cui massa è M. - Sotto l'azione.
-della forza F che agisce sul vigno come si vede nella figura. 1, la primavera che 
+della forza F che agisce sulla trave come si vede nella fig. 1, la molla che 
 ha l'altra estremità fissa è stata compressa. Il vigno è sopra una superficie.
 - L'orizzontale. Considera inesistente la forza del rasare
  
@@ -7761,7 +7761,7 @@ Città di Buenos Aires.
  
 Si ha un sistema come quello della figura. La primavera al punto A è questa
 originariamente compresso (Δx = 0,5 m), ha una costante elastica di 8000 
-N/m. Quando si spara la primavera la scatola si sposta 10 metri su una superficie.
+N/m. Quando la molla viene azionata, la cassa si sposta di 10 metri su una superficie.
 con un μd = 0,2 (dal punto A al punto B), per poi salire sul piano con μd = 0,2 
 (da B a C) e spostarsi 5 metri su un'altra superficie orizzontale con 
 μd = 0,2 (da C a D) compresso una risorsa (Δx = 0,2 m) con una costante 
@@ -12874,8 +12874,8 @@ PT60. E.E.S.T. N.O. 1 grallo. Manuel Savio
  
 Navarro, Buenos Aires. 
  
-Una bilancia di primavera è un dispositivo simile a quello schematizzato nella figura. Si 
-Si sospende un corpo da lei la primavera si 
+Una bilancia a molla è un dispositivo simile a quello schematizzato nella figura. Se 
+Se si sospende un corpo di lei, la molla si 
 la forza che essa applica all'oggetto 
 il sistema di controllo è stato sospeso e la forza che esso applica al
 oggetto 
@@ -12883,13 +12883,13 @@ sospeso
 es 
 direttamente
 proporzionale a tale estensione. 
-La lunghezza della primavera quando non c'è alcuna
+La lunghezza della molla quando non c'è alcun
 Il corpo messo nel suo piatto è Lo e il valore
 di costante elastica è k= 9,79 N/m. 
 Si mette ora sul piatto della bilancia un 
 corpo di massa M e una volta raggiunto il 
 L'equilibrio si osserva che l'estensione del
-La primavera è di 10 cm. 
+La molla è di 10 cm. 
 Si chiede:
 a) Disegnare un diagramma vettoriale con 
 Le forze che si schierano su di lui
@@ -13055,7 +13055,7 @@ Abbattere strutture con la testa consegnando tutta la sua energia cinetica al
 - Coppia. 
 b) Se la struttura resiste fino a 200 J di energia, resisterà al colpo del
 - Un uccello rosso? 
-(c) Calcolare quanto la primavera dovesse essere estesa per consentire il volo del 
+c) Calcolare di quanto ha dovuto allungarsi la molla per consentire il volo del 
 uccello rosso (supponendo k = 430 Nm). 
  
 Vedendo che non poteva fare nulla contro gli uccelli rossi,
@@ -15633,7 +15633,7 @@ Un pacchetto di 2 kg viene rilasciato su una pendenza 53° a
 4 m di una lunghezza di resorte, la cui costante forza è di 
 120 N/m e è soggetta alla base della pendenza. El 
 Coefficiente di frizione tra il pacchetto e la pendenza 
-vale 0,5. La massa della primavera è dispregiata. 
+vale 0,5. La massa della molla è trascurabile. 
 a) Che velocità ha il pacco appena prima di 
 Arrivare alla primavera? 
 b) Qual è la compressione massima della scorsa? 
@@ -16200,7 +16200,7 @@ b) Determina la velocità del blocco 1 prima di colpire il blocco 2.
 c) Se il blocco 1 si ferma completamente durante l'impatto (può essere considerato 
 - l'esatta velocità del corpo 2 un istante dopo
 La collisione
-d) Calcolare quanto il blocco 2 si compresse alla primavera se sale senza rottura una 
+d) Calcolare di quanto comprime la molla il blocco 2 se sale senza attrito di una 
 altezza h= 3 m rispetto al suolo (se k= 60 N/m) 
 e) La risorsa si decomprime di nuovo e gli dà energia sufficiente 
 Al blocco 2 per riportarlo in posizione. Ma questa volta al
@@ -25936,7 +25936,7 @@ Fondamento teorico
 Secondo la legge di Hooke, per i corpi con elasticità lineare, le deformazioni
 sono proporzionali alle forze che le producono. 
 F= −k(l−l0) Equatoria 1 
-Dove l è la lunghezza della primavera deformata e l0 è la lunghezza naturale della primavera
+Dove l è la lunghezza della molla deformata e l0 è la lunghezza naturale della molla
 senza distorsioni. La deformazione della molla è (l  l0), e k è la costante elastica 
 della primavera, che si intende determinare. Il segno meno si spiega perché la 
 La forza F è sempre contraria all'allungamento della primavera. 

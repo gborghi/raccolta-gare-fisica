@@ -4799,7 +4799,7 @@ Filo
 10 pesci
 Cintura metrica, regola millimetrica
 cronometro
-primavera
+molla
 supporto
 Sbalzo
 carta di millimetro

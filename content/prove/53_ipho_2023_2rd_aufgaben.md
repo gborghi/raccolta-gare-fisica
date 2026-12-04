@@ -273,7 +273,7 @@ Correct answer:
 Problema 4 PENDULA DEL PRIMPIO DEL PRINCIPIO (problema MC)
 (cfr.
 In each of the two spring pendulums shown in the figure, a body of mass $m$ oscillates
-senza attrito. Tuttavia, le costanti di primavera $D_1$ e $D_2$ delle due Hookean springs sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillavano a diverse frequenze.
+senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Pertanto, dopo essere stati spostati, i corpi oscillano a frequenze diverse.
 $f_1$ e $f_2$.
 $m$
 $D_1$

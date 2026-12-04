@@ -768,7 +768,7 @@ dopo l'atterraggio. Vogliono indagare più da vicino e utilizzare un sensore di 
 di questa oscillazione. In tal modo, trovano che il
 Il periodo di oscillazione $T$ dipende dal livello di oscillazione
 L'ascensore è attualmente in funzione.
-Dovete indagare su questo comportamento con un modello semplice. Supponiamo che la cabina dell'ascensore sia appesa solo a un cavo di acciaio che si comporta come una molla elastica. La costante di primavera $k$ del cavo può essere espressa come
+Si deve indagare su questo comportamento mediante un modello semplice. Si assuma che la cabina dell'ascensore sia sospesa unicamente a un cavo d'acciaio che si comporta come una molla elastica. La costante elastica $k$ del cavo può essere espressa come
 
 $$k = \frac{E A}{\ell}.$$
 

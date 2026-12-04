@@ -6644,7 +6644,7 @@ Apparecchio solo per le Olimpiadi
 Un contenitore di palline metalliche è disposto come indicato nella figura, una pallina di 10,02 
 cm. e di 0,1 kg viene abbassato da un tubo lungo 10 m, nella parte inferiore del tubo si trova un 
 Primavera, pronta a lanciare la palla a destra, due secondi dopo che è caduta. 
-La primavera ti permetterà di raggiungere il centro di una piastra quadrata di rame, grazie a una compressione di 5
+La molla gli permetterà di raggiungere il centro di una piastra quadrata di rame, grazie a una compressione di 5
 cm, la targa ha 50 cm di lato, proprio al centro c'è un piccolo spazio quadrato di 10 cm di
 L'estensione della targa è di 5 mm. 
 Una fonte stabilirà un'elettricità in modo tale che la placca riceva calore uniforme.
@@ -11269,7 +11269,7 @@ PT93. San Luis. Blu.
 Alla stazione ferroviaria, si nota una grande sorgente orizzontale alla fine del binario per il treno. Questo .
 è un dispositivo di sicurezza per fermare il treno in modo che non attraversasse la stazione se il treno
 il macchinista calcola male la distanza di frenata. Mentre aspetti, ti chiedi quale sarà il treno più prossimo.
-veloce che la primavera può fermare quando è completamente compressa, 90 cm? Per mantenere i
+rapido quanto la molla può fermare quando è completamente compressa, 90 cm? Per mantenere i
 Se il treno si ferma in primavera, supponi che la massima velocità sia
 di frenatura del treno è g/2. Supponi che il treno abbia una massa di 500.000 kg. Per ottenere il tuo 
 Risposta, disprezzi l'azione delle forze di ruggine.
@@ -17183,7 +17183,7 @@ con la costante elastica della primavera è:
  
 T2 = 4π2 · M / K 
  
-3. Se si tiene conto della massa della primavera (m), il tempo di oscillazione risponde al seguente 
+3. Se si tiene in considerazione la massa della molla (m), il tempo di oscillazione segue la seguente 
 espressione: T2 = 4π2 · (M + fm) / K dove f è una certa frazione. Determina il valore di 
 K e il valore di f mediante regolazione di una retta, utilizzando almeno cinque masse diverse. 
  

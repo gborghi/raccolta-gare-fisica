@@ -28,10 +28,10 @@ The beaded string in the diagram represents a protein backbone. The protein is d
 
 (The diagram shows four regions i-iv of a protein backbone with side chains: region i has -CH2-S-S-CH2-; region ii has -OH and -CH2-C(=O)-OH; region iii has -CH2-CH2-CH2-CH2-NH3+ and -O--C(=O)-CH-; region iv has -CH(CH3)-CH2-CH(CH3)-CH3 and -CH2-CH3.)
 
-(A) i
-(B) ii
-(C) iii
-(D) iv
+- **A.** i
+- **B.** ii
+- **C.** iii
+- **D.** iv
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -42,10 +42,10 @@ The beaded string in the diagram represents a protein backbone. The protein is d
 
 Bacteriophages take control of the host transcription machinery and sequentially express different groups of phage genes. A, B, C and D are four groups of phage genes expressed in the order A, B, C, D. Each group of genes has a specific type of promoter, each of which requires a specific sigma factor to initiate transcription. The genes encoding sigma factors to transcribe group A and group D genes are located in:
 
-(A) bacterial genome and phage genome respectively.
-(B) bacterial genome.
-(C) phage genome.
-(D) phage genome and bacterial genome respectively.
+- **A.** bacterial genome and phage genome respectively.
+- **B.** bacterial genome.
+- **C.** phage genome.
+- **D.** phage genome and bacterial genome respectively.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -58,10 +58,10 @@ Following is a DNA profile of five individuals of which two are parents. Which o
 
 (The diagram shows gel electrophoresis band patterns for individuals A, B, C, D, E.)
 
-(A) A and D
-(B) C and E
-(C) B and C
-(D) C and D
+- **A.** A and D
+- **B.** C and E
+- **C.** B and C
+- **D.** C and D
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -72,10 +72,10 @@ Following is a DNA profile of five individuals of which two are parents. Which o
 
 Which one of the following molecules is least likely to pass through the plasma membrane?
 
-(A) CO2
-(B) CH3-CH2-OH
-(C) NaHCO3
-(D) CH3-CO-CH3
+- **A.** CO2
+- **B.** CH3-CH2-OH
+- **C.** NaHCO3
+- **D.** CH3-CO-CH3
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Dimensional Analysis (metodo)|Dimensional Analysis]]
@@ -91,10 +91,10 @@ Bacterial core RNA Polymerase (RNAP) can bind to DNA. However, in order to initi
 | Core RNAP | 1 | 1 | 1 | 1 |
 | Holo RNAP | 0.001 | 100 | 0.1 | 1000 |
 
-(A) Sigma factor provides catalytic site essential for transcription.
-(B) Holo RNAP is able to bind to a longer stretch of DNA sequence thus increasing the probability of binding to a promoter sequence.
-(C) Binding of sigma factor increases the catalytic efficiency of core RNAP.
-(D) Sigma factor destabilizes the non-specific RNAP-DNA complex and strengthens the RNAP-promoter complex.
+- **A.** Sigma factor provides catalytic site essential for transcription.
+- **B.** Holo RNAP is able to bind to a longer stretch of DNA sequence thus increasing the probability of binding to a promoter sequence.
+- **C.** Binding of sigma factor increases the catalytic efficiency of core RNAP.
+- **D.** Sigma factor destabilizes the non-specific RNAP-DNA complex and strengthens the RNAP-promoter complex.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -110,10 +110,10 @@ II. Increase in the chlorophyll a/b ratio in the light harvesting complex.
 III. Reduced tillering (production of lateral shoots) if the plants belong to grass species.
 IV. Elongation of petioles to enhance access to sunlight.
 
-(A) II and IV only
-(B) I, II, and III only
-(C) I, III and IV only
-(D) I, II, III and IV
+- **A.** II and IV only
+- **B.** I, II, and III only
+- **C.** I, III and IV only
+- **D.** I, II, III and IV
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -129,10 +129,10 @@ ii. Shedding of pollen is timed to avoid high humidity and rain.
 
 In such trees, the type of pollination is most likely to be:
 
-(A) entomophilic.
-(B) anemophilic.
-(C) ornithophilic.
-(D) chiropterophilic.
+- **A.** entomophilic.
+- **B.** anemophilic.
+- **C.** ornithophilic.
+- **D.** chiropterophilic.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Approximation & Series Expansion (metodo)|Approximation & Series Expansion]]
@@ -145,10 +145,10 @@ In an experiment, water potentials of soil and a plant growing in the soil were 
 
 The graph shows water potential (bars) on the Y-axis ranging from 0 to -14, with a curve P plotted over Time (days) 1-8. The soil water potential is approximately -2 bars and the plant water potential (P) oscillates diurnally, reaching as low as -14 bars.
 
-(A) The plant is growing in a soil that is watered optimally throughout the experimental period.
-(B) Graph P indicates the transient wilting of the plant upto 6 days.
-(C) The plant is most likely to be a xerophyte.
-(D) Later days represent the wilting of younger leaves of the plant.
+- **A.** The plant is growing in a soil that is watered optimally throughout the experimental period.
+- **B.** Graph P indicates the transient wilting of the plant upto 6 days.
+- **C.** The plant is most likely to be a xerophyte.
+- **D.** Later days represent the wilting of younger leaves of the plant.
 
 <!--fig:start-->
 ![[_attachments/INBO2018-Question/INBO2018-Question_p5_f1.png]]
@@ -168,10 +168,10 @@ Cross sections of two leaves (P and Q) are shown.
 
 P and Q respectively most likely belong to:
 
-(A) a xerophyte and a hydrophyte.
-(B) a mesophyte and a halophyte.
-(C) a mesophyte and a hydrophyte.
-(D) a hydrophyte and a mesophyte.
+- **A.** a xerophyte and a hydrophyte.
+- **B.** a mesophyte and a halophyte.
+- **C.** a mesophyte and a hydrophyte.
+- **D.** a hydrophyte and a mesophyte.
 
 <!--fig:start-->
 ![[_attachments/INBO2018-Question/INBO2018-Question_p5_f2.png]]
@@ -191,10 +191,10 @@ The bar graph shows oxygen content (O2 ml/kg) on the Y-axis (range 0-60) for thr
 
 Three tissues represented by X, Y and Z are respectively:
 
-(A) Brain, heart and lungs.
-(B) Lungs, blood and muscles.
-(C) Lungs, heart and brain.
-(D) Blood, muscles and lungs.
+- **A.** Brain, heart and lungs.
+- **B.** Lungs, blood and muscles.
+- **C.** Lungs, heart and brain.
+- **D.** Blood, muscles and lungs.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Physical Modeling (metodo)|Physical Modeling]]
@@ -205,10 +205,10 @@ Three tissues represented by X, Y and Z are respectively:
 
 During the growth of marine fish, initially, yolk sac and skin are the principal sites where transport protein 'X' is located. Later, skin and gills become principal sites and finally 'X' becomes localized to gills. The protein 'X' is:
 
-(A) glycogen synthase.
-(B) glucokinase.
-(C) Na+ K+ ATPase.
-(D) glucose permease.
+- **A.** glycogen synthase.
+- **B.** glucokinase.
+- **C.** Na+ K+ ATPase.
+- **D.** glucose permease.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -224,10 +224,10 @@ ii. The mutation results in greater average number of surviving offspring as com
 iii. The mutation results in longevity in the mole population.
 iv. The mutation results in greater average time spent together by paired male and female moles compared to the wild type population.
 
-(A) i and ii only
-(B) iii and iv only
-(C) ii only
-(D) iii only
+- **A.** i and ii only
+- **B.** iii and iv only
+- **C.** ii only
+- **D.** iii only
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -240,10 +240,10 @@ The wild type lac operon is inducible. Mutations in the operator region (O^C) ca
 
 [DeltaI: deletion of lac I gene, I+: Wild type lac I gene, lac Z-, Y- and A-: mutated lac Z, Y and A genes, lac Z+Y+A+: wild type lac Z, Y and A genes, O^C: operator constitutive mutant, O+: wild type operator]
 
-(A) DeltaI O+ Z+Y+A+ / I+ O+ Z+Y+A-
-(B) DeltaI O+ Z-Y-A- / I+ O+ Z+Y+A+
-(C) I+ O^C Z+Y+A+ / I+ O+ Z+Y+A+
-(D) I+ O+ Z+Y+A- / I+ O^C Z-Y-A-
+- **A.** DeltaI O+ Z+Y+A+ / I+ O+ Z+Y+A-
+- **B.** DeltaI O+ Z-Y-A- / I+ O+ Z+Y+A+
+- **C.** I+ O^C Z+Y+A+ / I+ O+ Z+Y+A+
+- **D.** I+ O+ Z+Y+A- / I+ O^C Z-Y-A-
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -254,10 +254,10 @@ The wild type lac operon is inducible. Mutations in the operator region (O^C) ca
 
 A set of genes that are linked to one another is called as a linkage group. The minimum number of linkage groups in an organism is equal to its haploid number of chromosomes. Which of the following events can change the linkage group of a given gene?
 
-(A) Paracentric inversion
-(B) Chromosomal translocation
-(C) Meiotic recombination
-(D) Pericentric inversion
+- **A.** Paracentric inversion
+- **B.** Chromosomal translocation
+- **C.** Meiotic recombination
+- **D.** Pericentric inversion
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]
@@ -273,10 +273,10 @@ The type of selection occurring and the most probable future trend for average b
 P: Directional selection, Q: Stabilizing selection, R: Disruptive selection, S: No selection
 I-IV are graphs showing average population size over time.
 
-(A) P and IV
-(B) Q and II
-(C) R and III
-(D) S and I
+- **A.** P and IV
+- **B.** Q and II
+- **C.** R and III
+- **D.** S and I
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Statistical Averaging (metodo)|Statistical Averaging]]
@@ -287,10 +287,10 @@ I-IV are graphs showing average population size over time.
 
 One can observe three phenotypic variants in the 4 o'clock plant, Mirabilis jalapa, namely, variegated leaves, green leaves and yellow leaves. If pollen from a branch that bore only variegated leaves fertilize ovules from a branch that had only green leaves, the leaves of the plantlets will be:
 
-(A) only green.
-(B) only yellow.
-(C) either green or yellow.
-(D) only variegated.
+- **A.** only green.
+- **B.** only yellow.
+- **C.** either green or yellow.
+- **D.** only variegated.
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Superposition Principle (metodo)|Superposition Principle]]
@@ -311,10 +311,10 @@ III. The microcosm is heterogenous.
 IV. Prey can hide in some kind of refuge where predator cannot enter.
 V. There is intermittent immigration of prey and predator.
 
-(A) A: I, II  B: III, IV  C: I, V
-(B) A: II, III  B: I, II  C: III, V
-(C) A: I, II  B: IV  C: I, II
-(D) A: II, IV  B: I, II  C: I, IV
+- **A.** A: I, II  B: III, IV  C: I, V
+- **B.** A: II, III  B: I, II  C: III, V
+- **C.** A: I, II  B: IV  C: I, II
+- **D.** A: II, IV  B: I, II  C: I, IV
 
 <!--fig:start-->
 ![[_attachments/INBO2018-Question/INBO2018-Question_p9_f3.png]]
@@ -334,10 +334,10 @@ Great tits are passerine birds found in Europe as well as Asia. Along with fores
 
 Which of the following statements is correct?
 
-(A) As compared to urban great tits, forest tits are required to spend more energy towards foraging and protecting the territory and hence have evolved low frequency songs which are energetically less demanding.
-(B) Noise made by vehicles bustling through cities occupy lower frequency channels hence only great tits that sing high-pitched songs can be clearly heard.
-(C) Short-note and high-pitched songs by urban tits require more energy and thus urban tits declare their greater relative fitness to other members of the species.
-(D) Songs by forest tits have longer notes with lower frequencies and can reach much longer distances in forest ecosystem.
+- **A.** As compared to urban great tits, forest tits are required to spend more energy towards foraging and protecting the territory and hence have evolved low frequency songs which are energetically less demanding.
+- **B.** Noise made by vehicles bustling through cities occupy lower frequency channels hence only great tits that sing high-pitched songs can be clearly heard.
+- **C.** Short-note and high-pitched songs by urban tits require more energy and thus urban tits declare their greater relative fitness to other members of the species.
+- **D.** Songs by forest tits have longer notes with lower frequencies and can reach much longer distances in forest ecosystem.
 
 **Topic:** [[Oscillations & Waves]]
 **Metodi:** [[Experimental Data Analysis (metodo)|Experimental Data Analysis]], [[Wave Equation (metodo)|Wave Equation]]
@@ -352,10 +352,10 @@ Suggest the parameters that may have been plotted on the X-axis and Y-axis respe
 
 (A graph shows a curve with territory size increasing then decreasing as a function of another variable.)
 
-(A) X-axis: Hummingbird density; Y-axis: Flower density
-(B) X-axis: Flower density; Y-axis: Hummingbird density
-(C) X-axis: Territory size; Y-axis: Flower density
-(D) X-axis: Flower density; Y-axis: Territory size
+- **A.** X-axis: Hummingbird density; Y-axis: Flower density
+- **B.** X-axis: Flower density; Y-axis: Hummingbird density
+- **C.** X-axis: Territory size; Y-axis: Flower density
+- **D.** X-axis: Flower density; Y-axis: Territory size
 
 <!--fig:start-->
 ![[_attachments/INBO2018-Question/INBO2018-Question_p10_f4.png]]
@@ -375,10 +375,10 @@ i. Homologous organs
 ii. Analogous organs
 iii. Vestigial organs
 
-(A) ii and iii only
-(B) i and ii only
-(C) i and iii only
-(D) i only
+- **A.** ii and iii only
+- **B.** i and ii only
+- **C.** i and iii only
+- **D.** i only
 
 **Topic:** [[Order-of-Magnitude Estimation]]
 **Metodi:** [[Physical Modeling (metodo)|Physical Modeling]], [[Symmetry Argument (metodo)|Symmetry Argument]]

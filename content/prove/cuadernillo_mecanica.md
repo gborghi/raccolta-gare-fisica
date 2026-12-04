@@ -2075,7 +2075,7 @@ proporzionale a tale estensione (F=k∆l;
 F: forza esercitata dalla resorte; k: costante
 ∆l: estensione della primavera).
 Considerate un bilancio di primavera nella città di
-Córdoba (31° di latitudine sud); lunghezza della primavera,
+Córdoba (31º di latitudine sud); la lunghezza della molla,
 Quando non c'è nessun corpo posto nel suo
 la piastra, è L0 e il valore della costante elastica
 es k=9,79N/m.

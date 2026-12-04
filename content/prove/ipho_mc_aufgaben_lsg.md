@@ -722,7 +722,7 @@ What is the oscillation frequency (natural frequency) of the system shown below,
 
 **Problema 16  Double spring pendulum**
 
-In each of the two spring pendulums shown, a body of mass $m$ oscillates without friction. Tuttavia, le costanti di primavera $D_1$ e $D_2$ delle due Hookean springs sono diverse. Come risultato, i corpi oscillavano a diverse frequenze $f_1$ e $f_2$ dopo essere stati spostati.
+In ciascuno dei due pendoli a molla mostrati, un corpo di massa $m$ oscilla senza attrito. Tuttavia, le costanti elastiche $D_1$ e $D_2$ delle due molle di Hooke sono diverse. Di conseguenza, dopo essere stati spostati, i corpi oscillano con frequenze diverse, $f_1$ e $f_2$.
 
 $$f_1 = 1{,}2\,\text{Hz}, \quad f_2 = 1{,}6\,\text{Hz}$$
 

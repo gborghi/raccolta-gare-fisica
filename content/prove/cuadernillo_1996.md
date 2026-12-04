@@ -11786,6 +11786,7 @@ Calore specifico dell'acqua: 1 kcal / kg oC
 Calore di combustione del gas: 104 kcal / m3 
 Considerare dispregiata la resistenza dei cavi conduttori.
 
+$0,15porcadam3yelcostodelaenergíaeléctricaesde\$
 **Topic:** [[Thermodynamics]], [[Circuits]]
 **Metodi:** [[First Law of Thermodynamics (metodo)|First Law of Thermodynamics]], [[Kirchhoff's Laws (metodo)|Kirchhoff's Laws]]
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]

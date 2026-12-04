@@ -72,6 +72,7 @@ Due sorgenti identiche di onde monocromatiche coerenti, con lunghezza d’onda $
 
 
 
+$n=100\\text{shots/s}$
 <span class="atom-split" id="q02" data-atom="q02" data-title="IZhO 2017 — Quesito 2" data-tags="kg/prova,paese/Kazakhstan,comp/IZhO,cluster/Newtonian Mechanics,topic/newtonian-mechanics"></span>
 
 <div class="qlang-switch" data-default="en"></div>

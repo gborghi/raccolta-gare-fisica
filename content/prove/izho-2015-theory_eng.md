@@ -337,3 +337,4 @@ Nel caso di conducibilità ideale del disco, le oscillazioni della sfera non si 
 **2.2.8.** [0,25 punti] Determinare il tempo caratteristico di attenuazione delle oscillazioni della sfera.
 
 **2.2.9.** [1,5 punti] Dimostrare che la perdita di energia meccanica della sfera è uguale al calore generato nel disco nello stesso lasso di tempo.
+$a,\alpha$

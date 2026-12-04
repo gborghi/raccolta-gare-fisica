@@ -705,6 +705,7 @@ David once woke up with a strange dream: he wanted to fit a bolt with outer diam
 
 Una volta David si è svegliato da uno strano sogno: voleva infilare un bullone di diametro esterno $d_2 = 18.0\,\mathrm{mm}$ in un dado di diametro interno $d_1 = 12.0\,\mathrm{mm}$, entrambi misurati a temperatura ambiente $t_\mathrm{amb} = 20.0\,^\circ\mathrm{C}$. Per riuscirci ha comprato una caraffa di azoto liquido a temperatura $T_{\mathrm{N_2}} = 77.0\,\mathrm{K}$ e vi ha immerso il bullone. A quale temperatura termodinamica deve scaldare il dado perché si possano avvitare? Trascura dilatazione e contrazione delle filettature. Il coefficiente di dilatazione termica di entrambi gli oggetti è $\alpha = 345\cdot 10^{-6}\,\mathrm{K^{-1}}$ e lo supponiamo indipendente dalla temperatura.
 
+$t_\mathrm{room}=20.0\,^\circ\mathrm{C}$
 **Risposta:** $T_\mathrm{dado} \approx 1\,420\,\mathrm{K}$
 
 **Soluzione:** La soluzione ufficiale completa (in inglese) è nella versione originale di questo quesito e nel PDF ufficiale.

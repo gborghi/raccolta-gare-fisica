@@ -40,6 +40,7 @@ Find $\Delta T_f$ in terms of the other given parameters.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Pipe/Tube (object)|Pipe/Tube]], [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **ΔT_f = ΔT_i(2/(1 + α) − 1), con α = κl/(d v h c)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -91,6 +92,7 @@ b. Derive expressions for the linear acceleration of the object down the ramp in
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Inclined Plane (object)|Inclined Plane]], [[Sphere (object)|Sphere]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **a) tan θ_c = µ(1 + 1/β) · b) i) a = g sin θ/(1 + β) · ii) a = g(sin θ − µ cos θ)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -153,6 +155,7 @@ continues to hold.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Particle Beam (object)|Particle Beam]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **a) B = 2πm/(qT_½) = 4.85 mT · b) la frazione di muoni che decadono in ogni orbita resta la stessa (un mezzo): il periodo diventa γT_½ ma per la dilatazione dei tempi metà dei muoni decade in γT_½**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -215,6 +218,7 @@ Water has a density of $1.00\ \mathrm{g/mL}$; the density of air is negligible, 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Experimental Data Analysis (competenza)|Experimental Data Analysis]], [[Graph Linearization (competenza)|Graph Linearization]]
 **Objects:** [[Tank/Container (object)|Tank/Container]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **ρ_olio = ρ_acqua·ΔV_w/ΔV_o = (1.00 g/mL)(143 mL)/(186 mL) = 0.77 g/mL**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -275,6 +279,7 @@ b. Answer the previous questions for the upwind case.
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** [[Wheel (object)|Wheel]], [[Cart (object)|Cart]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **a) con il vento a favore: il moto più veloce del vento è possibile, come sostenuto; la potenza è trasferita dalle ruote all'elica; v = v_w/α · b) controvento: il moto è possibile; la potenza è trasferita dall'elica alle ruote; v = v_w(1/α − 1)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -350,6 +355,7 @@ c. A long solenoid of radius $R$ has $N$ turns of wire per unit length. The sole
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Capacitor (object)|Capacitor]], [[Solenoid (object)|Solenoid]], [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1Lf2Ev0WsHOoQnrjoSLCZTTZJ8XIBhlJk/view)
+**Risposta:** **a) i) P = πR²lρEv, per unità di lunghezza πR²ρEv · ii) B = ½µ₀Rρv (circonferenziale, regola della mano destra) · iii) S = ½RρvE, diretto verso l'interno; potenza per unità di lunghezza 2πRS = πR²ρvE, in accordo · b) i) P = IQd/(ε₀πR²) · ii) B = µ₀I/(2πR) (circonferenziale) · iii) S = IQ/(2ε₀π²R³), verso l'interno; P = 2πRdS = IQd/(ε₀πR²), in accordo · c) i) potenza per unità di lunghezza = µ₀N²πR²I dI/dt · ii) E = ½µ₀NR dI/dt (circonferenziale, per la legge di Lenz) · iii) S = ½µ₀N²RI dI/dt, verso l'asse; 2πRS = µ₀N²πR²I dI/dt, in accordo**
 
 
 <div class="qlang-split" data-lang="it"></div>

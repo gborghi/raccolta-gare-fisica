@@ -42,6 +42,7 @@ c. Let $E_0$ be the minimum energy of the bouncing neutron and $f$ be the freque
 **Competenze:** [[Estimation & Approximation (competenza)|Estimation & Approximation]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1-peCOHOCa-j1YF9Wlng5zozOF7zyVR6P/view)
+**Risposta:** **a) E_q = ∛(½mg²h²) · b) i) E_n = ∛(9mg²h²/32)·(n + ½)^(2/3) · ii) E₀ = ∛(9mg²h²/128) = ∛(9(mc²)g²h²/(128c²)) ≈ 1.1·10⁻¹² eV · iii) H = E₀/(mg) ≈ 10 µm · c) E/f ∼ h**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -146,6 +147,7 @@ From the point of view of any passive resistance that is connected between A and
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1-peCOHOCa-j1YF9Wlng5zozOF7zyVR6P/view)
+**Risposta:** **a) V_A − V_B = −I_sR (il segno non conta) · b) I = I_s/9 · c) I_t = I_s/9, R_t = 9R (teorema di Norton)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -247,6 +249,7 @@ c. Assume still that $A \gg A_c$. What is the maximum speed of the bottom block 
 **Objects:** [[Spring (object)|Spring]]
 **Objects:** [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/1-peCOHOCa-j1YF9Wlng5zozOF7zyVR6P/view)
+**Risposta:** **a) A_c = µg(m_t/k)(1 + m_t/m_b) · b) ΔA = 4µm_tg/k = 4µg/ω_t² · c) v_b = πµg(m_t/m_b)√(m_t/k)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -329,6 +332,7 @@ b. Sketch a PV diagram for this cycle on the answer sheet. You should estimate a
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1-peCOHOCa-j1YF9Wlng5zozOF7zyVR6P/view)
+**Risposta:** **a) grafico PT: A = (T₀, P_min); A → B isocora (≈ isoterma) fino a P_max; B → C a pressione costante fino alla curva di coesistenza (C, W, X, Y coincidono); C → D lungo la curva di coesistenza fino a P_min (D, Z coincidono) · b) grafico PV: P_min = 40 kPa, P_max = 160 kPa; C, X, Y, D con volumi in [1000V₀, 5000V₀], W vicino a B, Z vicino ad A (volumi in [V₀, 2V₀])**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -416,6 +420,7 @@ b. The ship starts out in a circular orbit around the sun very near the Earth an
 **Objects:** [[Planet (object)|Planet]]
 **Objects:** [[Satellite (object)|Satellite]]
 **Fonte:** [Testo (PDF) - p.9](https://drive.google.com/file/d/1-peCOHOCa-j1YF9Wlng5zozOF7zyVR6P/view)
+**Risposta:** **a) i) a = (v_e/(m_r + m_f(1 − t/T_b)))·(m_f/T_b) · ii) v = v_e ln((m_r + m_f)/m_r) · b) i) Δv₁ = v_E(√(2/(1 + α)) − 1) · ii) Δv₂ = v_E√α(1 − √(2/(1 + 1/α))) · iii) θ = π(1 − ((α + 1)/2)^(3/2))**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -583,6 +588,7 @@ A cylinder of this uniform magnetic material has a radius $R$ and a length $L$. 
 **Objects:** [[Magnet (object)|Magnet]]
 **Objects:** [[Coil (object)|Coil]]
 **Fonte:** [Testo (PDF) - p.10](https://drive.google.com/file/d/1-peCOHOCa-j1YF9Wlng5zozOF7zyVR6P/view)
+**Risposta:** **a) i) q_m si misura in ampere·metro (N/T) · ii) B(z) = −(µ₀/4π)q_m/z² + (µ₀/4π)q_m/(z + d)² (come scritto nella soluzione ufficiale) · iii) B(z) = (µ₀/2π)p_m/z³ · b) i) B(z) = (µ₀I/4π)·2πr²/(r² + z²)^(3/2) · ii) γ = 2 · iii) B(z) = (µ₀/2π)(π/k)p′_m/z³ · iv) k = π · c) i) B = µ₀p_m/d³ = µ₀p_m/v_m, verso sinistra · ii) B = µ₀p_m/d³ = µ₀p_m/v_m, verso destra**
 
 
 <div class="qlang-split" data-lang="it"></div>

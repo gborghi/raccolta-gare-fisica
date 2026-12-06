@@ -30,6 +30,7 @@ b. Now model the unicyclist as a uniform rod of length $h$, where $h$ is less th
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) ω = √((g/R) tan θ) · b) ω = √((g/R) tan θ · (1 − (2h/(3R)) sin θ)⁻¹)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -75,6 +76,7 @@ c. A typical room has a value of $k = 173$ W/$^\circ$C. If the outside temperatu
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) Q_L/t = P·T_L/(T_H − T_L) · b) T_L = T_H − (x/2)(√(1 + 4T_H/x) − 1), con x = P/k · c) P = k(ΔT)²/T_L = 130 W (da convertire in kelvin)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -130,6 +132,7 @@ b. A rocket ship far from any gravitational mass is accelerating in the positive
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Projectile (object)|Projectile]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) i) s² = (c² − v₀²)t² + g v₀ sin θ₀ t³ − ¼ g²t⁴ · ii) R ≈ s²/(8 z_max) = c²/g · b) i) grafico spazio-tempo: le due curve (Fred e alieno) sono iperboli con lo stesso asintoto di pendenza 1 (ct in funzione di x); la distanza tra le due curve tende a zero per la contrazione delle lunghezze · ii) f_Alien/f_Fred = τ/Δt ≈ 1 + gh/c², cioè f_Alien ≈ f₁(1 + gh/c²) (la soluzione ufficiale scrive h invece di d per refuso)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -199,6 +202,7 @@ b. Assume that the point charge $q$ is now located on the $x$ axis at a point $x
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Point Charge (object)|Point Charge]] [[Conducting Sphere (object)|Conducting Sphere]]
 **Fonte:** [Testo (PDF) - p.5](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) i) E = q/(4πε₀b²) · ii) grafico di |E| lungo x: E = q/(4πε₀r²) per r < a, E = 0 per a < r < b, E = q/(4πε₀r²) per r > b · iii) V(a) = V(b) = q/(4πε₀b) · iv) grafico di V: V ∝ 1/r per r > b, costante = q/(4πε₀b) tra a e b, curva 1/r traslata per r < a · b) i) E = q/(4πε₀b²) · ii) grafico di |E|: per r > b come una carica puntiforme all'origine; E = 0 nel guscio; dentro il campo diverge in x = 2a/3 ed è maggiore in x = a che in x = −a · iii) V(a) = q/(4πε₀b) · iv) grafico di V: ∝ 1/r fuori; costante tra a e b; dentro diverge in x = 2a/3 · v) figura: linee di campo radiali simmetriche fuori dal guscio, nulle nel guscio, non uniformi dentro e perpendicolari al conduttore dove terminano**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -260,6 +264,7 @@ b. Now consider friction. The ball has moment of inertia $I = \frac{2}{5}mr^2$ a
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Block (object)|Block]] [[Ball (object)|Ball]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) t = t₁ + t₂ = (2v₀/g)√(β/(1 + β))·(β/(β − 1)), valido per β > 1 (per β ≤ 1 la palla non torna) · b) h = v₄²/(2g) = (v₀²/(2g))·(25/49)·β/(1 + β), con v₄ = v₂/(1 + 2/5)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -321,6 +326,7 @@ c. An infinitely long wire on the $z$ axis is composed of positive charges with 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]] [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/11HjwugtFZYe6-XAKdzVRCWnuVVNPmLq5/view)
+**Risposta:** **a) i) E = (σ/2ε₀)·ẑ sopra il foglio, −(σ/2ε₀)·ẑ sotto · ii) stesso campo del punto i) · iii) B = (µ₀σv/2)·(−ŷ) sopra, (µ₀σv/2)·(+ŷ) sotto · iv) stesso campo del punto i) · v) B = 0 sopra e sotto il foglio · b) i) E′ = E · ii) B′ = −(1/c²) v × E = (v/c²)(E_y x̂ − E_x ŷ) · c) i) E = 0 fuori dal filo · ii) B = µ₀λv/(2πr), tangenziale, in senso orario guardando lungo −ẑ (corrente nella direzione −ẑ) · iii) E′ = v × B, radiale verso l'esterno, di modulo E′ = vµ₀λv/(2πr) = λv²/(2πε₀rc²)**
 
 
 <div class="qlang-split" data-lang="it"></div>

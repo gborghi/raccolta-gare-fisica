@@ -28,6 +28,7 @@ b. For this problem assume that $\mu_s = 0.5$, $\alpha = 0.2$ rad/s$^2$, and $R 
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Disk (object)|Disk]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **a) v = √(R√(µ_s²g² − α²R²)) · b) 263°**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -87,6 +88,7 @@ c. What is the temperature of the air at the end of process B?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Piston (object)|Piston]], [[Gas (object)|Gas]], [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **a) diagramma P-V: isoterma, adiabatica, isoterma, isocora · b) W = nRT ln(V₀/V₁) = 6870 J · c) T₂ = 275 K**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -158,6 +160,7 @@ e. In which of the reaction steps is the energy carried by any given product the
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** [[Nucleus (object)|Nucleus]], [[Photon (object)|Photon]], [[Electron (object)|Electron]], [[Star (object)|Star]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **a) X₁ = ²H, X₂ = neutrino elettronico, X₃ = ³He, X₄ = ¹H (protone), X₅ = ⁷Be, X₆ = ⁷Li, X₇ = neutrino elettronico · b) 26.72 MeV (reazione complessiva 4p + 2e⁻ → ⁴He + 2ν_e) · c) x = 1.02 MeV, y = 12.86 MeV · d) z < 1.02 MeV · e) nelle reazioni A4-2, A4-3, A4-5, A4-6 e A4-7 (quelle con due soli prodotti)**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -235,6 +238,7 @@ c. Determine the maximum value of the ratio between the centripetal acceleration
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Block (object)|Block]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **a) θ₀ = √(3m/M) · b) T = 2π/ω con ω² = g/k = (2g/L)√(3m/M) · c) a_c/a = θ₀² sin²ωt ≤ θ₀² = 3m/M**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -291,6 +295,7 @@ c. A fuse will break when it reaches its melting point. We know from modern phys
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Rod (object)|Rod]], [[Wire (object)|Wire]], [[Resistor (object)|Resistor]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1thWNEskxbTg6abQ1G5TfUdawyCCintBp/view)
+**Risposta:** **a) i) m = F/g = 0.18 kg (F = ILB = 1.8 N) · ii) v = FR/(B²L²) = 3.5 m/s · b) i) E = Iρ_f/(πr²), diretto lungo il fusibile · ii) B = µ₀I/(2πr), lungo la circonferenza · iii) S = EB/µ₀ = I²ρ_f/(2π²r³), diretto verso l'interno del filo (potenza totale P = 2πrL·S = I²R_f) · c) r = ∛(I_f²ρ_f/(2π²σT_f⁴)) = 0.35 mm**
 
 
 <div class="qlang-split" data-lang="it"></div>

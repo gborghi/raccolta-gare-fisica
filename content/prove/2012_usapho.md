@@ -42,6 +42,7 @@ Write the answers in terms of $M$, the speed of light $c$, and any numerical con
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Particle (object)|Particle]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) i) K = (½ − α)Mc² · ii) p = Mc√(¼ − α²) · iii) v = c√(1 − 4α²) · b) i) v = c/√(1 + α⁻²) con α = d/(cτ) = 1, quindi v = c/√2 · ii) K = (√2 − 1)Mc²**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -113,6 +114,7 @@ c. What is $\gamma$ for this gas?
 **Objects:** [[Gas (object)|Gas]]
 **Objects:** [[Heat Engine (object)|Heat Engine]]
 **Fonte:** [Testo (PDF) - p.3](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) η = 1 − γ(α^(1/γ) − 1)/(α − 1) · b) grafico di log P (verticale) in funzione di log T (orizzontale), perché P ∝ T^(γ/(γ−1)): retta di pendenza γ/(γ − 1) · c) pendenza ≈ 3.5, quindi γ ≈ 1.4**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -182,6 +184,7 @@ b. Determine the magnetic field for all regions.
 **Competenze:** [[Diagrammatic Reasoning (competenza)|Diagrammatic Reasoning]]
 **Objects:** [[Cylinder (object)|Cylinder]]
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) E = (λ/(2πε₀r))·r̂ × f(r), con f = 0 per r < a; 1 per a < r < 2a; 1/κ per 2a < r < 3a; 1 per 3a < r < 4a; 0 per r > 4a · b) B = (µ₀ωλ_i/2π)·ẑ × g(r), con λ_i = (1 − 1/κ)λ e g = 0 per r < 2a; 1 per 2a < r < 3a; 0 per r > 3a**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -241,6 +244,7 @@ d. What is the minimum distance achieved between the masses along their path?
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]]
 **Objects:** -
 **Fonte:** [Testo (PDF) - p.4](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) le masse non possono collidere, a meno che v₀ = 0 (conservazione del momento angolare) · b) Gm/(v₀²l) = 2 · c) orbite chiuse se Gm/(v₀²l) > 1 · d) con α = Gm/(v₀²l): distanza minima d = l per α ≤ 2; d = l/(α − 1) per α > 2**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -307,6 +311,7 @@ c. A second, identical particle begins at position $x(0) = 0$ with velocity $v(0
 **Objects:** [[Spring (object)|Spring]]
 **Objects:** [[Particle (object)|Particle]]
 **Fonte:** [Testo (PDF) - p.6](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) r = ±α · b) x(t) = (x₀/2)(e^(αt) + e^(−αt)) · c) v₀ = αx₀**
 
 
 <div class="qlang-split" data-lang="it"></div>
@@ -391,6 +396,7 @@ $$\int_{0}^{\pi} \sin^4\theta\, d\theta = \frac{3\pi}{8}$$
 **Objects:** [[Coil (object)|Coil]]
 **Objects:** [[Wire (object)|Wire]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1MOX_sOaCTmhCoKAi0PQi2RCgsvE5YD9V/view)
+**Risposta:** **a) Φ_B = (µ₀q_m/2)(1 − cos θ₀) = (µ₀q_m/2)(1 − x/√(b² + x²)) · b) ε = (µ₀q_mv/2)·b²/(b² + x²)^(3/2) = (µ₀q_mv/2b) sin³θ · c) Δv = −(3π/64)·µ₀²q_m²a²/(b²mρ) (negativo, per la legge di Lenz) · d) N = √(2gH)/|Δv| = 64√2·b²mρ√(gH)/(3π µ₀²q_m²a²) · e) approccio alternativo: risultati a meno di una costante moltiplicativa adimensionale**
 
 
 <div class="qlang-split" data-lang="it"></div>

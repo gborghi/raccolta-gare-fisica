@@ -281,7 +281,7 @@ d. What is the electric field near dipole B produced by dipole A? Continue to ma
 **Competenze:** [[Physical Reasoning (competenza)|Physical Reasoning]], [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Point Charge (object)|Point Charge]]
 **Fonte:** [Testo (PDF) - p.7](https://drive.google.com/file/d/1fF-I-4RNfVcgJsn8P2rlcZeXa9AZa7YN/view)
-**Risposta:** **a) U = (q²/(4πε₀))·(−2/r + 2/√(r² + d²)) · b) U ≈ −p²/(4πε₀r³) · c) F = −3p²/(4πε₀r⁴) in modulo: forza attrattiva, diretta lungo la retta che congiunge i dipoli · d) E ≈ p/(4πε₀r³), diretto approssimativamente verso il basso**
+**Risposta:** **a) U = (q²/(4πε₀))·(−2/r + 2/√(r² + d²)) · b) U ≈ −p²/(4πε₀r³) · c) F = −3p²/(4πε₀r⁴) (il segno negativo indica una forza attrattiva, diretta lungo la retta che congiunge i dipoli) · d) E ≈ p/(4πε₀r³), diretto approssimativamente verso il basso**
 
 
 <div class="qlang-split" data-lang="it"></div>

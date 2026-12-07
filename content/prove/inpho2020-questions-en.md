@@ -59,6 +59,7 @@ $$Q_{AB} = \qquad W_{AB} = \qquad W_{BC} =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Gas (object)|Gas]]
 **Fonte:** [Testo (PDF) — p.2](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **a) α = 1/2, β = 1 · b) P = −(∂U/∂V) a S e N costanti · c) P = C·T^(7/6)/V^(1/3), con C = 4N^(1/3)/(7^(7/6)·a^(1/6)) · d) Q_AB = (7C/4)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_AB = (3C/2)·T₁^(7/6)·(V_B^(2/3) − V_A^(2/3)); W_BC = (a/N²)·(7C/4)^7·V_B^(2/3)·T₁^(1/6)·(T₁ − T₂)**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
 
@@ -203,6 +204,7 @@ $$\alpha =$$
 **Competenze:** [[Mathematical Modeling (competenza)|Mathematical Modeling]]
 **Objects:** [[Atom (object)|Atom]], [[Electron (object)|Electron]]
 **Fonte:** [Testo (PDF) — p.3](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **a) I_H = K·e²/(2a₀), con K = 1/(4πε₀) · b) I_He⁺ = 4·I_H · c) r(Z) = a₀/(Z − 1/4) · d) I_Z = (Z² − Z + 1/8)·I_H · e) α = 0.12 dalla pendenza del grafico di ΔI_Z in funzione di Z (0.10 con la linearizzazione di √(I_Z,exp + 1/8) in funzione di Z); intervallo accettato 0.10-0.14**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
 
@@ -292,6 +294,7 @@ $$D =$$
 **Competenze:** [[Experimental Data Analysis (competenza)|Experimental Data Analysis]]
 **Objects:** —
 **Fonte:** [Testo (PDF) — p.5](https://drive.google.com/file/d/1C17aUBtOJqIRy82I0ORppiPbViwxnBrX/view)
+**Risposta:** **valori della soluzione ufficiale (sperimentale): a) T = 24 s · b) il rivelatore 1 è fuori dalla circonferenza, il rivelatore 2 è dentro (in una posizione qualsiasi, con giustificazione corretta) · c) f₀ ≈ 991 Hz (v = 78.6 m/s, R ≈ 300 m) · d) D ≈ 773 m**
 **Soluzione:** [Soluzioni (PDF)](https://drive.google.com/file/d/1Mn0cPZjhhDlZRtfbfHxOpxFevcYDUPj_/view)
 
 
